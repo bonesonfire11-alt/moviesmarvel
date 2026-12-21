@@ -45,6 +45,12 @@ npm run build
 
 The seeded articles are original drafts intended to launch the structure, but they should not be treated as finished professional criticism. Before public launch, watch or rewatch the films, fact-check credits and claims, edit the opinions into your own voice, and replace the sample editorial personas in `data/authors.ts` with accurate information for the real people responsible for publication. Do not keep invented names, biographies, or credentials as if they were real staff.
 
+## Production deployment and Search Console
+
+The project can be deployed with `vercel deploy --prod --yes` after linking the local directory to the correct Vercel project. If `moviesmarvel.com` is already attached to another Vercel account or team, remove or transfer it there before adding it to the production project; Vercel cannot attach one domain to two contexts.
+
+For Google Search Console, create the property in Search Console, copy the HTML-tag verification token, and set `GOOGLE_SITE_VERIFICATION` in Vercel. The root layout already emits the verification meta tag when that variable exists. Redeploy, verify the property, then submit `https://moviesmarvel.com/sitemap.xml`.
+
 ## AdSense setup
 
 Do not enable ads before approval.
