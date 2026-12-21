@@ -12,6 +12,7 @@ export interface ViewingGuidance {
   skipIf: string[];
   contentNotes: string[];
   similarSlugs: string[];
+  versionNote?: string;
 }
 
 export const recommendationLabels: Record<RecommendationLabel, string> = {
@@ -275,6 +276,7 @@ export const movieGuidance: Record<string, ViewingGuidance> = {
     skipIf: ["You are fatigued by multiverse plotting", "You want a fully standalone film", "You dislike franchise-dependent emotional stakes"],
     contentNotes: ["fantasy violence", "identity loss", "family peril"],
     similarSlugs: ["spider-man-across-the-spider-verse", "avengers-doomsday", "the-dark-knight"],
+    versionNote: "The December 2026 extended theatrical edition is aimed at returning fans. First-time viewers can treat the standard version as the cleaner entry point unless the added material is the specific attraction.",
   },
 };
 
@@ -445,6 +447,86 @@ export const seriesGuidance: Record<string, ViewingGuidance> = {
     similarSlugs: ["industry", "the-office-us", "widows-bay"],
   },
 };
+
+export type DecisionConfidence = "high-confidence" | "taste-dependent" | "commitment-risk" | "fan-service-first";
+
+export const decisionConfidenceLabels: Record<DecisionConfidence, string> = {
+  "high-confidence": "High confidence",
+  "taste-dependent": "Taste-dependent",
+  "commitment-risk": "Commitment risk",
+  "fan-service-first": "Fan-service first",
+};
+
+export function getDecisionConfidence(guidance: ViewingGuidance): { label: string; explanation: string } {
+  if (guidance.recommendation === "fans-only") {
+    return { label: decisionConfidenceLabels["fan-service-first"], explanation: "Most valuable if you already care about the franchise, characters, or mythology." };
+  }
+  if (guidance.recommendation === "conditional" || guidance.intensity === "very high") {
+    return { label: decisionConfidenceLabels["taste-dependent"], explanation: "Strong for the right viewer, but tone, intensity, or franchise dependence can change the experience sharply." };
+  }
+  if (/season|trilogy|three hours|long|commitment|episodes/i.test(guidance.timeCommitment)) {
+    return { label: decisionConfidenceLabels["commitment-risk"], explanation: "The payoff can be real, but the time cost or required attention should be accepted before starting." };
+  }
+  return { label: decisionConfidenceLabels["high-confidence"], explanation: "The recommendation is comparatively broad, legible, and less dependent on niche taste or homework." };
+}
+
+export type AbandonmentRisk = "low" | "medium" | "high";
+
+export interface SeriesCommitment {
+  risk: AbandonmentRisk;
+  label: string;
+  note: string;
+}
+
+export const seriesCommitment: Record<string, SeriesCommitment> = {
+  "dune-prophecy": { risk: "medium", label: "Medium abandonment risk", note: "Only one season is currently available, and the show is most rewarding for viewers already invested in Dune mythology." },
+  "breaking-bad": { risk: "low", label: "Low abandonment risk", note: "A complete five-season structure with controlled escalation and a finale that resolves the central moral arc." },
+  "the-sopranos": { risk: "low", label: "Low abandonment risk", note: "Long but complete. The famously ambiguous ending is intentional rather than a cancellation or unresolved production failure." },
+  "the-wire": { risk: "medium", label: "Medium abandonment risk", note: "The opening is deliberately slow and institutionally dense, but viewers who persist receive a complete five-season payoff." },
+  "game-of-thrones": { risk: "high", label: "High abandonment risk", note: "The scale is enormous, but the final-season reputation and accelerated resolution materially affect the commitment decision." },
+  "better-call-saul": { risk: "low", label: "Low abandonment risk", note: "A complete six-season tragedy with unusual patience and a carefully considered ending." },
+  chernobyl: { risk: "low", label: "Low abandonment risk", note: "A focused limited series with a defined ending and no open-ended continuation burden." },
+  "the-office-us": { risk: "medium", label: "Medium abandonment risk", note: "Very long and uneven in later seasons, but episodic viewing makes partial commitment legitimate." },
+  dark: { risk: "low", label: "Low abandonment risk", note: "Three complete seasons with a deliberate causal loop and a planned ending." },
+  "stranger-things": { risk: "medium", label: "Medium abandonment risk", note: "Still ongoing with long gaps and increasing scale; commitment depends partly on tolerance for waiting." },
+  "the-last-of-us": { risk: "medium", label: "Medium abandonment risk", note: "Ongoing and emotionally intense. The long-term endpoint is not yet visible even though the current seasons are strong." },
+  "widows-bay": { risk: "low", label: "Low abandonment risk", note: "A short atmospheric first season makes the initial commitment easy to test." },
+  "the-pitt": { risk: "medium", label: "Medium abandonment risk", note: "Ongoing, intense, and procedurally demanding, though the episode engine is consistent." },
+  industry: { risk: "medium", label: "Medium abandonment risk", note: "Ongoing serialized workplace drama with abrasive characters and a tone that can become tiring if it does not fit." },
+  rivals: { risk: "medium", label: "Medium abandonment risk", note: "Ongoing glossy melodrama; enjoyable in doses, but the tone is specific enough that viewers should sample before committing." },
+};
+
+export function getSeriesCommitment(slug: string) {
+  return seriesCommitment[slug];
+}
+
+export type WatchOrderComplexity = "standalone" | "prior-entry-recommended" | "franchise-context-helpful" | "homework-required";
+
+export const watchOrderComplexityLabels: Record<WatchOrderComplexity, string> = {
+  standalone: "Standalone friendly",
+  "prior-entry-recommended": "Prior entry recommended",
+  "franchise-context-helpful": "Franchise context helpful",
+  "homework-required": "Homework required",
+};
+
+export const movieWatchOrderComplexity: Record<string, { level: WatchOrderComplexity; note: string }> = {
+  dune: { level: "standalone", note: "The correct first entry in the Dune film sequence." },
+  "dune-part-two": { level: "homework-required", note: "Watch the 2021 Dune first; the plot and emotional stakes depend directly on it." },
+  "dune-part-three": { level: "homework-required", note: "Requires both earlier Dune films for the political and emotional consequences to land." },
+  "spider-man-across-the-spider-verse": { level: "prior-entry-recommended", note: "Best after Into the Spider-Verse, though the visual storytelling is accessible enough to sample independently." },
+  "spider-man-brand-new-day": { level: "franchise-context-helpful", note: "Marvel continuity helps, especially around the reset premise and returning emotional stakes." },
+  "avengers-endgame": { level: "homework-required", note: "A culmination film that depends on years of Marvel character and storyline investment." },
+  "avengers-doomsday": { level: "homework-required", note: "Positioned as a major ensemble continuation rather than a clean standalone entry point." },
+  "the-batman": { level: "standalone", note: "A fresh Batman continuity that does not require earlier Batman films." },
+  "the-dark-knight": { level: "prior-entry-recommended", note: "Accessible on its own, though Batman Begins adds useful character and continuity context." },
+  "top-gun-maverick": { level: "prior-entry-recommended", note: "Works independently, but the original Top Gun deepens the legacy emotional stakes." },
+  "mad-max-fury-road": { level: "standalone", note: "Designed to communicate its world through action; earlier Mad Max knowledge is optional." },
+  "jurassic-park": { level: "standalone", note: "The correct entry point and a complete film in itself." },
+};
+
+export function getMovieWatchOrderComplexity(slug: string) {
+  return movieWatchOrderComplexity[slug] ?? { level: "standalone" as const, note: "No prior viewing is required for the core experience." };
+}
 
 export function getMovieGuidance(slug: string) {
   return movieGuidance[slug];

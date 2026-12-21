@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SeriesCard } from "@/components/cards/series-card";
+import { TitleFilterGrid } from "@/components/title-filter-grid";
 import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/ui/page-header";
 import { getSeries } from "@/lib/content";
@@ -20,9 +20,7 @@ export default function SeriesPage() {
         crumbs={[{ label: "Home", href: "/" }, { label: "Series" }]}
       />
       <Container className="py-10 sm:py-14">
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {items.map((item) => <SeriesCard key={item.slug} item={item} />)}
-        </div>
+        <TitleFilterGrid kind="series" items={items} />
       </Container>
     </>
   );

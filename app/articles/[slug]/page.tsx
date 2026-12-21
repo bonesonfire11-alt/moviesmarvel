@@ -3,8 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Check, ListOrdered, Minus, Star } from "lucide-react";
 import { AuthorAvatar } from "@/components/articles/author-avatar";
+import { ComparisonMatrix } from "@/components/articles/comparison-matrix";
+import { DecisionBar } from "@/components/articles/decision-bar";
 import { ReadingProgress } from "@/components/articles/reading-progress";
 import { ShareLinks } from "@/components/articles/share-links";
+import { SpoilerGate } from "@/components/articles/spoiler-gate";
 import { ArticleCard } from "@/components/cards/article-card";
 import { EditorialArt } from "@/components/cards/editorial-art";
 import { FranchiseGuideCard } from "@/components/cards/franchise-guide-card";
@@ -12,7 +15,7 @@ import { MovieCard } from "@/components/cards/movie-card";
 import { SeriesCard } from "@/components/cards/series-card";
 import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
-import { articles, articleTypeLabels } from "@/data/articles";
+import { articles, articleTypeLabels, type ArticleSection } from "@/data/articles";
 import { getAuthor } from "@/data/authors";
 import { getGenre } from "@/data/genres";
 import { articlePath, formatDate, getArticle, getFranchisesForArticle, getMoviesForArticle, getRelatedArticles, getSeriesForArticle } from "@/lib/content";
@@ -48,6 +51,37 @@ function sectionId(index: number) {
   return `section-${index + 1}`;
 }
 
+function ArticleSectionBlock({ section, sectionIndex }: { section: ArticleSection; sectionIndex: number }) {
+  return (
+    <section id={sectionId(sectionIndex)} className="scroll-mt-28">
+      <div className="flex items-baseline gap-3">
+        <span className="font-display text-sm font-black text-amber-300/70">{String(sectionIndex + 1).padStart(2, "0")}</span>
+        <h2 className="font-display text-3xl font-black tracking-tight text-white">{section.heading}</h2>
+      </div>
+      {section.paragraphs.map((paragraph, paragraphIndex) => (
+        <p
+          key={paragraph.slice(0, 80)}
+          className={sectionIndex === 0 && paragraphIndex === 0
+            ? "mt-4 text-[1.08rem] leading-8 text-zinc-200 first-letter:float-left first-letter:mr-2 first-letter:mt-1 first-letter:font-display first-letter:text-5xl first-letter:font-black first-letter:leading-[0.72] first-letter:text-amber-300"
+            : "mt-4 text-[1.04rem] leading-8 text-zinc-300"}
+        >
+          {paragraph}
+        </p>
+      ))}
+      {section.list?.length ? (
+        <ul className="mt-5 space-y-3 rounded-xl border border-white/10 bg-white/[0.035] p-5">
+          {section.list.map((item) => (
+            <li key={item} className="flex gap-3 text-sm leading-6 text-zinc-300">
+              <span className="mt-2 size-1.5 shrink-0 rounded-full bg-amber-300" aria-hidden />
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      ) : null}
+    </section>
+  );
+}
+
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const article = getArticle(slug);
@@ -62,6 +96,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const leadSeries = relatedSeries[0];
   const leadVisual = leadMovie ?? leadSeries;
   const relatedArticles = getRelatedArticles(article, 3);
+  const isSpoilerArticle = article.type === "explainer" || /ending|finale|explained/i.test(article.title);
+  const spoilerBoundaryIndex = isSpoilerArticle ? Math.min(2, article.sections.length) : article.sections.length;
+  const visibleSections = article.sections.slice(0, spoilerBoundaryIndex);
+  const spoilerSections = article.sections.slice(spoilerBoundaryIndex);
   const url = absoluteUrl(articlePath(article));
   const wordCount = article.sections.reduce((total, section) => total + section.paragraphs.join(" ").split(/\s+/).length + (section.list?.join(" ").split(/\s+/).length ?? 0), 0);
   const hubPath = article.type === "roundup" ? "/best" : article.type === "comparison" ? "/compare" : `/${article.type}s`;
@@ -157,6 +195,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 </div>
                 <ShareLinks url={url} title={article.title} />
               </div>
+              {article.updateNote ? (
+                <div className="mt-4 rounded-lg border border-cyan-300/20 bg-cyan-300/[0.05] p-3 text-xs leading-5 text-zinc-400">
+                  <span className="font-black uppercase tracking-[0.14em] text-cyan-200">Update note:</span> {article.updateNote}
+                </div>
+              ) : null}
             </div>
             <div className="overflow-hidden rounded-2xl border border-white/10 shadow-2xl shadow-black/30">
               <div className="aspect-[16/9]">
@@ -183,6 +226,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 </ul>
               </section>
             ) : null}
+
+            {leadMovie || leadSeries ? (
+              <div className={article.takeaways?.length ? "mt-8" : ""}>
+                <DecisionBar movie={leadMovie} show={leadSeries} />
+              </div>
+            ) : null}
+
+            <ComparisonMatrix article={article} />
 
             {article.rating ? (
               <section className="mt-8 rounded-xl border border-amber-300/20 bg-amber-300/[0.055] p-6">
@@ -235,34 +286,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </details>
 
             <div className="mt-11 space-y-12">
-              {article.sections.map((section, sectionIndex) => (
-                <section key={section.heading} id={sectionId(sectionIndex)} className="scroll-mt-28">
-                  <div className="flex items-baseline gap-3">
-                    <span className="font-display text-sm font-black text-amber-300/70">{String(sectionIndex + 1).padStart(2, "0")}</span>
-                    <h2 className="font-display text-3xl font-black tracking-tight text-white">{section.heading}</h2>
-                  </div>
-                  {section.paragraphs.map((paragraph, paragraphIndex) => (
-                    <p
-                      key={paragraph.slice(0, 80)}
-                      className={sectionIndex === 0 && paragraphIndex === 0
-                        ? "mt-4 text-[1.08rem] leading-8 text-zinc-200 first-letter:float-left first-letter:mr-2 first-letter:mt-1 first-letter:font-display first-letter:text-5xl first-letter:font-black first-letter:leading-[0.72] first-letter:text-amber-300"
-                        : "mt-4 text-[1.04rem] leading-8 text-zinc-300"}
-                    >
-                      {paragraph}
-                    </p>
-                  ))}
-                  {section.list?.length ? (
-                    <ul className="mt-5 space-y-3 rounded-xl border border-white/10 bg-white/[0.035] p-5">
-                      {section.list.map((item) => (
-                        <li key={item} className="flex gap-3 text-sm leading-6 text-zinc-300">
-                          <span className="mt-2 size-1.5 shrink-0 rounded-full bg-amber-300" aria-hidden />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-                </section>
+              {visibleSections.map((section, sectionIndex) => (
+                <ArticleSectionBlock key={section.heading} section={section} sectionIndex={sectionIndex} />
               ))}
+              {spoilerSections.length ? (
+                <SpoilerGate>
+                  <div className="space-y-12">
+                    {spoilerSections.map((section, offset) => (
+                      <ArticleSectionBlock key={section.heading} section={section} sectionIndex={spoilerBoundaryIndex + offset} />
+                    ))}
+                  </div>
+                </SpoilerGate>
+              ) : null}
             </div>
 
             <section className="mt-12 rounded-xl border border-amber-300/25 bg-amber-300/[0.065] p-6">
@@ -319,6 +354,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <h2 className="font-display text-xl font-black text-white">Our review standard</h2>
               <p className="mt-3 text-sm leading-6 text-zinc-400">Scores are comparative critical judgments, not purchased placement or marketing copy. Read the scale, methodology, and independence rules.</p>
               <Link href="/how-we-review" className="mt-4 inline-block text-sm font-black text-amber-300 hover:text-amber-200">How we review</Link>
+            </div>
+
+            <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
+              <h2 className="font-display text-xl font-black text-white">Accuracy note</h2>
+              <p className="mt-3 text-sm leading-6 text-zinc-400">Core credits, release context, and franchise ordering are checked against primary or authoritative sources before publication. Corrections are handled visibly through the corrections policy.</p>
+              <Link href="/corrections" className="mt-4 inline-block text-sm font-black text-amber-300 hover:text-amber-200">Corrections policy</Link>
             </div>
 
             {relatedMovies.length ? (

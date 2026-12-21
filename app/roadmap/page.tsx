@@ -25,7 +25,7 @@ export default function RoadmapPage() {
 
       <StaticSection title="Watchlist">
         <p>
-          A watchlist is a natural fit for a decision-first publication. The first version, if added, would probably use local browser storage rather than accounts: readers could save titles privately without handing over personal information.
+          The first <Link href="/watchlist" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">MoviesMarvel watchlist</Link> is live as a privacy-friendly local feature. It stores saved titles in the reader&rsquo;s browser rather than requiring an account or pretending that synchronization exists.
         </p>
         <p>
           A synced account-based watchlist is deferred until there is a clear reason to manage user accounts responsibly. If it launches, it should include plain-language privacy controls, export or deletion options, and no hidden behavioral profiling.
@@ -70,10 +70,10 @@ export default function RoadmapPage() {
 
       <StaticSection title="What comes first">
         <p>
-          The next product improvements are editorial rather than performative: stronger filtering by mood, intensity, runtime, and recommendation; better franchise navigation; more comparison coverage; and continued updates to evergreen guides. These improve discovery without pretending that reader-scale data already exists.
+          Several earlier roadmap items are now live: mood-, intensity-, runtime-, and recommendation-based filtering on the movie and series databases; a deterministic <Link href="/choose" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">Choose for me</Link> decision tree; a curated <Link href="/tonight" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">Tonight</Link> page; multi-way comparison coverage; editorial awards; and the limited <Link href="/essentials" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">Essentials canon</Link>.
         </p>
         <p>
-          Readers who want a particular feature can suggest it through the <Link href="/contact" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">contact page</Link>. Real demand should shape the roadmap more honestly than vanity features.
+          The next product improvements remain editorial rather than performative: deeper coverage of canon titles, more useful franchise navigation, continued updates to evergreen guides, and carefully sourced availability information. Readers who want a particular feature can suggest it through the <Link href="/contact" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">contact page</Link>. Real demand should shape the roadmap more honestly than vanity features.
         </p>
       </StaticSection>
     </StaticPage>

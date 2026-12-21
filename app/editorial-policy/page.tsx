@@ -37,6 +37,14 @@ export default function EditorialPolicyPage() {
         <p>When a substantive factual error is confirmed, the article should be corrected promptly. Material corrections should be reflected in the article and, where appropriate, the update timestamp.</p>
         <p>The standalone <Link href="/corrections" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">corrections policy</Link> explains how requests are handled. Correction requests can be sent to <a href={`mailto:${siteConfig.email}`} className="font-bold text-amber-300 hover:text-amber-200">{siteConfig.email}</a> with the article URL, the disputed claim, and supporting evidence.</p>
       </StaticSection>
+      <StaticSection title="Advertising placement">
+        <p>MoviesMarvel does not currently run display advertising. If advertising is enabled after approval, placements should not appear above the editorial verdict, interrupt the quick-recommendation panel, disguise themselves as article content, or make the first screen feel like ad arbitrage.</p>
+        <p>Advertising may support the publication, but it must not determine coverage, scoring, ranking order, review conclusions, or the placement of editorial recommendations. The reading experience is part of the product; excessive or deceptive placements are a failure even if technically permitted by an ad network.</p>
+      </StaticSection>
+      <StaticSection title="Affiliate links and commercial relationships">
+        <p>MoviesMarvel does not currently use affiliate links. If affiliate links are introduced for Blu-rays, books, subscriptions, or other products, they must be clearly disclosed near the link or module and must never be presented as neutral editorial links.</p>
+        <p>Affiliate potential must not determine which titles are recommended, how they are ranked, or whether criticism is positive. A title with no commercial partner must be treated exactly as fairly as one with a commission opportunity.</p>
+      </StaticSection>
       <StaticSection title="Images and trademarks">
         <p>MoviesMarvel currently uses original typographic artwork instead of copyrighted posters or production stills. Movie titles, names, and trademarks are used for identification, criticism, and commentary and remain the property of their owners.</p>
         <p>The publication is independent and is not affiliated with or endorsed by Marvel, Disney, or any film studio.</p>

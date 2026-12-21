@@ -10,9 +10,10 @@ import { SeriesCard } from "@/components/cards/series-card";
 import { ViewingGuidancePanel } from "@/components/cards/viewing-guidance";
 import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
+import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import { getGenre } from "@/data/genres";
 import { getSeries as findSeries, series } from "@/data/series";
-import { getSeriesGuidance } from "@/data/viewing-guidance";
+import { getSeriesCommitment, getSeriesGuidance } from "@/data/viewing-guidance";
 import { getArticlesForSeries, getFranchisesForSeries, getSeries } from "@/lib/content";
 import { jsonLdPayload } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -57,6 +58,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
   const coverage = getArticlesForSeries(item.slug);
   const franchiseGuides = getFranchisesForSeries(item.slug);
   const guidance = getSeriesGuidance(item.slug);
+  const commitment = getSeriesCommitment(item.slug);
   const curatedSimilar = (guidance?.similarSlugs ?? [])
     .map((similarSlug) => series.find((candidate) => candidate.slug === similarSlug))
     .filter((candidate): candidate is NonNullable<typeof candidate> => Boolean(candidate && candidate.slug !== item.slug));
@@ -137,7 +139,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
       <Container className="py-10 sm:py-14">
         <div className="grid gap-10 lg:grid-cols-[1fr_340px]">
           <article>
-            {guidance ? <ViewingGuidancePanel guidance={guidance} /> : null}
+            {guidance ? <ViewingGuidancePanel guidance={guidance} commitment={commitment} /> : null}
             <section className={guidance ? "mt-10" : ""}>
               <h2 className="font-display text-3xl font-black text-white">Why it matters</h2>
               <p className="mt-4 text-lg leading-8 text-zinc-300">{item.synopsis}</p>
@@ -166,6 +168,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
             ) : null}
           </article>
           <aside className="space-y-6">
+            <WatchlistButton entry={{ type: "series", slug: item.slug, title: item.title, href: `/series/${item.slug}`, image: item.image, palette: item.palette, meta: `${years} · ${item.seasons} season${item.seasons === 1 ? "" : "s"}`, score: item.editorialScore }} />
             <div className="rounded-xl border border-amber-300/20 bg-amber-300/[0.06] p-5">
               <h2 className="font-display text-xl font-black text-white">Editorial score</h2>
               <div className="mt-4 flex items-center gap-4">

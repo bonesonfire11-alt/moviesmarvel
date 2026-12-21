@@ -10,9 +10,10 @@ import { MovieCard } from "@/components/cards/movie-card";
 import { ViewingGuidancePanel } from "@/components/cards/viewing-guidance";
 import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
+import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import { getGenre } from "@/data/genres";
 import { getMovie, movies } from "@/data/movies";
-import { getMovieGuidance } from "@/data/viewing-guidance";
+import { getMovieGuidance, getMovieWatchOrderComplexity, watchOrderComplexityLabels } from "@/data/viewing-guidance";
 import { formatRuntime, getArticlesForMovie, getFranchisesForMovie, getMovies } from "@/lib/content";
 import { jsonLdPayload } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -56,6 +57,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
   const coverage = getArticlesForMovie(movie.slug);
   const franchiseGuides = getFranchisesForMovie(movie.slug);
   const guidance = getMovieGuidance(movie.slug);
+  const watchOrder = getMovieWatchOrderComplexity(movie.slug);
   const curatedSimilar = (guidance?.similarSlugs ?? [])
     .map((similarSlug) => movies.find((candidate) => candidate.slug === similarSlug))
     .filter((candidate): candidate is NonNullable<typeof candidate> => Boolean(candidate && candidate.slug !== movie.slug));
@@ -163,12 +165,18 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
             ) : null}
           </article>
           <aside className="space-y-6">
+            <WatchlistButton entry={{ type: "movie", slug: movie.slug, title: movie.title, href: `/movies/${movie.slug}`, image: movie.image, palette: movie.palette, meta: `${movie.year} · ${formatRuntime(movie.runtimeMinutes)}`, score: movie.editorialScore }} />
             <div className="rounded-xl border border-amber-300/20 bg-amber-300/[0.06] p-5">
               <h2 className="font-display text-xl font-black text-white">Editorial score</h2>
               <div className="mt-4 flex items-center gap-4">
                 <ScoreBadge score={movie.editorialScore} large />
                 <p className="text-sm leading-6 text-zinc-400">Scores reflect MoviesMarvel editorial judgment. They are not audience averages or imported ratings. Read <Link href="/how-we-review" className="font-bold text-amber-300 underline decoration-amber-300/30 underline-offset-4 hover:text-amber-200">how we review</Link>.</p>
               </div>
+            </div>
+            <div className="rounded-xl border border-cyan-300/20 bg-cyan-300/[0.05] p-5">
+              <h2 className="font-display text-xl font-black text-white">Watch-order complexity</h2>
+              <p className="mt-2 inline-flex rounded-full border border-cyan-300/25 bg-cyan-300/10 px-3 py-1 text-[11px] font-black uppercase tracking-[0.14em] text-cyan-200">{watchOrderComplexityLabels[watchOrder.level]}</p>
+              <p className="mt-3 text-sm leading-6 text-zinc-400">{watchOrder.note}</p>
             </div>
             {franchiseGuides.map((franchise) => <FranchiseGuideCard key={franchise.slug} franchise={franchise} compact />)}
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">

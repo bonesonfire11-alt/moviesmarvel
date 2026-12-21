@@ -220,7 +220,7 @@ export default function HomePage() {
       </section>
 
       <Section>
-        <SectionHeading eyebrow="Decision-first picks" title="What should you watch tonight?" description="Three practical recommendations based on mood, time commitment, and viewing payoff — not imported ratings or audience averages." href="/movies" />
+        <SectionHeading eyebrow="Decision-first picks" title="What should you watch tonight?" description="Three practical recommendations based on mood, time commitment, and viewing payoff — not imported ratings or audience averages." href="/tonight" />
         <div className="grid gap-6 md:grid-cols-3">
           {tonightPicks.map((pick) => {
             const isMovie = pick.kind === "movie";
@@ -240,6 +240,28 @@ export default function HomePage() {
           })}
         </div>
       </Section>
+
+      <section className="border-b border-white/10 bg-zinc-950/55">
+        <Container className="py-8">
+          <div className="flex flex-wrap items-center gap-3">
+            <p className="mr-2 text-xs font-black uppercase tracking-[0.2em] text-zinc-500">Decision tools</p>
+            {[
+              { href: "/tonight", label: "Tonight guides" },
+              { href: "/choose", label: "Choose for me" },
+              { href: "/start-here", label: "Start here" },
+              { href: "/time", label: "Time-based guides" },
+              { href: "/next-watch", label: "If you liked X" },
+              { href: "/essentials", label: "Essentials canon" },
+              { href: "/awards", label: "Editorial awards" },
+              { href: "/watchlist", label: "Watchlist" },
+            ].map((item) => (
+              <Link key={item.href} href={item.href} className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-xs font-black uppercase tracking-[0.13em] text-zinc-300 transition hover:border-amber-300/40 hover:text-amber-200">
+                {item.label}
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </section>
 
       <Section className="border-y border-white/10 bg-white/[0.025]">
         <SectionHeading eyebrow="Release radar" title="Latest arrivals this month" description="The most important new film and series releases, each with original title-specific editorial artwork and links into coverage where it exists." href="/latest" />

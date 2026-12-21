@@ -9,6 +9,8 @@ const navItems = [
   { href: "/series", label: "Series" },
   { href: "/franchises", label: "Franchises" },
   { href: "/latest", label: "Latest" },
+  { href: "/tonight", label: "Tonight" },
+  { href: "/choose", label: "Choose" },
   { href: "/reviews", label: "Reviews" },
   { href: "/best", label: "Best Of" },
   { href: "/compare", label: "Compare" },
@@ -48,7 +50,7 @@ export function Header() {
           <BrandLockup />
           <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Primary navigation">
             {navItems.map((item) => (
-              <Link key={item.href} href={item.href} className="rounded-full px-3 py-2 text-sm font-bold text-zinc-300 transition hover:bg-white/[0.06] hover:text-amber-200">
+              <Link key={item.href} href={item.href} className="rounded-full px-2 py-2 text-[13px] font-bold text-zinc-300 transition hover:bg-white/[0.06] hover:text-amber-200 xl:px-3 xl:text-sm">
                 {item.label}
               </Link>
             ))}

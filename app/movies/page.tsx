@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { MovieCard } from "@/components/cards/movie-card";
+import { TitleFilterGrid } from "@/components/title-filter-grid";
 import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/ui/page-header";
 import { getMovies } from "@/lib/content";
@@ -23,9 +23,7 @@ export default function MoviesPage() {
         <div className="mb-8 rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-sm leading-6 text-zinc-400">
           We do not scrape IMDb or rely on paid APIs. Entries are curated locally and expanded only when there is meaningful editorial context. Original typographic artwork is used instead of copyrighted posters and film stills.
         </div>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {items.map((movie) => <MovieCard key={movie.slug} movie={movie} />)}
-        </div>
+        <TitleFilterGrid kind="movie" items={items} />
       </Container>
     </>
   );

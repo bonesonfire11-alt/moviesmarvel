@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { AlarmClock, Check, CircleGauge, Eye, HeartHandshake, Minus, RotateCcw, ShieldAlert, Sparkles, X } from "lucide-react";
-import { recommendationLabels, type ViewingGuidance } from "@/data/viewing-guidance";
+import { getDecisionConfidence, recommendationLabels, type SeriesCommitment, type ViewingGuidance } from "@/data/viewing-guidance";
 import { cn } from "@/lib/cn";
 
 const recommendationStyles: Record<ViewingGuidance["recommendation"], string> = {
@@ -37,7 +37,8 @@ function Meta({ icon, label, value }: { icon: ReactNode; label: string; value: s
   );
 }
 
-export function ViewingGuidancePanel({ guidance, compact = false }: { guidance: ViewingGuidance; compact?: boolean }) {
+export function ViewingGuidancePanel({ guidance, compact = false, commitment }: { guidance: ViewingGuidance; compact?: boolean; commitment?: SeriesCommitment }) {
+  const confidence = getDecisionConfidence(guidance);
   return (
     <section className="rounded-2xl border border-cyan-300/20 bg-cyan-300/[0.045] p-5 sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-4">
@@ -45,9 +46,12 @@ export function ViewingGuidancePanel({ guidance, compact = false }: { guidance: 
           <p className="flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-cyan-200"><Eye className="size-4" aria-hidden /> Quick viewing decision</p>
           <h2 className="mt-2 font-display text-3xl font-black tracking-tight text-white">Should you watch it?</h2>
         </div>
-        <span className={cn("rounded-full border px-4 py-2 text-xs font-black uppercase tracking-[0.16em]", recommendationStyles[guidance.recommendation])}>
-          {recommendationLabels[guidance.recommendation]}
-        </span>
+        <div className="flex flex-col items-start gap-2 sm:items-end">
+          <span className={cn("rounded-full border px-4 py-2 text-xs font-black uppercase tracking-[0.16em]", recommendationStyles[guidance.recommendation])}>
+            {recommendationLabels[guidance.recommendation]}
+          </span>
+          <span className="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[10px] font-black uppercase tracking-[0.14em] text-zinc-400">{confidence.label}</span>
+        </div>
       </div>
 
       <div className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
@@ -80,6 +84,16 @@ export function ViewingGuidancePanel({ guidance, compact = false }: { guidance: 
           ))}
         </div>
       )}
+
+      <div className="mt-5 grid gap-3">
+        <p className="rounded-lg border border-white/10 bg-white/[0.035] p-3 text-xs leading-5 text-zinc-400"><span className="font-black uppercase tracking-[0.13em] text-cyan-200">Decision confidence:</span> {confidence.explanation}</p>
+        {commitment ? (
+          <p className="rounded-lg border border-white/10 bg-white/[0.035] p-3 text-xs leading-5 text-zinc-400"><span className="font-black uppercase tracking-[0.13em] text-amber-300">{commitment.label}:</span> {commitment.note}</p>
+        ) : null}
+        {guidance.versionNote ? (
+          <p className="rounded-lg border border-violet-300/20 bg-violet-300/[0.05] p-3 text-xs leading-5 text-zinc-400"><span className="font-black uppercase tracking-[0.13em] text-violet-200">Best version:</span> {guidance.versionNote}</p>
+        ) : null}
+      </div>
 
       <p className="mt-5 flex gap-2 text-xs leading-5 text-zinc-500">
         <Minus className="mt-0.5 size-3 shrink-0" aria-hidden />

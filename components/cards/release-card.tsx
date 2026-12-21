@@ -20,6 +20,16 @@ export function ReleaseCard({ item }: { item: ReleaseRadarItem }) {
         <h3 className="mt-3 font-display text-xl font-black text-white">{item.title}</h3>
         <p className="mt-2 text-sm font-bold text-cyan-200">{item.format}{item.platform ? ` · ${item.platform}` : ""}</p>
         <p className="mt-3 text-sm leading-6 text-zinc-400">{item.note}</p>
+        {item.releaseGuidance ? (
+          <div className="mt-4 rounded-lg border border-cyan-300/20 bg-cyan-300/[0.055] p-3.5">
+            <p className="text-[10px] font-black uppercase tracking-[0.16em] text-cyan-200">Skip or stream guidance</p>
+            <p className="mt-1 text-sm font-black text-white">{item.releaseGuidance.label}</p>
+            <div className="mt-3 grid gap-3 text-xs leading-5 text-zinc-400">
+              <p><span className="font-black text-emerald-300">Watch now if:</span> {(item.releaseGuidance.watchNowIf[0] ?? "You are already interested").toLowerCase()}</p>
+              <p><span className="font-black text-amber-300">Wait if:</span> {(item.releaseGuidance.waitIf[0] ?? "You are unsure").toLowerCase()}</p>
+            </div>
+          </div>
+        ) : null}
       </div>
     </article>
   );

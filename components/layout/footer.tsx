@@ -14,6 +14,10 @@ const sections = [
       { href: "/compare", label: "Comparisons" },
       { href: "/explainers", label: "Explainers" },
       { href: "/guides", label: "Viewing guides" },
+      { href: "/tonight", label: "Tonight" },
+      { href: "/choose", label: "Choose for me" },
+      { href: "/essentials", label: "Essentials canon" },
+      { href: "/awards", label: "Editorial awards" },
     ],
   },
   {
@@ -41,6 +45,7 @@ const sections = [
     title: "Reader services",
     links: [
       { href: "/contact", label: "Contact" },
+      { href: "/watchlist", label: "Watchlist" },
       { href: "/search", label: "Search" },
       { href: "/roadmap", label: "Product roadmap" },
       { href: "/feed.xml", label: "RSS feed" },
