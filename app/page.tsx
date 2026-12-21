@@ -18,6 +18,7 @@ import { releaseRadar } from "@/data/release-radar";
 import { series } from "@/data/series";
 import { getMovieGuidance, getSeriesGuidance, recommendationLabels } from "@/data/viewing-guidance";
 import { articlePath, formatDate, getArticles, getArticlesByType, getMovies, getMoviesForArticle, getSeries, getSeriesForArticle } from "@/lib/content";
+import { openGraphImages } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -30,6 +31,13 @@ export const metadata: Metadata = {
     title: "MoviesMarvel — The Viewer's Editorial for Film & Television",
     description: siteConfig.description,
     url: "/",
+    images: openGraphImages(),
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MoviesMarvel — The Viewer's Editorial for Film & Television",
+    description: siteConfig.description,
+    images: openGraphImages().map((image) => image.url),
   },
 };
 
@@ -141,7 +149,7 @@ export default function HomePage() {
             <div className="grid gap-9 lg:grid-cols-[1.58fr_1fr]">
               <Link href={articlePath(featured)} className="group block">
                 <div className="aspect-[16/9] overflow-hidden rounded-xl border border-white/10 shadow-2xl shadow-black/30">
-                  <EditorialArt title={featuredMovie?.title ?? featured.title} eyebrow={articleTypeLabels[featured.type]} palette={featuredMovie?.palette} image={featuredMovie?.image} />
+                  <EditorialArt title={featuredMovie?.title ?? featured.title} eyebrow={articleTypeLabels[featured.type]} palette={featuredMovie?.palette} image={featuredMovie?.image} priority sizes="(max-width: 1024px) 100vw, 760px" />
                 </div>
                 <div className="mt-5 max-w-4xl">
                   <div className="flex flex-wrap items-center gap-3 text-xs font-black uppercase tracking-[0.18em]">
@@ -180,16 +188,18 @@ export default function HomePage() {
                     const visualImage = visual?.image && !usedAsideImages.has(visual.image) ? visual.image : undefined;
                     if (visualImage) usedAsideImages.add(visualImage);
                     return (
-                      <Link key={article.slug} href={articlePath(article)} className="group flex gap-4 py-4 first:pt-0 last:pb-0">
-                        <div className="hidden aspect-[16/10] w-28 shrink-0 overflow-hidden rounded-md border border-white/10 sm:block">
+                      <article key={article.slug} className="group flex gap-4 py-4 first:pt-0 last:pb-0">
+                        <Link href={articlePath(article)} aria-hidden="true" tabIndex={-1} className="hidden aspect-[16/10] w-28 shrink-0 overflow-hidden rounded-md border border-white/10 sm:block">
                           <EditorialArt title={visual?.title ?? article.title} eyebrow="" palette={visual?.palette} image={visualImage} compact bare />
-                        </div>
+                        </Link>
                         <div className="min-w-0">
                           <p className="text-[11px] font-black uppercase tracking-[0.18em] text-amber-300">{articleTypeLabels[article.type]}</p>
-                          <h3 className="mt-1.5 line-clamp-2 font-display text-lg font-black leading-snug text-zinc-100 transition group-hover:text-amber-200">{article.title}</h3>
+                          <h3 className="mt-1.5 font-display text-lg font-black leading-snug text-zinc-100">
+                            <Link href={articlePath(article)} className="line-clamp-2 transition group-hover:text-amber-200">{article.title}</Link>
+                          </h3>
                           <Byline article={article} className="mt-2" />
                         </div>
-                      </Link>
+                      </article>
                     );
                   })}
                 </div>

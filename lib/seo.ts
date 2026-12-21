@@ -1,18 +1,25 @@
+import { absoluteUrl, siteConfig } from "./site";
+
 export function jsonLdPayload(...items: object[]) {
   return JSON.stringify(items.length === 1 ? items[0] : items).replace(/</g, "\u003c");
+}
+
+export function openGraphImages(image?: string, alt = "MoviesMarvel editorial artwork") {
+  if (image) return [{ url: image, width: 1200, height: 675, alt }];
+  return [{ url: "/opengraph-image", width: 1200, height: 630, alt: "MoviesMarvel — independent film and television criticism" }];
 }
 
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "MoviesMarvel",
-    url: "https://moviesmarvel.com",
-    logo: "https://moviesmarvel.com/icon.svg",
-    email: "contact@moviesmarvel.com",
-    publishingPrinciples: "https://moviesmarvel.com/how-we-review",
-    ethicsPolicy: "https://moviesmarvel.com/editorial-policy",
-    correctionsPolicy: "https://moviesmarvel.com/corrections",
+    name: siteConfig.name,
+    url: absoluteUrl("/"),
+    logo: absoluteUrl("/icon.svg"),
+    email: siteConfig.email,
+    publishingPrinciples: absoluteUrl("/how-we-review"),
+    ethicsPolicy: absoluteUrl("/editorial-policy"),
+    correctionsPolicy: absoluteUrl("/corrections"),
   };
 }
 
@@ -20,11 +27,11 @@ export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "MoviesMarvel",
-    url: "https://moviesmarvel.com",
+    name: siteConfig.name,
+    url: absoluteUrl("/"),
     potentialAction: {
       "@type": "SearchAction",
-      target: "https://moviesmarvel.com/search?q={search_term_string}",
+      target: `${absoluteUrl("/search")}?q={search_term_string}`,
       "query-input": "required name=search_term_string",
     },
   };

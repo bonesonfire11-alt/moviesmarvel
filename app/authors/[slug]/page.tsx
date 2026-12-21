@@ -7,7 +7,7 @@ import { Container } from "@/components/ui/container";
 import { articleTypeLabels } from "@/data/articles";
 import { authors, getAuthor } from "@/data/authors";
 import { getArticles } from "@/lib/content";
-import { jsonLdPayload } from "@/lib/seo";
+import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${author.name} — ${author.role} | MoviesMarvel`,
       description: author.bio,
       url: `/authors/${author.slug}`,
+      images: openGraphImages(),
     },
   };
 }

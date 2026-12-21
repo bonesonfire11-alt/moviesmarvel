@@ -32,7 +32,7 @@ export function SearchClient({ items, initialQuery }: { items: SearchItem[]; ini
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           placeholder="Try Dune, Nolan, sci-fi, ending explained..."
-          className="h-13 w-full bg-transparent text-base text-white outline-none placeholder:text-zinc-600"
+          className="h-13 w-full bg-transparent text-base text-white outline-none placeholder:text-zinc-500"
         />
       </div>
       <p className="mt-3 text-sm text-zinc-500">{results.length} result{results.length === 1 ? "" : "s"}</p>

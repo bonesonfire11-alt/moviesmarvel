@@ -52,7 +52,7 @@ export function WatchlistButton({ entry }: { entry: WatchlistEntry }) {
   };
 
   return (
-    <button type="button" onClick={toggle} className={`inline-flex w-full items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-black transition ${saved ? "border-amber-300/45 bg-amber-300/15 text-amber-200 hover:bg-amber-300/20" : "border-white/10 bg-white/[0.05] text-zinc-200 hover:border-amber-300/35 hover:text-amber-200"}`}>
+    <button type="button" onClick={toggle} aria-pressed={saved} className={`inline-flex w-full items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-black transition ${saved ? "border-amber-300/45 bg-amber-300/15 text-amber-200 hover:bg-amber-300/20" : "border-white/10 bg-white/[0.05] text-zinc-200 hover:border-amber-300/35 hover:text-amber-200"}`}>
       {saved ? <BookmarkCheck className="size-4" aria-hidden /> : <Bookmark className="size-4" aria-hidden />}
       {saved ? "Saved to watchlist" : "Save to watchlist"}
     </button>

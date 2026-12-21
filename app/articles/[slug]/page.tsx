@@ -19,7 +19,7 @@ import { articles, articleTypeLabels, type ArticleSection } from "@/data/article
 import { getAuthor } from "@/data/authors";
 import { getGenre } from "@/data/genres";
 import { articlePath, formatDate, getArticle, getFranchisesForArticle, getMoviesForArticle, getRelatedArticles, getSeriesForArticle } from "@/lib/content";
-import { jsonLdPayload } from "@/lib/seo";
+import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -30,6 +30,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const article = getArticle(slug);
   if (!article) return {};
+  const leadVisual = getMoviesForArticle(article)[0] ?? getSeriesForArticle(article)[0];
+  const images = openGraphImages(leadVisual?.image, `${article.title} — MoviesMarvel`);
   return {
     title: article.title,
     description: article.excerpt,
@@ -42,8 +44,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: articlePath(article),
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt ?? article.publishedAt,
+      images,
     },
-    twitter: { card: "summary_large_image", title: `${article.title} | MoviesMarvel`, description: article.excerpt },
+    twitter: { card: "summary_large_image", title: `${article.title} | MoviesMarvel`, description: article.excerpt, images: images.map((image) => image.url) },
   };
 }
 
@@ -112,6 +115,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     "@type": "Article",
     headline: article.title,
     description: article.excerpt,
+    image: leadVisual?.image ? absoluteUrl(leadVisual.image) : absoluteUrl("/opengraph-image"),
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     author: authorEntity,
@@ -203,7 +207,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </div>
             <div className="overflow-hidden rounded-2xl border border-white/10 shadow-2xl shadow-black/30">
               <div className="aspect-[16/9]">
-                <EditorialArt title={leadVisual?.title ?? article.title} eyebrow={articleTypeLabels[article.type]} palette={leadVisual?.palette} image={leadVisual?.image} />
+                <EditorialArt title={leadVisual?.title ?? article.title} eyebrow={articleTypeLabels[article.type]} palette={leadVisual?.palette} image={leadVisual?.image} priority sizes="(max-width: 1024px) 100vw, 620px" />
               </div>
             </div>
           </div>

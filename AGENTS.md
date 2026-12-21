@@ -5,11 +5,11 @@ Next.js App Router + TypeScript + Tailwind v4 editorial movie publication. No pa
 ## Editorial model
 
 - Content is local and curated in `data/articles.ts`; movie entities are in `data/movies.ts`; series entities are in `data/series.ts`.
-- Articles use `/articles/[slug]`; hubs `/reviews`, `/best`, `/explainers`, and `/guides` filter by type.
+- Articles use `/articles/[slug]`; `/articles` is the complete archive, while `/reviews`, `/best`, `/compare`, `/explainers`, and `/guides` filter by type.
 - Movie pages use `/movies/[slug]` and series pages use `/series/[slug]`; they link related coverage through `movieSlugs` and `seriesSlugs`.
 - `/latest` is powered by the manually curated `data/release-radar.ts`; do not turn it into automated scraped release spam.
 - Franchise hubs use `/franchises/[slug]` and curated data in `data/franchises.ts`. Add a franchise only when the watch order, entry-point guidance, themes, related entities, and related articles are substantial enough to justify a real hub.
-- Genre hubs use `/genres/[slug]`; genres are defined in `data/genres.ts`.
+- Genre hubs use `/genres/[slug]`; `/genres` is the index. Genres are defined in `data/genres.ts`.
 - Never scrape IMDb, TMDB, Wikipedia, posters, film stills, or other websites into this project.
 - Use original artwork through `components/cards/editorial-art.tsx`; local environment-only generated images live in `public/img/titles` and must never include readable text, logos, actor likenesses, copyrighted character designs, or franchise iconography. Regenerate with `npm run generate:visuals` only when credentials are available. Cloudflare credentials live only in `.env.local`; the generator supports numbered fallback pairs through `CF_API_TOKEN_5`/`CF_ACCOUNT_ID_5`. Never paste token values into chat, source files, commits, or logs. After a visual audit, regenerate only flagged images with `npm run generate:visuals:audit` rather than using `--force` across the whole library.
 - Reviews should be human-verified before publication. Do not falsely imply the publisher watched a film. Edit seeded drafts, replace the sample author personas in `data/authors.ts` with accurate accountable bylines, and maintain `app/editorial-policy/page.tsx` honestly. Never add invented credentials or claims a real editor cannot stand behind.
@@ -24,8 +24,28 @@ Next.js App Router + TypeScript + Tailwind v4 editorial movie publication. No pa
 
 Run `npm run validate:content && npm run typecheck && npm run lint && npm run build` before deploy.
 
+For deeper QA, start `npm run dev`, then run `npm run audit:site`, `npm run audit:responsive`, and `npm run audit:deep`. Each accepts a base URL override such as `http://localhost:3001` or a production URL. The browser audits require a local Chrome or Edge executable; set `CHROME_PATH` if the standard Windows install paths do not apply.
+
 ## AdSense
 
 - Ad script activates only when `NEXT_PUBLIC_ADSENSE_CLIENT` exists.
 - `ads.txt` activates only when `ADSENSE_PUBLISHER_ID` exists.
 - Do not enable ad placeholders or scripts before AdSense approval.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

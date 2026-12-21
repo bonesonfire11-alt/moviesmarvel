@@ -37,7 +37,7 @@ export default async function GenrePage({ params }: { params: Promise<{ slug: st
         eyebrow="Genre hub"
         title={`${genre.name} Movies & Series`}
         description={genre.description}
-        crumbs={[{ label: "Home", href: "/" }, { label: "Genres" }, { label: genre.name }]}
+        crumbs={[{ label: "Home", href: "/" }, { label: "Genres", href: "/genres" }, { label: genre.name }]}
       />
       <Section>
         <h2 className="font-display text-3xl font-black text-white">Featured movies</h2>

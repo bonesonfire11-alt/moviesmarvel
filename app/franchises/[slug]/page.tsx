@@ -12,7 +12,7 @@ import { franchises } from "@/data/franchises";
 import { movies } from "@/data/movies";
 import { series } from "@/data/series";
 import { formatDate } from "@/lib/content";
-import { jsonLdPayload } from "@/lib/seo";
+import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
 
 const importanceStyles = {
@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const franchise = franchises.find((item) => item.slug === slug);
   if (!franchise) return {};
+  const images = openGraphImages(franchise.image, `${franchise.name} franchise guide artwork`);
   return {
     title: `${franchise.name} Watch Order & Franchise Guide`,
     description: franchise.description,
@@ -37,7 +38,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: `${franchise.name} Watch Order & Franchise Guide | MoviesMarvel`,
       description: franchise.description,
       url: `/franchises/${franchise.slug}`,
+      images,
     },
+    twitter: { card: "summary_large_image", title: `${franchise.name} Watch Order & Franchise Guide | MoviesMarvel`, description: franchise.description, images: images.map((image) => image.url) },
   };
 }
 
@@ -57,6 +60,7 @@ export default async function FranchisePage({ params }: { params: Promise<{ slug
     name: `${franchise.name} Watch Order & Franchise Guide`,
     description: franchise.description,
     url,
+    image: franchise.image ? absoluteUrl(franchise.image) : undefined,
     dateModified: franchise.updatedAt,
     publisher: { "@type": "Organization", name: "MoviesMarvel", url: absoluteUrl("/") },
     mainEntity: {
@@ -108,7 +112,7 @@ export default async function FranchisePage({ params }: { params: Promise<{ slug
             </div>
             <div className="overflow-hidden rounded-2xl border border-white/10 shadow-2xl shadow-black/30">
               <div className="aspect-[16/9]">
-                <EditorialArt title={franchise.name} eyebrow="Franchise guide" palette={franchise.palette} image={franchise.image} />
+                <EditorialArt title={franchise.name} eyebrow="Franchise guide" palette={franchise.palette} image={franchise.image} priority sizes="(max-width: 1024px) 100vw, 620px" />
               </div>
             </div>
           </div>
@@ -117,7 +121,7 @@ export default async function FranchisePage({ params }: { params: Promise<{ slug
 
       <Container className="py-10 sm:py-14">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
-          <main className="min-w-0">
+          <div className="min-w-0">
             <section className="rounded-2xl border border-amber-300/20 bg-amber-300/[0.05] p-6">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-amber-300"><Clock className="size-4" aria-hidden /> Recommended order</div>
               <h2 className="mt-2 font-display text-3xl font-black tracking-tight text-white">Recommended viewing path</h2>
@@ -194,7 +198,7 @@ export default async function FranchisePage({ params }: { params: Promise<{ slug
                 </div>
               </section>
             ) : null}
-          </main>
+          </div>
 
           <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">

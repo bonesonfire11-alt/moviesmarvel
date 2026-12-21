@@ -89,7 +89,7 @@ export default function Awards2026Page() {
           {awards.map((award) => (
             <section key={award.category}>
               <div className="mb-5 max-w-3xl">
-                <p className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-amber-200"><Award className="size-4" aria-hidden /> {award.category}</p>
+                <h2 className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em] text-amber-200"><Award className="size-4" aria-hidden /> {award.category}</h2>
                 <p className="mt-3 text-sm leading-7 text-zinc-400">{award.note}</p>
               </div>
               <div className="grid gap-6 lg:grid-cols-3">

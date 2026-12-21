@@ -49,7 +49,7 @@ The seeded articles are original drafts intended to launch the structure, but th
 
 The project can be deployed with `vercel deploy --prod --yes` after linking the local directory to the correct Vercel project. If `moviesmarvel.com` is already attached to another Vercel account or team, remove or transfer it there before adding it to the production project; Vercel cannot attach one domain to two contexts.
 
-For Google Search Console, create the property in Search Console, copy the HTML-tag verification token, and set `GOOGLE_SITE_VERIFICATION` in Vercel. The root layout already emits the verification meta tag when that variable exists. Redeploy, verify the property, then submit `https://moviesmarvel.com/sitemap.xml`.
+For Google Search Console, create the property in Search Console, copy the HTML-tag verification token, and set `GOOGLE_SITE_VERIFICATION` in Vercel. The root layout already emits the verification meta tag when that variable exists. Redeploy, verify the property, then submit `https://www.moviesmarvel.com/sitemap.xml`.
 
 ## AdSense setup
 

@@ -15,8 +15,8 @@ import { getGenre } from "@/data/genres";
 import { getMovie, movies } from "@/data/movies";
 import { getMovieGuidance, getMovieWatchOrderComplexity, watchOrderComplexityLabels } from "@/data/viewing-guidance";
 import { formatRuntime, getArticlesForMovie, getFranchisesForMovie, getMovies } from "@/lib/content";
-import { jsonLdPayload } from "@/lib/seo";
-import { siteConfig } from "@/lib/site";
+import { jsonLdPayload, openGraphImages } from "@/lib/seo";
+import { absoluteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return movies.map((movie) => ({ slug: movie.slug }));
@@ -26,17 +26,20 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const movie = getMovie(slug);
   if (!movie) return {};
+  const images = openGraphImages(movie.image, `${movie.title} editorial artwork`);
   return {
     title: `${movie.title} (${movie.year}) — Review, Analysis & Details`,
     description: `${movie.logline} Read MoviesMarvel's original editorial context, score, verdict, and related coverage.`,
     keywords: movie.keywords,
     alternates: { canonical: `/movies/${movie.slug}` },
     openGraph: {
-      type: "article",
+      type: "video.movie",
       title: `${movie.title} (${movie.year}) | MoviesMarvel`,
       description: movie.logline,
       url: `/movies/${movie.slug}`,
+      images,
     },
+    twitter: { card: "summary_large_image", title: `${movie.title} (${movie.year}) | MoviesMarvel`, description: movie.logline, images: images.map((image) => image.url) },
   };
 }
 
@@ -75,15 +78,16 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
     genre: movie.genres.map((genre) => getGenre(genre)?.name ?? genre),
     contentRating: movie.certificate,
     duration: `PT${Math.floor(movie.runtimeMinutes / 60)}H${movie.runtimeMinutes % 60}M`,
-    url: `${siteConfig.url}/movies/${movie.slug}`,
+    image: movie.image ? absoluteUrl(movie.image) : undefined,
+    url: absoluteUrl(`/movies/${movie.slug}`),
   };
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url },
-      { "@type": "ListItem", position: 2, name: "Movies", item: `${siteConfig.url}/movies` },
-      { "@type": "ListItem", position: 3, name: movie.title, item: `${siteConfig.url}/movies/${movie.slug}` },
+      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+      { "@type": "ListItem", position: 2, name: "Movies", item: absoluteUrl("/movies") },
+      { "@type": "ListItem", position: 3, name: movie.title, item: absoluteUrl(`/movies/${movie.slug}`) },
     ],
   };
   const jsonLd = jsonLdPayload(movieJsonLd, breadcrumbJsonLd);
@@ -99,7 +103,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
           <div className="grid gap-6 sm:grid-cols-[220px_minmax(0,1fr)] sm:gap-8 lg:grid-cols-[340px_minmax(0,1fr)]">
             <div className="overflow-hidden rounded-xl border border-white/10 shadow-2xl shadow-black/30">
               <div className="aspect-[16/9] sm:aspect-[2/3]">
-                <EditorialArt title={movie.title} eyebrow={`${movie.year} · ${movie.certificate}`} palette={movie.palette} image={movie.image} />
+                <EditorialArt title={movie.title} eyebrow={`${movie.year} · ${movie.certificate}`} palette={movie.palette} image={movie.image} priority sizes="(max-width: 640px) 100vw, 380px" />
               </div>
             </div>
             <div className="flex flex-col justify-center">

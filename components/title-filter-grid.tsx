@@ -100,7 +100,7 @@ export function TitleFilterGrid({ kind, items }: { kind: "movie" | "series"; ite
     <div>
       <section className="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <p className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-cyan-200"><SlidersHorizontal className="size-4" aria-hidden /> Decision filters</p>
+          <h2 className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-cyan-200"><SlidersHorizontal className="size-4" aria-hidden /> Decision filters</h2>
           {hasFilters ? (
             <button type="button" onClick={reset} className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-3 py-1.5 text-xs font-black text-zinc-300 transition hover:border-amber-300/40 hover:text-amber-200">
               <X className="size-3.5" aria-hidden /> Reset

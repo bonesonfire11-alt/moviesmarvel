@@ -6,6 +6,7 @@
   --color-line: rgb(255 255 255 / 0.1);
   --color-foreground: #f8fafc;
   --color-muted: #a1a1aa;
+  --color-zinc-500: #8e8e99;
   --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-condensed), "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
 }

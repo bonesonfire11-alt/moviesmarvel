@@ -15,8 +15,8 @@ import { getGenre } from "@/data/genres";
 import { getSeries as findSeries, series } from "@/data/series";
 import { getSeriesCommitment, getSeriesGuidance } from "@/data/viewing-guidance";
 import { getArticlesForSeries, getFranchisesForSeries, getSeries } from "@/lib/content";
-import { jsonLdPayload } from "@/lib/seo";
-import { siteConfig } from "@/lib/site";
+import { jsonLdPayload, openGraphImages } from "@/lib/seo";
+import { absoluteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return series.map((item) => ({ slug: item.slug }));
@@ -26,17 +26,20 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const item = findSeries(slug);
   if (!item) return {};
+  const images = openGraphImages(item.image, `${item.title} editorial artwork`);
   return {
     title: `${item.title} — Series Review, Analysis & Details`,
     description: `${item.logline} Read MoviesMarvel's original editorial context, score, verdict, and related coverage.`,
     keywords: item.keywords,
     alternates: { canonical: `/series/${item.slug}` },
     openGraph: {
-      type: "article",
+      type: "video.tv_show",
       title: `${item.title} | MoviesMarvel`,
       description: item.logline,
       url: `/series/${item.slug}`,
+      images,
     },
+    twitter: { card: "summary_large_image", title: `${item.title} | MoviesMarvel`, description: item.logline, images: images.map((image) => image.url) },
   };
 }
 
@@ -78,15 +81,16 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
     actor: item.cast.map((name) => ({ "@type": "Person", name })),
     genre: item.genres.map((genre) => getGenre(genre)?.name ?? genre),
     contentRating: item.certificate,
-    url: `${siteConfig.url}/series/${item.slug}`,
+    image: item.image ? absoluteUrl(item.image) : undefined,
+    url: absoluteUrl(`/series/${item.slug}`),
   };
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url },
-      { "@type": "ListItem", position: 2, name: "Series", item: `${siteConfig.url}/series` },
-      { "@type": "ListItem", position: 3, name: item.title, item: `${siteConfig.url}/series/${item.slug}` },
+      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+      { "@type": "ListItem", position: 2, name: "Series", item: absoluteUrl("/series") },
+      { "@type": "ListItem", position: 3, name: item.title, item: absoluteUrl(`/series/${item.slug}`) },
     ],
   };
   const jsonLd = jsonLdPayload(seriesJsonLd, breadcrumbJsonLd);
@@ -102,7 +106,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
           <div className="grid gap-6 sm:grid-cols-[220px_minmax(0,1fr)] sm:gap-8 lg:grid-cols-[340px_minmax(0,1fr)]">
             <div className="overflow-hidden rounded-xl border border-white/10 shadow-2xl shadow-black/30">
               <div className="aspect-[16/9] sm:aspect-[2/3]">
-                <EditorialArt title={item.title} eyebrow={`${years} · ${item.network}`} palette={item.palette} image={item.image} />
+                <EditorialArt title={item.title} eyebrow={`${years} · ${item.network}`} palette={item.palette} image={item.image} priority sizes="(max-width: 640px) 100vw, 380px" />
               </div>
             </div>
             <div className="flex flex-col justify-center">

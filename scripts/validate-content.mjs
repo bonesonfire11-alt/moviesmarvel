@@ -138,6 +138,11 @@ for (const article of articles) {
   if (!genreSlugs.has(article.primaryGenre)) error(`${label}: unknown primary genre '${article.primaryGenre}'`);
   if (Number.isNaN(Date.parse(article.publishedAt))) error(`${label}: invalid publication date`);
   if (article.updatedAt && Number.isNaN(Date.parse(article.updatedAt))) error(`${label}: invalid updated date`);
+  if (!Number.isNaN(Date.parse(article.publishedAt)) && Date.parse(article.publishedAt) > Date.now()) error(`${label}: publication date is in the future`);
+  if (article.updatedAt && !Number.isNaN(Date.parse(article.updatedAt))) {
+    if (Date.parse(article.updatedAt) > Date.now()) error(`${label}: updated date is in the future`);
+    if (!Number.isNaN(Date.parse(article.publishedAt)) && Date.parse(article.updatedAt) < Date.parse(article.publishedAt)) error(`${label}: updated date precedes publication date`);
+  }
   if (!Array.isArray(article.sections) || article.sections.length < 4) error(`${label}: expected at least four sections`);
   if (!Array.isArray(article.faq) || article.faq.length < 3) error(`${label}: expected at least three FAQ entries`);
   if (!Array.isArray(article.movieSlugs)) error(`${label}: movieSlugs must be an array`);

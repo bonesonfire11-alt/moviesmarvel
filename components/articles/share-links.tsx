@@ -48,7 +48,7 @@ export function ShareLinks({ url, title }: { url: string; title: string }) {
   }
 
   return (
-    <div className="flex items-center gap-1.5 sm:ml-auto" aria-label="Share this article">
+    <div className="flex items-center gap-1.5 sm:ml-auto" role="group" aria-label="Share this article">
       <span className="mr-1 hidden text-[10px] font-black uppercase tracking-[0.16em] text-zinc-500 sm:inline">Share</span>
       {links.map(({ href, label, Icon }) => (
         <a key={label} href={href} target="_blank" rel="noopener noreferrer" className="inline-flex size-9 items-center justify-center rounded-full border border-white/10 text-zinc-400 transition hover:border-amber-300/40 hover:text-amber-200" aria-label={label}>

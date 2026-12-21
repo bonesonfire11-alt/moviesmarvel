@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "Search",
   description: "Search MoviesMarvel reviews, explainers, viewing guides, and curated movie pages.",
   alternates: { canonical: "/search" },
+  robots: { index: false, follow: true },
 };
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {

@@ -19,14 +19,14 @@ export function BrandMark({ className }: { className?: string }) {
 
 export function BrandLockup({ compact = false }: { compact?: boolean }) {
   return (
-    <Link href="/" className="group flex items-center gap-3" aria-label="MoviesMarvel home">
+    <Link href="/" className="group flex shrink-0 items-center gap-3">
       <BrandMark />
       <span className="min-w-0">
         <span className={cn("block font-display font-black uppercase leading-none tracking-tight text-white", compact ? "text-xl" : "text-[1.35rem]")}>
           Movies<span className="text-amber-300">Marvel</span>
         </span>
         {!compact ? (
-          <span className="mt-1 hidden text-[10px] font-black uppercase tracking-[0.22em] text-zinc-500 transition group-hover:text-zinc-400 sm:block">
+          <span className="mt-1 hidden whitespace-nowrap text-[10px] font-black uppercase tracking-[0.22em] text-zinc-500 transition group-hover:text-zinc-400 sm:block">
             The viewer&apos;s editorial
           </span>
         ) : null}

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Your Watchlist",
   description: "A privacy-friendly local MoviesMarvel watchlist stored in your browser without accounts or fake social data.",
   alternates: { canonical: "/watchlist" },
+  robots: { index: false, follow: true },
 };
 
 export default function WatchlistPage() {

@@ -14,6 +14,8 @@ export function EditorialArt({
   compact = false,
   bare = false,
   image,
+  priority = false,
+  sizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px",
 }: {
   title: string;
   eyebrow?: string;
@@ -22,6 +24,8 @@ export function EditorialArt({
   compact?: boolean;
   bare?: boolean;
   image?: string;
+  priority?: boolean;
+  sizes?: string;
 }) {
   const [a, b, c] = palette;
   const seed = Math.abs([...title].reduce((total, char) => total + char.charCodeAt(0), 0));
@@ -34,7 +38,7 @@ export function EditorialArt({
     <div className={cn("relative isolate h-full w-full overflow-hidden bg-zinc-950", className)} style={style}>
       {image ? (
         <>
-          <Image src={image} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px" className="object-cover" />
+          <Image src={image} alt="" fill sizes={sizes} priority={priority} className="object-cover" />
           <div className="absolute inset-0" style={{ background: `linear-gradient(${132 + tilt}deg, ${alpha(b, "55")}, transparent 48%), radial-gradient(circle at ${x}% ${y}%, ${alpha(a, "42")}, transparent 38%)` }} />
         </>
       ) : (
