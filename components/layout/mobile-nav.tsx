@@ -12,6 +12,9 @@ const items = [
   { href: "/best", label: "Best Of" },
   { href: "/explainers", label: "Explainers" },
   { href: "/guides", label: "Guides" },
+  { href: "/authors", label: "Authors" },
+  { href: "/how-we-review", label: "How We Review" },
+  { href: "/about", label: "About" },
   { href: "/search", label: "Search" },
 ];
 

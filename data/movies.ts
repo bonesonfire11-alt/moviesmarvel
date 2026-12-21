@@ -15,11 +15,14 @@ export interface Movie {
   verdict: string;
   keywords: string[];
   palette: [string, string, string];
+  /** Optional locally stored original/licensed editorial image. */
+  image?: string;
 }
 
 export const movies: Movie[] = [
   {
     slug: "dune-part-two",
+    image: "/img/titles/dune-part-two.jpg",
     title: "Dune: Part Two",
     year: 2024,
     director: "Denis Villeneuve",
@@ -38,6 +41,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "oppenheimer",
+    image: "/img/titles/oppenheimer.jpg",
     title: "Oppenheimer",
     year: 2023,
     director: "Christopher Nolan",
@@ -55,6 +59,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-batman",
+    image: "/img/titles/the-batman.jpg",
     title: "The Batman",
     year: 2022,
     director: "Matt Reeves",
@@ -73,6 +78,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "everything-everywhere-all-at-once",
+    image: "/img/titles/everything-everywhere-all-at-once.jpg",
     title: "Everything Everywhere All at Once",
     year: 2022,
     director: "Daniel Kwan and Daniel Scheinert",
@@ -90,6 +96,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "top-gun-maverick",
+    image: "/img/titles/top-gun-maverick.jpg",
     title: "Top Gun: Maverick",
     year: 2022,
     director: "Joseph Kosinski",
@@ -108,6 +115,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "spider-man-across-the-spider-verse",
+    image: "/img/titles/spider-man-across-the-spider-verse.jpg",
     title: "Spider-Man: Across the Spider-Verse",
     year: 2023,
     director: "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
@@ -126,6 +134,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "mad-max-fury-road",
+    image: "/img/titles/mad-max-fury-road.jpg",
     title: "Mad Max: Fury Road",
     year: 2015,
     director: "George Miller",
@@ -144,6 +153,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "interstellar",
+    image: "/img/titles/interstellar.jpg",
     title: "Interstellar",
     year: 2014,
     director: "Christopher Nolan",
@@ -161,6 +171,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "you-can-see-everything",
+    image: "/img/titles/you-can-see-everything.jpg",
     title: "You Can See Everything",
     year: 2026,
     director: "Nathan Fielder and Lance Oppenheim",
@@ -178,6 +189,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "fatherland",
+    image: "/img/titles/fatherland.jpg",
     title: "Fatherland",
     year: 2026,
     director: "Paweł Pawlikowski",
@@ -195,6 +207,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-odyssey",
+    image: "/img/titles/the-odyssey.jpg",
     title: "The Odyssey",
     year: 2026,
     director: "Christopher Nolan",
@@ -212,6 +225,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-shawshank-redemption",
+    image: "/img/titles/the-shawshank-redemption.jpg",
     title: "The Shawshank Redemption",
     year: 1994,
     director: "Frank Darabont",
@@ -229,6 +243,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-godfather",
+    image: "/img/titles/the-godfather.jpg",
     title: "The Godfather",
     year: 1972,
     director: "Francis Ford Coppola",
@@ -246,6 +261,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-dark-knight",
+    image: "/img/titles/the-dark-knight.jpg",
     title: "The Dark Knight",
     year: 2008,
     director: "Christopher Nolan",
@@ -264,6 +280,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "pulp-fiction",
+    image: "/img/titles/pulp-fiction.jpg",
     title: "Pulp Fiction",
     year: 1994,
     director: "Quentin Tarantino",
@@ -281,6 +298,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "titanic",
+    image: "/img/titles/titanic.jpg",
     title: "Titanic",
     year: 1997,
     director: "James Cameron",
@@ -298,6 +316,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "avatar",
+    image: "/img/titles/avatar.jpg",
     title: "Avatar",
     year: 2009,
     director: "James Cameron",
@@ -316,6 +335,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "avengers-endgame",
+    image: "/img/titles/avengers-endgame.jpg",
     title: "Avengers: Endgame",
     year: 2019,
     director: "Anthony Russo and Joe Russo",
@@ -334,6 +354,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "jurassic-park",
+    image: "/img/titles/jurassic-park.jpg",
     title: "Jurassic Park",
     year: 1993,
     director: "Steven Spielberg",
@@ -352,6 +373,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "avengers-doomsday",
+    image: "/img/titles/avengers-doomsday.jpg",
     title: "Avengers: Doomsday",
     year: 2026,
     director: "Anthony Russo and Joe Russo",
@@ -370,6 +392,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "dune-part-three",
+    image: "/img/titles/dune-part-three.jpg",
     title: "Dune: Part Three",
     year: 2026,
     director: "Denis Villeneuve",
@@ -388,6 +411,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "spider-man-brand-new-day",
+    image: "/img/titles/spider-man-brand-new-day.jpg",
     title: "Spider-Man: Brand New Day",
     year: 2026,
     director: "Destin Daniel Cretton",

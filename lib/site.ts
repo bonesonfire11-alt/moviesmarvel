@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "MoviesMarvel",
   url: "https://moviesmarvel.com",
-  tagline: "Original movie reviews, explainers, rankings, and viewing guides.",
+  tagline: "The viewer's editorial for film and television.",
   description:
-    "MoviesMarvel is an independent movie publication covering Hollywood and global cinema through original reviews, ending explainers, ranked guides, and curated movie discovery.",
+    "MoviesMarvel is an independent film and television publication covering reviews, ending explainers, ranked guides, release analysis, and curated discovery for a global audience.",
   email: "contact@moviesmarvel.com",
 };
 

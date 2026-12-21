@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { StaticPage, StaticSection } from "@/components/static-page";
 import { siteConfig } from "@/lib/site";
 
@@ -17,7 +18,7 @@ export default function EditorialPolicyPage() {
       </StaticSection>
       <StaticSection title="Reviews and scores">
         <p>A review published as first-hand criticism should be based on complete viewing of the film by the responsible critic or editorial team. Reviews should evaluate the film in context rather than simply restating plot or repeating consensus.</p>
-        <p>MoviesMarvel uses a 10-point editorial scale. Scores are comparative judgments, not scientific measurements. A score should be read together with the written verdict because the written criticism carries more nuance than the number.</p>
+        <p>MoviesMarvel uses a 10-point editorial scale. Scores are comparative judgments, not scientific measurements. A score should be read together with the written verdict because the written criticism carries more nuance than the number. The full scale is documented on <Link href="/how-we-review" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">How we review</Link>.</p>
         <p>Retrospective reviews should be framed as retrospective criticism where relevant. Coverage of unreleased films must respect embargoes and must not imply viewing access that did not occur.</p>
       </StaticSection>
       <StaticSection title="Facts, spoilers, and context">
@@ -30,7 +31,7 @@ export default function EditorialPolicyPage() {
       </StaticSection>
       <StaticSection id="corrections" title="Corrections">
         <p>When a substantive factual error is confirmed, the article should be corrected promptly. Material corrections should be reflected in the article and, where appropriate, the update timestamp.</p>
-        <p>Correction requests can be sent to <a href={`mailto:${siteConfig.email}`} className="font-bold text-amber-300 hover:text-amber-200">{siteConfig.email}</a> with the article URL, the disputed claim, and supporting evidence.</p>
+        <p>The standalone <Link href="/corrections" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">corrections policy</Link> explains how requests are handled. Correction requests can be sent to <a href={`mailto:${siteConfig.email}`} className="font-bold text-amber-300 hover:text-amber-200">{siteConfig.email}</a> with the article URL, the disputed claim, and supporting evidence.</p>
       </StaticSection>
       <StaticSection title="Images and trademarks">
         <p>MoviesMarvel currently uses original typographic artwork instead of copyrighted posters or production stills. Movie titles, names, and trademarks are used for identification, criticism, and commentary and remain the property of their owners.</p>

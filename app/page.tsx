@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Compass, Film, Newspaper, Sparkles, Star } from "lucide-react";
+import { ArrowRight, Compass, Film, Newspaper, ShieldCheck, Sparkles, Star } from "lucide-react";
+import { AuthorAvatar } from "@/components/articles/author-avatar";
 import { ArticleCard } from "@/components/cards/article-card";
 import { EditorialArt } from "@/components/cards/editorial-art";
 import { MovieCard } from "@/components/cards/movie-card";
@@ -8,7 +9,8 @@ import { ReleaseCard } from "@/components/cards/release-card";
 import { SeriesCard } from "@/components/cards/series-card";
 import { ButtonLink } from "@/components/ui/button";
 import { Container, Section } from "@/components/ui/container";
-import { articleTypeLabels } from "@/data/articles";
+import { articleTypeLabels, type Article } from "@/data/articles";
+import { getAuthor } from "@/data/authors";
 import { genres } from "@/data/genres";
 import { movies } from "@/data/movies";
 import { releaseRadar } from "@/data/release-radar";
@@ -17,17 +19,38 @@ import { articlePath, formatDate, getArticles, getArticlesByType, getMovies, get
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "MoviesMarvel — Movie Reviews, Explainers & Viewing Guides" },
+  title: { absolute: "MoviesMarvel — The Viewer's Editorial for Film & Television" },
   description: siteConfig.description,
   alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "MoviesMarvel",
+    title: "MoviesMarvel — The Viewer's Editorial for Film & Television",
+    description: siteConfig.description,
+    url: "/",
+  },
 };
 
-function SectionHeading({ eyebrow, title, href }: { eyebrow: string; title: string; href?: string }) {
+function Eyebrow({ children }: { children: React.ReactNode }) {
+  return <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-300">{children}</p>;
+}
+
+function Byline({ article, className = "" }: { article: Article; className?: string }) {
+  const author = getAuthor(article.author);
   return (
-    <div className="mb-7 flex flex-wrap items-end justify-between gap-4">
+    <p className={`text-xs font-semibold text-zinc-500 ${className}`}>
+      By <Link href={`/authors/${author.slug}`} className="font-black text-zinc-300 transition hover:text-amber-200">{author.name}</Link> · {formatDate(article.publishedAt)} · {article.readMin} min read
+    </p>
+  );
+}
+
+function SectionHeading({ eyebrow, title, description, href }: { eyebrow: string; title: string; description?: string; href?: string }) {
+  return (
+    <div className="mb-7 flex flex-wrap items-end justify-between gap-4 border-b border-white/10 pb-5">
       <div>
-        <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-300">{eyebrow}</p>
+        <Eyebrow>{eyebrow}</Eyebrow>
         <h2 className="mt-2 font-display text-3xl font-black tracking-tight text-white sm:text-4xl">{title}</h2>
+        {description ? <p className="mt-2 max-w-2xl text-sm leading-6 text-zinc-500">{description}</p> : null}
       </div>
       {href ? (
         <Link href={href} className="inline-flex items-center gap-2 text-sm font-black text-zinc-300 transition hover:text-amber-200">
@@ -41,11 +64,17 @@ function SectionHeading({ eyebrow, title, href }: { eyebrow: string; title: stri
 export default function HomePage() {
   const articles = getArticles();
   const featured = articles.find((article) => article.featured) ?? articles[0];
-  const latest = articles.filter((article) => article.slug !== featured?.slug).slice(0, 4);
+  const secondary = articles.filter((article) => article.slug !== featured?.slug).slice(0, 4);
   const reviews = getArticlesByType("review").slice(0, 3);
   const editorial = articles.filter((article) => article.type === "explainer" || article.type === "guide").slice(0, 4);
   const topMovies = getMovies().slice(0, 4);
-  const latestReleases = [...releaseRadar].sort((a, b) => (a.sortDate < b.sortDate ? 1 : -1)).slice(0, 3);
+  const releasesByDate = [...releaseRadar].sort((a, b) => (a.sortDate < b.sortDate ? 1 : -1));
+  const linkedReleases = releasesByDate.filter((item) => item.href);
+  const latestReleases = [
+    ...linkedReleases.filter((item) => item.status === "out-now"),
+    ...linkedReleases.filter((item) => item.status === "coming-soon"),
+    ...releasesByDate.filter((item) => !item.href),
+  ].slice(0, 3);
   const best2026 = getMovies().filter((movie) => movie.year === 2026).slice(0, 4);
   const allTimeMovies = ["the-godfather", "the-shawshank-redemption", "the-dark-knight", "jurassic-park"]
     .map((slug) => movies.find((movie) => movie.slug === slug))
@@ -55,22 +84,23 @@ export default function HomePage() {
     .map((slug) => series.find((item) => item.slug === slug))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
   const featuredMovie = featured ? getMoviesForArticle(featured)[0] : undefined;
+  const featuredAuthor = featured ? getAuthor(featured.author) : undefined;
 
   return (
     <>
-      <section className="border-b border-white/10">
-        <Container className="py-8 sm:py-12">
-          <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
+      <section className="border-b border-white/10 bg-zinc-950/35">
+        <Container className="py-6 sm:py-9">
+          <div className="mb-7 flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
             <p className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.22em] text-amber-300">
-              <Newspaper className="size-4" aria-hidden /> Independent film publication
+              <Newspaper className="size-4" aria-hidden /> The viewer&apos;s editorial
             </p>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-zinc-500">Reviews · Analysis · Discovery</p>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-zinc-500">Independent criticism · Film · Television · Discovery</p>
           </div>
           {featured ? (
-            <div className="grid gap-8 lg:grid-cols-[1.55fr_1fr]">
+            <div className="grid gap-9 lg:grid-cols-[1.58fr_1fr]">
               <Link href={articlePath(featured)} className="group block">
-                <div className="aspect-[16/9] overflow-hidden rounded-3xl border border-white/10 shadow-2xl shadow-black/30">
-                  <EditorialArt title={featuredMovie?.title ?? featured.title} eyebrow={articleTypeLabels[featured.type]} palette={featuredMovie?.palette} />
+                <div className="aspect-[16/9] overflow-hidden rounded-xl border border-white/10 shadow-2xl shadow-black/30">
+                  <EditorialArt title={featuredMovie?.title ?? featured.title} eyebrow={articleTypeLabels[featured.type]} palette={featuredMovie?.palette} image={featuredMovie?.image} />
                 </div>
                 <div className="mt-5 max-w-4xl">
                   <div className="flex flex-wrap items-center gap-3 text-xs font-black uppercase tracking-[0.18em]">
@@ -82,25 +112,43 @@ export default function HomePage() {
                       </span>
                     ) : null}
                   </div>
-                  <h1 className="mt-3 font-display text-4xl font-black leading-[1.02] tracking-tight text-white transition group-hover:text-amber-200 sm:text-5xl">
+                  <h1 className="mt-3 font-display text-[2.2rem] font-black leading-[1.03] tracking-tight text-white transition group-hover:text-amber-200 sm:text-5xl lg:text-6xl">
                     {featured.title}
                   </h1>
                   <p className="mt-4 max-w-3xl text-lg leading-8 text-zinc-400">{featured.excerpt}</p>
+                  {featuredAuthor ? (
+                    <div className="mt-5 flex items-center gap-3">
+                      <AuthorAvatar author={featuredAuthor} size={38} />
+                      <div>
+                        <p className="text-sm font-black text-zinc-200">{featuredAuthor.name}</p>
+                        <p className="text-[11px] font-bold uppercase tracking-[0.15em] text-zinc-500">{featuredAuthor.role}</p>
+                      </div>
+                    </div>
+                  ) : null}
                 </div>
               </Link>
-              <aside className="rounded-3xl border border-white/10 bg-white/[0.045] p-5">
+
+              <aside className="lg:border-l lg:border-white/10 lg:pl-8">
                 <div className="flex items-center justify-between gap-3">
-                  <h2 className="font-display text-xl font-black text-white">Latest coverage</h2>
+                  <h2 className="font-display text-2xl font-black text-white">The latest</h2>
                   <Sparkles className="size-5 text-amber-300" aria-hidden />
                 </div>
                 <div className="mt-5 divide-y divide-white/10">
-                  {latest.map((article) => (
-                    <Link key={article.slug} href={articlePath(article)} className="group block py-4 first:pt-0 last:pb-0">
-                      <p className="text-[11px] font-black uppercase tracking-[0.18em] text-amber-300">{articleTypeLabels[article.type]}</p>
-                      <h3 className="mt-2 font-display text-lg font-black leading-snug text-zinc-100 group-hover:text-amber-200">{article.title}</h3>
-                      <p className="mt-2 text-xs font-semibold text-zinc-500">{formatDate(article.publishedAt)} · {article.readMin} min</p>
-                    </Link>
-                  ))}
+                  {secondary.map((article) => {
+                    const visual = getMoviesForArticle(article)[0];
+                    return (
+                      <Link key={article.slug} href={articlePath(article)} className="group flex gap-4 py-4 first:pt-0 last:pb-0">
+                        <div className="hidden aspect-[16/10] w-28 shrink-0 overflow-hidden rounded-md border border-white/10 sm:block">
+                          <EditorialArt title={visual?.title ?? article.title} eyebrow="" palette={visual?.palette} image={visual?.image} compact bare />
+                        </div>
+                        <div className="min-w-0">
+                          <p className="text-[11px] font-black uppercase tracking-[0.18em] text-amber-300">{articleTypeLabels[article.type]}</p>
+                          <h3 className="mt-1.5 line-clamp-2 font-display text-lg font-black leading-snug text-zinc-100 transition group-hover:text-amber-200">{article.title}</h3>
+                          <Byline article={article} className="mt-2" />
+                        </div>
+                      </Link>
+                    );
+                  })}
                 </div>
               </aside>
             </div>
@@ -110,28 +158,33 @@ export default function HomePage() {
 
       <section className="border-b border-white/10 bg-white/[0.025]">
         <Container className="py-5">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="mr-2 inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-zinc-500">
-              <Compass className="size-4" aria-hidden /> Explore genres
-            </span>
-            {genres.map((genre) => (
-              <Link key={genre.slug} href={`/genres/${genre.slug}`} className="rounded-full border border-white/10 px-3 py-1.5 text-xs font-black text-zinc-300 transition hover:border-amber-300/40 hover:text-amber-200">
-                {genre.name}
-              </Link>
-            ))}
+          <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-center">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="mr-2 inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-zinc-500">
+                <Compass className="size-4" aria-hidden /> Coverage areas
+              </span>
+              {genres.map((genre) => (
+                <Link key={genre.slug} href={`/genres/${genre.slug}`} className="rounded-full border border-white/10 px-3 py-1.5 text-xs font-black text-zinc-300 transition hover:border-amber-300/40 hover:text-amber-200">
+                  {genre.name}
+                </Link>
+              ))}
+            </div>
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-zinc-500">
+              <ShieldCheck className="size-4 text-emerald-300" aria-hidden /> Scores never sold or sponsored
+            </div>
           </div>
         </Container>
       </section>
 
       <Section>
-        <SectionHeading eyebrow="Release radar" title="Latest arrivals this month" href="/latest" />
+        <SectionHeading eyebrow="Release radar" title="Latest arrivals this month" description="The most important new film and series releases, with links into the database where coverage already exists." href="/latest" />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {latestReleases.map((item) => <ReleaseCard key={item.slug} item={item} />)}
         </div>
       </Section>
 
       <Section className="border-y border-white/10 bg-white/[0.025]">
-        <SectionHeading eyebrow="Criticism" title="Latest reviews" href="/reviews" />
+        <SectionHeading eyebrow="Criticism" title="Latest reviews" description="Scored, argued, and balanced against the limitations as well as the strengths." href="/reviews" />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {reviews.map((article) => <ArticleCard key={article.slug} article={article} />)}
         </div>
@@ -170,21 +223,24 @@ export default function HomePage() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {topMovies.map((movie) => <MovieCard key={movie.slug} movie={movie} />)}
         </div>
-        <div className="mt-8 rounded-2xl border border-cyan-300/20 bg-cyan-300/[0.06] p-5">
+        <div className="mt-8 rounded-xl border border-cyan-300/20 bg-cyan-300/[0.055] p-5 sm:p-6">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="max-w-3xl">
-              <h3 className="inline-flex items-center gap-2 font-display text-xl font-black text-white"><Film className="size-5 text-cyan-200" aria-hidden /> No copyrighted posters. No scraped database.</h3>
+              <h3 className="inline-flex items-center gap-2 font-display text-2xl font-black text-white"><Film className="size-5 text-cyan-200" aria-hidden /> A publication database, not a scraped content farm</h3>
               <p className="mt-2 text-sm leading-6 text-zinc-400">
-                MoviesMarvel uses locally curated facts, original editorial analysis, and original typographic artwork. That keeps the project inexpensive to operate and safer for long-term publication.
+                MoviesMarvel uses locally curated facts, original analysis, and original typographic artwork. Titles are added when they can support useful criticism, context, or discovery — not simply because a database row exists.
               </p>
             </div>
-            <ButtonLink href="/about" variant="secondary">How it works</ButtonLink>
+            <div className="flex flex-wrap gap-3">
+              <ButtonLink href="/how-we-review" variant="secondary">How we review</ButtonLink>
+              <ButtonLink href="/about" variant="ghost">About the publication</ButtonLink>
+            </div>
           </div>
         </div>
       </Section>
 
       <Section>
-        <SectionHeading eyebrow="Understand more" title="Explainers and viewing guides" href="/explainers" />
+        <SectionHeading eyebrow="Understand more" title="Explainers and viewing guides" description="Close readings, franchise context, and practical decision guides for readers who want more than a plot summary." href="/explainers" />
         <div className="grid gap-6 md:grid-cols-2">
           {editorial.map((article) => <ArticleCard key={article.slug} article={article} />)}
         </div>

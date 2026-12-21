@@ -1,12 +1,16 @@
 import Link from "next/link";
+import { movies } from "@/data/movies";
 import type { ReleaseRadarItem } from "@/data/release-radar";
+import { series } from "@/data/series";
 import { EditorialArt } from "./editorial-art";
 
 export function ReleaseCard({ item }: { item: ReleaseRadarItem }) {
+  const linkedSlug = item.href?.split("/").filter(Boolean).pop();
+  const linkedVisual = item.type === "movie" ? movies.find((movie) => movie.slug === linkedSlug) : series.find((show) => show.slug === linkedSlug);
   const body = (
-    <article className="h-full overflow-hidden rounded-2xl border border-white/10 bg-white/[0.045] transition duration-300 hover:-translate-y-1 hover:border-cyan-300/35 hover:bg-white/[0.07]">
+    <article className="h-full overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] transition duration-300 hover:-translate-y-1 hover:border-cyan-300/35 hover:bg-white/[0.065]">
       <div className="aspect-[16/9] border-b border-white/10">
-        <EditorialArt title={item.title} eyebrow={item.type === "movie" ? "Movie" : "Series"} palette={item.palette} compact />
+        <EditorialArt title={item.title} eyebrow={item.type === "movie" ? "Movie" : "Series"} palette={item.palette} image={item.image ?? linkedVisual?.image} compact />
       </div>
       <div className="p-5">
         <div className="flex flex-wrap items-center gap-2 text-[11px] font-black uppercase tracking-[0.16em]">

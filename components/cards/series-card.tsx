@@ -8,10 +8,10 @@ export function SeriesCard({ item }: { item: Series }) {
   return (
     <Link
       href={`/series/${item.slug}`}
-      className="group block overflow-hidden rounded-2xl border border-white/10 bg-white/[0.045] transition duration-300 hover:-translate-y-1 hover:border-amber-300/40 hover:bg-white/[0.07]"
+      className="group block overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] transition duration-300 hover:-translate-y-1 hover:border-amber-300/40 hover:bg-white/[0.065]"
     >
-      <div className="aspect-[2/3] border-b border-white/10">
-        <EditorialArt title={item.title} eyebrow={`${years} · Series`} palette={item.palette} compact />
+      <div className="aspect-[16/10] border-b border-white/10">
+        <EditorialArt title={item.title} eyebrow={`${years} · Series`} palette={item.palette} image={item.image} compact />
       </div>
       <div className="p-4">
         <div className="flex items-start justify-between gap-3">

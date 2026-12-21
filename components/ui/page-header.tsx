@@ -22,7 +22,7 @@ export function PageHeader({ eyebrow, title, description, crumbs }: { eyebrow?: 
           </nav>
         ) : null}
         {eyebrow ? <p className="mb-3 text-xs font-black uppercase tracking-[0.22em] text-amber-300">{eyebrow}</p> : null}
-        <h1 className="max-w-4xl font-display text-4xl font-black tracking-tight text-white sm:text-5xl">{title}</h1>
+        <h1 className="max-w-4xl font-display text-[2.2rem] font-black leading-[1.05] tracking-tight text-white sm:text-5xl">{title}</h1>
         {description ? <p className="mt-4 max-w-3xl text-base leading-7 text-zinc-400 sm:text-lg">{description}</p> : null}
       </Container>
     </div>

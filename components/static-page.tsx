@@ -15,7 +15,7 @@ export function StaticSection({ id, title, children }: { id?: string; title: str
   return (
     <section id={id} className="mt-10 first:mt-0 scroll-mt-24">
       <h2 className="font-display text-2xl font-black text-white">{title}</h2>
-      <div className="mt-4 space-y-4 text-[1rem] leading-8 text-zinc-300">{children}</div>
+      <div className="mt-4 space-y-4 text-[1rem] leading-8 text-zinc-300 [&_li]:leading-8 [&_strong]:text-white [&_ul]:list-disc [&_ul]:space-y-3 [&_ul]:pl-6">{children}</div>
     </section>
   );
 }

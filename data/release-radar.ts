@@ -10,6 +10,8 @@ export interface ReleaseRadarItem {
   note: string;
   href?: string;
   palette: [string, string, string];
+  /** Optional locally stored original editorial image. */
+  image?: string;
 }
 
 export const releaseRadarUpdatedAt = "2026-12-21T09:00:00.000Z";

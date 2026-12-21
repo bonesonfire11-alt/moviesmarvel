@@ -20,11 +20,14 @@ export interface Series {
   verdict: string;
   keywords: string[];
   palette: [string, string, string];
+  /** Optional locally stored original/licensed editorial image. */
+  image?: string;
 }
 
 export const series: Series[] = [
   {
     slug: "breaking-bad",
+    image: "/img/titles/breaking-bad.jpg",
     title: "Breaking Bad",
     startYear: 2008,
     endYear: 2013,
@@ -46,6 +49,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-sopranos",
+    image: "/img/titles/the-sopranos.jpg",
     title: "The Sopranos",
     startYear: 1999,
     endYear: 2007,
@@ -67,6 +71,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-wire",
+    image: "/img/titles/the-wire.jpg",
     title: "The Wire",
     startYear: 2002,
     endYear: 2008,
@@ -88,6 +93,7 @@ export const series: Series[] = [
   },
   {
     slug: "game-of-thrones",
+    image: "/img/titles/game-of-thrones.jpg",
     title: "Game of Thrones",
     startYear: 2011,
     endYear: 2019,
@@ -109,6 +115,7 @@ export const series: Series[] = [
   },
   {
     slug: "better-call-saul",
+    image: "/img/titles/better-call-saul.jpg",
     title: "Better Call Saul",
     startYear: 2015,
     endYear: 2022,
@@ -130,6 +137,7 @@ export const series: Series[] = [
   },
   {
     slug: "chernobyl",
+    image: "/img/titles/chernobyl.jpg",
     title: "Chernobyl",
     startYear: 2019,
     endYear: 2019,
@@ -151,6 +159,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-office-us",
+    image: "/img/titles/the-office-us.jpg",
     title: "The Office",
     startYear: 2005,
     endYear: 2013,
@@ -172,6 +181,7 @@ export const series: Series[] = [
   },
   {
     slug: "dark",
+    image: "/img/titles/dark.jpg",
     title: "Dark",
     startYear: 2017,
     endYear: 2020,
@@ -193,6 +203,7 @@ export const series: Series[] = [
   },
   {
     slug: "stranger-things",
+    image: "/img/titles/stranger-things.jpg",
     title: "Stranger Things",
     startYear: 2016,
     endYear: 2025,
@@ -214,6 +225,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-last-of-us",
+    image: "/img/titles/the-last-of-us.jpg",
     title: "The Last of Us",
     startYear: 2023,
     status: "ongoing",
@@ -234,6 +246,7 @@ export const series: Series[] = [
   },
   {
     slug: "widows-bay",
+    image: "/img/titles/widows-bay.jpg",
     title: "Widow's Bay",
     startYear: 2026,
     status: "ongoing",
@@ -254,6 +267,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-pitt",
+    image: "/img/titles/the-pitt.jpg",
     title: "The Pitt",
     startYear: 2025,
     status: "ongoing",
@@ -274,6 +288,7 @@ export const series: Series[] = [
   },
   {
     slug: "industry",
+    image: "/img/titles/industry.jpg",
     title: "Industry",
     startYear: 2020,
     status: "ongoing",
@@ -294,6 +309,7 @@ export const series: Series[] = [
   },
   {
     slug: "rivals",
+    image: "/img/titles/rivals.jpg",
     title: "Rivals",
     startYear: 2024,
     status: "ongoing",

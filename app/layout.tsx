@@ -13,7 +13,7 @@ const condensed = Roboto_Condensed({ subsets: ["latin"], variable: "--font-conde
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "MoviesMarvel — Movie Reviews, Explainers & Viewing Guides",
+    default: "MoviesMarvel — The Viewer's Editorial for Film & Television",
     template: "%s | MoviesMarvel",
   },
   description: siteConfig.description,
@@ -31,13 +31,13 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: siteConfig.name,
-    title: "MoviesMarvel — Movie Reviews, Explainers & Viewing Guides",
+    title: "MoviesMarvel — The Viewer's Editorial for Film & Television",
     description: siteConfig.description,
     url: siteConfig.url,
   },
   twitter: {
     card: "summary_large_image",
-    title: "MoviesMarvel — Movie Reviews, Explainers & Viewing Guides",
+    title: "MoviesMarvel — The Viewer's Editorial for Film & Television",
     description: siteConfig.description,
   },
   verification: {

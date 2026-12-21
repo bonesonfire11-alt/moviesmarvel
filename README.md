@@ -10,7 +10,7 @@ It includes:
 - Genre hubs and client-side search across movies, series, and articles
 - RSS feed, sitemap, robots.txt, metadata, and JSON-LD
 - About, Contact, Editorial Policy, Privacy Policy, and Terms pages
-- Original typographic artwork instead of copyrighted posters or film stills
+- Original locally generated cinematic editorial artwork instead of copyrighted posters or film stills
 
 ## Run locally
 
@@ -30,7 +30,7 @@ npm run lint
 npm run build
 ```
 
-`validate:content` checks duplicate slugs, missing entity references, article depth, structured editorial fields, release-radar links, palette values, and low-quality cliché phrases.
+`generate:visuals` creates original environment-only editorial artwork locally through Cloudflare Workers AI when credentials are available; generated files live in `public/img/titles` and are committed like normal assets. `validate:content` checks duplicate slugs, missing entity references, article depth, structured editorial fields, release-radar links, palette values, and low-quality cliché phrases.
 
 ## Edit content
 
@@ -39,17 +39,17 @@ npm run build
 - Articles: `data/articles.ts`
 - Latest-release radar: `data/release-radar.ts`
 - Genres: `data/genres.ts`
-- Author profile: `data/authors.ts`
+- Author personas and masthead: `data/authors.ts` plus `/authors`
 - Contact email and domain settings: `lib/site.ts`
 
-The seeded articles are original drafts intended to launch the structure, but they should not be treated as finished professional criticism. Before public launch, watch or rewatch the films, fact-check credits and claims, edit the opinions into your own voice, and replace the generic editorial-desk biography with real author information.
+The seeded articles are original drafts intended to launch the structure, but they should not be treated as finished professional criticism. Before public launch, watch or rewatch the films, fact-check credits and claims, edit the opinions into your own voice, and replace the sample editorial personas in `data/authors.ts` with accurate information for the real people responsible for publication. Do not keep invented names, biographies, or credentials as if they were real staff.
 
 ## AdSense setup
 
 Do not enable ads before approval.
 
 1. Deploy the site publicly on `moviesmarvel.com`.
-2. Configure a working contact email and replace the placeholder author biography.
+2. Configure a working contact email and replace the sample author personas with accurate, accountable bylines.
 3. Add enough original articles that the site does not look thin or automatically generated.
 4. Apply for AdSense.
 5. After approval, add these environment variables in Vercel:

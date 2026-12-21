@@ -10,8 +10,8 @@ Next.js App Router + TypeScript + Tailwind v4 editorial movie publication. No pa
 - `/latest` is powered by the manually curated `data/release-radar.ts`; do not turn it into automated scraped release spam.
 - Genre hubs use `/genres/[slug]`; genres are defined in `data/genres.ts`.
 - Never scrape IMDb, TMDB, Wikipedia, posters, film stills, or other websites into this project.
-- Use original typographic artwork through `components/cards/editorial-art.tsx`.
-- Reviews should be human-verified before publication. Do not falsely imply the publisher watched a film. Edit seeded drafts, replace the generic author profile, and maintain `app/editorial-policy/page.tsx` honestly.
+- Use original artwork through `components/cards/editorial-art.tsx`; local environment-only generated images live in `public/img/titles` and must never include readable text, logos, actor likenesses, copyrighted character designs, or franchise iconography. Regenerate with `npm run generate:visuals` only when credentials are available.
+- Reviews should be human-verified before publication. Do not falsely imply the publisher watched a film. Edit seeded drafts, replace the sample author personas in `data/authors.ts` with accurate accountable bylines, and maintain `app/editorial-policy/page.tsx` honestly. Never add invented credentials or claims a real editor cannot stand behind.
 
 ## Design system
 

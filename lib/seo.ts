@@ -10,6 +10,9 @@ export function organizationJsonLd() {
     url: "https://moviesmarvel.com",
     logo: "https://moviesmarvel.com/icon.svg",
     email: "contact@moviesmarvel.com",
+    publishingPrinciples: "https://moviesmarvel.com/how-we-review",
+    ethicsPolicy: "https://moviesmarvel.com/editorial-policy",
+    correctionsPolicy: "https://moviesmarvel.com/corrections",
   };
 }
 

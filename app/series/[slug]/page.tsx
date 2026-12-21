@@ -53,7 +53,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
   const years = item.endYear ? `${item.startYear}–${item.endYear}` : `${item.startYear}–present`;
   const coverage = getArticlesForSeries(item.slug);
   const similar = getSeries().filter((candidate) => candidate.slug !== item.slug && candidate.genres.some((genre) => item.genres.includes(genre))).slice(0, 4);
-  const jsonLd = jsonLdPayload({
+  const seriesJsonLd = {
     "@context": "https://schema.org",
     "@type": "TVSeries",
     name: item.title,
@@ -67,7 +67,17 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
     genre: item.genres.map((genre) => getGenre(genre)?.name ?? genre),
     contentRating: item.certificate,
     url: `${siteConfig.url}/series/${item.slug}`,
-  });
+  };
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url },
+      { "@type": "ListItem", position: 2, name: "Series", item: `${siteConfig.url}/series` },
+      { "@type": "ListItem", position: 3, name: item.title, item: `${siteConfig.url}/series/${item.slug}` },
+    ],
+  };
+  const jsonLd = jsonLdPayload(seriesJsonLd, breadcrumbJsonLd);
 
   return (
     <>
@@ -77,10 +87,10 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
           <nav aria-label="Breadcrumb" className="mb-6 text-xs font-bold uppercase tracking-[0.16em] text-zinc-500">
             <Link href="/" className="hover:text-amber-200">Home</Link> / <Link href="/series" className="hover:text-amber-200">Series</Link> / <span className="text-zinc-300">{item.title}</span>
           </nav>
-          <div className="grid gap-8 lg:grid-cols-[340px_1fr]">
-            <div className="overflow-hidden rounded-3xl border border-white/10 shadow-2xl shadow-black/30">
-              <div className="aspect-[2/3]">
-                <EditorialArt title={item.title} eyebrow={`${years} · ${item.network}`} palette={item.palette} />
+          <div className="grid gap-6 sm:grid-cols-[220px_minmax(0,1fr)] sm:gap-8 lg:grid-cols-[340px_minmax(0,1fr)]">
+            <div className="overflow-hidden rounded-xl border border-white/10 shadow-2xl shadow-black/30">
+              <div className="aspect-[16/9] sm:aspect-[2/3]">
+                <EditorialArt title={item.title} eyebrow={`${years} · ${item.network}`} palette={item.palette} image={item.image} />
               </div>
             </div>
             <div className="flex flex-col justify-center">
@@ -94,8 +104,8 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
                   );
                 })}
               </div>
-              <h1 className="mt-5 font-display text-5xl font-black tracking-tight text-white sm:text-6xl">{item.title}</h1>
-              <p className="mt-4 max-w-3xl text-xl leading-8 text-zinc-300">{item.logline}</p>
+              <h1 className="mt-5 font-display text-[2.2rem] font-black leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl">{item.title}</h1>
+              <p className="mt-4 max-w-3xl text-lg leading-8 text-zinc-300">{item.logline}</p>
               <div className="mt-7 flex flex-wrap items-center gap-5">
                 <ScoreBadge score={item.editorialScore} large />
                 <div>
@@ -103,7 +113,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
                   <p className="mt-1 max-w-xl text-sm leading-6 text-zinc-400">{item.verdict}</p>
                 </div>
               </div>
-              <dl className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+              <dl className="mt-8 grid grid-cols-2 gap-3 xl:grid-cols-4">
                 <Fact label="Years" value={<span className="inline-flex items-center gap-2"><CalendarDays className="size-4 text-amber-300" aria-hidden />{years}</span>} />
                 <Fact label="Seasons" value={<span className="inline-flex items-center gap-2"><ListVideo className="size-4 text-amber-300" aria-hidden />{item.seasons}{item.episodes ? ` · ${item.episodes} episodes` : ""}</span>} />
                 <Fact label="Certificate" value={<span className="inline-flex items-center gap-2"><ShieldCheck className="size-4 text-amber-300" aria-hidden />{item.certificate}</span>} />
@@ -122,7 +132,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
               <p className="mt-4 text-lg leading-8 text-zinc-300">{item.synopsis}</p>
               <p className="mt-4 text-lg leading-8 text-zinc-400">{item.whyWatch}</p>
             </section>
-            <section className="mt-10 rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+            <section className="mt-10 rounded-xl border border-white/10 bg-white/[0.04] p-6">
               <h2 className="font-display text-2xl font-black text-white">Key credits</h2>
               <div className="mt-5 grid gap-5 sm:grid-cols-2">
                 <div>
@@ -145,14 +155,14 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
             ) : null}
           </article>
           <aside className="space-y-6">
-            <div className="rounded-2xl border border-amber-300/20 bg-amber-300/[0.06] p-5">
+            <div className="rounded-xl border border-amber-300/20 bg-amber-300/[0.06] p-5">
               <h2 className="font-display text-xl font-black text-white">Editorial score</h2>
               <div className="mt-4 flex items-center gap-4">
                 <ScoreBadge score={item.editorialScore} large />
-                <p className="text-sm leading-6 text-zinc-400">Scores reflect MoviesMarvel editorial judgment. They are not audience averages or imported ratings.</p>
+                <p className="text-sm leading-6 text-zinc-400">Scores reflect MoviesMarvel editorial judgment. They are not audience averages or imported ratings. Read <Link href="/how-we-review" className="font-bold text-amber-300 underline decoration-amber-300/30 underline-offset-4 hover:text-amber-200">how we review</Link>.</p>
               </div>
             </div>
-            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+            <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
               <h2 className="inline-flex items-center gap-2 font-display text-xl font-black text-white"><MonitorPlay className="size-5 text-amber-300" aria-hidden /> Availability note</h2>
               <p className="mt-3 text-sm leading-6 text-zinc-400">
                 Streaming availability changes by country and date. Verify the current service before watching rather than relying on a static database claim.
