@@ -24,6 +24,7 @@ const { series } = loadTsModule("data/series.ts");
 const { genres } = loadTsModule("data/genres.ts");
 const { releaseRadar } = loadTsModule("data/release-radar.ts");
 const { franchises } = loadTsModule("data/franchises.ts");
+const { movieGuidance, seriesGuidance } = loadTsModule("data/viewing-guidance.ts");
 
 const errors = [];
 const warnings = [];
@@ -195,6 +196,25 @@ for (const item of releaseRadar) {
   if (item.href?.startsWith("/series/") && !seriesSlugs.has(item.href.replace("/series/", ""))) error(`${label}: series link target does not exist`);
   checkPalette(label, item.palette);
 }
+
+function checkGuidance(owner, guidance, validSlugs) {
+  if (!guidance) {
+    error(`${owner}: missing decision-first viewing guidance`);
+    return;
+  }
+  if (!guidance.recommendation || !guidance.intensity || !guidance.timeCommitment || !guidance.rewatchValue) error(`${owner}: incomplete guidance metadata`);
+  if (!Array.isArray(guidance.mood) || guidance.mood.length < 2) error(`${owner}: expected at least two mood descriptors`);
+  if (!Array.isArray(guidance.watchIf) || guidance.watchIf.length < 2) error(`${owner}: expected at least two watch-if reasons`);
+  if (!Array.isArray(guidance.skipIf) || guidance.skipIf.length < 2) error(`${owner}: expected at least two skip-if reasons`);
+  if (!Array.isArray(guidance.contentNotes) || !guidance.contentNotes.length) error(`${owner}: expected content notes`);
+  if (!Array.isArray(guidance.similarSlugs) || guidance.similarSlugs.length < 2) error(`${owner}: expected at least two similar titles`);
+  for (const slug of guidance.similarSlugs ?? []) if (!validSlugs.has(slug)) error(`${owner}: unknown similar title '${slug}'`);
+}
+
+for (const movie of movies) checkGuidance(`movie '${movie.slug}' guidance`, movieGuidance[movie.slug], movieSlugs);
+for (const item of series) checkGuidance(`series '${item.slug}' guidance`, seriesGuidance[item.slug], seriesSlugs);
+for (const slug of Object.keys(movieGuidance)) if (!movieSlugs.has(slug)) error(`viewing guidance references unknown movie '${slug}'`);
+for (const slug of Object.keys(seriesGuidance)) if (!seriesSlugs.has(slug)) error(`viewing guidance references unknown series '${slug}'`);
 
 for (const message of errors) console.error(`ERROR  ${message}`);
 for (const message of warnings) console.warn(`WARN   ${message}`);

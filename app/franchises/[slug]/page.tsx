@@ -120,7 +120,7 @@ export default async function FranchisePage({ params }: { params: Promise<{ slug
           <main className="min-w-0">
             <section className="rounded-2xl border border-amber-300/20 bg-amber-300/[0.05] p-6">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-amber-300"><Clock className="size-4" aria-hidden /> Recommended order</div>
-              <h2 className="mt-2 font-display text-3xl font-black tracking-tight text-white">Watch in release order, not strict chronology</h2>
+              <h2 className="mt-2 font-display text-3xl font-black tracking-tight text-white">Recommended viewing path</h2>
               <div className="mt-6 space-y-4">
                 {franchise.watchOrder.map((item) => (
                   <article key={item.title} className="relative rounded-xl border border-white/10 bg-zinc-950/50 p-5 pl-6">
@@ -169,7 +169,7 @@ export default async function FranchisePage({ params }: { params: Promise<{ slug
 
             <section className="mt-12">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-amber-300"><CircleHelp className="size-4" aria-hidden /> Reader questions</div>
-              <h2 className="mt-2 font-display text-3xl font-black text-white">Dune franchise FAQ</h2>
+              <h2 className="mt-2 font-display text-3xl font-black text-white">{franchise.name} FAQ</h2>
               <div className="mt-5 space-y-3">
                 {franchise.faq.map((item) => (
                   <details key={item.q} className="group rounded-xl border border-white/10 bg-white/[0.035] p-5 open:border-amber-300/30">

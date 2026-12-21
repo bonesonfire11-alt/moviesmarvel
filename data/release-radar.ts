@@ -55,6 +55,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
   },
   {
     slug: "ray-gunn-release",
+    image: "/img/titles/ray-gunn-release.jpg",
     title: "Ray Gunn",
     type: "movie",
     dateLabel: "December 2026",
@@ -67,6 +68,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
   },
   {
     slug: "coyote-vs-acme-release",
+    image: "/img/titles/coyote-vs-acme-release.jpg",
     title: "Coyote vs. Acme",
     type: "movie",
     dateLabel: "December 2026",
@@ -79,6 +81,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
   },
   {
     slug: "i-play-rocky-release",
+    image: "/img/titles/i-play-rocky-release.jpg",
     title: "I Play Rocky",
     type: "movie",
     dateLabel: "December 2026",
@@ -90,6 +93,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
   },
   {
     slug: "cliff-booth-release",
+    image: "/img/titles/cliff-booth-release.jpg",
     title: "The Further Mis-Adventures of Cliff Booth",
     type: "movie",
     dateLabel: "December 23, 2026",
@@ -102,6 +106,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
   },
   {
     slug: "angry-birds-3-release",
+    image: "/img/titles/angry-birds-3-release.jpg",
     title: "The Angry Birds Movie 3",
     type: "movie",
     dateLabel: "December 23, 2026",
@@ -113,6 +118,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
   },
   {
     slug: "emily-in-paris-season-6-release",
+    image: "/img/titles/emily-in-paris-season-6-release.jpg",
     title: "Emily in Paris Season 6",
     type: "series",
     dateLabel: "December 24, 2026",
@@ -125,6 +131,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
   },
   {
     slug: "jumanji-open-world-release",
+    image: "/img/titles/jumanji-open-world-release.jpg",
     title: "Jumanji: Open World",
     type: "movie",
     dateLabel: "December 25, 2026",

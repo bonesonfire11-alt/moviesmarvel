@@ -22,6 +22,7 @@ export interface Movie {
 export const movies: Movie[] = [
   {
     slug: "dune",
+    image: "/img/titles/dune.jpg",
     title: "Dune",
     year: 2021,
     director: "Denis Villeneuve",

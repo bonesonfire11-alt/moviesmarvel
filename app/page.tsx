@@ -16,7 +16,8 @@ import { genres } from "@/data/genres";
 import { movies } from "@/data/movies";
 import { releaseRadar } from "@/data/release-radar";
 import { series } from "@/data/series";
-import { articlePath, formatDate, getArticles, getArticlesByType, getMovies, getMoviesForArticle, getSeries } from "@/lib/content";
+import { getMovieGuidance, getSeriesGuidance, recommendationLabels } from "@/data/viewing-guidance";
+import { articlePath, formatDate, getArticles, getArticlesByType, getMovies, getMoviesForArticle, getSeries, getSeriesForArticle } from "@/lib/content";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -62,6 +63,24 @@ function SectionHeading({ eyebrow, title, description, href }: { eyebrow: string
   );
 }
 
+function TonightCard({ href, title, eyebrow, image, palette, recommendation, reason, meta }: { href: string; title: string; eyebrow: string; image?: string; palette: [string, string, string]; recommendation?: string; reason: string; meta: string }) {
+  return (
+    <Link href={href} className="group overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/50 transition duration-300 hover:-translate-y-1 hover:border-amber-300/35">
+      <div className="aspect-[16/9] border-b border-white/10">
+        <EditorialArt title={title} eyebrow={eyebrow} palette={palette} image={image} compact bare />
+      </div>
+      <div className="p-5">
+        <div className="flex flex-wrap items-center gap-2 text-[11px] font-black uppercase tracking-[0.15em]">
+          {recommendation ? <span className="rounded-full border border-cyan-300/25 bg-cyan-300/10 px-2.5 py-1 text-cyan-200">{recommendation}</span> : null}
+          <span className="text-zinc-500">{meta}</span>
+        </div>
+        <h3 className="mt-3 font-display text-2xl font-black leading-tight text-white transition group-hover:text-amber-200">{title}</h3>
+        <p className="mt-3 text-sm leading-6 text-zinc-400">{reason}</p>
+      </div>
+    </Link>
+  );
+}
+
 export default function HomePage() {
   const articles = getArticles();
   const featured = articles.find((article) => article.featured) ?? articles[0];
@@ -70,12 +89,9 @@ export default function HomePage() {
   const editorial = articles.filter((article) => article.type === "explainer" || article.type === "guide").slice(0, 4);
   const topMovies = getMovies().slice(0, 4);
   const releasesByDate = [...releaseRadar].sort((a, b) => (a.sortDate < b.sortDate ? 1 : -1));
-  const linkedReleases = releasesByDate.filter((item) => item.href);
-  const latestReleases = [
-    ...linkedReleases.filter((item) => item.status === "out-now"),
-    ...linkedReleases.filter((item) => item.status === "coming-soon"),
-    ...releasesByDate.filter((item) => !item.href),
-  ].slice(0, 3);
+  const outNowReleases = releasesByDate.filter((item) => item.status === "out-now");
+  const comingSoonReleases = [...releaseRadar].filter((item) => item.status === "coming-soon").sort((a, b) => (a.sortDate > b.sortDate ? 1 : -1));
+  const latestReleases = [...outNowReleases, ...comingSoonReleases].slice(0, 6);
   const best2026 = getMovies().filter((movie) => movie.year === 2026).slice(0, 4);
   const allTimeMovies = ["the-godfather", "the-shawshank-redemption", "the-dark-knight", "jurassic-park"]
     .map((slug) => movies.find((movie) => movie.slug === slug))
@@ -84,9 +100,32 @@ export default function HomePage() {
   const series2026 = ["widows-bay", "the-pitt", "industry", "rivals"]
     .map((slug) => series.find((item) => item.slug === slug))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
+  const tonightPicks = [
+    {
+      kind: "movie" as const,
+      slug: "mad-max-fury-road",
+      reason: "Choose this when you want two hours of pure cinematic propulsion rather than a long serialized commitment.",
+    },
+    {
+      kind: "series" as const,
+      slug: "chernobyl",
+      reason: "Choose this when you want a complete, serious limited series that can be finished in five gripping episodes.",
+    },
+    {
+      kind: "movie" as const,
+      slug: "everything-everywhere-all-at-once",
+      reason: "Choose this when you want something inventive, emotional, funny, and impossible to mistake for another franchise sequel.",
+    },
+  ].map((pick) => {
+    const entity = pick.kind === "movie" ? movies.find((movie) => movie.slug === pick.slug) : series.find((item) => item.slug === pick.slug);
+    const guidance = pick.kind === "movie" ? getMovieGuidance(pick.slug) : getSeriesGuidance(pick.slug);
+    return entity ? { ...pick, entity, guidance } : undefined;
+  }).filter((pick): pick is NonNullable<typeof pick> => Boolean(pick));
   const featuredMovie = featured ? getMoviesForArticle(featured)[0] : undefined;
   const featuredAuthor = featured ? getAuthor(featured.author) : undefined;
   const featuredFranchise = franchises[0];
+  const usedAsideImages = new Set<string>();
+  if (featuredMovie?.image) usedAsideImages.add(featuredMovie.image);
 
   return (
     <>
@@ -137,11 +176,13 @@ export default function HomePage() {
                 </div>
                 <div className="mt-5 divide-y divide-white/10">
                   {secondary.map((article) => {
-                    const visual = getMoviesForArticle(article)[0];
+                    const visual = getMoviesForArticle(article)[0] ?? getSeriesForArticle(article)[0];
+                    const visualImage = visual?.image && !usedAsideImages.has(visual.image) ? visual.image : undefined;
+                    if (visualImage) usedAsideImages.add(visualImage);
                     return (
                       <Link key={article.slug} href={articlePath(article)} className="group flex gap-4 py-4 first:pt-0 last:pb-0">
                         <div className="hidden aspect-[16/10] w-28 shrink-0 overflow-hidden rounded-md border border-white/10 sm:block">
-                          <EditorialArt title={visual?.title ?? article.title} eyebrow="" palette={visual?.palette} image={visual?.image} compact bare />
+                          <EditorialArt title={visual?.title ?? article.title} eyebrow="" palette={visual?.palette} image={visualImage} compact bare />
                         </div>
                         <div className="min-w-0">
                           <p className="text-[11px] font-black uppercase tracking-[0.18em] text-amber-300">{articleTypeLabels[article.type]}</p>
@@ -179,7 +220,29 @@ export default function HomePage() {
       </section>
 
       <Section>
-        <SectionHeading eyebrow="Release radar" title="Latest arrivals this month" description="The most important new film and series releases, with links into the database where coverage already exists." href="/latest" />
+        <SectionHeading eyebrow="Decision-first picks" title="What should you watch tonight?" description="Three practical recommendations based on mood, time commitment, and viewing payoff — not imported ratings or audience averages." href="/movies" />
+        <div className="grid gap-6 md:grid-cols-3">
+          {tonightPicks.map((pick) => {
+            const isMovie = pick.kind === "movie";
+            return (
+              <TonightCard
+                key={pick.slug}
+                href={isMovie ? `/movies/${pick.slug}` : `/series/${pick.slug}`}
+                title={pick.entity.title}
+                eyebrow={isMovie ? "Film pick" : "Series pick"}
+                image={pick.entity.image}
+                palette={pick.entity.palette}
+                recommendation={pick.guidance ? recommendationLabels[pick.guidance.recommendation] : undefined}
+                reason={pick.reason}
+                meta={isMovie && "year" in pick.entity ? `${pick.entity.year} · film` : "seasons" in pick.entity ? `${pick.entity.seasons} season${pick.entity.seasons === 1 ? "" : "s"} · series` : "curated pick"}
+              />
+            );
+          })}
+        </div>
+      </Section>
+
+      <Section className="border-y border-white/10 bg-white/[0.025]">
+        <SectionHeading eyebrow="Release radar" title="Latest arrivals this month" description="The most important new film and series releases, each with original title-specific editorial artwork and links into coverage where it exists." href="/latest" />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {latestReleases.map((item) => <ReleaseCard key={item.slug} item={item} />)}
         </div>

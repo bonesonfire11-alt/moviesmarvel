@@ -36,7 +36,7 @@ export function ArticleCard({ article }: { article: Article }) {
           <div className="min-w-0">
             <p className="truncate text-xs font-black text-zinc-300">{author.name}</p>
             <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-zinc-500">
-              <CalendarDays className="size-3" aria-hidden /> {formatDate(article.publishedAt)} · {article.readMin} min
+              <CalendarDays className="size-3" aria-hidden /> {article.updatedAt ? `Updated ${formatDate(article.updatedAt)}` : formatDate(article.publishedAt)} · {article.readMin} min
             </p>
           </div>
         </div>

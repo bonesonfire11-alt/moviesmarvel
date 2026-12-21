@@ -5,12 +5,15 @@ import type { ReactNode } from "react";
 import { CalendarDays, Clock3, Film, ShieldCheck, UserRound } from "lucide-react";
 import { ArticleCard } from "@/components/cards/article-card";
 import { EditorialArt } from "@/components/cards/editorial-art";
+import { FranchiseGuideCard } from "@/components/cards/franchise-guide-card";
 import { MovieCard } from "@/components/cards/movie-card";
+import { ViewingGuidancePanel } from "@/components/cards/viewing-guidance";
 import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
 import { getGenre } from "@/data/genres";
 import { getMovie, movies } from "@/data/movies";
-import { formatRuntime, getArticlesForMovie, getMovies } from "@/lib/content";
+import { getMovieGuidance } from "@/data/viewing-guidance";
+import { formatRuntime, getArticlesForMovie, getFranchisesForMovie, getMovies } from "@/lib/content";
 import { jsonLdPayload } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
@@ -51,7 +54,14 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
   if (!movie) notFound();
 
   const coverage = getArticlesForMovie(movie.slug);
-  const similar = getMovies().filter((candidate) => candidate.slug !== movie.slug && candidate.genres.some((genre) => movie.genres.includes(genre))).slice(0, 4);
+  const franchiseGuides = getFranchisesForMovie(movie.slug);
+  const guidance = getMovieGuidance(movie.slug);
+  const curatedSimilar = (guidance?.similarSlugs ?? [])
+    .map((similarSlug) => movies.find((candidate) => candidate.slug === similarSlug))
+    .filter((candidate): candidate is NonNullable<typeof candidate> => Boolean(candidate && candidate.slug !== movie.slug));
+  const similar = curatedSimilar.length
+    ? curatedSimilar.slice(0, 4)
+    : getMovies().filter((candidate) => candidate.slug !== movie.slug && candidate.genres.some((genre) => movie.genres.includes(genre))).slice(0, 4);
   const movieJsonLd = {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -124,7 +134,8 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
       <Container className="py-10 sm:py-14">
         <div className="grid gap-10 lg:grid-cols-[1fr_340px]">
           <article>
-            <section>
+            {guidance ? <ViewingGuidancePanel guidance={guidance} /> : null}
+            <section className={guidance ? "mt-10" : ""}>
               <h2 className="font-display text-3xl font-black text-white">Why it matters</h2>
               <p className="mt-4 text-lg leading-8 text-zinc-300">{movie.synopsis}</p>
               <p className="mt-4 text-lg leading-8 text-zinc-400">{movie.whyWatch}</p>
@@ -159,6 +170,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
                 <p className="text-sm leading-6 text-zinc-400">Scores reflect MoviesMarvel editorial judgment. They are not audience averages or imported ratings. Read <Link href="/how-we-review" className="font-bold text-amber-300 underline decoration-amber-300/30 underline-offset-4 hover:text-amber-200">how we review</Link>.</p>
               </div>
             </div>
+            {franchiseGuides.map((franchise) => <FranchiseGuideCard key={franchise.slug} franchise={franchise} compact />)}
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
               <h2 className="font-display text-xl font-black text-white">Editorial note</h2>
               <p className="mt-3 text-sm leading-6 text-zinc-400">

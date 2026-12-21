@@ -45,6 +45,15 @@ export default function CorrectionsPage() {
         </p>
       </StaticSection>
 
+      <StaticSection title="Corrections log">
+        <p>
+          No material factual corrections have been recorded yet. This log exists before the first correction so the practice is visible rather than improvised. Future material corrections should be listed here with the date, article, original error, and corrected information.
+        </p>
+        <p>
+          Routine refreshes — such as updating a watch order when a new franchise entry is dated — may be reflected in an article&rsquo;s visible updated date without being treated as corrections.
+        </p>
+      </StaticSection>
+
       <StaticSection title="Reader trust">
         <p>
           Corrections are not a weakness in a publication; they are part of maintaining one. MoviesMarvel would rather amend a page visibly than allow a stale release date or inaccurate factual claim to remain because the article is already published.

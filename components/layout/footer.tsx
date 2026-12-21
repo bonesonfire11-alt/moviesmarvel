@@ -11,6 +11,7 @@ const sections = [
       { href: "/reviews", label: "Reviews" },
       { href: "/latest", label: "Latest arrivals" },
       { href: "/best", label: "Best of" },
+      { href: "/compare", label: "Comparisons" },
       { href: "/explainers", label: "Explainers" },
       { href: "/guides", label: "Viewing guides" },
     ],
@@ -41,6 +42,7 @@ const sections = [
     links: [
       { href: "/contact", label: "Contact" },
       { href: "/search", label: "Search" },
+      { href: "/roadmap", label: "Product roadmap" },
       { href: "/feed.xml", label: "RSS feed" },
       { href: "/privacy-policy", label: "Privacy policy" },
       { href: "/terms", label: "Terms of use" },

@@ -1,10 +1,12 @@
 import Link from "next/link";
 import type { Series } from "@/data/series";
+import { getSeriesGuidance, recommendationLabels } from "@/data/viewing-guidance";
 import { ScoreBadge } from "@/components/ui/score-badge";
 import { EditorialArt } from "./editorial-art";
 
 export function SeriesCard({ item }: { item: Series }) {
   const years = item.endYear ? `${item.startYear}–${item.endYear}` : `${item.startYear}–present`;
+  const guidance = getSeriesGuidance(item.slug);
   return (
     <Link
       href={`/series/${item.slug}`}
@@ -20,6 +22,7 @@ export function SeriesCard({ item }: { item: Series }) {
             <p className="mt-1 text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500">
               {item.seasons} season{item.seasons === 1 ? "" : "s"} · {item.network}
             </p>
+            {guidance ? <p className="mt-2 inline-flex rounded-full border border-cyan-300/20 bg-cyan-300/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-[0.13em] text-cyan-200">{recommendationLabels[guidance.recommendation]}</p> : null}
           </div>
           <ScoreBadge score={item.editorialScore} />
         </div>

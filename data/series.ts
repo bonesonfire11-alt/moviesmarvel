@@ -27,6 +27,7 @@ export interface Series {
 export const series: Series[] = [
   {
     slug: "dune-prophecy",
+    image: "/img/titles/dune-prophecy.jpg",
     title: "Dune: Prophecy",
     startYear: 2024,
     status: "ongoing",

@@ -11,6 +11,7 @@ const navItems = [
   { href: "/latest", label: "Latest" },
   { href: "/reviews", label: "Reviews" },
   { href: "/best", label: "Best Of" },
+  { href: "/compare", label: "Compare" },
   { href: "/explainers", label: "Explainers" },
   { href: "/guides", label: "Guides" },
 ];

@@ -7,6 +7,7 @@ import { ReadingProgress } from "@/components/articles/reading-progress";
 import { ShareLinks } from "@/components/articles/share-links";
 import { ArticleCard } from "@/components/cards/article-card";
 import { EditorialArt } from "@/components/cards/editorial-art";
+import { FranchiseGuideCard } from "@/components/cards/franchise-guide-card";
 import { MovieCard } from "@/components/cards/movie-card";
 import { SeriesCard } from "@/components/cards/series-card";
 import { Container } from "@/components/ui/container";
@@ -14,7 +15,7 @@ import { ScoreBadge } from "@/components/ui/score-badge";
 import { articles, articleTypeLabels } from "@/data/articles";
 import { getAuthor } from "@/data/authors";
 import { getGenre } from "@/data/genres";
-import { articlePath, formatDate, getArticle, getMoviesForArticle, getRelatedArticles, getSeriesForArticle } from "@/lib/content";
+import { articlePath, formatDate, getArticle, getFranchisesForArticle, getMoviesForArticle, getRelatedArticles, getSeriesForArticle } from "@/lib/content";
 import { jsonLdPayload } from "@/lib/seo";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 
@@ -56,13 +57,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const genre = getGenre(article.primaryGenre);
   const relatedMovies = getMoviesForArticle(article);
   const relatedSeries = getSeriesForArticle(article);
+  const relatedFranchises = getFranchisesForArticle(article).slice(0, 2);
   const leadMovie = relatedMovies[0];
   const leadSeries = relatedSeries[0];
   const leadVisual = leadMovie ?? leadSeries;
   const relatedArticles = getRelatedArticles(article, 3);
   const url = absoluteUrl(articlePath(article));
   const wordCount = article.sections.reduce((total, section) => total + section.paragraphs.join(" ").split(/\s+/).length + (section.list?.join(" ").split(/\s+/).length ?? 0), 0);
-  const hubPath = article.type === "roundup" ? "/best" : `/${article.type}s`;
+  const hubPath = article.type === "roundup" ? "/best" : article.type === "comparison" ? "/compare" : `/${article.type}s`;
   const authorEntity = author.kind === "person"
     ? { "@type": "Person", name: author.name, jobTitle: author.role, url: absoluteUrl(`/authors/${author.slug}`) }
     : { "@type": "Organization", name: author.name, url: absoluteUrl(`/authors/${author.slug}`) };
@@ -150,7 +152,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 </Link>
                 <div className="hidden h-8 w-px bg-white/10 sm:block" aria-hidden />
                 <div className="text-xs font-bold uppercase tracking-[0.13em] text-zinc-500">
-                  <p>{formatDate(article.publishedAt)}</p>
+                  <p>Published {formatDate(article.publishedAt)}</p>
                   <p className="mt-1">{article.readMin} min read{article.updatedAt ? ` · Updated ${formatDate(article.updatedAt)}` : ""}</p>
                 </div>
                 <ShareLinks url={url} title={article.title} />
@@ -310,6 +312,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 {article.faq.length ? <li><a href="#faq" className="block border-l-2 border-white/10 py-1.5 pl-3 text-sm text-zinc-400 transition hover:border-amber-300 hover:text-white">FAQ</a></li> : null}
               </ul>
             </div>
+
+            {relatedFranchises.map((franchise) => <FranchiseGuideCard key={franchise.slug} franchise={franchise} compact />)}
 
             <div className="rounded-xl border border-amber-300/20 bg-amber-300/[0.055] p-5">
               <h2 className="font-display text-xl font-black text-white">Our review standard</h2>

@@ -1,9 +1,11 @@
 import Link from "next/link";
 import type { Movie } from "@/data/movies";
+import { getMovieGuidance, recommendationLabels } from "@/data/viewing-guidance";
 import { ScoreBadge } from "@/components/ui/score-badge";
 import { EditorialArt } from "./editorial-art";
 
 export function MovieCard({ movie }: { movie: Movie }) {
+  const guidance = getMovieGuidance(movie.slug);
   return (
     <Link
       href={`/movies/${movie.slug}`}
@@ -19,6 +21,7 @@ export function MovieCard({ movie }: { movie: Movie }) {
             <p className="mt-1 text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500">
               {movie.year} · {movie.certificate}
             </p>
+            {guidance ? <p className="mt-2 inline-flex rounded-full border border-cyan-300/20 bg-cyan-300/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-[0.13em] text-cyan-200">{recommendationLabels[guidance.recommendation]}</p> : null}
           </div>
           <ScoreBadge score={movie.editorialScore} />
         </div>

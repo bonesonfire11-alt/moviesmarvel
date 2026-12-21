@@ -15,6 +15,7 @@ const staticRoutes = [
   { path: "/franchises", priority: 0.85 },
   { path: "/reviews", priority: 0.9 },
   { path: "/best", priority: 0.85 },
+  { path: "/compare", priority: 0.82 },
   { path: "/explainers", priority: 0.85 },
   { path: "/guides", priority: 0.8 },
   { path: "/search", priority: 0.55 },
@@ -24,6 +25,7 @@ const staticRoutes = [
   { path: "/corrections", priority: 0.55 },
   { path: "/editorial-policy", priority: 0.6 },
   { path: "/contact", priority: 0.55 },
+  { path: "/roadmap", priority: 0.5 },
   { path: "/privacy-policy", priority: 0.4 },
   { path: "/terms", priority: 0.4 },
 ];

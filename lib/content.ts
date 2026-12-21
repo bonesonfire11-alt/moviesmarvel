@@ -1,4 +1,5 @@
 import { articles, type Article, type ArticleType } from "@/data/articles";
+import { franchises } from "@/data/franchises";
 import { movies, type Movie } from "@/data/movies";
 import { series, type Series } from "@/data/series";
 
@@ -48,6 +49,22 @@ export function getMoviesForArticle(article: Article): Movie[] {
 
 export function getSeriesForArticle(article: Article): Series[] {
   return (article.seriesSlugs ?? []).map((slug) => series.find((item) => item.slug === slug)).filter((item): item is Series => Boolean(item));
+}
+
+export function getFranchisesForMovie(movieSlug: string) {
+  return franchises.filter((franchise) => franchise.movieSlugs.includes(movieSlug));
+}
+
+export function getFranchisesForSeries(seriesSlug: string) {
+  return franchises.filter((franchise) => franchise.seriesSlugs.includes(seriesSlug));
+}
+
+export function getFranchisesForArticle(article: Article) {
+  return franchises.filter((franchise) =>
+    franchise.articleSlugs.includes(article.slug) ||
+    franchise.movieSlugs.some((slug) => article.movieSlugs.includes(slug)) ||
+    franchise.seriesSlugs.some((slug) => article.seriesSlugs?.includes(slug) ?? false),
+  );
 }
 
 export function getRelatedArticles(article: Article, limit = 3) {
