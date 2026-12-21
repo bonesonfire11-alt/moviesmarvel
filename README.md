@@ -47,9 +47,11 @@ The seeded articles are original drafts intended to launch the structure, but th
 
 ## Production deployment and Search Console
 
-The project can be deployed with `vercel deploy --prod --yes` after linking the local directory to the correct Vercel project. If `moviesmarvel.com` is already attached to another Vercel account or team, remove or transfer it there before adding it to the production project; Vercel cannot attach one domain to two contexts.
+The only GitHub repository is `https://github.com/bonesonfire11-alt/moviesmarvel`. Production deploys through the GitHub-connected `bones13/moviesmarvel` Vercel project when `main` is pushed.
 
-For Google Search Console, create the property in Search Console, copy the HTML-tag verification token, and set `GOOGLE_SITE_VERIFICATION` in Vercel. The root layout already emits the verification meta tag when that variable exists. Redeploy, verify the property, then submit `https://www.moviesmarvel.com/sitemap.xml`.
+Do not use the deleted duplicate `infinity-86c2/moviesmarvel` Vercel project or any `velvacart-eng`/Infinity-team Vercel link. The local `.vercel` project link was removed intentionally. If a manual deployment is ever required, authenticate as the correct `bones13` Vercel account and relink only that project.
+
+For Google Search Console, create the property in Search Console, copy the HTML-tag verification token, and set `GOOGLE_SITE_VERIFICATION` in the correct `bones13` Vercel project. The root layout already emits the verification meta tag when that variable exists. Redeploy, verify the property, then submit `https://www.moviesmarvel.com/sitemap.xml`.
 
 ## AdSense setup
 
@@ -72,18 +74,13 @@ A consent-management platform may be required for visitors in regions covered by
 
 ## GitHub setup
 
-After creating an empty GitHub repository:
+The canonical remote is:
 
 ```bash
-git init
-git add .
-git commit -m "Initial MoviesMarvel publication"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-git push -u origin main
+git remote add origin https://github.com/bonesonfire11-alt/moviesmarvel.git
 ```
 
-Use your own repository URL. Do not commit `.env.local` or real secret values.
+Push only to `bonesonfire11-alt/moviesmarvel`. Do not commit `.env.local` or real secret values.
 
 ## Important brand note
 

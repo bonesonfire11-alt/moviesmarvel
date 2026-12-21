@@ -20,6 +20,13 @@ Next.js App Router + TypeScript + Tailwind v4 editorial movie publication. No pa
 - Avoid Marvel/Disney-style red-and-white comic branding; MoviesMarvel is independent and not affiliated with Marvel or studios.
 - Shared primitives: `Container`, `PageHeader`, `ButtonLink`, `ScoreBadge`, `ArticleCard`, `MovieCard`.
 
+## Repository and deployment
+
+- The only GitHub repository is `https://github.com/bonesonfire11-alt/moviesmarvel`.
+- Commit as `bonesonfire11-alt <bonesonfire11@gmail.com>` for this project. The machine-wide git identity belongs to a different account, so pass the identity per commit with `git -c user.name="bonesonfire11-alt" -c user.email="bonesonfire11@gmail.com" commit ...` rather than changing global git config.
+- Production deploys through the GitHub-connected `bones13/moviesmarvel` Vercel project when `main` is pushed. Do not use the deleted duplicate `infinity-86c2/moviesmarvel` project or any `velvacart-eng`/Infinity-team Vercel link.
+- The local `.vercel` link was removed intentionally. If a manual deploy is ever required, authenticate as the correct `bones13` Vercel account and relink only that project.
+
 ## Verification
 
 Run `npm run validate:content && npm run typecheck && npm run lint && npm run build` before deploy.
