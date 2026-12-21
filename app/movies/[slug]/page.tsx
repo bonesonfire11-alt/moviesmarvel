@@ -1,0 +1,171 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { ReactNode } from "react";
+import { CalendarDays, Clock3, Film, ShieldCheck, UserRound } from "lucide-react";
+import { ArticleCard } from "@/components/cards/article-card";
+import { EditorialArt } from "@/components/cards/editorial-art";
+import { MovieCard } from "@/components/cards/movie-card";
+import { Container } from "@/components/ui/container";
+import { ScoreBadge } from "@/components/ui/score-badge";
+import { getGenre } from "@/data/genres";
+import { getMovie, movies } from "@/data/movies";
+import { formatRuntime, getArticlesForMovie, getMovies } from "@/lib/content";
+import { jsonLdPayload } from "@/lib/seo";
+import { siteConfig } from "@/lib/site";
+
+export function generateStaticParams() {
+  return movies.map((movie) => ({ slug: movie.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const movie = getMovie(slug);
+  if (!movie) return {};
+  return {
+    title: `${movie.title} (${movie.year}) — Review, Analysis & Details`,
+    description: `${movie.logline} Read MoviesMarvel's original editorial context, score, verdict, and related coverage.`,
+    keywords: movie.keywords,
+    alternates: { canonical: `/movies/${movie.slug}` },
+    openGraph: {
+      type: "article",
+      title: `${movie.title} (${movie.year}) | MoviesMarvel`,
+      description: movie.logline,
+      url: `/movies/${movie.slug}`,
+    },
+  };
+}
+
+function Fact({ label, value }: { label: string; value: ReactNode }) {
+  return (
+    <div className="rounded-xl border border-white/10 bg-white/[0.04] p-4">
+      <dt className="text-[11px] font-black uppercase tracking-[0.16em] text-zinc-500">{label}</dt>
+      <dd className="mt-1.5 text-sm font-bold text-zinc-100">{value}</dd>
+    </div>
+  );
+}
+
+export default async function MoviePage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const movie = getMovie(slug);
+  if (!movie) notFound();
+
+  const coverage = getArticlesForMovie(movie.slug);
+  const similar = getMovies().filter((candidate) => candidate.slug !== movie.slug && candidate.genres.some((genre) => movie.genres.includes(genre))).slice(0, 4);
+  const jsonLd = jsonLdPayload({
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    name: movie.title,
+    dateCreated: String(movie.year),
+    description: movie.logline,
+    director: { "@type": "Person", name: movie.director },
+    actor: movie.cast.map((name) => ({ "@type": "Person", name })),
+    genre: movie.genres.map((genre) => getGenre(genre)?.name ?? genre),
+    contentRating: movie.certificate,
+    duration: `PT${Math.floor(movie.runtimeMinutes / 60)}H${movie.runtimeMinutes % 60}M`,
+    url: `${siteConfig.url}/movies/${movie.slug}`,
+  });
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
+      <section className="border-b border-white/10 bg-zinc-950/60">
+        <Container className="py-10 sm:py-14">
+          <nav aria-label="Breadcrumb" className="mb-6 text-xs font-bold uppercase tracking-[0.16em] text-zinc-500">
+            <Link href="/" className="hover:text-amber-200">Home</Link> / <Link href="/movies" className="hover:text-amber-200">Movies</Link> / <span className="text-zinc-300">{movie.title}</span>
+          </nav>
+          <div className="grid gap-8 lg:grid-cols-[340px_1fr]">
+            <div className="overflow-hidden rounded-3xl border border-white/10 shadow-2xl shadow-black/30">
+              <div className="aspect-[2/3]">
+                <EditorialArt title={movie.title} eyebrow={`${movie.year} · ${movie.certificate}`} palette={movie.palette} />
+              </div>
+            </div>
+            <div className="flex flex-col justify-center">
+              <div className="flex flex-wrap items-center gap-2">
+                {movie.genres.map((genreSlug) => {
+                  const genre = getGenre(genreSlug);
+                  return (
+                    <Link key={genreSlug} href={`/genres/${genreSlug}`} className="rounded-full border border-white/10 px-3 py-1.5 text-xs font-black text-zinc-300 hover:border-amber-300/40 hover:text-amber-200">
+                      {genre?.name ?? genreSlug}
+                    </Link>
+                  );
+                })}
+              </div>
+              <h1 className="mt-5 font-display text-5xl font-black tracking-tight text-white sm:text-6xl">{movie.title}</h1>
+              <p className="mt-4 max-w-3xl text-xl leading-8 text-zinc-300">{movie.logline}</p>
+              <div className="mt-7 flex flex-wrap items-center gap-5">
+                <ScoreBadge score={movie.editorialScore} large />
+                <div>
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-amber-300">MoviesMarvel verdict</p>
+                  <p className="mt-1 max-w-xl text-sm leading-6 text-zinc-400">{movie.verdict}</p>
+                </div>
+              </div>
+              <dl className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+                <Fact label="Year" value={<span className="inline-flex items-center gap-2"><CalendarDays className="size-4 text-amber-300" aria-hidden />{movie.year}</span>} />
+                <Fact label="Runtime" value={<span className="inline-flex items-center gap-2"><Clock3 className="size-4 text-amber-300" aria-hidden />{formatRuntime(movie.runtimeMinutes)}</span>} />
+                <Fact label="Certificate" value={<span className="inline-flex items-center gap-2"><ShieldCheck className="size-4 text-amber-300" aria-hidden />{movie.certificate}</span>} />
+                <Fact label="Franchise" value={<span className="inline-flex items-center gap-2"><Film className="size-4 text-amber-300" aria-hidden />{movie.franchise ?? "Standalone"}</span>} />
+              </dl>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <Container className="py-10 sm:py-14">
+        <div className="grid gap-10 lg:grid-cols-[1fr_340px]">
+          <article>
+            <section>
+              <h2 className="font-display text-3xl font-black text-white">Why it matters</h2>
+              <p className="mt-4 text-lg leading-8 text-zinc-300">{movie.synopsis}</p>
+              <p className="mt-4 text-lg leading-8 text-zinc-400">{movie.whyWatch}</p>
+            </section>
+            <section className="mt-10 rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+              <h2 className="font-display text-2xl font-black text-white">Key credits</h2>
+              <div className="mt-5 grid gap-5 sm:grid-cols-2">
+                <div>
+                  <h3 className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-[0.16em] text-zinc-500"><UserRound className="size-4" aria-hidden /> Director</h3>
+                  <p className="mt-2 text-zinc-200">{movie.director}</p>
+                </div>
+                <div>
+                  <h3 className="text-sm font-black uppercase tracking-[0.16em] text-zinc-500">Principal cast</h3>
+                  <p className="mt-2 text-zinc-200">{movie.cast.join(", ")}</p>
+                </div>
+              </div>
+            </section>
+            {coverage.length ? (
+              <section className="mt-12">
+                <h2 className="font-display text-3xl font-black text-white">MoviesMarvel coverage</h2>
+                <div className="mt-6 grid gap-6 md:grid-cols-2">
+                  {coverage.map((article) => <ArticleCard key={article.slug} article={article} />)}
+                </div>
+              </section>
+            ) : null}
+          </article>
+          <aside className="space-y-6">
+            <div className="rounded-2xl border border-amber-300/20 bg-amber-300/[0.06] p-5">
+              <h2 className="font-display text-xl font-black text-white">Editorial score</h2>
+              <div className="mt-4 flex items-center gap-4">
+                <ScoreBadge score={movie.editorialScore} large />
+                <p className="text-sm leading-6 text-zinc-400">Scores reflect MoviesMarvel editorial judgment. They are not audience averages or imported ratings.</p>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+              <h2 className="font-display text-xl font-black text-white">Editorial note</h2>
+              <p className="mt-3 text-sm leading-6 text-zinc-400">
+                Movie titles and credits are used for identification and criticism. This page uses original typographic artwork rather than copyrighted posters or production stills.
+              </p>
+            </div>
+          </aside>
+        </div>
+        {similar.length ? (
+          <section className="mt-14 border-t border-white/10 pt-10">
+            <h2 className="font-display text-3xl font-black text-white">More like this</h2>
+            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {similar.map((item) => <MovieCard key={item.slug} movie={item} />)}
+            </div>
+          </section>
+        ) : null}
+      </Container>
+    </>
+  );
+}

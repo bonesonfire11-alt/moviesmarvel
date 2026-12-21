@@ -1,0 +1,30 @@
+import Link from "next/link";
+import type { Series } from "@/data/series";
+import { ScoreBadge } from "@/components/ui/score-badge";
+import { EditorialArt } from "./editorial-art";
+
+export function SeriesCard({ item }: { item: Series }) {
+  const years = item.endYear ? `${item.startYear}–${item.endYear}` : `${item.startYear}–present`;
+  return (
+    <Link
+      href={`/series/${item.slug}`}
+      className="group block overflow-hidden rounded-2xl border border-white/10 bg-white/[0.045] transition duration-300 hover:-translate-y-1 hover:border-amber-300/40 hover:bg-white/[0.07]"
+    >
+      <div className="aspect-[2/3] border-b border-white/10">
+        <EditorialArt title={item.title} eyebrow={`${years} · Series`} palette={item.palette} compact />
+      </div>
+      <div className="p-4">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <h3 className="font-display text-lg font-black leading-tight text-white group-hover:text-amber-200">{item.title}</h3>
+            <p className="mt-1 text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500">
+              {item.seasons} season{item.seasons === 1 ? "" : "s"} · {item.network}
+            </p>
+          </div>
+          <ScoreBadge score={item.editorialScore} />
+        </div>
+        <p className="mt-3 line-clamp-2 text-sm leading-6 text-zinc-400">{item.logline}</p>
+      </div>
+    </Link>
+  );
+}

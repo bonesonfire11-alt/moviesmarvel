@@ -1,0 +1,182 @@
+import fs from "node:fs";
+import { createRequire } from "node:module";
+import ts from "typescript";
+
+const require = createRequire(import.meta.url);
+
+function loadTsModule(path) {
+  const source = fs.readFileSync(path, "utf8");
+  const output = ts.transpileModule(source, {
+    compilerOptions: {
+      module: ts.ModuleKind.CommonJS,
+      target: ts.ScriptTarget.ES2022,
+    },
+  }).outputText;
+  const exports = {};
+  const moduleShim = { exports };
+  new Function("exports", "require", "module", output)(exports, require, moduleShim);
+  return exports;
+}
+
+const { articles } = loadTsModule("data/articles.ts");
+const { movies } = loadTsModule("data/movies.ts");
+const { series } = loadTsModule("data/series.ts");
+const { genres } = loadTsModule("data/genres.ts");
+const { releaseRadar } = loadTsModule("data/release-radar.ts");
+
+const errors = [];
+const warnings = [];
+const genreSlugs = new Set(genres.map((genre) => genre.slug));
+const movieSlugs = new Set(movies.map((movie) => movie.slug));
+const seriesSlugs = new Set(series.map((item) => item.slug));
+
+function error(message) {
+  errors.push(message);
+}
+
+function warn(message) {
+  warnings.push(message);
+}
+
+function words(text) {
+  return String(text).trim().split(/\s+/).filter(Boolean).length;
+}
+
+function articleText(article) {
+  return [
+    article.title,
+    article.excerpt,
+    article.bottomLine,
+    ...article.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.list ?? [])]),
+    ...article.faq.flatMap((item) => [item.q, item.a]),
+  ].join(" ");
+}
+
+function checkUnique(items, label) {
+  const seen = new Map();
+  for (const item of items) {
+    if (seen.has(item.slug)) error(`${label}: duplicate slug '${item.slug}'`);
+    seen.set(item.slug, true);
+  }
+}
+
+function checkPalette(owner, palette) {
+  if (!Array.isArray(palette) || palette.length !== 3 || palette.some((color) => !/^#[0-9a-f]{6}$/i.test(color))) {
+    error(`${owner}: palette must contain exactly three lowercase or uppercase hex colors`);
+  }
+}
+
+const bannedPhrases = [
+  "delve into",
+  "game-changer",
+  "game changer",
+  "in today's fast-paced world",
+  "something for everyone",
+  "buckle up",
+  "look no further",
+  "hidden gem",
+  "must-watch masterpiece",
+  "elevate your",
+  "unlock the",
+  "rich tapestry",
+];
+
+checkUnique(articles, "articles");
+checkUnique(movies, "movies");
+checkUnique(series, "series");
+checkUnique(genres, "genres");
+checkUnique(releaseRadar, "release radar");
+
+for (const genre of genres) {
+  if (!genre.name || !genre.description || !/^#[0-9a-f]{6}$/i.test(genre.color)) error(`genre '${genre.slug}': incomplete genre metadata`);
+}
+
+for (const movie of movies) {
+  const label = `movie '${movie.slug}'`;
+  if (!movie.title || !movie.director || !movie.logline || !movie.synopsis || !movie.whyWatch || !movie.verdict) error(`${label}: missing required editorial text`);
+  if (!Number.isInteger(movie.year) || movie.year < 1888 || movie.year > 2100) error(`${label}: invalid year`);
+  if (!Number.isFinite(movie.runtimeMinutes) || movie.runtimeMinutes < 20) error(`${label}: invalid runtime`);
+  if (!Array.isArray(movie.cast) || movie.cast.length < 3) error(`${label}: expected at least three principal cast entries`);
+  if (!Array.isArray(movie.genres) || !movie.genres.length) error(`${label}: missing genres`);
+  for (const genre of movie.genres ?? []) if (!genreSlugs.has(genre)) error(`${label}: unknown genre '${genre}'`);
+  if (movie.editorialScore < 0 || movie.editorialScore > 10) error(`${label}: editorial score outside 0-10`);
+  if (words(`${movie.synopsis} ${movie.whyWatch} ${movie.verdict}`) < 65) warn(`${label}: entity editorial text is thin`);
+  checkPalette(label, movie.palette);
+}
+
+for (const item of series) {
+  const label = `series '${item.slug}'`;
+  if (!item.title || !item.creator || !item.network || !item.logline || !item.synopsis || !item.whyWatch || !item.verdict) error(`${label}: missing required editorial text`);
+  if (!Number.isInteger(item.startYear) || item.startYear < 1940 || item.startYear > 2100) error(`${label}: invalid start year`);
+  if (item.endYear && item.endYear < item.startYear) error(`${label}: end year precedes start year`);
+  if (!Number.isInteger(item.seasons) || item.seasons < 1) error(`${label}: invalid season count`);
+  if (item.episodes !== undefined && (!Number.isInteger(item.episodes) || item.episodes < item.seasons)) error(`${label}: invalid episode count`);
+  if (!Array.isArray(item.cast) || item.cast.length < 3) error(`${label}: expected at least three principal cast entries`);
+  for (const genre of item.genres ?? []) if (!genreSlugs.has(genre)) error(`${label}: unknown genre '${genre}'`);
+  if (item.editorialScore < 0 || item.editorialScore > 10) error(`${label}: editorial score outside 0-10`);
+  if (words(`${item.synopsis} ${item.whyWatch} ${item.verdict}`) < 65) warn(`${label}: entity editorial text is thin`);
+  checkPalette(label, item.palette);
+}
+
+const paragraphOwners = new Map();
+for (const article of articles) {
+  for (const section of article.sections) {
+    for (const paragraph of section.paragraphs) {
+      const normalized = paragraph.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      if (!paragraphOwners.has(normalized)) paragraphOwners.set(normalized, []);
+      paragraphOwners.get(normalized).push(article.slug);
+    }
+  }
+}
+
+for (const article of articles) {
+  const label = `article '${article.slug}'`;
+  if (!article.title || !article.excerpt || !article.bottomLine) error(`${label}: missing title, excerpt, or bottom line`);
+  if (!genreSlugs.has(article.primaryGenre)) error(`${label}: unknown primary genre '${article.primaryGenre}'`);
+  if (Number.isNaN(Date.parse(article.publishedAt))) error(`${label}: invalid publication date`);
+  if (article.updatedAt && Number.isNaN(Date.parse(article.updatedAt))) error(`${label}: invalid updated date`);
+  if (!Array.isArray(article.sections) || article.sections.length < 4) error(`${label}: expected at least four sections`);
+  if (!Array.isArray(article.faq) || article.faq.length < 3) error(`${label}: expected at least three FAQ entries`);
+  if (!Array.isArray(article.movieSlugs)) error(`${label}: movieSlugs must be an array`);
+  for (const slug of article.movieSlugs ?? []) if (!movieSlugs.has(slug)) error(`${label}: unknown movie slug '${slug}'`);
+  for (const slug of article.seriesSlugs ?? []) if (!seriesSlugs.has(slug)) error(`${label}: unknown series slug '${slug}'`);
+  if (article.type === "review") {
+    if (typeof article.rating !== "number" || article.rating < 0 || article.rating > 10) error(`${label}: review requires a 0-10 rating`);
+    if (!article.pros?.length || !article.cons?.length) error(`${label}: review requires pros and cons`);
+    if (!article.takeaways?.length) error(`${label}: review requires key takeaways`);
+    if (!article.movieSlugs.length && !(article.seriesSlugs ?? []).length) error(`${label}: review is not attached to a movie or series entity`);
+  }
+  const totalWords = words(articleText(article));
+  const targetWords = { review: 750, explainer: 700, roundup: 850, guide: 750 }[article.type] ?? 750;
+  if (totalWords < 700) error(`${label}: only ${totalWords} words; minimum is 700`);
+  if (totalWords < targetWords) warn(`${label}: ${totalWords} words; target for ${article.type} articles is ${targetWords}+`);
+  if (article.title.length > 72) warn(`${label}: title is ${article.title.length} characters; consider keeping it under 72`);
+  if (article.excerpt.length < 90 || article.excerpt.length > 180) warn(`${label}: excerpt is ${article.excerpt.length} characters; target is roughly 90-180`);
+  const lowerText = articleText(article).toLowerCase();
+  for (const phrase of bannedPhrases) {
+    if (lowerText.includes(phrase)) error(`${label}: contains clichéd or low-quality phrase '${phrase}'`);
+  }
+}
+
+for (const [paragraph, owners] of paragraphOwners) {
+  const distinct = [...new Set(owners)];
+  if (distinct.length > 1 && paragraph.split(/\s+/).length > 12) {
+    error(`duplicate paragraph shared by articles: ${distinct.join(", ")}`);
+  }
+}
+
+for (const item of releaseRadar) {
+  const label = `release radar '${item.slug}'`;
+  if (!item.title || !item.dateLabel || !item.note || !item.format) error(`${label}: incomplete release metadata`);
+  if (Number.isNaN(Date.parse(item.sortDate))) error(`${label}: invalid sortDate '${item.sortDate}'`);
+  if (item.href?.startsWith("/movies/") && !movieSlugs.has(item.href.replace("/movies/", ""))) error(`${label}: movie link target does not exist`);
+  if (item.href?.startsWith("/series/") && !seriesSlugs.has(item.href.replace("/series/", ""))) error(`${label}: series link target does not exist`);
+  checkPalette(label, item.palette);
+}
+
+for (const message of errors) console.error(`ERROR  ${message}`);
+for (const message of warnings) console.warn(`WARN   ${message}`);
+console.log(`Validated ${articles.length} articles, ${movies.length} movies, ${series.length} series, ${genres.length} genres, and ${releaseRadar.length} release-radar items.`);
+console.log(`${errors.length} error(s), ${warnings.length} warning(s).`);
+
+if (errors.length) process.exit(1);
