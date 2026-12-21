@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: author.bio,
     alternates: { canonical: `/authors/${author.slug}` },
     openGraph: {
-      type: "profile",
+      type: author.kind === "person" ? "profile" : "website",
       title: `${author.name} — ${author.role} | MoviesMarvel`,
       description: author.bio,
       url: `/authors/${author.slug}`,
@@ -80,7 +80,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
               <p className="mt-5 max-w-3xl text-lg leading-8 text-zinc-400">{author.bio}</p>
               {author.disclosure && (
                 <div className="mt-5 max-w-3xl rounded-xl border border-cyan-300/20 bg-cyan-300/[0.06] p-4 text-sm leading-6 text-zinc-400">
-                  <span className="font-black uppercase tracking-[0.14em] text-cyan-200">Byline transparency:</span> {author.disclosure} Replace this profile with a verified individual biography before presenting it as a real staff member.
+                  <span className="font-black uppercase tracking-[0.14em] text-cyan-200">Byline transparency:</span> {author.disclosure} Coverage published under this name is edited collectively and should not be read as the work of a fictional individual.
                 </div>
               )}
               <div className="mt-5 flex flex-wrap gap-2">

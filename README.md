@@ -40,10 +40,10 @@ npm run build
 - Latest-release radar: `data/release-radar.ts`
 - Franchise hubs and watch-order guides: `data/franchises.ts`
 - Genres: `data/genres.ts`
-- Author personas and masthead: `data/authors.ts` plus `/authors`
+- Editorial desks and masthead: `data/authors.ts` plus `/authors`
 - Contact email and domain settings: `lib/site.ts`
 
-The seeded articles are original drafts intended to launch the structure, but they should not be treated as finished professional criticism. Before public launch, watch or rewatch the films, fact-check credits and claims, edit the opinions into your own voice, and replace the sample editorial personas in `data/authors.ts` with accurate information for the real people responsible for publication. Do not keep invented names, biographies, or credentials as if they were real staff.
+The seeded articles are original drafts intended to launch the structure, but they should not be treated as finished professional criticism. Before public launch, watch or rewatch the films, fact-check credits and claims, and edit the opinions into your own voice. Bylines currently use transparent collective editorial desks rather than invented people. Replace a desk with a named person only when that person's role, biography, and credentials can be stated accurately.
 
 ## Production deployment and Search Console
 
@@ -58,7 +58,7 @@ For Google Search Console, create the property in Search Console, copy the HTML-
 Do not enable ads before approval.
 
 1. Deploy the site publicly on `moviesmarvel.com`.
-2. Configure a working contact email and replace the sample author personas with accurate, accountable bylines.
+2. Configure a working contact email and keep bylines accurate: either transparent editorial desks or verified real people, never invented staff biographies.
 3. Add enough original articles that the site does not look thin or automatically generated.
 4. Apply for AdSense.
 5. After approval, add these environment variables in Vercel:

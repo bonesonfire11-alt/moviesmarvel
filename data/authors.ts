@@ -1,68 +1,68 @@
 /**
  * Central byline system.
  *
- * Replace these editorial personas with the real people responsible for the
- * publication before treating the site as fully launched. Do not invent
- * biographical credentials or claims a real editor cannot stand behind.
+ * The publication currently uses transparent collective editorial desks rather
+ * than invented individual personas. Replace a desk with a real person only
+ * when that person's role, biography, and credentials can be stated accurately.
  */
 
 export interface Author {
   slug: string;
-  kind: "persona" | "desk" | "person";
+  kind: "desk" | "person";
   name: string;
   role: string;
   bio: string;
   initials: string;
   credentials: string;
   beats: string[];
-  /** Public explanation when a byline is an editorial persona rather than a verified individual. */
+  /** Optional public note explaining how a byline should be interpreted. */
   disclosure?: string;
 }
 
 export const authors: Author[] = [
   {
-    slug: "adrian-cole",
-    kind: "persona",
-    name: "Adrian Cole",
-    role: "Editor-in-Chief, Film",
-    bio: "Adrian leads MoviesMarvel's film coverage, with particular attention to blockbuster craft, science fiction, and directors who use scale to say something more interesting than scale itself. His reviews weigh spectacle against structure, performance, and what remains after the final set piece.",
-    initials: "AC",
+    slug: "film-desk",
+    kind: "desk",
+    name: "MoviesMarvel Film Desk",
+    role: "Film Criticism Desk",
+    bio: "Collective film coverage edited by the MoviesMarvel Film Desk, with particular attention to blockbuster craft, science fiction, visual storytelling, performance, and whether spectacle leaves anything durable behind after the final set piece.",
+    initials: "FD",
     credentials: "Film criticism · blockbuster craft · science fiction",
     beats: ["Film reviews", "Directors", "Science fiction", "Awards-season analysis"],
-    disclosure: "Editorial persona used to organize this coverage desk; it does not represent a verified public staff biography.",
+    disclosure: "This is a collective editorial desk byline, not a named individual.",
   },
   {
-    slug: "maya-raman",
-    kind: "persona",
-    name: "Maya Raman",
-    role: "Senior Editor, Television",
-    bio: "Maya edits MoviesMarvel's series coverage. She is interested in television as long-form authorship: how pilots establish contract, how seasons sustain tension, and why some shows become cultural habits while others evaporate after one weekend.",
-    initials: "MR",
-    credentials: "Serialized storytelling · streaming drama · television industry",
+    slug: "television-desk",
+    kind: "desk",
+    name: "MoviesMarvel Television Desk",
+    role: "Television Criticism Desk",
+    bio: "Collective series coverage edited by the MoviesMarvel Television Desk, focused on television as long-form authorship: pilot contracts, season structure, character consistency, finale strength, abandonment risk, and the real time cost of committing to a show.",
+    initials: "TD",
+    credentials: "Serialized storytelling · streaming drama · television structure",
     beats: ["Series reviews", "Streaming guides", "Season analysis", "Finale coverage"],
-    disclosure: "Editorial persona used to organize this coverage desk; it does not represent a verified public staff biography.",
+    disclosure: "This is a collective editorial desk byline, not a named individual.",
   },
   {
-    slug: "theo-bennett",
-    kind: "persona",
-    name: "Theo Bennett",
-    role: "Features Editor",
-    bio: "Theo writes and edits MoviesMarvel's ending explainers, franchise timelines, and close-reading features. His work separates what a film literally shows from what it implies, without treating ambiguity as a puzzle with only one answer.",
-    initials: "TB",
+    slug: "features-desk",
+    kind: "desk",
+    name: "MoviesMarvel Features Desk",
+    role: "Analysis & Explainers Desk",
+    bio: "Collective analysis edited by the MoviesMarvel Features Desk, covering endings, franchise timelines, scene craft, narrative structure, and the difference between what a work literally shows and what it implies.",
+    initials: "FT",
     credentials: "Ending explainers · narrative analysis · franchise context",
     beats: ["Explainers", "Endings", "Franchise timelines", "Themes and symbolism"],
-    disclosure: "Editorial persona used to organize this coverage desk; it does not represent a verified public staff biography.",
+    disclosure: "This is a collective editorial desk byline, not a named individual.",
   },
   {
-    slug: "elena-marsh",
-    kind: "persona",
-    name: "Elena Marsh",
-    role: "Guides & Discovery Editor",
-    bio: "Elena builds MoviesMarvel's practical viewing guides. Her focus is utility: mood, time commitment, content intensity, audience fit, and the small details that help a reader choose the right film or series rather than simply the loudest one.",
-    initials: "EM",
+    slug: "guides-desk",
+    kind: "desk",
+    name: "MoviesMarvel Guides Desk",
+    role: "Guides & Discovery Desk",
+    bio: "Collective recommendation coverage edited by the MoviesMarvel Guides Desk. The desk prioritizes practical utility: mood, time commitment, intensity, audience fit, abandonment risk, rewatch value, and the details that help readers choose well.",
+    initials: "GD",
     credentials: "Viewing guides · discovery systems · audience fit",
     beats: ["Viewing guides", "Rankings", "Genre introductions", "Streaming decisions"],
-    disclosure: "Editorial persona used to organize this coverage desk; it does not represent a verified public staff biography.",
+    disclosure: "This is a collective editorial desk byline, not a named individual.",
   },
   {
     slug: "editorial-desk",
@@ -73,6 +73,7 @@ export const authors: Author[] = [
     initials: "MM",
     credentials: "Collaborative staff coverage",
     beats: ["Release updates", "News briefs", "Database curation"],
+    disclosure: "This is a collective editorial desk byline, not a named individual.",
   },
 ];
 
@@ -80,6 +81,6 @@ export function getAuthor(slug: string | undefined): Author {
   return authors.find((author) => author.slug === slug) ?? authors.find((author) => author.slug === "editorial-desk") ?? authors[0]!;
 }
 
-export function getPersonAuthors() {
+export function getEditorialDesks() {
   return authors.filter((author) => author.slug !== "editorial-desk");
 }

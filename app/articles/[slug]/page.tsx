@@ -189,7 +189,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                   <span>
                     <span className="block text-sm font-black text-white transition group-hover:text-amber-200">{author.name}</span>
                     <span className="mt-0.5 block text-[11px] font-bold uppercase tracking-[0.14em] text-zinc-500">{author.role}</span>
-                    {author.kind === "persona" ? <span className="mt-1 inline-flex rounded-full border border-cyan-300/25 bg-cyan-300/10 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.13em] text-cyan-200">Editorial persona</span> : null}
+                    {author.kind === "desk" ? <span className="mt-1 inline-flex rounded-full border border-cyan-300/25 bg-cyan-300/10 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.13em] text-cyan-200">Editorial desk</span> : null}
                   </span>
                 </Link>
                 <div className="hidden h-8 w-px bg-white/10 sm:block" aria-hidden />
@@ -327,7 +327,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <div className="flex flex-col gap-5 sm:flex-row">
                 <AuthorAvatar author={author} size={64} />
                 <div>
-                  <p className="text-xs font-black uppercase tracking-[0.18em] text-amber-300">About the author</p>
+                  <p className="text-xs font-black uppercase tracking-[0.18em] text-amber-300">{author.kind === "person" ? "About the author" : "About this desk"}</p>
                   <h2 className="mt-1 font-display text-2xl font-black text-white">
                     <Link href={`/authors/${author.slug}`} className="transition hover:text-amber-200">{author.name}</Link>
                   </h2>

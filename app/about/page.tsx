@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AuthorAvatar } from "@/components/articles/author-avatar";
 import { StaticPage, StaticSection } from "@/components/static-page";
-import { getPersonAuthors } from "@/data/authors";
+import { getEditorialDesks } from "@/data/authors";
 
 export const metadata: Metadata = {
   title: "About MoviesMarvel",
@@ -57,7 +57,7 @@ export default function AboutPage() {
           Coverage is organized by editorial desk so readers can understand who is responsible for each kind of judgment. Film criticism, television coverage, explainers, and discovery guides have different demands and should not read as though they were produced by one interchangeable content machine.
         </p>
         <div className="grid gap-4 sm:grid-cols-2">
-          {getPersonAuthors().map((author) => (
+          {getEditorialDesks().map((author) => (
             <Link key={author.slug} href={`/authors/${author.slug}`} className="group flex gap-4 rounded-xl border border-white/10 bg-white/[0.035] p-4 transition hover:border-amber-300/35">
               <AuthorAvatar author={author} size={52} />
               <span>
@@ -69,7 +69,7 @@ export default function AboutPage() {
           ))}
         </div>
         <p>
-          Meet the full team on the <Link href="/authors" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">authors page</Link>.
+          See the full desk structure on the <Link href="/authors" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">masthead page</Link>.
         </p>
       </StaticSection>
 

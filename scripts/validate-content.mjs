@@ -24,6 +24,7 @@ const { series } = loadTsModule("data/series.ts");
 const { genres } = loadTsModule("data/genres.ts");
 const { releaseRadar } = loadTsModule("data/release-radar.ts");
 const { franchises } = loadTsModule("data/franchises.ts");
+const { authors } = loadTsModule("data/authors.ts");
 const { movieGuidance, seriesGuidance } = loadTsModule("data/viewing-guidance.ts");
 
 const errors = [];
@@ -31,6 +32,7 @@ const warnings = [];
 const genreSlugs = new Set(genres.map((genre) => genre.slug));
 const movieSlugs = new Set(movies.map((movie) => movie.slug));
 const seriesSlugs = new Set(series.map((item) => item.slug));
+const authorSlugs = new Set(authors.map((author) => author.slug));
 
 function error(message) {
   errors.push(message);
@@ -89,6 +91,15 @@ checkUnique(series, "series");
 checkUnique(genres, "genres");
 checkUnique(releaseRadar, "release radar");
 checkUnique(franchises, "franchises");
+checkUnique(authors, "authors");
+
+for (const author of authors) {
+  const label = `author '${author.slug}'`;
+  if (!author.name || !author.role || !author.bio || !author.initials || !author.credentials) error(`${label}: incomplete byline metadata`);
+  if (author.kind !== "desk" && author.kind !== "person") error(`${label}: kind must be 'desk' or 'person'`);
+  if (!Array.isArray(author.beats) || author.beats.length < 2) error(`${label}: expected at least two coverage beats`);
+  if (author.kind === "desk" && !author.disclosure) error(`${label}: collective desk bylines require a transparency disclosure`);
+}
 
 for (const genre of genres) {
   if (!genre.name || !genre.description || !/^#[0-9a-f]{6}$/i.test(genre.color)) error(`genre '${genre.slug}': incomplete genre metadata`);
@@ -135,6 +146,7 @@ for (const article of articles) {
 for (const article of articles) {
   const label = `article '${article.slug}'`;
   if (!article.title || !article.excerpt || !article.bottomLine) error(`${label}: missing title, excerpt, or bottom line`);
+  if (!authorSlugs.has(article.author)) error(`${label}: unknown byline '${article.author}'`);
   if (!genreSlugs.has(article.primaryGenre)) error(`${label}: unknown primary genre '${article.primaryGenre}'`);
   if (Number.isNaN(Date.parse(article.publishedAt))) error(`${label}: invalid publication date`);
   if (article.updatedAt && Number.isNaN(Date.parse(article.updatedAt))) error(`${label}: invalid updated date`);
@@ -223,7 +235,7 @@ for (const slug of Object.keys(seriesGuidance)) if (!seriesSlugs.has(slug)) erro
 
 for (const message of errors) console.error(`ERROR  ${message}`);
 for (const message of warnings) console.warn(`WARN   ${message}`);
-console.log(`Validated ${articles.length} articles, ${movies.length} movies, ${series.length} series, ${genres.length} genres, ${franchises.length} franchises, and ${releaseRadar.length} release-radar items.`);
+console.log(`Validated ${articles.length} articles, ${movies.length} movies, ${series.length} series, ${genres.length} genres, ${franchises.length} franchises, ${authors.length} bylines, and ${releaseRadar.length} release-radar items.`);
 console.log(`${errors.length} error(s), ${warnings.length} warning(s).`);
 
 if (errors.length) process.exit(1);
