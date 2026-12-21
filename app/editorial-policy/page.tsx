@@ -29,6 +29,10 @@ export default function EditorialPolicyPage() {
         <p>Research tools, including AI systems, may help organize notes, identify questions, or produce early drafts. They must not be treated as proof that a film was watched or as a substitute for editorial judgment.</p>
         <p>Before publication, a human editor should verify facts, remove generic or unsupported claims, confirm that the criticism reflects genuine viewing or clearly label the piece as informational analysis, and take responsibility for the final article.</p>
       </StaticSection>
+      <StaticSection title="Bylines and editorial personas">
+        <p>Some MoviesMarvel bylines are currently transparent editorial personas used to organize coverage desks. They are labels for editorial responsibility and must not be presented as verified public staff biographies, real-world credentials, or employment histories.</p>
+        <p>Before a persona is replaced by a named individual, that person&apos;s biography, role, and expertise should be accurate and verifiable. If the publication continues using pen names or personas, the masthead should explain that practice clearly rather than allowing readers to assume unverified details.</p>
+      </StaticSection>
       <StaticSection id="corrections" title="Corrections">
         <p>When a substantive factual error is confirmed, the article should be corrected promptly. Material corrections should be reflected in the article and, where appropriate, the update timestamp.</p>
         <p>The standalone <Link href="/corrections" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">corrections policy</Link> explains how requests are handled. Correction requests can be sent to <a href={`mailto:${siteConfig.email}`} className="font-bold text-amber-300 hover:text-amber-200">{siteConfig.email}</a> with the article URL, the disputed claim, and supporting evidence.</p>

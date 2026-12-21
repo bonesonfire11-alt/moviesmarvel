@@ -57,14 +57,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const relatedMovies = getMoviesForArticle(article);
   const relatedSeries = getSeriesForArticle(article);
   const leadMovie = relatedMovies[0];
-  const leadVisual = leadMovie ?? relatedSeries[0];
+  const leadSeries = relatedSeries[0];
+  const leadVisual = leadMovie ?? leadSeries;
   const relatedArticles = getRelatedArticles(article, 3);
   const url = absoluteUrl(articlePath(article));
   const wordCount = article.sections.reduce((total, section) => total + section.paragraphs.join(" ").split(/\s+/).length + (section.list?.join(" ").split(/\s+/).length ?? 0), 0);
   const hubPath = article.type === "roundup" ? "/best" : `/${article.type}s`;
-  const authorEntity = author.slug === "editorial-desk"
-    ? { "@type": "Organization", name: author.name, url: absoluteUrl(`/authors/${author.slug}`) }
-    : { "@type": "Person", name: author.name, jobTitle: author.role, url: absoluteUrl(`/authors/${author.slug}`) };
+  const authorEntity = author.kind === "person"
+    ? { "@type": "Person", name: author.name, jobTitle: author.role, url: absoluteUrl(`/authors/${author.slug}`) }
+    : { "@type": "Organization", name: author.name, url: absoluteUrl(`/authors/${author.slug}`) };
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -82,13 +83,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     wordCount,
     isAccessibleForFree: true,
   };
-  const reviewJsonLd = article.rating && leadMovie ? {
+  const reviewedEntity = leadMovie
+    ? { "@type": "Movie", name: leadMovie.title, dateCreated: String(leadMovie.year), director: { "@type": "Person", name: leadMovie.director } }
+    : leadSeries
+      ? { "@type": "TVSeries", name: leadSeries.title, dateCreated: String(leadSeries.startYear), creator: { "@type": "Person", name: leadSeries.creator } }
+      : undefined;
+  const reviewJsonLd = article.rating && reviewedEntity ? {
     "@context": "https://schema.org",
     "@type": "Review",
     headline: article.title,
     datePublished: article.publishedAt,
     author: authorEntity,
-    itemReviewed: { "@type": "Movie", name: leadMovie.title, dateCreated: String(leadMovie.year), director: { "@type": "Person", name: leadMovie.director } },
+    itemReviewed: reviewedEntity,
     reviewRating: { "@type": "Rating", ratingValue: article.rating, bestRating: 10, worstRating: 0 },
     url,
   } : undefined;
@@ -139,6 +145,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                   <span>
                     <span className="block text-sm font-black text-white transition group-hover:text-amber-200">{author.name}</span>
                     <span className="mt-0.5 block text-[11px] font-bold uppercase tracking-[0.14em] text-zinc-500">{author.role}</span>
+                    {author.kind === "persona" ? <span className="mt-1 inline-flex rounded-full border border-cyan-300/25 bg-cyan-300/10 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.13em] text-cyan-200">Editorial persona</span> : null}
                   </span>
                 </Link>
                 <div className="hidden h-8 w-px bg-white/10 sm:block" aria-hidden />
@@ -285,6 +292,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                   </h2>
                   <p className="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-zinc-500">{author.credentials}</p>
                   <p className="mt-3 text-sm leading-7 text-zinc-400">{author.bio}</p>
+                  {author.disclosure && <p className="mt-3 text-xs leading-6 text-zinc-500">{author.disclosure}</p>}
                 </div>
               </div>
             </section>

@@ -11,6 +11,7 @@
  *   node scripts/generate-visuals.mjs
  *   node scripts/generate-visuals.mjs --force
  *   node scripts/generate-visuals.mjs --slug=dune-part-two
+ *   node scripts/generate-visuals.mjs --slugs=avatar,the-wire
  */
 import fs from "node:fs";
 import { createRequire } from "node:module";
@@ -22,6 +23,7 @@ const IMG_DIR = "public/img/titles";
 const MODEL = process.env.CF_IMAGE_MODEL || "@cf/black-forest-labs/flux-1-schnell";
 const FORCE = process.argv.includes("--force");
 const ONLY_SLUG = (process.argv.find((arg) => arg.startsWith("--slug=")) || "").split("=")[1] || null;
+const SELECTED_SLUGS = new Set(((process.argv.find((arg) => arg.startsWith("--slugs=")) || "").split("=")[1] || "").split(",").map((slug) => slug.trim()).filter(Boolean));
 
 function loadEnv() {
   if (!fs.existsSync(".env.local")) return;
@@ -40,6 +42,25 @@ function loadTsModule(path) {
   const moduleShim = { exports };
   new Function("exports", "require", "module", output)(exports, require, moduleShim);
   return exports;
+}
+
+function loadAuthProfiles() {
+  const profiles = [];
+  const seen = new Set();
+  for (const suffix of ["", "_2", "_3", "_4", "_5"]) {
+    const token = process.env[`CF_API_TOKEN${suffix}`];
+    const account = process.env[`CF_ACCOUNT_ID${suffix}`];
+    if (!token && !account) continue;
+    if (!token || !account) {
+      throw new Error(`Incomplete Cloudflare credential pair for suffix "${suffix || "1"}": both CF_API_TOKEN${suffix} and CF_ACCOUNT_ID${suffix} are required`);
+    }
+    const key = `${account}:${token}`;
+    if (!seen.has(key)) {
+      seen.add(key);
+      profiles.push({ token, account, label: suffix ? suffix.slice(1) : "1" });
+    }
+  }
+  return profiles;
 }
 
 loadEnv();
@@ -75,6 +96,16 @@ const promptOverrides = {
   "angry-birds-3-release": "Bright tropical island jungle canopy in stylized cinematic light, playful saturated color, wind-blown leaves, family-animation energy without characters",
   "emily-in-paris-season-6-release": "Parisian cafe street and balcony rooftops at dawn, warm golden light, romantic comedy atmosphere, empty cobblestone street, no readable signs",
   "jumanji-open-world-release": "Dense mysterious jungle temple clearing, shafts of golden light through vines, adventure atmosphere, ancient stone forms, dangerous scale",
+  avatar: "Bioluminescent alien rainforest at night, glowing plants and floating spores, vast moonlit canopy, completely empty environment, wonder and ecological scale",
+  "mad-max-fury-road": "Empty desert highway during a dust storm, abandoned armored vehicles half-buried in sand, rusted metal and orange haze, kinetic danger without riders",
+  "spider-man-across-the-spider-verse": "Abstract multiverse city collage at night, dimensional shards, overlapping comic-inspired color fields, dramatic skyscrapers, empty streets, no costumed figures",
+  "the-last-of-us": "Abandoned city street reclaimed by vegetation, vines over empty cars and crumbling buildings, morning fog, quiet post-apocalyptic atmosphere, no people or infected figures",
+  "the-office-us": "Empty mundane office bullpen after hours, desks, paper stacks, fluorescent light and window blinds, gently comic workplace atmosphere, no readable documents or people",
+  "the-pitt": "Empty emergency department corridor at night, harsh fluorescent light, medical equipment silhouettes, polished floor reflections, urgent hospital atmosphere, no people or readable signs",
+  "widows-bay": "Misty coastal harbor at dusk, empty boats, dark water, weathered houses and distant lighthouse glow, small-town mystery atmosphere, no people",
+  "the-shawshank-redemption": "Empty stone prison yard at dawn beyond a high wall, faint warm light breaking through cold mist, institutional architecture, hope implied through open sky, no prisoners or guards",
+  fatherland: "Empty alternate-history government archive at night, rows of files and a large closed door, cold institutional light, conspiracy and authoritarian atmosphere, no readable documents",
+  "better-call-saul": "Empty desert strip-mall exterior at night with one small office glowing, distant neon color haze, moral tension and legal-noir atmosphere, absolutely no readable signage",
 };
 
 function visualPrompt(item, kind) {
@@ -122,12 +153,14 @@ function addImageField(dataPath, slug) {
 }
 
 async function main() {
-  if (!process.env.CF_API_TOKEN || !process.env.CF_ACCOUNT_ID) {
-    console.error("Missing CF_API_TOKEN or CF_ACCOUNT_ID in .env.local");
+  const authProfiles = loadAuthProfiles();
+  if (authProfiles.length === 0) {
+    console.error("Missing Cloudflare credentials in .env.local. Add CF_API_TOKEN/CF_ACCOUNT_ID or numbered pairs such as CF_API_TOKEN_2/CF_ACCOUNT_ID_2.");
     process.exit(1);
   }
   fs.mkdirSync(IMG_DIR, { recursive: true });
-  const auth = { token: process.env.CF_API_TOKEN, account: process.env.CF_ACCOUNT_ID };
+  let authIndex = 0;
+  console.log(`loaded ${authProfiles.length} Cloudflare credential profile${authProfiles.length === 1 ? "" : "s"}`);
   const entities = [
     ...movies.map((item) => ({ ...item, kind: "film", dataPath: "data/movies.ts" })),
     ...series.map((item) => ({ ...item, kind: "series", dataPath: "data/series.ts" })),
@@ -140,24 +173,34 @@ async function main() {
         genres: item.type === "series" ? ["drama"] : ["adventure"],
         dataPath: "data/release-radar.ts",
       })),
-  ].filter((item) => !ONLY_SLUG || item.slug === ONLY_SLUG);
+  ].filter((item) => {
+    if (ONLY_SLUG) return item.slug === ONLY_SLUG;
+    if (SELECTED_SLUGS.size) return SELECTED_SLUGS.has(item.slug);
+    return true;
+  });
 
   let generated = 0;
   let skipped = 0;
   let failed = 0;
   for (const item of entities) {
     const outPath = `${IMG_DIR}/${item.slug}.jpg`;
-    if (!FORCE && fs.existsSync(outPath)) {
+    const forceThisItem = FORCE || SELECTED_SLUGS.has(item.slug);
+    if (!forceThisItem && fs.existsSync(outPath)) {
       skipped++;
       continue;
     }
     process.stdout.write(`generating ${item.slug}... `);
-    const result = await generateImage(visualPrompt(item, item.kind), outPath, auth);
+    let result = await generateImage(visualPrompt(item, item.kind), outPath, authProfiles[authIndex]);
+    while (!result.ok && result.status === 429 && authIndex < authProfiles.length - 1) {
+      authIndex++;
+      process.stdout.write(`quota reached; trying credential profile ${authProfiles[authIndex].label}... `);
+      result = await generateImage(visualPrompt(item, item.kind), outPath, authProfiles[authIndex]);
+    }
     if (!result.ok) {
       failed++;
       console.log(`failed (${result.status}) ${result.message}`);
       if (result.status === 429) {
-        console.log("quota exhausted; rerun tomorrow to continue missing images");
+        console.log("all configured Cloudflare credential profiles are quota-exhausted; rerun after the reset to continue missing images");
         break;
       }
       continue;

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { authors } from "@/data/authors";
+import { franchises } from "@/data/franchises";
 import { genres } from "@/data/genres";
 import { movies } from "@/data/movies";
 import { series } from "@/data/series";
@@ -11,6 +12,7 @@ const staticRoutes = [
   { path: "/movies", priority: 0.9 },
   { path: "/series", priority: 0.9 },
   { path: "/latest", priority: 0.85 },
+  { path: "/franchises", priority: 0.85 },
   { path: "/reviews", priority: 0.9 },
   { path: "/best", priority: 0.85 },
   { path: "/explainers", priority: 0.85 },
@@ -30,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes.map((route) => ({ url: absoluteUrl(route.path), priority: route.priority, changeFrequency: "weekly" as const })),
     ...authors.map((author) => ({ url: absoluteUrl(`/authors/${author.slug}`), priority: 0.55, changeFrequency: "monthly" as const })),
+    ...franchises.map((franchise) => ({ url: absoluteUrl(`/franchises/${franchise.slug}`), lastModified: new Date(franchise.updatedAt), priority: 0.82, changeFrequency: "monthly" as const })),
     ...genres.map((genre) => ({ url: absoluteUrl(`/genres/${genre.slug}`), priority: 0.75, changeFrequency: "weekly" as const })),
     ...movies.map((movie) => ({ url: absoluteUrl(`/movies/${movie.slug}`), priority: 0.8, changeFrequency: "monthly" as const })),
     ...series.map((item) => ({ url: absoluteUrl(`/series/${item.slug}`), priority: 0.8, changeFrequency: "monthly" as const })),

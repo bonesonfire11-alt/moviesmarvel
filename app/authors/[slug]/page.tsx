@@ -38,19 +38,33 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
   const articles = getArticles().filter((article) => article.author === author.slug);
   const byType = new Map<string, number>();
   for (const article of articles) byType.set(article.type, (byType.get(article.type) ?? 0) + 1);
-  const personLd = {
+  const entityLd = author.kind === "person"
+    ? {
+        "@type": "Person",
+        name: author.name,
+        jobTitle: author.role,
+        description: author.bio,
+        url: absoluteUrl(`/authors/${author.slug}`),
+        worksFor: { "@type": "Organization", name: "MoviesMarvel", url: absoluteUrl("/") },
+      }
+    : {
+        "@type": "Organization",
+        name: author.name,
+        description: `${author.bio}${author.disclosure ? ` ${author.disclosure}` : ""}`,
+        url: absoluteUrl(`/authors/${author.slug}`),
+        parentOrganization: { "@type": "Organization", name: "MoviesMarvel", url: absoluteUrl("/") },
+      };
+  const profileLd = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: author.name,
-    jobTitle: author.role,
-    description: author.bio,
+    "@type": "ProfilePage",
+    name: `${author.name} — ${author.role}`,
     url: absoluteUrl(`/authors/${author.slug}`),
-    worksFor: { "@type": "Organization", name: "MoviesMarvel", url: absoluteUrl("/") },
+    mainEntity: entityLd,
   };
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdPayload(personLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdPayload(profileLd) }} />
       <section className="border-b border-white/10 bg-zinc-950/60">
         <Container className="py-10 sm:py-14">
           <nav aria-label="Breadcrumb" className="mb-8 text-xs font-bold uppercase tracking-[0.16em] text-zinc-500">
@@ -63,6 +77,11 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
               <h1 className="mt-2 font-display text-4xl font-black tracking-tight text-white sm:text-5xl">{author.name}</h1>
               <p className="mt-2 text-xs font-bold uppercase tracking-[0.15em] text-zinc-500">{author.credentials}</p>
               <p className="mt-5 max-w-3xl text-lg leading-8 text-zinc-400">{author.bio}</p>
+              {author.disclosure && (
+                <div className="mt-5 max-w-3xl rounded-xl border border-cyan-300/20 bg-cyan-300/[0.06] p-4 text-sm leading-6 text-zinc-400">
+                  <span className="font-black uppercase tracking-[0.14em] text-cyan-200">Byline transparency:</span> {author.disclosure} Replace this profile with a verified individual biography before presenting it as a real staff member.
+                </div>
+              )}
               <div className="mt-5 flex flex-wrap gap-2">
                 {author.beats.map((beat) => (
                   <span key={beat} className="rounded-full border border-white/10 bg-white/[0.035] px-3 py-1.5 text-xs font-bold text-zinc-300">{beat}</span>

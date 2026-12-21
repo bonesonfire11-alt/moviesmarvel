@@ -7,6 +7,7 @@ import { useState } from "react";
 const items = [
   { href: "/movies", label: "Movies" },
   { href: "/series", label: "Series" },
+  { href: "/franchises", label: "Franchises" },
   { href: "/latest", label: "Latest" },
   { href: "/reviews", label: "Reviews" },
   { href: "/best", label: "Best Of" },

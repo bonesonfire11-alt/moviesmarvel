@@ -21,6 +21,24 @@ export interface Movie {
 
 export const movies: Movie[] = [
   {
+    slug: "dune",
+    title: "Dune",
+    year: 2021,
+    director: "Denis Villeneuve",
+    cast: ["Timothée Chalamet", "Rebecca Ferguson", "Oscar Isaac", "Zendaya"],
+    runtimeMinutes: 155,
+    certificate: "PG-13",
+    genres: ["sci-fi", "adventure", "drama"],
+    franchise: "Dune",
+    logline: "Paul Atreides arrives on the desert planet Arrakis as his family inherits control of a resource-rich world designed to destroy them.",
+    synopsis: "Denis Villeneuve's first Dune film adapts the opening movement of Frank Herbert's novel: House Atreides takes control of Arrakis, walks into a political trap, and leaves Paul and Jessica dependent on the Fremen. Beneath the succession plot is a warning about empire, resource extraction, religious engineering, and the danger of confusing prophecy with liberation.",
+    whyWatch: "It is the essential entry point to Villeneuve's trilogy, establishing the politics, ecology, sound, scale, and moral unease that make the later films more than simple heroic spectacle.",
+    editorialScore: 8.2,
+    verdict: "A patient, imposing first chapter that prioritizes atmosphere and political foundation over immediate payoff.",
+    keywords: ["Dune 2021", "Dune watch order", "Denis Villeneuve Dune", "science fiction epic"],
+    palette: ["#b45309", "#1c1917", "#fde68a"],
+  },
+  {
     slug: "dune-part-two",
     image: "/img/titles/dune-part-two.jpg",
     title: "Dune: Part Two",

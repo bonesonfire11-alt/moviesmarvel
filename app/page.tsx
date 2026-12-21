@@ -11,6 +11,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container, Section } from "@/components/ui/container";
 import { articleTypeLabels, type Article } from "@/data/articles";
 import { getAuthor } from "@/data/authors";
+import { franchises } from "@/data/franchises";
 import { genres } from "@/data/genres";
 import { movies } from "@/data/movies";
 import { releaseRadar } from "@/data/release-radar";
@@ -85,6 +86,7 @@ export default function HomePage() {
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
   const featuredMovie = featured ? getMoviesForArticle(featured)[0] : undefined;
   const featuredAuthor = featured ? getAuthor(featured.author) : undefined;
+  const featuredFranchise = franchises[0];
 
   return (
     <>
@@ -182,6 +184,28 @@ export default function HomePage() {
           {latestReleases.map((item) => <ReleaseCard key={item.slug} item={item} />)}
         </div>
       </Section>
+
+      {featuredFranchise ? (
+        <Section className="border-y border-white/10 bg-white/[0.025]">
+          <SectionHeading eyebrow="Franchise guide" title="Start with the story architecture" description="Watch orders, prequel placement, essential context, and themes that make a franchise coherent." href="/franchises" />
+          <Link href={`/franchises/${featuredFranchise.slug}`} className="group grid overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/50 transition duration-300 hover:border-amber-300/35 lg:grid-cols-[0.9fr_1.1fr]">
+            <div className="aspect-[16/9] lg:aspect-auto lg:min-h-72">
+              <EditorialArt title={featuredFranchise.name} eyebrow={featuredFranchise.eyebrow} palette={featuredFranchise.palette} image={featuredFranchise.image} />
+            </div>
+            <div className="p-6 sm:p-8">
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-300">Featured hub</p>
+              <h3 className="mt-2 font-display text-3xl font-black tracking-tight text-white transition group-hover:text-amber-200 sm:text-4xl">{featuredFranchise.name}: watch order and essential context</h3>
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400">{featuredFranchise.description}</p>
+              <div className="mt-5 flex flex-wrap gap-2 text-[11px] font-bold uppercase tracking-[0.13em] text-zinc-500">
+                <span className="rounded-full border border-white/10 px-2.5 py-1">{featuredFranchise.watchOrder.length} entries</span>
+                <span className="rounded-full border border-white/10 px-2.5 py-1">Release-order advice</span>
+                <span className="rounded-full border border-white/10 px-2.5 py-1">Spoiler-conscious</span>
+              </div>
+              <p className="mt-6 inline-flex items-center gap-2 text-sm font-black text-amber-300">Open the {featuredFranchise.name} guide <ArrowRight className="size-4 transition group-hover:translate-x-1" aria-hidden /></p>
+            </div>
+          </Link>
+        </Section>
+      ) : null}
 
       <Section className="border-y border-white/10 bg-white/[0.025]">
         <SectionHeading eyebrow="Criticism" title="Latest reviews" description="Scored, argued, and balanced against the limitations as well as the strengths." href="/reviews" />

@@ -26,6 +26,26 @@ export interface Series {
 
 export const series: Series[] = [
   {
+    slug: "dune-prophecy",
+    title: "Dune: Prophecy",
+    startYear: 2024,
+    status: "ongoing",
+    creator: "Diane Ademu-John and Alison Schapker",
+    network: "HBO",
+    seasons: 1,
+    episodes: 6,
+    certificate: "TV-MA",
+    genres: ["sci-fi", "drama", "fantasy"],
+    cast: ["Emily Watson", "Olivia Williams", "Travis Fimmel", "Jodhi May"],
+    logline: "Thousands of years before Paul Atreides, two Harkonnen sisters help shape the sisterhood that will become the Bene Gesserit.",
+    synopsis: "Set roughly ten thousand years before the events of Denis Villeneuve's films, Dune: Prophecy shifts attention from Arrakis to the institutions that train, manipulate, and preserve power across generations. Valya and Tula Harkonnen's work inside the Sisterhood connects family grievance, political survival, religious influence, and the long construction of the Bene Gesserit.",
+    whyWatch: "It is most valuable for viewers already invested in Dune's political mythology: the series expands the Bene Gesserit's origins while showing how prophecy, breeding, education, and statecraft become instruments of institutional control.",
+    editorialScore: 7.4,
+    verdict: "An uneven but useful expansion of Dune mythology, strongest when focused on the Sisterhood's long game rather than franchise exposition.",
+    keywords: ["Dune Prophecy", "Dune prequel series", "Bene Gesserit origins", "Dune watch order"],
+    palette: ["#a16207", "#111827", "#c4b5fd"],
+  },
+  {
     slug: "breaking-bad",
     image: "/img/titles/breaking-bad.jpg",
     title: "Breaking Bad",

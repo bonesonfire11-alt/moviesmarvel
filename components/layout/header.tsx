@@ -7,6 +7,7 @@ import { MobileNav } from "./mobile-nav";
 const navItems = [
   { href: "/movies", label: "Movies" },
   { href: "/series", label: "Series" },
+  { href: "/franchises", label: "Franchises" },
   { href: "/latest", label: "Latest" },
   { href: "/reviews", label: "Reviews" },
   { href: "/best", label: "Best Of" },

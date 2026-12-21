@@ -23,6 +23,7 @@ const { movies } = loadTsModule("data/movies.ts");
 const { series } = loadTsModule("data/series.ts");
 const { genres } = loadTsModule("data/genres.ts");
 const { releaseRadar } = loadTsModule("data/release-radar.ts");
+const { franchises } = loadTsModule("data/franchises.ts");
 
 const errors = [];
 const warnings = [];
@@ -86,6 +87,7 @@ checkUnique(movies, "movies");
 checkUnique(series, "series");
 checkUnique(genres, "genres");
 checkUnique(releaseRadar, "release radar");
+checkUnique(franchises, "franchises");
 
 for (const genre of genres) {
   if (!genre.name || !genre.description || !/^#[0-9a-f]{6}$/i.test(genre.color)) error(`genre '${genre.slug}': incomplete genre metadata`);
@@ -165,6 +167,26 @@ for (const [paragraph, owners] of paragraphOwners) {
   }
 }
 
+for (const franchise of franchises) {
+  const label = `franchise '${franchise.slug}'`;
+  if (!franchise.name || !franchise.description || !franchise.updatedAt) error(`${label}: missing required franchise metadata`);
+  if (Number.isNaN(Date.parse(franchise.updatedAt))) error(`${label}: invalid updatedAt date`);
+  if (!Array.isArray(franchise.sections) || franchise.sections.length < 4) error(`${label}: expected at least four editorial sections`);
+  if (!Array.isArray(franchise.faq) || franchise.faq.length < 3) error(`${label}: expected at least three FAQ entries`);
+  if (!Array.isArray(franchise.watchOrder) || franchise.watchOrder.length < 2) error(`${label}: expected at least two watch-order entries`);
+  for (const slug of franchise.movieSlugs ?? []) if (!movieSlugs.has(slug)) error(`${label}: unknown movie slug '${slug}'`);
+  for (const slug of franchise.seriesSlugs ?? []) if (!seriesSlugs.has(slug)) error(`${label}: unknown series slug '${slug}'`);
+  for (const slug of franchise.articleSlugs ?? []) if (!articles.some((article) => article.slug === slug)) error(`${label}: unknown article slug '${slug}'`);
+  for (const item of franchise.watchOrder ?? []) {
+    if (!item.title || !item.note || !item.importance) error(`${label}: incomplete watch-order item '${item.title ?? "untitled"}'`);
+    if (item.href?.startsWith("/movies/") && !movieSlugs.has(item.href.replace("/movies/", ""))) error(`${label}: watch-order movie link target does not exist`);
+    if (item.href?.startsWith("/series/") && !seriesSlugs.has(item.href.replace("/series/", ""))) error(`${label}: watch-order series link target does not exist`);
+  }
+  checkPalette(label, franchise.palette);
+  const franchiseWords = words(franchise.sections.flatMap((section) => [section.heading, ...section.paragraphs, ...(section.list ?? [])]).join(" "));
+  if (franchiseWords < 700) warn(`${label}: franchise editorial copy is ${franchiseWords} words; target is 700+`);
+}
+
 for (const item of releaseRadar) {
   const label = `release radar '${item.slug}'`;
   if (!item.title || !item.dateLabel || !item.note || !item.format) error(`${label}: incomplete release metadata`);
@@ -176,7 +198,7 @@ for (const item of releaseRadar) {
 
 for (const message of errors) console.error(`ERROR  ${message}`);
 for (const message of warnings) console.warn(`WARN   ${message}`);
-console.log(`Validated ${articles.length} articles, ${movies.length} movies, ${series.length} series, ${genres.length} genres, and ${releaseRadar.length} release-radar items.`);
+console.log(`Validated ${articles.length} articles, ${movies.length} movies, ${series.length} series, ${genres.length} genres, ${franchises.length} franchises, and ${releaseRadar.length} release-radar items.`);
 console.log(`${errors.length} error(s), ${warnings.length} warning(s).`);
 
 if (errors.length) process.exit(1);

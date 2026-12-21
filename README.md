@@ -30,7 +30,7 @@ npm run lint
 npm run build
 ```
 
-`generate:visuals` creates original environment-only editorial artwork locally through Cloudflare Workers AI when credentials are available; generated files live in `public/img/titles` and are committed like normal assets. `validate:content` checks duplicate slugs, missing entity references, article depth, structured editorial fields, release-radar links, palette values, and low-quality cliché phrases.
+`generate:visuals` creates original environment-only editorial artwork locally through Cloudflare Workers AI when credentials are available; generated files live in `public/img/titles` and are committed like normal assets. It supports up to five credential pairs (`CF_API_TOKEN`/`CF_ACCOUNT_ID`, then numbered pairs such as `CF_API_TOKEN_2`/`CF_ACCOUNT_ID_2`) and moves to the next configured profile if one reaches its daily Workers AI quota. `generate:visuals:audit` regenerates the currently flagged weakest images only. `validate:content` checks duplicate slugs, missing entity references, article depth, franchise-hub links, structured editorial fields, release-radar links, palette values, and low-quality cliché phrases.
 
 ## Edit content
 
@@ -38,6 +38,7 @@ npm run build
 - Series: `data/series.ts`
 - Articles: `data/articles.ts`
 - Latest-release radar: `data/release-radar.ts`
+- Franchise hubs and watch-order guides: `data/franchises.ts`
 - Genres: `data/genres.ts`
 - Author personas and masthead: `data/authors.ts` plus `/authors`
 - Contact email and domain settings: `lib/site.ts`

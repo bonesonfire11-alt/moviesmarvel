@@ -20,6 +20,7 @@ const sections = [
     links: [
       { href: "/movies", label: "Movies" },
       { href: "/series", label: "Series" },
+      { href: "/franchises", label: "Franchise guides" },
       { href: "/genres/sci-fi", label: "Sci-fi" },
       { href: "/genres/action", label: "Action" },
       { href: "/genres/drama", label: "Drama" },
