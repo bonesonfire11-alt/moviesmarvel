@@ -1,13 +1,25 @@
+export type ReleaseVerificationState = "confirmed" | "unverified" | "rumored" | "delayed";
+
+export interface ReleaseVerification {
+  state: ReleaseVerificationState;
+  lastCheckedAt: string;
+  sourceName: string;
+  sourceUrl: string;
+  note?: string;
+}
+
 export interface ReleaseRadarItem {
   slug: string;
   title: string;
   type: "movie" | "series";
   dateLabel: string;
   sortDate: string;
+  /** Whether this specific theatrical/streaming/VOD window is currently available. */
   status: "out-now" | "coming-soon";
   format: string;
   platform?: string;
   note: string;
+  verification: ReleaseVerification;
   releaseGuidance?: {
     label: string;
     watchNowIf: string[];
@@ -20,7 +32,7 @@ export interface ReleaseRadarItem {
   image?: string;
 }
 
-export const releaseRadarUpdatedAt = "2026-12-21T09:00:00.000Z";
+export const releaseRadarUpdatedAt = "2026-12-22T10:00:00.000Z";
 
 export const releaseRadar: ReleaseRadarItem[] = [
   {
@@ -31,7 +43,13 @@ export const releaseRadar: ReleaseRadarItem[] = [
     sortDate: "2026-12-18",
     status: "out-now",
     format: "Theaters",
-    note: "The Russo brothers' ensemble event film opened alongside Dune: Part Three, creating the year's biggest holiday box-office weekend.",
+    note: "The Russo brothers' ensemble event film is playing alongside Dune: Part Three, creating the year's biggest holiday box-office corridor.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Marvel",
+      sourceUrl: "https://www.marvel.com/movies/avengers-doomsday",
+    },
     releaseGuidance: {
       label: "Event cinema for committed franchise viewers",
       watchNowIf: ["You have followed the recent Marvel ensemble storyline", "You value the big-screen crowd event"],
@@ -49,7 +67,13 @@ export const releaseRadar: ReleaseRadarItem[] = [
     sortDate: "2026-12-18",
     status: "out-now",
     format: "Theaters",
-    note: "The concluding chapter of the current Dune trilogy arrives in premium large formats during the crowded holiday corridor.",
+    note: "The concluding chapter of Denis Villeneuve's current Dune trilogy is playing in premium large formats during the crowded holiday corridor.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Warner Bros.",
+      sourceUrl: "https://www.warnerbros.com/movies/dune-part-three",
+    },
     releaseGuidance: {
       label: "Essential theatrical spectacle if you are current on Dune",
       watchNowIf: ["You finished Dune and Dune: Part Two", "You care about large-format science-fiction craft"],
@@ -68,6 +92,13 @@ export const releaseRadar: ReleaseRadarItem[] = [
     status: "out-now",
     format: "Theaters",
     note: "The extended theatrical edition adds previously unseen material to Destin Daniel Cretton's hit Spider-Man reset.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Deadline",
+      sourceUrl: "https://deadline.com/2026/11/spider-man-brand-new-day-rosario-dawson-re-release-date-1237225762/",
+      note: "Square brackets are the confirmed final stylization; an early ticket listing briefly used parentheses.",
+    },
     releaseGuidance: {
       label: "For Spider-Man fans who want the extended cut",
       watchNowIf: ["You already enjoyed Brand New Day", "The additional material is the attraction"],
@@ -82,12 +113,18 @@ export const releaseRadar: ReleaseRadarItem[] = [
     image: "/img/titles/ray-gunn-release.jpg",
     title: "Ray Gunn",
     type: "movie",
-    dateLabel: "December 2026",
+    dateLabel: "December 18, 2026",
     sortDate: "2026-12-18",
     status: "out-now",
     format: "Streaming",
     platform: "Netflix",
-    note: "Brad Bird's long-developing animated noir project is now reaching streaming audiences after a limited theatrical run.",
+    note: "Brad Bird's animated science-fiction noir is streaming on Netflix after a limited theatrical and 70mm run.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Netflix Tudum",
+      sourceUrl: "https://www.netflix.com/tudum/articles/ray-gunn-first-look",
+    },
     releaseGuidance: {
       label: "Streaming-first animated noir curiosity",
       watchNowIf: ["You like Brad Bird's visual storytelling", "You want animation aimed at a moodier genre register"],
@@ -101,12 +138,18 @@ export const releaseRadar: ReleaseRadarItem[] = [
     image: "/img/titles/coyote-vs-acme-release.jpg",
     title: "Coyote vs. Acme",
     type: "movie",
-    dateLabel: "December 2026",
+    dateLabel: "December 18, 2026",
     sortDate: "2026-12-18",
     status: "out-now",
     format: "Streaming",
     platform: "Paramount+",
-    note: "The once-shelved Looney Tunes courtroom comedy has finally become available to streaming viewers.",
+    note: "The once-shelved Looney Tunes courtroom comedy has made its subscription-streaming debut on Paramount+.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Paramount+",
+      sourceUrl: "https://www.paramountplus.com/sneak-peak/coyote-vs-acme-where-to-watch/",
+    },
     releaseGuidance: {
       label: "Easy streaming experiment for animation and Looney Tunes fans",
       watchNowIf: ["You followed the film's shelving and rescue story", "You want lighter comic counterprogramming"],
@@ -120,11 +163,18 @@ export const releaseRadar: ReleaseRadarItem[] = [
     image: "/img/titles/i-play-rocky-release.jpg",
     title: "I Play Rocky",
     type: "movie",
-    dateLabel: "December 2026",
-    sortDate: "2026-12-18",
+    dateLabel: "December 15, 2026",
+    sortDate: "2026-12-15",
     status: "out-now",
     format: "Premium VOD",
-    note: "The crowd-pleasing production drama is available to rent or buy on major digital storefronts.",
+    note: "The crowd-pleasing Rocky production drama is available to rent or buy on major digital storefronts.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Decider",
+      sourceUrl: "https://decider.com/2026/12/14/watch-i-play-rocky-streaming-release-date-amazon-prime-video-i-play-rocky-digital/",
+      note: "Premium digital rental and purchase availability confirmed; subscription-streaming timing remains unannounced.",
+    },
     releaseGuidance: {
       label: "Premium rental only if the Rocky production story appeals",
       watchNowIf: ["You enjoy behind-the-scenes sports-cinema stories", "You are comfortable paying premium VOD pricing"],
@@ -143,12 +193,18 @@ export const releaseRadar: ReleaseRadarItem[] = [
     status: "coming-soon",
     format: "Streaming",
     platform: "Netflix",
-    note: "A high-profile streaming premiere arriving just before the holiday viewing window.",
+    note: "David Fincher's Cliff Booth film completes its limited IMAX theatrical window before its Netflix streaming premiere.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Netflix",
+      sourceUrl: "https://www.netflix.com/tudum/the-further-mis-adventures-of-cliff-booth",
+    },
     releaseGuidance: {
       label: "High-profile streaming premiere; wait for reactions unless already invested",
       watchNowIf: ["You are already interested in the character and creative team", "You want a holiday streaming premiere"],
       waitIf: ["You prefer knowing whether the continuation justifies itself", "You are wary of legacy-character extensions"],
-      beforeWatching: "This is unreleased at the time of listing, so the honest recommendation is interest-based rather than review-based.",
+      beforeWatching: "The Netflix window is still upcoming, so the honest recommendation is interest-based rather than review-based.",
     },
     palette: ["#f59e0b", "#111827", "#67e8f9"],
   },
@@ -162,6 +218,12 @@ export const releaseRadar: ReleaseRadarItem[] = [
     status: "coming-soon",
     format: "Theaters",
     note: "Family animation counterprogramming for the holiday corridor.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Paramount",
+      sourceUrl: "https://www.paramount.com/movies/the-angry-birds-movie-3",
+    },
     releaseGuidance: {
       label: "Family holiday counterprogramming",
       watchNowIf: ["You need a family theatrical option", "Younger viewers already enjoy the series"],
@@ -180,7 +242,13 @@ export const releaseRadar: ReleaseRadarItem[] = [
     status: "coming-soon",
     format: "Streaming",
     platform: "Netflix",
-    note: "The returning romantic comedy series is positioned for holiday binge viewing.",
+    note: "The sixth and final season is positioned as a ten-episode holiday binge on Netflix.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Netflix Tudum",
+      sourceUrl: "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-plot-release-date-news",
+    },
     releaseGuidance: {
       label: "For returning fans, not a new entry point",
       watchNowIf: ["You already enjoy the show's glossy escapism", "You want low-stakes holiday binge viewing"],
@@ -199,6 +267,12 @@ export const releaseRadar: ReleaseRadarItem[] = [
     status: "coming-soon",
     format: "Theaters",
     note: "The next Jumanji adventure targets Christmas Day family audiences.",
+    verification: {
+      state: "confirmed",
+      lastCheckedAt: "2026-12-22",
+      sourceName: "Sony Pictures",
+      sourceUrl: "https://www.sonypictures.com/movies/jumanjiopenworld",
+    },
     releaseGuidance: {
       label: "Christmas family spectacle with franchise dependence",
       watchNowIf: ["You want a broad holiday theatrical adventure", "Your group already likes the modern Jumanji films"],

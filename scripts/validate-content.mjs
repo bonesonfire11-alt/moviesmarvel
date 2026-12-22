@@ -23,6 +23,7 @@ const { movies } = loadTsModule("data/movies.ts");
 const { series } = loadTsModule("data/series.ts");
 const { genres } = loadTsModule("data/genres.ts");
 const { releaseRadar } = loadTsModule("data/release-radar.ts");
+const { releaseCoveragePlans, coverageWorkflow, coverageStageOffsets } = loadTsModule("data/content-calendar.ts");
 const { franchises } = loadTsModule("data/franchises.ts");
 const { authors } = loadTsModule("data/authors.ts");
 const { movieGuidance, seriesGuidance } = loadTsModule("data/viewing-guidance.ts");
@@ -33,6 +34,7 @@ const genreSlugs = new Set(genres.map((genre) => genre.slug));
 const movieSlugs = new Set(movies.map((movie) => movie.slug));
 const seriesSlugs = new Set(series.map((item) => item.slug));
 const authorSlugs = new Set(authors.map((author) => author.slug));
+const articleSlugSet = new Set(articles.map((article) => article.slug));
 
 function error(message) {
   errors.push(message);
@@ -205,13 +207,84 @@ for (const franchise of franchises) {
   if (franchiseWords < 700) warn(`${label}: franchise editorial copy is ${franchiseWords} words; target is 700+`);
 }
 
+const utcToday = new Date().toISOString().slice(0, 10);
 for (const item of releaseRadar) {
   const label = `release radar '${item.slug}'`;
   if (!item.title || !item.dateLabel || !item.note || !item.format) error(`${label}: incomplete release metadata`);
   if (Number.isNaN(Date.parse(item.sortDate))) error(`${label}: invalid sortDate '${item.sortDate}'`);
+  if (!item.verification) {
+    error(`${label}: missing release verification metadata`);
+  } else {
+    if (!["confirmed", "unverified", "rumored", "delayed"].includes(item.verification.state)) error(`${label}: invalid verification state '${item.verification.state}'`);
+    if (!item.verification.sourceName || !item.verification.sourceUrl) error(`${label}: verification requires sourceName and sourceUrl`);
+    if (item.verification.sourceUrl && !/^https:\/\//i.test(item.verification.sourceUrl)) error(`${label}: verification sourceUrl must use HTTPS`);
+    if (Number.isNaN(Date.parse(item.verification.lastCheckedAt))) error(`${label}: invalid verification lastCheckedAt date`);
+    if (!Number.isNaN(Date.parse(item.verification.lastCheckedAt)) && item.verification.lastCheckedAt > utcToday) error(`${label}: verification lastCheckedAt is in the future`);
+  }
+  if (!Number.isNaN(Date.parse(item.sortDate))) {
+    if (item.status === "coming-soon" && item.sortDate <= utcToday) error(`${label}: marked coming-soon even though sortDate is today or in the past`);
+    if (item.status === "out-now" && item.sortDate > utcToday) error(`${label}: marked out-now before its sortDate`);
+  }
+  if (item.verification?.state !== "confirmed" && item.status === "out-now") error(`${label}: out-now releases require confirmed verification`);
   if (item.href?.startsWith("/movies/") && !movieSlugs.has(item.href.replace("/movies/", ""))) error(`${label}: movie link target does not exist`);
   if (item.href?.startsWith("/series/") && !seriesSlugs.has(item.href.replace("/series/", ""))) error(`${label}: series link target does not exist`);
   checkPalette(label, item.palette);
+}
+
+const validCoverageStages = new Set(["pre-release", "release-day", "spoiler-window", "follow-up", "evergreen-update"]);
+const workflowStageSet = new Set();
+for (const step of coverageWorkflow) {
+  const label = `coverage workflow '${step.stage}'`;
+  if (!validCoverageStages.has(step.stage)) error(`${label}: invalid stage key`);
+  if (workflowStageSet.has(step.stage)) error(`${label}: duplicate workflow stage`);
+  workflowStageSet.add(step.stage);
+  if (!Number.isInteger(step.offsetDays)) error(`${label}: offsetDays must be an integer`);
+  if (coverageStageOffsets[step.stage] !== step.offsetDays) error(`${label}: coverageStageOffsets does not match workflow offset`);
+  if (!step.label || !step.output || !step.purpose) error(`${label}: incomplete workflow metadata`);
+  if (!Array.isArray(step.requirements) || step.requirements.length < 2) error(`${label}: expected at least two editorial requirements`);
+}
+for (const stage of validCoverageStages) if (!workflowStageSet.has(stage)) error(`coverage workflow missing stage '${stage}'`);
+
+function coverageTargetDate(sortDate, offsetDays) {
+  const date = new Date(`${sortDate}T00:00:00.000Z`);
+  if (Number.isNaN(date.getTime())) return undefined;
+  date.setUTCDate(date.getUTCDate() + offsetDays);
+  return date.toISOString().slice(0, 10);
+}
+
+const releaseBySlug = new Map(releaseRadar.map((item) => [item.slug, item]));
+const plannedReleases = new Set();
+for (const plan of releaseCoveragePlans) {
+  const label = `coverage plan '${plan.releaseSlug}'`;
+  if (plannedReleases.has(plan.releaseSlug)) error(`${label}: duplicate release coverage plan`);
+  plannedReleases.add(plan.releaseSlug);
+  const release = releaseBySlug.get(plan.releaseSlug);
+  if (!release) error(`${label}: unknown release-radar slug`);
+  if (!["high", "medium", "low"].includes(plan.priority)) error(`${label}: invalid priority '${plan.priority}'`);
+  if (!plan.audience || plan.audience.length < 35) error(`${label}: audience description is missing or too thin`);
+  if (!Array.isArray(plan.tasks) || !plan.tasks.length) {
+    error(`${label}: expected at least one coverage task`);
+    continue;
+  }
+  const seenStages = new Set();
+  for (const task of plan.tasks) {
+    const taskLabel = `${label} ${task.stage} task`;
+    if (!validCoverageStages.has(task.stage)) error(`${taskLabel}: invalid stage key`);
+    if (seenStages.has(task.stage)) error(`${taskLabel}: duplicate stage`);
+    seenStages.add(task.stage);
+    if (!["planned", "published", "not-needed"].includes(task.status)) error(`${taskLabel}: invalid status '${task.status}'`);
+    if (!task.workingTitle || task.workingTitle.length < 12) error(`${taskLabel}: missing or thin working title`);
+    if (task.articleSlug && !articleSlugSet.has(task.articleSlug)) error(`${taskLabel}: unknown article slug '${task.articleSlug}'`);
+    if (task.status === "published" && !task.articleSlug) error(`${taskLabel}: published tasks require articleSlug`);
+    if (task.status !== "published" && task.articleSlug) error(`${taskLabel}: unpublished tasks must not claim an articleSlug`);
+    if (task.status === "planned" && release && !Number.isNaN(Date.parse(release.sortDate))) {
+      const target = coverageTargetDate(release.sortDate, coverageStageOffsets[task.stage]);
+      if (target) {
+        const ageDays = Math.floor((Date.parse(`${utcToday}T00:00:00.000Z`) - Date.parse(`${target}T00:00:00.000Z`)) / 86400000);
+        if (ageDays > 21) warn(`${taskLabel}: planned target date '${target}' is ${ageDays} days old; update status or recommit the coverage decision`);
+      }
+    }
+  }
 }
 
 function checkGuidance(owner, guidance, validSlugs) {
@@ -235,7 +308,7 @@ for (const slug of Object.keys(seriesGuidance)) if (!seriesSlugs.has(slug)) erro
 
 for (const message of errors) console.error(`ERROR  ${message}`);
 for (const message of warnings) console.warn(`WARN   ${message}`);
-console.log(`Validated ${articles.length} articles, ${movies.length} movies, ${series.length} series, ${genres.length} genres, ${franchises.length} franchises, ${authors.length} bylines, and ${releaseRadar.length} release-radar items.`);
+console.log(`Validated ${articles.length} articles, ${movies.length} movies, ${series.length} series, ${genres.length} genres, ${franchises.length} franchises, ${authors.length} bylines, ${releaseRadar.length} release-radar items, and ${releaseCoveragePlans.length} release coverage plans.`);
 console.log(`${errors.length} error(s), ${warnings.length} warning(s).`);
 
 if (errors.length) process.exit(1);

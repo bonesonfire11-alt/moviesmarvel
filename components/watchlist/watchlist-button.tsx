@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { track } from "@vercel/analytics";
 import { Bookmark, BookmarkCheck } from "lucide-react";
 
 export interface WatchlistEntry {
@@ -49,6 +50,7 @@ export function WatchlistButton({ entry }: { entry: WatchlistEntry }) {
     const entries = readWatchlist();
     const exists = entries.some((item) => item.type === entry.type && item.slug === entry.slug);
     writeWatchlist(exists ? entries.filter((item) => !(item.type === entry.type && item.slug === entry.slug)) : [entry, ...entries]);
+    track(exists ? "watchlist_removed" : "watchlist_saved", { type: entry.type, slug: entry.slug });
   };
 
   return (

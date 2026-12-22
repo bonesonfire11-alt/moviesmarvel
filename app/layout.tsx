@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Roboto, Roboto_Condensed } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { jsonLdPayload, organizationJsonLd, websiteJsonLd } from "@/lib/seo";
@@ -42,6 +43,7 @@ export const metadata: Metadata = {
   },
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
   },
   alternates: {
     types: { "application/rss+xml": "/feed.xml" },
@@ -51,6 +53,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#05070d", colorScheme: "dark" };
 
 const globalJsonLd = jsonLdPayload(organizationJsonLd(), websiteJsonLd());
+const vercelAnalyticsEnabled = process.env.NEXT_PUBLIC_VERCEL_ANALYTICS === "true";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -68,6 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             strategy="afterInteractive"
           />
         ) : null}
+        {vercelAnalyticsEnabled ? <Analytics /> : null}
       </body>
     </html>
   );

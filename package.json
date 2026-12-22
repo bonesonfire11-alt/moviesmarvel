@@ -13,6 +13,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "validate:content": "node scripts/validate-content.mjs",
+    "content:calendar": "node scripts/content-calendar.mjs",
     "generate:visuals": "node scripts/generate-visuals.mjs",
     "generate:visuals:audit": "node scripts/generate-visuals.mjs --slugs=avatar,mad-max-fury-road,spider-man-across-the-spider-verse,the-last-of-us,the-office-us,the-pitt,widows-bay,the-shawshank-redemption,fatherland,better-call-saul",
     "audit:site": "node scripts/audit-site.mjs",
@@ -20,6 +21,7 @@
     "audit:deep": "node scripts/audit-deep.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "2.0.1",
     "lucide-react": "1.66.0",
     "next": "16.5.3",
     "react": "19.3.1",

@@ -7,7 +7,8 @@ Next.js App Router + TypeScript + Tailwind v4 editorial movie publication. No pa
 - Content is local and curated in `data/articles.ts`; movie entities are in `data/movies.ts`; series entities are in `data/series.ts`.
 - Articles use `/articles/[slug]`; `/articles` is the complete archive, while `/reviews`, `/best`, `/compare`, `/explainers`, and `/guides` filter by type.
 - Movie pages use `/movies/[slug]` and series pages use `/series/[slug]`; they link related coverage through `movieSlugs` and `seriesSlugs`.
-- `/latest` is powered by the manually curated `data/release-radar.ts`; do not turn it into automated scraped release spam.
+- `/latest` is powered by the manually curated `data/release-radar.ts`; do not turn it into automated scraped release spam. Every release must carry verification metadata (`state`, `lastCheckedAt`, `sourceName`, `sourceUrl`) and a status consistent with its `sortDate`.
+- Hot-release commissioning is planned in `data/content-calendar.ts`; inspect it with `npm run content:calendar` before writing release coverage. The workflow uses pre-release, release-day, spoiler-window, follow-up, and evergreen-update stages. Never backdate missed windows or imply a release was watched before legitimate availability.
 - Franchise hubs use `/franchises/[slug]` and curated data in `data/franchises.ts`. Add a franchise only when the watch order, entry-point guidance, themes, related entities, and related articles are substantial enough to justify a real hub.
 - Genre hubs use `/genres/[slug]`; `/genres` is the index. Genres are defined in `data/genres.ts`.
 - Never scrape IMDb, TMDB, Wikipedia, posters, film stills, or other websites into this project.
@@ -26,6 +27,12 @@ Next.js App Router + TypeScript + Tailwind v4 editorial movie publication. No pa
 - Commit as `bonesonfire11-alt <bonesonfire11@gmail.com>` for this project. The machine-wide git identity belongs to a different account, so pass the identity per commit with `git -c user.name="bonesonfire11-alt" -c user.email="bonesonfire11@gmail.com" commit ...` rather than changing global git config.
 - Production deploys through the GitHub-connected `bones13/moviesmarvel` Vercel project when `main` is pushed. Do not use the deleted duplicate `infinity-86c2/moviesmarvel` project or any `velvacart-eng`/Infinity-team Vercel link.
 - The local `.vercel` link was removed intentionally. If a manual deploy is ever required, authenticate as the correct `bones13` Vercel account and relink only that project.
+
+## Analytics and search verification
+
+- Vercel Web Analytics is integrated through `@vercel/analytics` but renders only when `NEXT_PUBLIC_VERCEL_ANALYTICS=true` is set in the deployment environment. Enable Web Analytics in the correct `bones13/moviesmarvel` Vercel dashboard before setting that variable, then redeploy.
+- `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` are optional Vercel environment variables emitted as HTML verification tags by `app/layout.tsx`. Never commit token values to the repository.
+- Existing analytics custom events are `choose_completed`, `watchlist_saved`, and `watchlist_removed`. Do not add identity-bearing analytics properties.
 
 ## Verification
 

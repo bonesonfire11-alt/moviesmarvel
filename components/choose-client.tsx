@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { track } from "@vercel/analytics";
 import { ArrowLeft, RotateCcw, Sparkles } from "lucide-react";
 import type { DiscoveryPick } from "@/data/discovery";
 import { movies } from "@/data/movies";
@@ -157,7 +158,16 @@ export function ChooseClient() {
               key={option.value}
               type="button"
               onClick={() => {
-                setAnswers((current) => ({ ...current, [question.key]: option.value }));
+                const nextAnswers: AnswerState = { ...answers, [question.key]: option.value };
+                setAnswers(nextAnswers);
+                if (step + 1 === questions.length) {
+                  track("choose_completed", {
+                    format: nextAnswers.format ?? null,
+                    time: nextAnswers.time ?? null,
+                    energy: nextAnswers.energy ?? null,
+                    commitment: nextAnswers.commitment ?? null,
+                  });
+                }
                 setStep((value) => value + 1);
               }}
               className="rounded-xl border border-white/10 bg-zinc-950/55 p-5 text-left transition hover:-translate-y-1 hover:border-amber-300/40 hover:bg-white/[0.06]"

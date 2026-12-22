@@ -19,7 +19,8 @@ export default function PrivacyPolicyPage() {
         <p>If you contact the publication by email, the message contents and your email address are processed so the publisher can respond. Do not send sensitive personal information by email.</p>
       </StaticSection>
       <StaticSection title="Cookies and analytics">
-        <p>Cookies or similar technologies may be used for security, traffic measurement, remembering preferences, and advertising. Analytics should be used to understand aggregate performance, not to identify individual readers.</p>
+        <p>Cookies or similar technologies may be used for security, traffic measurement, remembering preferences, and advertising. When enabled in the production environment, Vercel Web Analytics measures aggregate pageviews, referrers, and limited product interactions such as decision-quiz completion or watchlist saves/removals. These events may include the content type or slug involved but should not include names, email addresses, account identifiers, or the contents of private messages.</p>
+        <p>Analytics should be used to understand aggregate performance, not to identify individual readers.</p>
       </StaticSection>
       <StaticSection title="Advertising and Google AdSense">
         <p>MoviesMarvel is designed so Google AdSense can be enabled after approval. When advertising is active, Google and its partners may use cookies or similar technologies to serve and measure ads, prevent fraud, and personalize or limit advertising.</p>
