@@ -3391,4 +3391,74 @@ export const articles: Article[] = [
     ],
     bottomLine: "Chernobyl is the best intense weekend commitment, The Queen's Gambit the safest crowd-pleaser, and Mare of Easttown the strongest complete crime option. Treat compact ongoing seasons like Dune: Prophecy as a different promise: a finishable season, not a finished series.",
   },
+
+  {
+    slug: "what-to-watch-when-you-cant-decide",
+    type: "roundup",
+    title: "Paralysis Cure — Six Films That End the Scroll When You Have No Energy",
+    excerpt: "Decision fatigue is the death of movie night. Here is how to bypass the menu screen based on exact chunks of available time and your current psychological state.",
+    keywords: ["decision paralysis movies", "what to watch streaming", "movie night guide", "best streaming picks", "streaming curation", "movies for specific moods"],
+    primaryGenre: "thriller",
+    publishedAt: "2026-12-22T13:41:14.919Z",
+    author: "film-desk",
+    readMin: 6,
+    movieSlugs: ["top-gun-maverick", "the-batman", "mad-max-fury-road", "the-shawshank-redemption", "pulp-fiction", "spider-man-across-the-spider-verse"],
+    sections: [
+      {
+        heading: "Top Gun: Maverick — The 130-Minute Engine for Total Kinetic Reset",
+        paragraphs: [
+          "When your brain is fried from work emails and you want to sit entirely passive while a machine does the heavy lifting, pick Top Gun: Maverick. Director Joseph Kosinski achieves what original 1986 action cinema only promised: absolute spatial clarity inside an F/A-18 cockpit. The editing relies on actual G-force distortions on the actors' faces rather than frantic, incomprehensible cuts, which keeps your nervous system engaged without inducing a migraine.",
+          "The script is structurally bulletproof. It does not waste twenty minutes establishing backstory; Tom Cruise’s Pete Mitchell is immediately flying, failing, and clashing with authority within the first reel. The final third acts as a masterclass in tension pacing, stripping away dialogue for nearly twenty minutes to rely entirely on thrust vectors, target locks, and Harold Faltermeyer’s brass instrumentation.",
+          "Skip this if you require subtext, moral ambiguity, or anything resembling a complex internal life for secondary characters. The antagonist state is entirely nameless, and the plot arc is lifted directly from the first film with a fresh coat of paint. It is engineered precision, not high art.",
+        ],
+      },
+      {
+        heading: "The Batman — 176 Minutes of Total Atmospheric Immersion for a Rainy Sunday",
+        paragraphs: [
+          "If you have an entire evening to burn and need to be swallowed whole by a visual environment, put on The Batman. Greig Fraser’s cinematography utilizes extreme shallow focus and anamorphic lenses that turn Gotham into a subterranean furnace of neon reflections, heavy rainfall, and brutalist architecture. The pacing is deliberate, slow, and unapologetically gloomy, operating more like David Fincher’s Zodiac than a traditional comic book cash-in.",
+          "Robert Pattinson’s performance sidesteps billionaire charisma entirely, playing Bruce Wayne as a gaunt, sleep-deprived obsessive who communicates primarily through voiceover case logs. Michael Giacchino’s recurring four-note theme anchors the three-hour runtime, keeping momentum steady even when the narrative slows down for extended detective procedural beats.",
+          "Not for viewers looking for breezy entertainment or quick narrative payoffs. The runtime demands commitment, and Paul Dano’s performance as the Riddler leans heavily into shrill, screeching theatricality that wears thin during the third-act exposition dumps.",
+        ],
+      },
+      {
+        heading: "Mad Max: Fury Road — 120 Minutes of Pure Adrenaline When You Are Half-Asleep",
+        paragraphs: [
+          "If you are exhausted, zoned out, but refuse to watch something boring, Mad Max: Fury Road is the only correct answer. George Miller constructed a 120-chase sequence that communicates all character motivation through framing, engine design, and stunt choreography rather than exposition. When Immortan Joe’s armada accelerates out of the Citadel, the frame rate and color grading shift to assault your optic nerve in the best possible way.",
+          "The editing by Margaret Sixel is the real star here. Overwhelming majority of shots keep the focal point dead center in the screen, meaning your eye never has to hunt for the action during the chaotic vehicular carnage. It requires zero prior knowledge of the franchise and functions as a masterclass in visual storytelling.",
+          "Avoid this if you have a headache, sensory sensitivities, or an aversion to relentless industrial noise and heavy metal guitar solos strapped to the hood of a semi-truck.",
+        ],
+      },
+      {
+        heading: "The Shawshank Redemption — 142 Minutes of Narrative Comfort Food That Actually Respects Your Intelligence",
+        paragraphs: [
+          "When you want the emotional safety of a prestige drama without having to decipher a convoluted timeline, The Shawshank Redemption delivers. Frank Darabont’s adaptation of Stephen King’s novella works because it treats institutional boredom and prison violence with dry, procedural realism before leaning into its warm, fable-like conclusion. Roger Deakins uses high-contrast lighting to establish the stifling nature of stone walls long before Andy Dufresne ever picks up a rock hammer.",
+          "Morgan Freeman’s voiceover narration does the heavy lifting, pacing the decades-long narrative with a world-weary cadence that keeps the runtime moving at a steady clip. It earns its sentimentality through two hours of slow-burning institutional cruelty.",
+          "Skip this if you have already seen it three dozen times on cable television or if you despise earnest, old-fashioned Hollywood uplift where every narrative thread ties up neatly in the final reel.",
+        ],
+      },
+      {
+        heading: "Pulp Fiction — 154 Minutes of Dialogue-Driven Energy for a Friday Night In",
+        paragraphs: [
+          "When your attention span is fractured but you refuse to watch standard action schlock, Pulp Fiction remains the ultimate conversational anchor. Quentin Tarantino’s nonlinear structure splits the film into distinct, punchy chapters that prevent narrative fatigue. The infamous diner sequence and the adrenaline shot scene are masterclasses in escalating comedic tension through sheer volume of dialogue.",
+          "The soundtrack functions as an additional character, pulling dusty surf rock and vintage soul tracks to ground the hyper-stylized violence in a tangible, tactile 1990s Los Angeles. The performances are calibrated to absolute maximum theatricality, with Samuel L. Jackson delivering biblical monologues with terrifying precision.",
+          "Not for anyone looking for clean moral messaging, linear plotting, or lighthearted viewing. The film relies heavily on dark humor, sudden violence, and profanity-laced tangents about French fast food.",
+        ],
+      },
+      {
+        heading: "Spider-Man: Across the Spider-Verse — 140 Minutes of Overwhelming Visual Art When Boredom is Fatal",
+        paragraphs: [
+          "If you are deeply bored and need something that will violently shake your brain awake, spider-man-across-the-spider-verse is a visual riot. Every single universe visited—from Gwen Stacy’s watercolor, emotion-reactive background washes to Mumbattan’s frantic, comic-book-panel geometry—uses a completely distinct rendering engine and frame rate.",
+          "The directorial trio of Joaquim Dos Santos, Kemp Powers, and Justin K. Thompson pack so much visual information into every corner of the widescreen frame that repeat viewing is practically mandatory. Daniel Pemberton’s score mixes frantic orchestral arrangements with industrial scratching to match the chaotic energy of the multiverse hopping.",
+          "Skip this if you require a complete, standalone story. It is explicitly half of a narrative arc, ending on a cliffhanger that will frustrate anyone who expects a traditional three-act resolution.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "How do I stop scrolling through Netflix and actually pick a movie?", a: "Set a hard 10-minute timer. If you cannot decide, default to a kinetic action film like Top Gun: Maverick or Mad Max: Fury Road where the first five minutes demand your attention and eliminate the need for choice." },
+      { q: "What is the best movie to watch when I am completely exhausted after work?", a: "Choose something visually bold with simple narrative stakes, like Top Gun: Maverick or Mad Max: Fury Road. They require zero heavy analytical processing compared to dense political thrillers." },
+      { q: "Are there films that work well for background viewing while doing chores?", a: "The Shawshank Redemption or Pulp Fiction work well because their dialogue-heavy scenes and episodic structures allow you to step away for five minutes without losing the narrative thread." },
+      { q: "What should I watch when I have three full hours to spare?", a: "Commit to the-batman or spider-man-across-the-spider-verse. Both justify their extended runtimes through immaculate world-building and distinct visual palettes." },
+    ],
+    bottomLine: "Decision paralysis ruins movie nights because people treat streaming menus like libraries instead of emergency rooms. Pick your available block of time, match your current energy level to either kinetic action or slow immersion, and hit play immediately.",
+  },
 ];
