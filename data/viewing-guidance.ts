@@ -278,6 +278,39 @@ export const movieGuidance: Record<string, ViewingGuidance> = {
     similarSlugs: ["spider-man-across-the-spider-verse", "avengers-doomsday", "the-dark-knight"],
     versionNote: "The December 2026 extended theatrical edition is aimed at returning fans. First-time viewers can treat the standard version as the cleaner entry point unless the added material is the specific attraction.",
   },
+  inception: {
+    "recommendation": "essential",
+    "mood": [
+      "cerebral",
+      "propulsive",
+      "dreamlike",
+      "tense"
+    ],
+    "intensity": "high",
+    "timeCommitment": "One dense 148-minute film",
+    "rewatchValue": "high",
+    "watchIf": [
+      "You enjoy puzzle-box science fiction",
+      "You want action with layered structure",
+      "You like endings that support argument rather than simple answers"
+    ],
+    "skipIf": [
+      "You dislike exposition-heavy plotting",
+      "You want emotionally direct storytelling",
+      "You have no patience for dream-rules and ambiguous endings"
+    ],
+    "contentNotes": [
+      "violence",
+      "suicide themes",
+      "intense peril",
+      "grief"
+    ],
+    "similarSlugs": [
+      "interstellar",
+      "everything-everywhere-all-at-once",
+      "the-dark-knight"
+    ]
+  },
 };
 
 export const seriesGuidance: Record<string, ViewingGuidance> = {
@@ -522,6 +555,7 @@ export const movieWatchOrderComplexity: Record<string, { level: WatchOrderComple
   "top-gun-maverick": { level: "prior-entry-recommended", note: "Works independently, but the original Top Gun deepens the legacy emotional stakes." },
   "mad-max-fury-road": { level: "standalone", note: "Designed to communicate its world through action; earlier Mad Max knowledge is optional." },
   "jurassic-park": { level: "standalone", note: "The correct entry point and a complete film in itself." },
+  inception: { level: "standalone", note: "A self-contained film; no prior Nolan or franchise viewing is required." },
 };
 
 export function getMovieWatchOrderComplexity(slug: string) {

@@ -447,6 +447,42 @@ export const movies: Movie[] = [
     keywords: ["Spider-Man Brand New Day", "popular movies 2026", "Tom Holland Spider-Man", "superhero movies"],
     palette: ["#dc2626", "#111827", "#38bdf8"],
   },
+{
+  "slug": "inception",
+  "image": "/img/titles/inception.jpg",
+  "title": "Inception",
+  "year": 2010,
+  "director": "Christopher Nolan",
+  "cast": [
+    "Leonardo DiCaprio",
+    "Joseph Gordon-Levitt",
+    "Elliot Page",
+    "Tom Hardy"
+  ],
+  "runtimeMinutes": 148,
+  "certificate": "PG-13",
+  "genres": [
+    "sci-fi",
+    "action",
+    "thriller"
+  ],
+  "logline": "A dream-infiltrating thief accepts one last impossible job: plant an idea inside a corporate heir's mind without being caught by his own guilt.",
+  "synopsis": "Dom Cobb leads a team that enters shared dreams to steal secrets, but Saito's offer of a return home requires the far riskier act of inception. The mission descends through layered dream worlds while Cobb's memories of Mal threaten the architecture, the schedule, and the distinction between emotional truth and constructed reality.",
+  "whyWatch": "Inception remains a rare mainstream blockbuster that treats audience attention as part of the spectacle: practical-feeling action, editorial precision, Hans Zimmer's sound design, and a genuinely durable ending argument all reinforce one another.",
+  "editorialScore": 8.8,
+  "verdict": "Over-explanatory in places, but still a brilliantly engineered dream heist whose emotional ending is richer than its reputation as a simple puzzle.",
+  "keywords": [
+    "Inception ending explained",
+    "Inception review",
+    "Christopher Nolan",
+    "dream heist movie"
+  ],
+  "palette": [
+    "#38bdf8",
+    "#020617",
+    "#fbbf24"
+  ]
+},
 ];
 
 export function getMovie(slug: string) {
