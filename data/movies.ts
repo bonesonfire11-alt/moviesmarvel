@@ -519,6 +519,43 @@ export const movies: Movie[] = [
     "#67e8f9"
   ]
 },
+{
+  "slug": "mission-impossible-the-final-reckoning",
+  "image": "/img/titles/mission-impossible-the-final-reckoning.jpg",
+  "title": "Mission: Impossible — The Final Reckoning",
+  "year": 2025,
+  "director": "Christopher McQuarrie",
+  "cast": [
+    "Tom Cruise",
+    "Hayley Atwell",
+    "Ving Rhames",
+    "Simon Pegg"
+  ],
+  "runtimeMinutes": 169,
+  "certificate": "PG-13",
+  "genres": [
+    "action",
+    "thriller",
+    "adventure"
+  ],
+  "franchise": "Mission: Impossible",
+  "logline": "Ethan Hunt and the IMF race to stop the Entity before the rogue artificial intelligence pushes the world toward catastrophe.",
+  "synopsis": "Continuing directly from Dead Reckoning, the eighth Mission: Impossible film follows Ethan Hunt and his team as governments, Gabriel, and the rogue AI known as the Entity converge on the secrets inside a sunken Russian submarine. The story turns Ethan's long history of sacrifices and impossible choices into the emotional frame for a final large-scale mission.",
+  "whyWatch": "The film's best sequences deliver the franchise's signature practical-action tension on an enormous scale, while its direct connection to the earlier films makes it most rewarding for viewers who understand what Ethan's choices have cost.",
+  "editorialScore": 7.6,
+  "verdict": "A long, exposition-heavy but often spectacular culmination that works best when physical action speaks louder than franchise mythology.",
+  "keywords": [
+    "Mission Impossible The Final Reckoning",
+    "Mission Impossible 8",
+    "Tom Cruise",
+    "Mission Impossible watch order"
+  ],
+  "palette": [
+    "#dc2626",
+    "#111827",
+    "#38bdf8"
+  ]
+},
 ];
 
 export function getMovie(slug: string) {

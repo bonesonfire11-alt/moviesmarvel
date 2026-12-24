@@ -322,6 +322,39 @@ export const movieGuidance: Record<string, ViewingGuidance> = {
     contentNotes: ["death by drowning", "suicide", "violence", "grief", "execution imagery"],
     similarSlugs: ["inception", "the-dark-knight", "everything-everywhere-all-at-once"],
   },
+  "mission-impossible-the-final-reckoning": {
+    "recommendation": "conditional",
+    "mood": [
+      "monumental",
+      "tense",
+      "self-mythologizing",
+      "physical"
+    ],
+    "intensity": "very high",
+    "timeCommitment": "One 169-minute finale; Dead Reckoning strongly recommended first",
+    "rewatchValue": "medium",
+    "watchIf": [
+      "You have followed the modern Mission: Impossible films",
+      "You value practical-looking large-scale stunt sequences",
+      "You want closure for the Entity storyline"
+    ],
+    "skipIf": [
+      "You have not seen Dead Reckoning",
+      "You dislike heavy franchise exposition",
+      "You are sensitive to heights, drowning, or submarine peril"
+    ],
+    "contentNotes": [
+      "intense action violence",
+      "submarine peril",
+      "aerial danger",
+      "nuclear-threat imagery"
+    ],
+    "similarSlugs": [
+      "top-gun-maverick",
+      "mad-max-fury-road",
+      "the-dark-knight"
+    ]
+  },
 };
 
 export const seriesGuidance: Record<string, ViewingGuidance> = {
@@ -568,6 +601,7 @@ export const movieWatchOrderComplexity: Record<string, { level: WatchOrderComple
   "jurassic-park": { level: "standalone", note: "The correct entry point and a complete film in itself." },
   inception: { level: "standalone", note: "A self-contained film; no prior Nolan or franchise viewing is required." },
   "the-prestige": { level: "standalone", note: "A self-contained film; no other Nolan viewing is required, though familiarity with his later puzzle films sharpens the comparison." },
+  "mission-impossible-the-final-reckoning": { level: "homework-required", note: "Directly continues Dead Reckoning; Rogue Nation and Fallout add important character and continuity context." },
 };
 
 export function getMovieWatchOrderComplexity(slug: string) {
