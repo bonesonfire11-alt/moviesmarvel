@@ -239,7 +239,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
     type: "series",
     dateLabel: "December 24, 2026",
     sortDate: "2026-12-24",
-    status: "coming-soon",
+    status: "out-now",
     format: "Streaming",
     platform: "Netflix",
     note: "The sixth and final season is positioned as a ten-episode holiday binge on Netflix.",

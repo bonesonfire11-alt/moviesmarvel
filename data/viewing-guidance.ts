@@ -311,6 +311,17 @@ export const movieGuidance: Record<string, ViewingGuidance> = {
       "the-dark-knight"
     ]
   },
+  "the-prestige": {
+    recommendation: "essential",
+    mood: ["obsessive", "elegant", "tragic", "layered"],
+    intensity: "moderate",
+    timeCommitment: "One layered 130-minute film",
+    rewatchValue: "high",
+    watchIf: ["You enjoy puzzle films with emotional consequences", "You like Christopher Nolan's structural games", "You want a mystery that becomes richer on rewatch"],
+    skipIf: ["You dislike nested timelines and withheld information", "You want warm or reassuring characters", "You prefer straightforward thrillers without science-fiction elements"],
+    contentNotes: ["death by drowning", "suicide", "violence", "grief", "execution imagery"],
+    similarSlugs: ["inception", "the-dark-knight", "everything-everywhere-all-at-once"],
+  },
 };
 
 export const seriesGuidance: Record<string, ViewingGuidance> = {
@@ -556,6 +567,7 @@ export const movieWatchOrderComplexity: Record<string, { level: WatchOrderComple
   "mad-max-fury-road": { level: "standalone", note: "Designed to communicate its world through action; earlier Mad Max knowledge is optional." },
   "jurassic-park": { level: "standalone", note: "The correct entry point and a complete film in itself." },
   inception: { level: "standalone", note: "A self-contained film; no prior Nolan or franchise viewing is required." },
+  "the-prestige": { level: "standalone", note: "A self-contained film; no other Nolan viewing is required, though familiarity with his later puzzle films sharpens the comparison." },
 };
 
 export function getMovieWatchOrderComplexity(slug: string) {

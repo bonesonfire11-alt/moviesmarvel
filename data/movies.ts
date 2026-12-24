@@ -483,6 +483,42 @@ export const movies: Movie[] = [
     "#fbbf24"
   ]
 },
+{
+  "slug": "the-prestige",
+  "image": "/img/titles/the-prestige.jpg",
+  "title": "The Prestige",
+  "year": 2006,
+  "director": "Christopher Nolan",
+  "cast": [
+    "Hugh Jackman",
+    "Christian Bale",
+    "Michael Caine",
+    "Scarlett Johansson"
+  ],
+  "runtimeMinutes": 130,
+  "certificate": "PG-13",
+  "genres": [
+    "thriller",
+    "drama",
+    "sci-fi"
+  ],
+  "logline": "Two rival Victorian magicians turn a teleportation illusion into a lifelong contest of secrecy, sabotage, and self-destruction.",
+  "synopsis": "Robert Angier and Alfred Borden begin as ambitious young magicians, but a fatal onstage accident turns professional competition into obsession. Christopher Nolan's adaptation of Christopher Priest's novel moves through diaries, disguises, sabotage, and nested revelations as each man becomes willing to destroy ordinary life in pursuit of the better trick.",
+  "whyWatch": "The Prestige rewards close attention because every apparently inconsistent gesture is part of a larger design. Its ending is memorable, but the deeper pleasure is seeing how the film uses stage magic to examine identity, class resentment, grief, and the cost of turning wonder into a competition.",
+  "editorialScore": 8.7,
+  "verdict": "A meticulous, unsettling puzzle drama whose twin revelations are less important than what they expose about obsession.",
+  "keywords": [
+    "The Prestige",
+    "The Prestige ending explained",
+    "Christopher Nolan",
+    "Hugh Jackman Christian Bale"
+  ],
+  "palette": [
+    "#f59e0b",
+    "#111827",
+    "#67e8f9"
+  ]
+},
 ];
 
 export function getMovie(slug: string) {
