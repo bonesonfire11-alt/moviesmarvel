@@ -3989,4 +3989,372 @@ export const articles: Article[] = [
   ],
   "bottomLine": "Watch the Mission: Impossible movies in release order if you want the full arc. If you want the smart shortcut, start with Ghost Protocol, continue through Fallout, then use Dead Reckoning as required preparation for The Final Reckoning. The only film I'd confidently skip is Mission: Impossible II — and even that depends on how much sincerity you can tolerate inside your motorcycle opera."
 },
+  {
+    "slug": "avengers-doomsday-ending-explained",
+    "type": "explainer",
+    "title": "Avengers: Doomsday Ending Explained: Battleworld & Post-Credits",
+    "excerpt": "God Emperor Doom, the patchwork planet, Steve Rogers' loss, the Patrick Stewart tribute, and the Infinity Vision scene — fully broken down.",
+    "keywords": [
+      "Avengers Doomsday ending explained",
+      "Battleworld explained",
+      "Avengers Doomsday post credits scene",
+      "God Emperor Doom movie",
+      "Avengers Secret Wars setup"
+    ],
+    "primaryGenre": "superhero",
+    "publishedAt": "2026-12-24T08:00:00.000Z",
+    "author": "film-desk",
+    "readMin": 12,
+    "movieSlugs": [
+      "avengers-doomsday",
+      "avengers-endgame"
+    ],
+    "sections": [
+      {
+        "heading": "The ending nobody was braced for",
+        "paragraphs": [
+          "If you walked out of Avengers: Doomsday this week with the slightly dazed expression half your theater was wearing, you are in the majority. This is not a film that ends with the heroes victorious and a wink toward the sequel. It ends with the villain winning — completely, cosmically, and with a throne. If you searched for the Avengers: Doomsday ending explained because the last twenty minutes moved fast, layered, and ruthless, this is the full walkthrough.",
+          "This is a total-spoiler breakdown of the ending, the mid-credits tribute, and the post-credits scene — including the version-dependent footage many screenings never showed. Stop here if you haven't seen the film yet. Our spoiler-free guide is the better starting point in that case.",
+          "The short version: Doctor Doom destroys what remains of the multiverse, builds a patchwork planet out of the wreckage, crowns himself God Emperor of it, and leaves Steve Rogers alive specifically so that Steve has to live in it. The Avengers do not win this movie. That is the point of the movie."
+        ]
+      },
+      {
+        "heading": "How the ending is built: the cannons, the X-Men's Earth, and the World Heart",
+        "paragraphs": [
+          "The final act hinges on a plan going catastrophically wrong. The heroes' last gambit involves three plasma cannons positioned across the colliding Earths — a desperate engineering solution to stop the incursion that's been destroying realities throughout the film. Doom doesn't just defeat the plan. He repurposes it, turning the cannon in the X-Men's world on that planet itself and destroying it outright.",
+          "That destruction is the film's emotional gut-punch, and it matters for everything after. The X-Men's Earth — the reality the original Fox-era characters call home — is gone. It also happens to be the world of Charles Xavier, which is why the film's dedication to Patrick Stewart lands with such weight. More on that in the tribute section below.",
+          "With the Earths collapsing into each other, Doom assembles the three ingredients his dark magic spell requires: the World Heart, which he stole earlier in the film; two Earths in the act of crashing together; and a blood sacrifice. The first two are cosmic resources. The third is personal — and it's where the ending turns from spectacle into cruelty."
+        ]
+      },
+      {
+        "heading": "The blood sacrifice: what happens to Steve Rogers' son",
+        "paragraphs": [
+          "Steve Rogers confronts Doom directly in the finale, and loses. Doom captures him and — in the film's most brutal turn — uses Steve's young son James as the blood sacrifice the spell demands. Reed Richards himself later describes what Doom did with the kind of glowing, reality-rewriting magic that strongly suggests 'dead' is not a permanent condition in the usual sense. The film pointedly leaves the door open: the magic is doing something to the boy, and 'inevitably bounce back' is the correct read of how these stories work.",
+          "But here's the cruelty that elevates it beyond a standard comic-book death. When Doom rewrites reality, he leaves Steve's memories intact. Everyone else in Battleworld believes the new order is how things have always been. Steve alone remembers the world before — remembers his son, remembers exactly what Doom did, and is powerless inside a reality engineered so that nobody will ever believe him. Doom didn't just beat Steve Rogers. He built a hell sized exactly to one man.",
+          "It's the darkest inversion of the Endgame ending imaginable. Endgame let Steve win a life. Doomsday takes the life back — and makes him watch the thief move in."
+        ]
+      },
+      {
+        "heading": "God Emperor Doom and Battleworld, explained",
+        "paragraphs": [
+          "The final images of the film proper: Victor von Doom in white, enthroned, literally worshipped. Around him stands a dark version of the Fantastic Four — including Reed Richards as his white-clad vizier, speaking warmly of his 'benevolent king.' This is Battleworld: a patchwork planet stitched together from chunks of the realities Doom destroyed, ruled as a single kingdom with himself as its god.",
+          "If this sounds familiar to comics readers, it should — it's lifted directly from Jonathan Hickman's 2015 Secret Wars event, in which Doom salvages the dying multiverse into exactly this kind of patchwork world and rules it as God Emperor. Reed even name-drops three of Battleworld's realms in the film: Avalon, Helios, and the Savage Lands. In the comics, Battleworld is divided into baronies, each ruled by a local lord answerable to Doom — a feudal, almost Game of Thrones structure that the sequel is clearly going to mine.",
+          "One more detail worth freezing on: as Battleworld forms, an escape pod crashes onto the planet carrying a Tony Stark variant. Remember that Robert Downey Jr. plays Doom — which means the sequel is set up for the single most loaded confrontation the MCU can currently offer: Downey's villain face to face with Downey's hero. That is not a coincidence. That is the entire design."
+        ]
+      },
+      {
+        "heading": "What happened to the captured heroes",
+        "paragraphs": [
+          "Throughout the film, Doom has been quietly collecting power. Doctor Strange, Captain Marvel, Scarlet Witch, and the Hulk — among others — are taken and held in an enchanted stasis, and the film tells you why: Doom intends to make new versions of them for his world. In Hickman's comic, the surviving heroes of the old multiverse become the resistance that eventually cracks Battleworld open. The film is positioning the same chess pieces.",
+          "The practical read for the sequel: the heroes you watched get captured are not gone, they're shelved — and the versions of them walking around Battleworld in Secret Wars may not be the versions you remember. Expect the film to play with corrupted copies, loyalist variants, and rescued originals in the same frame.",
+          "This is also why the ending, for all its finality, isn't a reset. The multiverse is destroyed, yes — but the pieces are all on one planet now, which means every faction, every captive, and every grudge is in the same room for the first time."
+        ]
+      },
+      {
+        "heading": "The mid-credits tribute: why the film is dedicated to Patrick Stewart",
+        "paragraphs": [
+          "Instead of a traditional jokey mid-credits scene, Doomsday does something unprecedented for the franchise: it stops. Patrick Stewart, who died in late October at age 86, makes his final screen appearance in this film as Charles Xavier — and the mid-credits space is given over to a tribute to him. No tease, no gag. Just the acknowledgment.",
+          "The dedication carries a second, quieter meaning once you know the plot. The X-Men's Earth is destroyed in the film — the world Xavier built, gone in the story the same season the man who embodied him is gone in life. Marvel couldn't have planned that resonance, and it's part of why the theater goes so silent in that moment.",
+          "Worth being precise about the mechanics: every screening includes the tribute. What varies is the post-credits scene — and that distinction matters, because it affects whether you saw the ending's final punchline at all."
+        ]
+      },
+      {
+        "heading": "The post-credits scene: Red Hulks, dinosaurs, and what Infinity Vision is hiding",
+        "paragraphs": [
+          "Yes, there is a post-credits scene — but not in every screening. The bonus footage is exclusive to Infinity Vision presentations, Disney's premium large-format certification, which means a large share of opening-weekend audiences never saw it and have no idea it exists. If that's you, here's exactly what happens in it.",
+          "The scene opens on a reptilian eyeball. The camera pulls back to reveal a muscular red figure riding a T-Rex — and then more of them: an army of Red Hulks on dinosaurs, swords in hand, in a landscape unlike anything else in the film. This is the Savage Land — one of the realms Reed names — and the chief creature appears to be Devil Dinosaur, the deep-cut Marvel character paired with Moon Boy in the comics.",
+          "What does it mean? Two things, one certain and one speculative. Certain: the Savage Land will be a major location in Secret Wars, and its Hulk-riding armies will be part of the war for Battleworld — most likely on the anti-Doom side, since the real Hulk is among Doom's stasis prisoners. Speculative: whether the lead Red Hulk is Harrison Ford's Thaddeus Ross, a variant of Bruce Banner, or something else entirely is genuinely unresolved — the scene is deliberately opaque, and anyone claiming certainty is guessing. The Beyonders, the cosmic entities behind Battleworld in the comics, are the other theory in play, and the film gives you no way to settle it yet."
+        ]
+      },
+      {
+        "heading": "What it all means for Avengers: Secret Wars",
+        "paragraphs": [
+          "Zoom out and the architecture is clear. Doomsday is the Empire Strikes Back of this saga — the middle chapter in which the villain wins outright and the heroes are scattered, captured, or broken. Secret Wars, dated December 17, 2027, inherits a single chessboard: one planet, one god-king, one imprisoned resistance, one Steve Rogers with nothing left to lose, and one Tony Stark variant falling out of the sky into the middle of it.",
+          "The questions the sequel has been handed, in order of how much they'll matter: can the captive heroes be freed or replaced before their corrupted versions entrench? Does Steve lead the resistance or burn it all down? Is James really salvageable — and what does saving him cost? And what happens when God Emperor Doom meets a face that is also his own?",
+          "The honest verdict on Doomsday as an ending: it's genuinely bold for a franchise that spent a decade training audiences to expect triumph, and it's also deliberately incomplete — less an ending than a checkmate-in-progress. Whether that plays as audacious or as a two-hour trailer for next December is the argument your group chat is already having. Both readings are defensible. But nobody is talking about anything else, which was always the point."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does Avengers: Doomsday have a post-credits scene?",
+        "a": "Yes — but only in Infinity Vision premium-format screenings. Every screening includes the mid-credits Patrick Stewart tribute, but the post-credits scene itself (Red Hulks riding dinosaurs in the Savage Land) is exclusive to Infinity Vision presentations. Standard screenings end after the tribute."
+      },
+      {
+        "q": "Is Steve Rogers' son really dead in Avengers: Doomsday?",
+        "a": "James is used as the blood sacrifice in Doom's spell — but the magic involved is the reality-rewriting kind, and the film heavily implies the condition is neither simple nor permanent. Expect his fate to be a central thread in Secret Wars rather than a closed door."
+      },
+      {
+        "q": "Is Tony Stark in Avengers: Doomsday?",
+        "a": "Not as the Iron Man you remember — but a Tony Stark variant arrives on Battleworld in an escape pod in the film's closing moments. Robert Downey Jr. plays Doctor Doom throughout, so the sequel is explicitly set up for Downey's villain to face Downey's hero."
+      },
+      {
+        "q": "What is Battleworld?",
+        "a": "Battleworld is the patchwork planet Doom creates from fragments of the destroyed multiverse — a single world stitched together from dead realities, ruled by Doom as God Emperor with a brainwashed Fantastic Four as his court. It comes directly from the 2015 Secret Wars comics and will be the setting of the next film."
+      },
+      {
+        "q": "Why is Avengers: Doomsday dedicated to Patrick Stewart?",
+        "a": "Stewart died in late October 2026 at age 86, and Doomsday is his final film performance as Charles Xavier. The mid-credits slot is a tribute to him rather than a teaser — fittingly poignant given that the X-Men's Earth is destroyed within the story itself."
+      },
+      {
+        "q": "When does Avengers: Secret Wars come out?",
+        "a": "December 17, 2027 — almost exactly one year after Doomsday. The sequel picks up on Battleworld with Doom ruling, the captured heroes in stasis, and Steve Rogers as the one man who remembers the world that was destroyed."
+      }
+    ],
+    "bottomLine": "Doomsday ends with total victory for the villain: the multiverse destroyed, Battleworld raised from its pieces, Doom enthroned as God Emperor, and Steve Rogers imprisoned as the only man who remembers. The mid-credits tribute honors Patrick Stewart; the Infinity Vision post-credits scene points at the Savage Land and the Red Hulk armies of Secret Wars. It's half an ending by design — the other half arrives December 17, 2027."
+  },
+  {
+    "slug": "jumanji-open-world-what-to-know",
+    "type": "guide",
+    "title": "Jumanji: Open World — What to Know Before Your Christmas Cinema Trip",
+    "excerpt": "The final Jumanji breaks the game into the real world. The confirmed cast, premise, homework, and whether it earns opening-weekend tickets — spoiler-free.",
+    "keywords": [
+      "Jumanji Open World",
+      "is Jumanji Open World worth watching",
+      "Jumanji Open World release date",
+      "do I need to watch Jumanji before Open World",
+      "Christmas 2026 family movies"
+    ],
+    "primaryGenre": "adventure",
+    "publishedAt": "2026-12-24T09:00:00.000Z",
+    "author": "film-desk",
+    "readMin": 8,
+    "movieSlugs": [
+      "jumanji-open-world"
+    ],
+    "sections": [
+      {
+        "heading": "What this one is — and why it's the last",
+        "paragraphs": [
+          "Jumanji: Open World opens Christmas Day — December 25 — and it's confirmed as the fifth and final installment of the Jumanji series, closing the modern trilogy that began with Welcome to the Jungle in 2017. Sony is positioning it as the big family event of the holiday corridor, and it arrives with genuine competition for your Christmas budget: this is a crowded season, so the decision is worth making deliberately.",
+          "This guide is fully spoiler-free and built only from confirmed pre-release information — nobody on this desk claims to have seen it yet, because until Christmas Day there is nothing legitimate to have seen. What we can give you is everything needed to decide whether it earns your holiday cinema trip, and what homework is actually required.",
+          "The premise, confirmed by Sony: this time the game doesn't pull the players in. A heater repair man accidentally triggers the old console, and Jumanji breaks out into the real world — the avatars roaming free in demo mode, the jungle's creatures loose in actual streets."
+        ]
+      },
+      {
+        "heading": "The premise inversion that makes it interesting",
+        "paragraphs": [
+          "Every modern Jumanji film has run on the same engine: people get sucked into a video game and inhabit avatars whose skills and weaknesses don't match their real personalities. That inversion of body and self is where the comedy lives. Open World's twist is to reverse the flow. The game comes to us.",
+          "The confirmed details paint a genuinely funny picture. The avatars — Bravestone, Oberon, Mouse, and Ruby — are loose in reality but stuck in demo mode, meaning they glitch, cycle through wrong voices and abilities, and don't behave like their in-game selves. Bravestone apparently speaks with a Spanish accent at times, which tells you exactly what register of chaos Dwayne Johnson is playing. Meanwhile the jungle itself has come along: giraffes wandering suburbs, a herd of hippopotamuses charging down streets.",
+          "It's the biggest-scale version of the premise the series has attempted, and it's a smart final chapter precisely because it's the inversion — after two films of the game swallowing people, the only place left to go was the game spilling out."
+        ]
+      },
+      {
+        "heading": "Who's in it — the full returning cast",
+        "paragraphs": [
+          "Everyone you'd want is back. Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan return as the four avatars — and the chemistry between those four has always been the actual product, more than any set piece. The real-world players are back too: Alex Wolff as Spencer, Morgan Turner as Martha, Ser'Darius Blain as Fridge, and Madison Iseman as Bethany, with Nick Jonas returning as Seaplane and Awkwafina as Ming Fleetfoot.",
+          "Two returns worth noting specifically. Danny DeVito is back after stealing large portions of The Next Level. And Bonnie Hunt returns as Sarah — a cast addition that reaches all the way back to the original 1995 film, which suggests the finale intends to tie the whole thirty-year series together rather than just the modern trilogy.",
+          "Jake Kasdan directs again — he's made all three modern films, so the tone is in continuity-safe hands — with Henry Jackman scoring and a 126-minute runtime that's brisk for a holiday spectacle."
+        ]
+      },
+      {
+        "heading": "The homework question: what do you actually need to watch first?",
+        "paragraphs": [
+          "The honest answer, in order of importance. The Next Level (2019) is the only near-essential one — Open World's story picks up directly from its ending, with the console in the basement waiting to be triggered. If you're going to watch one film before Christmas, make it that one.",
+          "Welcome to the Jungle (2017) is strongly recommended but not mandatory — it establishes the avatar mechanics, the character voices, and the jokes the new film will riff on. You'll still follow Open World without it, but roughly half the comedy is built on recognition.",
+          "The 1995 Robin Williams original is optional enrichment. Bonnie Hunt's return as Sarah implies connective tissue, and the original is a genuinely good film on its own terms — but treat it as a bonus, not an assignment. Nobody should let homework anxiety talk them out of a Christmas movie. Total homework time for the full modern trilogy: about six hours, all of it easy viewing."
+        ]
+      },
+      {
+        "heading": "Should you go opening weekend, or wait?",
+        "paragraphs": [
+          "Go opening weekend if: you're seeing it with kids, family, or a group — this series' comedy lands measurably better with a crowd; you want the big-screen spectacle, since the creatures-in-the-real-world set pieces are the entire point of the exercise; or you simply have a Christmas Day cinema tradition to feed. This is engineered to be exactly that movie.",
+          "Wait for streaming if: you're a solo viewer who isn't invested in the cast chemistry — the comedy is broad by design and plays flatter alone on a couch; or you're budget-conscious after an expensive year at the multiplex. Sony Pictures films follow a well-worn path to streaming within a few months, so the wait is measured in weeks, not ages.",
+          "On age suitability: it's rated PG-13, consistent with the series — creature peril, action violence, and the usual Hart-and-Black innuendo-adjacent banter that goes over younger kids' heads. Families who were fine with the previous two films can expect the same register. One structural note: as the final installment, expect the marketing's emotional beats — goodbyes, legacy callbacks — to land on top of the comedy. Bring the crew, expect noise, enjoy the chaos. That's what it's for."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When does Jumanji: Open World come out?",
+        "a": "December 25, 2026 in the United States — Christmas Day — following a Paris premiere on December 12. It's a wide theatrical release with a 126-minute runtime, rated PG-13."
+      },
+      {
+        "q": "Is Jumanji: Open World the last Jumanji movie?",
+        "a": "Yes — it's confirmed as the fifth and final installment of the series, closing the modern trilogy that started with Welcome to the Jungle. Bonnie Hunt's return as Sarah from the 1995 original suggests it aims to wrap up the entire franchise."
+      },
+      {
+        "q": "Do I need to watch the other Jumanji movies first?",
+        "a": "Only The Next Level is close to essential, since Open World continues directly from its ending. Welcome to the Jungle makes the comedy land much better. The 1995 original is optional enrichment — enjoyable, but not required."
+      },
+      {
+        "q": "When will Jumanji: Open World be streaming?",
+        "a": "No streaming date has been announced. Sony theatrical releases typically reach premium digital within one to two months and subscription streaming a few months after that, so realistically expect it at home in early-to-mid 2027."
+      },
+      {
+        "q": "Is Jumanji: Open World suitable for young kids?",
+        "a": "It's PG-13 — creature action and peril plus comedy aimed slightly over young kids' heads, the same register as the previous two films. If your kids handled Welcome to the Jungle comfortably, expect the same here."
+      }
+    ],
+    "bottomLine": "Jumanji: Open World is the final chapter and knows it — the game invades reality, the full cast returns including Bonnie Hunt reaching back to 1995, and the whole thing is engineered as a Christmas Day crowd event. Watch The Next Level first if you can, go with a group if you're going, and don't stress the homework. If you're solo and lukewarm on the series, the streaming wait is short."
+  },
+  {
+    "slug": "netflix-2026-most-watched",
+    "type": "roundup",
+    "title": "The 20 Movies and Shows Everyone Actually Watched on Netflix in 2026",
+    "excerpt": "Netflix's official year-end data is out. What's worth your holiday catch-up time — and what the list reveals about how we watch now.",
+    "keywords": [
+      "most watched Netflix 2026",
+      "best Netflix movies 2026",
+      "Netflix top 10 2026",
+      "what to watch on Netflix",
+      "Netflix year end 2026"
+    ],
+    "primaryGenre": "drama",
+    "publishedAt": "2026-12-24T10:00:00.000Z",
+    "author": "film-desk",
+    "readMin": 11,
+    "movieSlugs": [],
+    "seriesSlugs": [],
+    "sections": [
+      {
+        "heading": "The list that ends the arguments",
+        "paragraphs": [
+          "Every December, Netflix does something it resists doing the rest of the year: it tells the truth. The streamer's official most-watched list for 2026 — ten films and ten series, based on global viewership through the end of November — is out, and it's the closest thing streaming has to a box office chart. If your year-end involves downtime and a backlog guilt complex, this is the correct catch-up order.",
+          "A quick note on method before the list, because it matters: viewing counts run through November, so anything released in December couldn't chart. Series are counted season by season. And the numbers below are minimums, reconstructed from Netflix's weekly top-ten reports — the true figures are higher.",
+          "What's striking about 2026's list isn't any single title. It's the shape: animation dominates the film side, mystery thrillers dominate the series side, and exactly one non-English title cracked the twenty. The monoculture is dead — but the pattern of what replaced it is clearer than ever."
+        ]
+      },
+      {
+        "heading": "The films everyone watched",
+        "paragraphs": [
+          "The crown of 2026 belongs to animation. KPop Demon Hunters — technically a late-2025 release — simply never stopped: 179 million views across 41 weeks in the global top ten, on its way to becoming the most popular Netflix film of all time. But the year's actual biggest original was Swapped, the animated family film that broke Netflix's launch record back in May and finished with 142 million views — number one by a margin that wasn't close.",
+          "The live-action swing that connected hardest was War Machine, the mysterious sci-fi picture that pulled 134 million views in just ten weeks of charting — a faster burn rate than anything else on the list. Behind it: Apex (118 million), The Rip — the Matt Damon and Ben Affleck Miami-cop thriller that was genuinely worth the hype (114 million) — and the animated surprise Thrash (86 million).",
+          "The middle of the list is where the year's texture lives: Voicemails for Isabelle at 84 million, the Adam Scott and Robert De Niro serial-killer thriller The Whisper Man at 82 million (a strong cast carrying a generic mystery — fine background viewing, not essential), plus The Last House and the action entry 72 Hours rounding out the ten. And for the romantics: People We Meet on Vacation, the Emily Henry adaptation, made Netflix's official twenty even if its raw weekly numbers kept it just outside the reconstructed top tier — proof that the romance audience is large, loyal, and still underserved."
+        ]
+      },
+      {
+        "heading": "The series everyone watched",
+        "paragraphs": [
+          "The series chart has a monarch: Bridgerton season four with 130 million views — proof that the show's audience is structurally immune to cast turnover and critic fatigue. But the year's real story is the mystery-thriller industrial complex. Harlan Coben alone placed two series on the list: I Will Find You — which crashed onto Netflix's all-time most-popular ranking — with 115 million, and Run Away. Add the limited series His & Hers (90 million) and the true-crime documentary Death of the Pastor's Wife, and more than half the series list is variations on one promise: someone is lying, and you will not stop until you know who.",
+          "Stranger Things closed its decade in 2026 — ten years, five seasons, one finale that arrived on New Year's Eve and carried deep into this year's chart. Whatever you think of the final season's choices, the numbers confirm what the culture already knew: this was the last true monoculture series Netflix will have for a long time.",
+          "Two more entries deserve singling out. One Piece season two continuing to chart is genuinely remarkable — a live-action manga adaptation that beat the curse and built a durable audience. And Teach You a Lesson, the Korean limited series with 63 million views across ten weeks, was the only non-English title in the twenty — a reminder that the global audience Netflix reports on is not the audience most US coverage writes for."
+        ]
+      },
+      {
+        "heading": "What the list actually tells you",
+        "paragraphs": [
+          "Three lessons, none of them obvious. First: theatrical logic has fully inverted. The films that dominate streaming aren't the ones that dominate cinemas — they're animated family films and mid-budget thrillers, the exact species theaters can no longer support. Streaming didn't kill the mid-budget movie; it moved it.",
+          "Second: velocity matters more than volume. War Machine and Apex posted their numbers in a fraction of the charting time that Swapped needed — opening-weekend physics now apply to streaming, and Netflix programs accordingly. If you wonder why every Netflix original feels engineered for its first weekend, this data is why.",
+          "Third: the monoculture fracture is permanent. In 2022, a single hit could dominate the entire year's conversation. In 2026, the top twenty split across animation, romance, true crime, K-drama, manga adaptation, and mystery thrillers with almost no overlap in audience. There is no longer a thing everyone watched — there are five things, and each of them is somebody's everything."
+        ]
+      },
+      {
+        "heading": "Your holiday catch-up order, honestly ranked",
+        "paragraphs": [
+          "If you have three slots this week: start with Swapped if anyone under fifteen shares your screen — it's the rare family film that earned its numbers honestly. Take The Rip if it's adults only — Affleck and Damon remain incapable of being boring opposite each other, and the Miami-cop-trust-collapse premise sustains. Then War Machine, which is the most interesting blockbuster-scale swing Netflix took all year.",
+          "Series-side, the calculus depends on your tolerance. I Will Find You is the best pure binge of the year — Coben at his most engineered, eight episodes of propulsion. His & Hers is the better-crafted mystery if you prefer atmosphere to velocity. And if you somehow still haven't finished Stranger Things, the cultural window on unspoiled viewing is closing fast — the finale discourse is about to become inescapable year-end content.",
+          "Skip without guilt: The Whisper Man unless De Niro completism compels you — the cast deserved a sharper script. Everything else on the list is at minimum competently engineered for exactly the mood it targets. That's the backhanded compliment and the honest one: nothing in this twenty is art for the ages, but almost all of it is very good at being what it is."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What was the most-watched Netflix movie of 2026?",
+        "a": "By total views, KPop Demon Hunters — a late-2025 release that never left the chart, with 179 million views across 41 weeks. The biggest film actually released in 2026 was Swapped with 142 million views, followed by War Machine at 134 million."
+      },
+      {
+        "q": "What was the most-watched Netflix series of 2026?",
+        "a": "Bridgerton season four with 130 million views, ahead of the Harlan Coben limited series I Will Find You at 115 million. Stranger Things' final season also charted deep into 2026 after its New Year's Eve finale."
+      },
+      {
+        "q": "How does Netflix measure most-watched?",
+        "a": "Netflix counts global views through the end of November, season by season for series, excluding pre-school programming — which means December releases can't make the year-end list. The exact per-title figures are minimums reconstructed from the weekly top-ten reports Netflix publishes."
+      },
+      {
+        "q": "Is The Rip worth watching?",
+        "a": "Yes — it's the rare star vehicle that delivers. Matt Damon and Ben Affleck play Miami cops whose discovery of millions in a stash house corrodes their trust in each other. Tightly engineered, R-rated, and exactly as tense as the premise promises."
+      },
+      {
+        "q": "Why are there so many mystery thrillers on the list?",
+        "a": "Because episodic mystery is the stickiest format in streaming — cliffhangers drive completion rates, completion rates drive the algorithm. Netflix has learned that 'someone is lying' is the closest thing to a universal hook, and 2026's slate was built accordingly."
+      }
+    ],
+    "bottomLine": "Netflix's 2026 was owned by animation (Swapped, KPop Demon Hunters), star-driven thrillers (The Rip, War Machine), and the mystery-series industrial complex (Bridgerton, Coben twice over). For holiday catch-up: Swapped for families, The Rip for adults, I Will Find You for the binge — and don't feel guilty about the rest. The monoculture is gone; these twenty titles are five different audiences' everything."
+  },
+  {
+    "slug": "prime-video-2026-year-guide",
+    "type": "roundup",
+    "title": "Prime Video 2026: The Quiet Giant Year — What to Watch First",
+    "excerpt": "Rings of Power, Blade Runner 2099, Terminal List, and a December ambush — Prime's 2026 was bigger than anyone noticed. The catch-up guide plus early 2027.",
+    "keywords": [
+      "Prime Video 2026",
+      "best shows on Amazon Prime 2026",
+      "new on Prime Video",
+      "what to watch Prime Video",
+      "Blade Runner 2099",
+      "Prime Video January 2027"
+    ],
+    "primaryGenre": "sci-fi",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "author": "film-desk",
+    "readMin": 10,
+    "movieSlugs": [],
+    "seriesSlugs": [],
+    "sections": [
+      {
+        "heading": "The year nobody saw coming",
+        "paragraphs": [
+          "Here's a confession the discourse owes Amazon: while everyone argued about Netflix's twenty and Disney's capes, Prime Video quietly assembled the strongest year in its history. The final quarter of 2026 alone — The Rings of Power's new season in November, Blade Runner 2099 arriving November 25, The Terminal List in October, plus a December ambush of holiday programming — amounts to a slate that, had Netflix released it, would have dominated every entertainment headline for a month.",
+          "Part of the invisibility is structural. Prime Video doesn't publish viewership numbers, doesn't operate a hype machine at Netflix's scale, and inherits a parent company's PR instincts — announce, release, move on. The result is a strange asymmetry: millions of subscribers sitting on content they don't know exists.",
+          "Consider this the corrective. What's actually worth your time from Prime's 2026, in the order you should watch it — plus what's already dated for early 2027, because the pipeline is unusually strong."
+        ]
+      },
+      {
+        "heading": "The flagship tier: essential viewing",
+        "paragraphs": [
+          "Blade Runner 2099 is the year's most ambitious streaming object — a continuation of the Blade Runner film lineage, fifty years past the original's setting, carrying a franchise whose entire identity is patience and dread. It is not fast food. It is, however, the rare extension of sacred intellectual property that understood what it was inheriting. If you watch one Prime original from 2026, this is the one.",
+          "The Lord of the Rings: The Rings of Power returned in November with its most confident season — whatever your position on its earlier wobbles, this is a production that has now spent hundreds of millions of dollars learning its own lessons, and the visual ambition alone justifies the time. Meanwhile The Terminal List continued in October as Prime's most dependable action engine — competence porn of the highest grade, built for exactly the audience that wants it and uninterested in anyone else.",
+          "And because it needs saying: Project Hail Mary — Amazon MGM's biggest theatrical swing of the year, nearly $700 million worldwide — is an Amazon property headed home to Prime Video. If you missed it in March, its streaming arrival is the easiest recommendation on this list: the rare big-budget sci-fi that's both crowd-pleasing and scientifically literate."
+        ]
+      },
+      {
+        "heading": "The December ambush: what's on right now",
+        "paragraphs": [
+          "Prime's holiday month was quietly loaded. Maxton Hall's third and final season premiered December 9 — the German prep-school romance that became an international sleeper hit, closing Ruby and James's story with the Oxford dream on the line. If you're uninitiated, it is exactly what it looks like, executed with unusual sincerity, and its audience is intensely loyal for a reason.",
+          "The Man with the Bag arrived December 2 — Arnold Schwarzenegger as Santa Claus recruiting Alan Ritchson for a holiday heist comedy, a sentence that either sells you completely or doesn't, and honesty compels me to say it knows exactly what it is. Beast Games hit season three. The Devil's Hour returned for its own third season on December 4 for the cult that correctly prizes it. And on December 28, Mortal Kombat II arrives for streaming — days after its theatrical window, an almost unheard-of turnaround.",
+          "Layer in the sports operation — Thursday Night Football, NBA Cup games through the holiday — and you understand Amazon's actual strategy: not a streaming service, a bundling machine. The content keeps you; everything else monetizes you."
+        ]
+      },
+      {
+        "heading": "The deep cuts worth excavating",
+        "paragraphs": [
+          "Carrie, the October series adaptation of King's novel, was the year's most interesting horror experiment on any platform — serialized where the story is usually compressed, patient where the films are operatic. It divided viewers precisely because it refuses to be the movie, which is the strongest compliment available.",
+          "The Institute on MGM+ and The Chosen's continued run round out a genre spread most subscribers never open. And for anime and animation households: Prime's quiet expansion continued all year, with Invincible remaining the crown jewel — season five is already dated for February 17, 2027.",
+          "Worth an honest counter-note: Prime Video's interface remains its worst enemy. Titles you want are buried under titles Amazon wants to rent you, and the ad tier's insertion into previously clean viewing still rankles. The content library in 2026 deserves a better storefront — allocate five minutes of frustration per session and you'll be fine."
+        ]
+      },
+      {
+        "heading": "What's already dated for early 2027",
+        "paragraphs": [
+          "January opens with You Deserve Each Other on the 6th — the adaptation of the beloved revenge-romance novel, positioned as Prime's big winter romantic comedy. Bosch: Start of Watch brings the franchise back on January 10. Criminal — the adaptation of the Ed Brubaker crime comic — lands January 13 and is, for my money, the most promising new series of the winter window: Brubaker's source material is as close to unfilmable-proof as crime comics get.",
+          "February and March stack the genre calendar: Invincible season five on February 17, then Vought Rising — the Boys-verse prequel — on March 3, The Mighty Nein season two on March 24, and The Legend of Vox Machina season five on April 14. If you're a Critical Role household, Prime has effectively built your entire spring.",
+          "The strategic read: Amazon has stopped chasing Netflix's volume game and is instead buying up defined audiences — fantasy, anime, crime, romance — and servicing them with sequel-machine reliability. Based on 2026's evidence, it's working. The quiet giant framing isn't a compliment to Amazon's marketing. It's a description of how little that marketing matters anymore."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the best thing on Prime Video right now?",
+        "a": "For ambition, Blade Runner 2099 — the most confident prestige object Prime has ever released. For pure binge satisfaction, The Terminal List. For families this week, The Man with the Bag — Schwarzenegger as Santa doing a heist comedy, with zero pretension."
+      },
+      {
+        "q": "Is Project Hail Mary on Prime Video yet?",
+        "a": "It's an Amazon MGM theatrical film from March 2026 — nearly $700 million worldwide — and as an Amazon property it's headed to Prime Video rather than any rival service. If you missed it theatrically, it should be the first thing you queue when it lands."
+      },
+      {
+        "q": "When does Invincible season 5 come out?",
+        "a": "February 17, 2027 — confirmed in Amazon's press listings. Vought Rising, the Boys-verse prequel, follows on March 3, with The Mighty Nein season two on March 24."
+      },
+      {
+        "q": "Is Mortal Kombat II streaming on Prime?",
+        "a": "Yes — it arrives on Prime Video December 28, 2026, an unusually fast turnaround from its theatrical window. One of the more aggressive early-streaming moves of the year."
+      },
+      {
+        "q": "Do I need a separate subscription for MGM+ titles?",
+        "a": "Yes — MGM+ series like The Institute sit behind their own add-on subscription inside Prime Video. It's part of the platform's most frustrating habit: mixing included content with rental and add-on inventory. Check the 'included with Prime' label before committing to anything."
+      }
+    ],
+    "bottomLine": "Prime Video's 2026 was the strongest in its history — Blade Runner 2099, Rings of Power, Terminal List, a December slate that ambushed the holidays, and Mortal Kombat II landing December 28. Start with 2099, catch Project Hail Mary when it lands, and mark February 17 for Invincible. The quiet giant framing is real: the year's best-stocked service is the one nobody talks about."
+  },
 ];

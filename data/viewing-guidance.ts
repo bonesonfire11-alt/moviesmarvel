@@ -24,6 +24,18 @@ export const recommendationLabels: Record<RecommendationLabel, string> = {
 };
 
 export const movieGuidance: Record<string, ViewingGuidance> = {
+  "jumanji-open-world": {
+    recommendation: "recommended",
+    mood: ["rowdy", "comic", "spectacle-driven", "warm"],
+    intensity: "moderate",
+    timeCommitment: "One 126-minute crowd film; best with a group",
+    rewatchValue: "medium",
+    watchIf: ["You enjoyed Welcome to the Jungle or The Next Level", "You want a Christmas crowd-pleaser for mixed ages", "You like comedy built on cast chemistry more than plot"],
+    skipIf: ["You want a tight, original story rather than a finale", "Broad video-game comedy wears on you", "You are watching alone and lukewarm on the series"],
+    contentNotes: ["creature peril", "action violence", "mild innuendo in comic banter"],
+    similarSlugs: ["jurassic-park", "everything-everywhere-all-at-once"],
+  },
+
   dune: {
     recommendation: "essential",
     mood: ["epic", "patient", "political", "immersive"],

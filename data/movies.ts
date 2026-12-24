@@ -556,6 +556,43 @@ export const movies: Movie[] = [
     "#38bdf8"
   ]
 },
+  {
+    "slug": "jumanji-open-world",
+    "title": "Jumanji: Open World",
+    "year": 2026,
+    "director": "Jake Kasdan",
+    "cast": [
+      "Dwayne Johnson",
+      "Jack Black",
+      "Kevin Hart",
+      "Karen Gillan"
+    ],
+    "runtimeMinutes": 126,
+    "certificate": "PG-13",
+    "genres": [
+      "adventure",
+      "comedy",
+      "fantasy",
+      "action"
+    ],
+    "franchise": "Jumanji",
+    "logline": "Jumanji breaks out of its console and into the real world, with the avatars loose in demo mode and the jungle's creatures loose in our streets.",
+    "synopsis": "The fifth and final Jumanji film picks up after The Next Level when a heater repair man accidentally triggers the console containing the Jumanji video game. This time the game doesn't pull anyone in — it breaks out. Bravestone, Oberon, Mouse and Ruby roam the real world stuck in demo mode, glitching into the wrong voices and abilities, while the jungle's animals spill into town.",
+    "whyWatch": "The final chapter of the trilogy inverts the premise: instead of players trapped in the game, the game is trapped in reality — and the Johnson-Black-Hart-Gillan comedy engine gets one last, biggest stage.",
+    "editorialScore": 7.2,
+    "verdict": "A big-hearted Christmas crowd-pleaser that closes the modern trilogy with its most chaotic premise — best experienced with a full theater.",
+    "keywords": [
+      "Jumanji Open World",
+      "Jumanji 2026",
+      "final Jumanji movie",
+      "Christmas 2026 movies"
+    ],
+    "palette": [
+      "#166534",
+      "#1c1917",
+      "#fbbf24"
+    ]
+  },
 ];
 
 export function getMovie(slug: string) {

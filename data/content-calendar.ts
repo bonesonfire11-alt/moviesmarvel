@@ -115,7 +115,7 @@ export const releaseCoveragePlans: ReleaseCoveragePlan[] = [
     tasks: [
       { stage: "pre-release", status: "not-needed", workingTitle: "What to Know Before Avengers: Doomsday", notes: "The ideal pre-release window has passed; do not backdate a guide." },
       { stage: "release-day", status: "planned", workingTitle: "Skip or Stream: Avengers: Doomsday", notes: "Publish only after verified viewing. Otherwise use a clearly labeled who-should-see-it-first decision guide." },
-      { stage: "spoiler-window", status: "planned", workingTitle: "Avengers: Doomsday Ending Explained", notes: "Hold spoiler specifics out of metadata and headings." },
+      { stage: "spoiler-window", status: "published", workingTitle: "Avengers: Doomsday Ending Explained", articleSlug: "avengers-doomsday-ending-explained", notes: "Published 2026-12-24." },
       { stage: "follow-up", status: "planned", workingTitle: "What to Watch After Avengers: Doomsday", notes: "Connect superhero scale with practical-craft and ensemble alternatives rather than only comic-book titles." },
       { stage: "evergreen-update", status: "planned", workingTitle: "Superhero and franchise-entry guide refresh", notes: "Create or update a hub only if there is enough substantial Marvel-adjacent coverage; do not force a thin franchise page." },
     ],
@@ -222,7 +222,7 @@ export const releaseCoveragePlans: ReleaseCoveragePlan[] = [
     audience: "Holiday family and group audiences deciding whether the franchise formula still justifies theatrical scale.",
     tasks: [
       { stage: "pre-release", status: "not-needed", workingTitle: "Jumanji: Open World homework check", notes: "The ideal pre-release window has passed; avoid backward-looking filler." },
-      { stage: "release-day", status: "planned", workingTitle: "Is Jumanji: Open World Worth a Christmas Cinema Trip?", notes: "Group suitability and theatrical spectacle matter more than solitary streaming value." },
+      { stage: "release-day", status: "published", workingTitle: "Is Jumanji: Open World Worth a Christmas Cinema Trip?", articleSlug: "jumanji-open-world-what-to-know", notes: "Published 2026-12-24 as pre-release decision guide ahead of Christmas Day opening." },
       { stage: "spoiler-window", status: "planned", workingTitle: "Jumanji: Open World Ending Explained", notes: "Only publish if verified viewing and audience demand justify it." },
       { stage: "follow-up", status: "planned", workingTitle: "What to Watch After Jumanji: Open World", notes: "Use family adventure, game-world premises, and crowd-pleasing spectacle connections." },
       { stage: "evergreen-update", status: "planned", workingTitle: "Jumanji and family-adventure guide update", notes: "Do not create a franchise hub unless there is enough substantial coverage." },

@@ -74,8 +74,8 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
     dateCreated: String(movie.year),
     description: movie.logline,
     director: { "@type": "Person", name: movie.director },
-    actor: movie.cast.map((name) => ({ "@type": "Person", name })),
-    genre: movie.genres.map((genre) => getGenre(genre)?.name ?? genre),
+    actor: movie.cast.map((name: string) => ({ "@type": "Person", name })),
+    genre: movie.genres.map((genre: string) => getGenre(genre)?.name ?? genre),
     contentRating: movie.certificate,
     duration: `PT${Math.floor(movie.runtimeMinutes / 60)}H${movie.runtimeMinutes % 60}M`,
     image: movie.image ? absoluteUrl(movie.image) : undefined,
@@ -108,7 +108,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
             </div>
             <div className="flex flex-col justify-center">
               <div className="flex flex-wrap items-center gap-2">
-                {movie.genres.map((genreSlug) => {
+                {movie.genres.map((genreSlug: string) => {
                   const genre = getGenre(genreSlug);
                   return (
                     <Link key={genreSlug} href={`/genres/${genreSlug}`} className="rounded-full border border-white/10 px-3 py-1.5 text-xs font-black text-zinc-300 hover:border-amber-300/40 hover:text-amber-200">
