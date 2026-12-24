@@ -18,7 +18,7 @@ export function SpoilerGate({ children, label = "Reveal spoiler analysis" }: { c
   }
   return (
     <div className="relative overflow-hidden rounded-2xl border border-rose-300/25 bg-rose-300/[0.045]">
-      <div className="pointer-events-none select-none opacity-25 blur-md" aria-hidden="true">{children}</div>
+      <div className="pointer-events-none max-h-72 select-none overflow-hidden opacity-25 blur-md [mask-image:linear-gradient(to_bottom,black_30%,transparent_95%)]" aria-hidden="true">{children}</div>
       <div className="absolute inset-0 flex items-center justify-center bg-zinc-950/72 p-6 backdrop-blur-sm">
         <div className="max-w-md text-center">
           <p className="text-xs font-black uppercase tracking-[0.2em] text-rose-200">Spoiler boundary</p>
