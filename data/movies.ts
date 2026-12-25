@@ -28,6 +28,74 @@ export interface Movie {
 
 export const movies: Movie[] = [
   {
+    slug: "encanto",
+    image: "/img/titles/encanto.jpg",
+    title: "Encanto",
+    year: 2021,
+    director: "Jared Bush and Byron Howard",
+    cast: ["Stephanie Beatriz","María Cecilia Botero","John Leguizamo","Jessica Darrow"],
+    runtimeMinutes: 102,
+    certificate: "PG",
+    genres: ["animation","fantasy","comedy"],
+    logline: "In a magical Colombian household where everyone receives a gift, the one granddaughter without powers may be the family's only hope when the magic begins to fail.",
+    synopsis: "The Madrigal family lives in a living house in the Colombian mountains, each member granted a magical gift at their door ceremony — strength, healing, prophecy, flowers. Mirabel is the exception, and therefore the only one watching clearly when the magic starts cracking. Disney's musical is really a family drama in enchanted form: intergenerational trauma, impossible expectations, and the cost of being the strong one — with Lin-Manuel Miranda songs that became a generational phenomenon.",
+    whyWatch: "Because 'We Don't Talk About Bruno' was only the surface — underneath the phenomenon is one of Disney's most emotionally precise family films.",
+    editorialScore: 8.3,
+    verdict: "Disney's best animated film of the modern era — a family-systems drama disguised as a magical musical.",
+    keywords: ["Encanto","We Don't Talk About Bruno","Encanto Disney","Mirabel Madrigal","best animated film 2021"],
+    palette: ["#e8a05c","#140e08","#f5d8a8"],
+    deepDive: [
+          {
+                "heading": "The miracle is the family, not the magic",
+                "paragraphs": [
+                      "Encanto's structural insight is that the magic is not the subject — it is the pressure. Every gift is a role the family system assigns: Luisa's strength is the burden of never being allowed to be weak, Isabela's perfection is a performance of effortless grace that crushes her, and Abuela's protection of the miracle is revealed as the family's original wound, the trauma of displacement passed down as expectation. Mirabel's giftlessness is the film's quiet thesis: the person the system fails is often the only one who can see it.",
+                      "The craft is total. The casita is animation's best piece of architecture-as-character since Howl's castle, the Colombian cultural specificity is inhabited rather than decorative, and the Miranda soundtrack embeds character revelation inside songs so dense they reward dozens of listens — Bruno's exclusion is explained entirely in the lyrics people were too busy singing to parse."
+                ]
+          },
+          {
+                "heading": "Honest measure of the phenomenon",
+                "paragraphs": [
+                      "The honest caveats are modest. The film's resolution is fast — Abuela's reckoning arrives with a swiftness that slightly undercuts the decades of damage the film so carefully establishes, and the magic's restoration sidesteps the harder question of whether the family should depend on it at all. Some viewers reasonably note that the central metaphor — intergenerational trauma explained — is rendered almost too legibly, with characters articulating their arcs rather than simply living them.",
+                      "But the film's cultural impact is the verdict that matters: 'We Don't Talk About Bruno' became the biggest Disney song in a generation because the film underneath it earned the audience's obsession. Encanto is that rarest thing — a family film that treats family as the actual subject, executed with joy rather than sermon. It will be watched for decades."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "inside-out-2",
+    image: "/img/titles/inside-out-2.jpg",
+    title: "Inside Out 2",
+    year: 2024,
+    director: "Kelsey Mann",
+    cast: ["Amy Poehler","Maya Hawke","Kensington Tallman","Ayo Edebiri"],
+    runtimeMinutes: 96,
+    certificate: "PG",
+    genres: ["animation","comedy","adventure"],
+    logline: "Riley turns thirteen, and headquarters is stormed by new emotions — led by Anxiety — who bottle up the old ones and rebuild her sense of self.",
+    synopsis: "Pixar's sequel to one of its most beloved films returns to the mind of Riley, now facing puberty and a weekend hockey camp that will decide her social future. When Anxiety arrives — with Envy, Embarrassment, and Ennui in tow — the original emotions are literally suppressed, and the film becomes a portrait of what adolescence does to the self: the belief system built in childhood dismantled and reconstructed under new management. It became the highest-grossing animated film of all time.",
+    whyWatch: "Because Pixar's sequel does the impossible — it deepens the original's emotional architecture rather than merely repeating it, and Anxiety is the studio's best new character in a decade.",
+    editorialScore: 8.4,
+    verdict: "A worthy heir to a perfect film — not as seamless, but emotionally true in ways that matter enormously to the audience that needs it.",
+    keywords: ["Inside Out 2","Inside Out 2 emotions","Anxiety Inside Out","Pixar Inside Out 2","highest grossing animated film"],
+    palette: ["#f0b05c","#12100c","#f8e0b0"],
+    deepDive: [
+          {
+                "heading": "Anxiety as the honest antagonist",
+                "paragraphs": [
+                      "Inside Out 2's central achievement is refusing the villain structure: Anxiety is not wrong. Maya Hawke's performance — jittery, brilliant, genuinely trying to help — embodies the film's insight that anxiety is protection mutated into control, and the sequences of Riley's panic attack are rendered with a physical accuracy that has already made the film a teaching tool for actual adolescents. The architecture of the mind expands brilliantly: the belief system as crystalline threads, the sense of self as a growing structure that can be hijacked and rebuilt — the sequel's central metaphor is more sophisticated than the original's.",
+                      "The comedy lands at the original's level. Ennui's teenage boredom-operating-the-console-by-phone is the decade's most economical joke about adolescence, and Embarrassment's hoodie-bound silence carries genuine pathos in a single design decision."
+                ]
+          },
+          {
+                "heading": "Honest measure against perfection",
+                "paragraphs": [
+                      "The honest comparison is unavoidable: the first Inside Out is one of Pixar's perfect films, and the sequel does not reach that altitude. The original emotions spend much of the film on a journey-structure that recycles the first film's geography rather than inventing new interior territory. Some of the new emotions are thinner than the premises they carry — Envy especially is a single joke repeated. And the resolution, while emotionally correct, arrives with the compression of a film doing two films' worth of architecture in ninety-six minutes.",
+                      "But the verdict comes from the audience the film is actually for: a generation of teenagers now has a vocabulary for what anxiety feels like from the inside, delivered through the most-watched animated film ever made. That is not a minor cultural service. Inside Out 2 is Pixar's best sequel since Toy Story 3, and the rare blockbuster whose emotional honesty grows in retrospect."
+                ]
+          }
+    ],
+  },
+  {
     slug: "dune",
     image: "/img/titles/dune.jpg",
     title: "Dune",

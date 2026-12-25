@@ -33,6 +33,756 @@ export interface Series {
 
 export const series: Series[] = [
   {
+    slug: "foundation",
+    image: "/img/titles/foundation.jpg",
+    title: "Foundation",
+    startYear: 2021,
+    status: "ongoing",
+    creator: "David S. Goyer and Josh Friedman",
+    network: "Apple TV+",
+    seasons: 3,
+    episodes: 30,
+    certificate: "TV-14",
+    genres: ["sci-fi","drama","adventure"],
+    cast: ["Jared Harris","Lee Pace","Lou Llobell","Leah Harvey","Laura Birn"],
+    logline: "A mathematician predicts the fall of a galactic empire spanning millennia — and builds a foundation to shorten the darkness that follows.",
+    synopsis: "Isaac Asimov's 'unfilmable' novels become television's most ambitious science fiction epic: Hari Seldon's psychohistory — mathematics that predicts the behavior of trillions — proves the Empire is dying. Exiled to the edge of the galaxy, the Foundation must preserve civilization's knowledge through a thirty-thousand-year dark age, while the Empire's genetic dynasty of cloned emperors faces the obsolescence built into their own design. The series spans centuries, abandons its own cast, and treats time as its true protagonist.",
+    whyWatch: "Because nothing else on television is attempting science fiction at this scale — centuries of story, genuine ideas, and production values that finally match the genre's ambition.",
+    editorialScore: 8.1,
+    verdict: "Uneven, magnificent, and utterly unique — the genre's grandest canvas, rewarding the patience it demands.",
+    keywords: ["Foundation","Foundation Apple TV","Asimov series","Hari Seldon","Foundation season 4"],
+    palette: ["#8c9ac8","#080a12","#d0d8f0"],
+    deepDive: [
+          {
+                "heading": "Time as the protagonist",
+                "paragraphs": [
+                      "Foundation's radical structural commitment is its defining feature: characters die, decades pass, entire civilizations rise in the gaps between episodes. This is fidelity to Asimov in the deepest sense — the novels were never about individuals but about civilizational forces, and the series honors that by making the Empire's genetic dynasty its only continuity: Lee Pace, Terrence Mann, and Cassian Bilton as the same emperor at different ages, an institutional character unlike anything else in television. Pace's Brother Day — magnificent, vain, increasingly aware that he is a photocopy of a photocopy — is the series' towering performance.",
+                      "The production design operates at a scale no other television science fiction attempts: Trantor's kilometer-high urbanity, the jump ships' singularity drives, the imperial architecture of a culture built on its own replication. This is what streaming budgets were promised to deliver, and Foundation actually delivers it."
+                ]
+          },
+          {
+                "heading": "Honest measure of ambition's cost",
+                "paragraphs": [
+                      "The honest caveats track exactly with the ambition. The adaptation departs substantially from Asimov's text — necessarily, since the novels are largely dialogue-free idea-histories, but purists should know the Foundation plotlines are substantially invented. The psychic and mystical elements the series adds sit uneasily beside the source's rationalism. Individual episodes can feel rushed or sprawling by turns, and the emotional throughlines sometimes get lost in the centuries — viewers need tolerance for investing in characters the timeline will abandon.",
+                      "But the verdict stands on the scope of the attempt: in an era when science fiction television mostly means franchise extension, Foundation is the genuine article — big-idea science fiction about mathematics, empire, and time itself, executed at a scale the genre has never before reached on screen. For viewers who want television to attempt the impossible: essential. For those who need close character continuity: approach with patience."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "pachinko",
+    image: "/img/titles/pachinko.jpg",
+    title: "Pachinko",
+    startYear: 2022,
+    status: "ongoing",
+    creator: "Soo Hugh",
+    network: "Apple TV+",
+    seasons: 2,
+    episodes: 16,
+    certificate: "TV-MA",
+    genres: ["drama"],
+    cast: ["Youn Yuh-jung","Kim Min-ha","Lee Min-ho","Jin Ha"],
+    logline: "Four generations of a Korean family endure Japanese occupation, wartime survival, and immigrant life in Japan — anchored by the woman who refused to be erased.",
+    synopsis: "Min Jin Lee's novel becomes a sweeping bilingual epic: Sunja, born in occupied Korea, survives poverty, a forbidden love, and a marriage of necessity to build a life in a Japan that will never accept her as Japanese. The series braids timelines — young Sunja's survival and her grandson Solomon's 1989 reckoning with what the family sacrificed — across decades of discrimination, resilience, and the pachinko parlors that become the community's improbable economy. It is one of the most beautiful series ever made, in every sense.",
+    whyWatch: "Because it is television as literature — the most emotionally complete multigenerational epic of the streaming era, performed in Korean and Japanese with full confidence in its audience.",
+    editorialScore: 9,
+    verdict: "A masterpiece of patience — the rare adaptation that deepens its source, and one of Apple TV+'s crown jewels.",
+    keywords: ["Pachinko","Pachinko Apple TV","Pachinko series","Min Jin Lee","best Apple TV series"],
+    palette: ["#c8a85c","#12100a","#e8ddb8"],
+    deepDive: [
+          {
+                "heading": "The epic of the overlooked",
+                "paragraphs": [
+                      "Pachinko's radical ambition is scale applied to people history ignores: the Zainichi Koreans who built lives in a country that spent a century refusing them citizenship, dignity, or memory. Soo Hugh's adaptation makes the structural gamble of braiding timelines rather than chronicling linearly — young Sunja and old Sunja existing simultaneously on screen — and the effect is the novel's thesis made visual: the past is not past; it is the ground every generation stands on. The opening title sequence alone — the cast dancing in the pachinko parlor across time — is one of the great title sequences in television history, joy as defiance.",
+                      "The performances anchor everything. Youn Yuh-jung's elder Sunja carries six decades in her stillness; Kim Min-ha's young Sunja builds the woman we will recognize in the elder's silences. The series films food, water, and labor with a reverence that turns survival into liturgy — the rice scene in season one, episode after episode of women feeding families as acts of resistance."
+                ]
+          },
+          {
+                "heading": "Honest measure of a demanding masterpiece",
+                "paragraphs": [
+                      "The honest caveats concern access, not quality. The braided timeline requires attention — the series does not signpost, and casual viewing will confuse generations. The pace is novelistic; viewers needing incident-per-minute will find long stretches of quiet accumulation. Solomon's 1989 thread, though essential thematically, is the less immediately gripping of the two braids. And the subject matter — discrimination, poverty, war — is emotionally taxing in ways the beauty of the photography does not soften.",
+                      "But the verdict is unqualified: Pachinko is what prestige television keeps claiming to be and so rarely is — genuinely literary, genuinely cinematic, genuinely about something. It treats its audience as adults capable of subtitles, silence, and sorrow, and repays them with one of the most complete emotional experiences the medium has offered in years. If Apple TV+ produced nothing else of note, this would justify the service."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "masters-of-the-air",
+    image: "/img/titles/masters-of-the-air.jpg",
+    title: "Masters of the Air",
+    startYear: 2024,
+    endYear: 2024,
+    status: "limited",
+    creator: "John Shiban and John Orloff",
+    network: "Apple TV+",
+    seasons: 1,
+    episodes: 9,
+    certificate: "TV-MA",
+    genres: ["drama","adventure"],
+    cast: ["Austin Butler","Callum Turner","Anthony Boyle","Barry Keoghan"],
+    logline: "The bomber crews of the 100th Bomb Group fly the most dangerous missions of World War II — daylight over Germany, in unpressurized aluminum, at survival rates that defied belief.",
+    synopsis: "The third of the Spielberg-Hanks war epics after Band of Brothers and The Pacific follows the 'Bloody Hundredth' through the air war over Europe: the missions where a crewman's odds of completing a tour were one in four. From the frozen hell of high-altitude bombing runs to POW camps and the march west, the series adapts Donald Miller's history into nine episodes of staggering aerial spectacle and attrition. The true subject is not heroism but endurance — what it cost young men to keep climbing back into the aircraft.",
+    whyWatch: "Because the aerial sequences are the finest combat footage ever produced for television, and the series earns its place beside its legendary predecessors.",
+    editorialScore: 8.4,
+    verdict: "A worthy heir to Band of Brothers — technically overwhelming, emotionally cumulative, occasionally more reverent than probing.",
+    keywords: ["Masters of the Air","100th Bomb Group","Masters of the Air Apple","Band of Brothers sequel","best war series"],
+    palette: ["#8ca8b8","#0a0f12","#d8e5ec"],
+    deepDive: [
+          {
+                "heading": "The air war rendered honest",
+                "paragraphs": [
+                      "Masters of the Air's achievement is making the audience understand the specific nightmare of the daylight bombing campaign: cold so severe flesh froze to metal, flak thick enough to walk on, fighters arriving too fast to track, and the arithmetic — twenty-five missions to complete a tour, odds that made each takeoff a statistical suicide. The aerial sequences are a technical triumph: entire bomber formations rendered in horrifying clarity, flak fields as weather systems of shrapnel, and the quiet horror of watching aircraft simply stop being there. Television has never put viewers inside combat this completely.",
+                      "Anthony Boyle's Harry Crosby — the navigator chronicling the group while airsickness and war corrode him — provides the series its necessary interiority, and the middle episodes' POW material widens the scope beyond the cockpit into the war's true geography of endurance."
+                ]
+          },
+          {
+                "heading": "Honest measure against the standard",
+                "paragraphs": [
+                      "The honest comparison is unavoidable: Band of Brothers cast a longer shadow than any war series can escape, and Masters of the Air does not fully match its predecessor's character density — the crews blur together in ways the older series avoided, partly because the casualties were so constant that attachment was the enemy. Some dialogue leans on era-typical heroism at the cost of the ambivalence the best modern war drama achieves. The finale's compressed ending treats liberation as montage.",
+                      "But the series earns its reverence honestly: these were twenty-year-olds asked to sustain casualty rates beyond any other branch of the war, and the series honors them not with glory but with duration — making you feel what it meant to climb back aboard after watching your friends not return. As a piece of popular history it performs a genuine service: the air war over Europe has never been this visible. Essential viewing for anyone the Band of Brothers lineage has ever mattered to."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "the-morning-show",
+    image: "/img/titles/the-morning-show.jpg",
+    title: "The Morning Show",
+    startYear: 2019,
+    status: "ongoing",
+    creator: "Kerry Ehrin",
+    network: "Apple TV+",
+    seasons: 3,
+    episodes: 30,
+    certificate: "TV-MA",
+    genres: ["drama"],
+    cast: ["Jennifer Aniston","Reese Witherspoon","Steve Carell","Billy Crudup","Nicole Beharie"],
+    logline: "A morning news empire implodes when its beloved anchor is exposed as a predator — and everyone who enabled him must decide what they're willing to become.",
+    synopsis: "Apple TV+'s flagship series opens with the firing of Mitch Kessler for sexual misconduct and follows the wreckage through American media power: his co-anchor Alex Levy fighting for the throne she compromised herself to keep, insurgent reporter Bradley Jackson weaponizing her own outsider rage, and network executive Cory Ellison treating the chaos as opportunity. Across three seasons the series absorbs the media convulsions of the era — #MeToo, COVID, racial reckoning, tech-money capture of journalism — into a glossy, ferocious melodrama about power in the attention economy.",
+    whyWatch: "For Aniston and Witherspoon at career-peak ferocity and Billy Crudup's Cory — one of television's great original creations, a chaos agent in a bespoke suit.",
+    editorialScore: 7.9,
+    verdict: "Glossy, ferocious, and gloriously uneven — prestige soap operating at full power, with performances that transcend the writing's wobbles.",
+    keywords: ["The Morning Show","Morning Show Apple TV","Jennifer Aniston series","Cory Ellison","Morning Show season 4"],
+    palette: ["#c8b05c","#121008","#ece0b0"],
+    deepDive: [
+          {
+                "heading": "Prestige soap at full voltage",
+                "paragraphs": [
+                      "The Morning Show's honest genre is melodrama — and the series is at its best when it owns that completely. The writing oscillates between genuinely sharp institutional observation and soap-operatic excess, sometimes within a single scene, but the performances consistently elevate the material into something compulsive. Aniston's Alex Levy is the role of her career: entitlement, terror, talent, and self-deception fused into a portrait of a woman who cannot tell where the industry ends and she begins. Witherspoon's Bradley is the perfect irritant — conviction as a weapon wielded by someone with nothing to lose.",
+                      "And then there is Billy Crudup's Cory Ellison: part executive, part trickster god, delivering the most purely pleasurable performance in the series — a man who treats corporate catastrophe as jazz. The show's finest episodes are built around him realizing the game has changed before anyone else does."
+                ]
+          },
+          {
+                "heading": "Honest accounting of the wobbles",
+                "paragraphs": [
+                      "The honest caveats are substantial and have divided critics since the premiere. The series' topicality is also its weakness: it absorbs cultural convulsions faster than it can metabolize them, and seasons sometimes read as a dramatized timeline of discourse rather than a coherent story. Characters swerve in service of plot — Alex especially can feel rewritten season to season. The Mitch material, necessary as the inciting wound, has been criticized for both excess sympathy and insufficient accountability, sometimes simultaneously.",
+                      "But the series' flaws are the price of its ambition — it is attempting to dramatize the media's own convulsions while they are still happening, inside a soap engine that never stops moving. Taken on those terms, it is consistently addictive television with three of the best performances anywhere in streaming, and Crudup alone justifies the subscription. Approach it as prestige melodrama rather than media criticism, and it delivers completely."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "jack-ryan",
+    image: "/img/titles/jack-ryan.jpg",
+    title: "Jack Ryan",
+    startYear: 2018,
+    endYear: 2023,
+    status: "ended",
+    creator: "Carlton Cuse and Graham Roland",
+    network: "Prime Video",
+    seasons: 4,
+    episodes: 30,
+    certificate: "TV-MA",
+    genres: ["action","thriller","crime"],
+    cast: ["John Krasinski","Wendell Pierce","Abbie Cornish","Michael Kelly"],
+    logline: "A CIA analyst who'd rather stay behind a desk keeps getting pulled into the field as the threats escalate from terrorist cells to state-level conspiracies.",
+    synopsis: "Tom Clancy's analyst-hero reimagined for the streaming era: Jack Ryan starts as a financial-crimes desk jockey tracking suspicious transactions and ends up spanning terror networks, Venezuelan politics, Russian black sites, and election-season conspiracy. Krasinski's Ryan is deliberately unflashy — a man whose superpower is doing the reading — and the series builds each season as a self-contained geopolitical thriller with escalating personal cost.",
+    whyWatch: "Because it is the most reliable spy-thriller franchise in streaming — four complete seasons of competent, propulsive Clancy mechanics without a weak season.",
+    editorialScore: 7.7,
+    verdict: "The workhorse of streaming thrillers — never transcendent, never bad, and consistently better than it needed to be.",
+    keywords: ["Jack Ryan","Jack Ryan Prime Video","John Krasinski Jack Ryan","Tom Clancy series"],
+    palette: ["#5c7a8c","#0c1014","#b8d0dc"],
+    deepDive: [
+          {
+                "heading": "The analyst as action hero",
+                "paragraphs": [
+                      "Jack Ryan's key adaptation insight was keeping the character's desk jockey soul intact: this is a hero whose primary weapon is pattern recognition, and the series is at its best when the tradecraft is financial — the season-one terrorism financing chain is genuinely well-constructed television, tension built from spreadsheet logic rather than firepower. Krasinski plays Ryan as fundamentally decent in a genre full of cynics, and the contrast with Wendell Pierce's Greer — a man the institution used up — gives the seasons their moral texture.",
+                      "Season one's Suleiman is still the series' best villain: constructed with genuine interiority, a man radicalized by measurable grievances rather than evil essence. The show never again matched that first construction, but it never embarrassed itself either — a consistency almost no streaming thriller franchise can claim across four seasons."
+                ]
+          },
+          {
+                "heading": "The honest measure of competence",
+                "paragraphs": [
+                      "The honest accounting: Jack Ryan is television as reliable machinery. Seasons two and three are functional but formula-reliant — geopolitical backdrop, conspiracy ladder, extraction finale — and the series never attempts the moral complexity of the genre's best (Homeland at its peak, or le Carré generally). Some seasons' politics are simplified to the point of fantasy. Ryan's invulnerability increases with each season, gently eroding the analyst premise.",
+                      "But consistency itself is underrated in a streaming era of cancelled-after-one-season thrillers. Four complete seasons, each self-contained, each ending properly, with season four delivering a genuine conclusion rather than a cancellation fade — Jack Ryan is the rare franchise that respected its audience's investment. For viewers wanting dependable, grown-up spy action without misery-tourism, this is the genre's safest recommendation."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "bosch",
+    image: "/img/titles/bosch.jpg",
+    title: "Bosch",
+    startYear: 2014,
+    endYear: 2021,
+    status: "ended",
+    creator: "Eric Overmyer",
+    network: "Prime Video",
+    seasons: 7,
+    episodes: 68,
+    certificate: "TV-MA",
+    genres: ["thriller","crime","drama"],
+    cast: ["Titus Welliver","Jamie Hector","Amy Aquino","Lance Reddick"],
+    logline: "A relentless LAPD homicide detective works cases the city would rather forget, governed by one rule: everybody counts or nobody counts.",
+    synopsis: "Michael Connelly's Harry Bosch — Vietnam tunnel rat, jazz devotee, institutional irritant — is television's most sustained portrait of a working detective. Across seven seasons, Bosch works the cases that define Los Angeles's underside: the bones in the hills, the murdered boy in the Dumpster, the corrupt task forces, while waging constant war with the department politics that prefer quiet to justice. The series became the longest-running drama in streaming history by never chasing trend — only procedure, patience, and the city itself.",
+    whyWatch: "Because it is the definitive police procedural of the streaming era — seven seasons of craft-obsessed homicide investigation with the best city-as-character since The Wire.",
+    editorialScore: 8.5,
+    verdict: "The great American procedural of its era — unglamorous, unwavering, and quietly essential for seven straight seasons.",
+    keywords: ["Bosch","Bosch Prime Video","Harry Bosch","Bosch Legacy","best detective series"],
+    palette: ["#6a7a8c","#0a0e12","#c0d0e0"],
+    deepDive: [
+          {
+                "heading": "The procedural as literature",
+                "paragraphs": [
+                      "Bosch understood from the pilot that procedure is drama. The cases unfold at investigative speed — evidence arriving out of order, witnesses lying for human rather than plot reasons, breakthroughs earned through door-knocking rather than genius montages. Titus Welliver's Bosch is a masterpiece of minimalism: a man who communicates in silences and obsessions, whose apartment in the hills overlooking the city — glass, jazz vinyl, solitude — is the truest expression of character-in-architecture in television. Los Angeles has never been photographed with more love or less sentimentality.",
+                      "The institutional writing is the secret strength. The LAPD politics — the chiefs, the unions, the command compromises — are dramatized with a specificity rarely attempted since The Wire, and Amy Aquino's Lieutenant Billets and Lance Reddick's Chief Irving build the department into a genuinely inhabited world. The series' famous consistency is the direct product of respecting every layer of its world equally."
+                ]
+          },
+          {
+                "heading": "Honest accounting of seven seasons",
+                "paragraphs": [
+                      "The honest caveats are modest but real. The series' tempo is investigative rather than propulsive — viewers conditioned to streaming's pace-per-minute will find early seasons deliberately slow. Some case resolutions lean on coincidence; the personal-life subplots (Bosch's family) vary in vitality. And the show's unwavering register means it rarely produces the single transcendent episode — its greatness is cumulative rather than peak-driven, which makes it hard to evangelize in clips.",
+                      "But cumulative greatness is the rarest kind. Seven seasons without a bad one, ending exactly when it should — and continuing in Bosch: Legacy, itself worthy — Bosch is the procedural against which streaming-era crime television should be measured. 'Everybody counts or nobody counts' is not a catchphrase; it is the series' entire moral architecture, and it never once betrayed it."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "deadwood",
+    image: "/img/titles/deadwood.jpg",
+    title: "Deadwood",
+    startYear: 2004,
+    endYear: 2006,
+    status: "ended",
+    creator: "David Milch",
+    network: "HBO",
+    seasons: 3,
+    episodes: 36,
+    certificate: "TV-MA",
+    genres: ["crime","drama"],
+    cast: ["Timothy Olyphant","Ian McShane","Molly Parker","Brad Dourif"],
+    logline: "In an outlaw mining camp becoming a town against its will, civilization is invented by murderers, swindlers, and the sheer force of profane necessity.",
+    synopsis: "Deadwood, 1876: a gold-rush camp in illegal territory, no law but leverage. Seth Bullock arrives to sell hardware and becomes the law by accident; Al Swearengen runs the Gem saloon as the camp's shadow government. David Milch's series is the great American civic epic disguised as a western — a study of how community emerges from chaos, told in dialogue of unmatched Shakespearean profanity, with every institution of the coming civilization arriving as a hustle first and an ideal second.",
+    whyWatch: "Because it is one of the three or four greatest television series ever made — language, performance, and theme at a level the medium has rarely touched since.",
+    editorialScore: 9.5,
+    verdict: "A masterpiece cut down too early and partially redeemed by the movie — essential viewing at the absolute summit of the medium.",
+    keywords: ["Deadwood","Deadwood HBO","Al Swearengen","best HBO series","Deadwood movie"],
+    palette: ["#8c7552","#100c08","#dcc9a0"],
+    deepDive: [
+          {
+                "heading": "Civilization invented out loud",
+                "paragraphs": [
+                      "Deadwood's subject is not the West but the invention of order itself: watch a mining camp accidentally assemble every piece of civilization — law, commerce, press, currency, civic ritual — and you understand Milch's thesis, that community is not the opposite of self-interest but its most elaborate expression. Swearengen delivering civic order through criminal enterprise is the American founding myth told honestly. The language is the series' fame and its substance: a profane, densely allusive vernacular that functions like Shakespeare in verse — thought at the speed of speech, power conducted through rhetoric.",
+                      "Ian McShane's Swearengen is simply one of the greatest performances in television history — a murderer the series slowly reveals as the camp's load-bearing moral actor, without ever laundering him. The ensemble around him — Olyphant's volcanic Bullock, Brad Dourif's heartbreaking Doc Cochran, Molly Parker's Alma Garret navigating widowhood as leverage — is without a weak link."
+                ]
+          },
+          {
+                "heading": "The ending that was stolen — honestly measured",
+                "paragraphs": [
+                      "The honest caveat is structural tragedy: HBO cancelled Deadwood after three seasons mid-architecture, and the series ends without resolution — the Hearst storyline deliberately unresolved, the camp's future unwritten. The 2019 film performs partial surgery, delivering closure that is moving but compressed. New viewers should know: you are watching the most brilliant unfinished construction in television history, and the incompletion is itself part of what the series teaches about how civilizations actually work — improvisationally, never as planned.",
+                      "Even truncated, Deadwood belongs in the medium's innermost circle — with The Wire and The Sopranos, the triumvirate of American television's golden age. Its profanity is famous, its difficulty overstated, and its rewards — for any viewer willing to meet the language halfway — total. Nothing before or since has understood America this well while entertaining this hard."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "eighteen-eighty-three",
+    image: "/img/titles/eighteen-eighty-three.jpg",
+    title: "1883",
+    startYear: 2021,
+    endYear: 2022,
+    status: "limited",
+    creator: "Taylor Sheridan",
+    network: "Paramount+",
+    seasons: 1,
+    episodes: 10,
+    certificate: "TV-MA",
+    genres: ["drama","adventure"],
+    cast: ["Sam Elliott","Tim McGraw","Faith Hill","Isabel May"],
+    logline: "The Dutton family's ancestors join a wagon train west across a continent that kills the unprepared — narrated by the daughter who records everything it cost.",
+    synopsis: "Before the Yellowstone ranch existed, the Duttons had to survive getting there. James and Margaret Dutton flee post-Civil War poverty into a wagon train led by the grieving, volcanic Shea Brennan — through river crossings, disease, bandit country, and the lethal indifference of the land itself. Taylor Sheridan's Yellowstone prequel is narrated by Elsa Dutton, whose voiceover — romantic, precise, increasingly disillusioned — turns a survival epic into an elegy. It is the rare prequel that justifies its existence completely.",
+    whyWatch: "Because it is the best thing Taylor Sheridan has ever written — a western of genuine literary ambition, and Sam Elliott's finest late performance.",
+    editorialScore: 8.7,
+    verdict: "A devastating, beautiful one-season epic — the Yellowstone universe's masterpiece and a great western in its own right.",
+    keywords: ["1883","1883 Paramount Plus","Yellowstone prequel","Elsa Dutton","best western series"],
+    palette: ["#b8955c","#141008","#e8d5a8"],
+    deepDive: [
+          {
+                "heading": "The land as the antagonist",
+                "paragraphs": [
+                      "1883's central formal achievement is its antagonist: not a villain but the continent itself — rivers that drown the careless, cold that does not hate you because hate requires noticing you exist. Sheridan strips the western of its romance and rebuilds it as cost-accounting: every mile of the trail is paid for, and the series is relentless about the arithmetic. Sam Elliott's Shea Brennan, a captain grieving his family into the grave while shepherding strangers toward a future he has no use for, is a performance of immense tragic weight — the series' broken heart.",
+                      "Isabel May's Elsa is the masterstroke. Her narration — educated, romantic, then stripped of romance by experience — performs the show's real subject: the conversion of innocence into knowledge at the price of everything. The love story with Sam is the rare screen romance that justifies its tragedy rather than exploiting it, because the series has spent nine episodes teaching you exactly what the land charges for happiness."
+                ]
+          },
+          {
+                "heading": "Honest measure of a complete epic",
+                "paragraphs": [
+                      "The caveats are few but real. Sheridan's writing carries its familiar blind spots — the series' frontier politics are deliberately elemental rather than interrogated, and some episodic threats resolve with convenient speed. The German and immigrant members of the wagon train, so central to the journey's stakes, remain sketched rather than inhabited. And viewers coming from Yellowstone expecting that show's soap-operatic register will find something sterner and sadder.",
+                      "But as a complete construction — ten episodes, one perfect arc, an ending that is both devastating and correct — 1883 is the finest western television since Deadwood. The finale's final sequence, Elsa's narration resolving into the voice of the land itself, is the single most beautiful ending the Sheridan universe has produced or likely will produce. It does not require knowing anything about Yellowstone. It requires only that you can bear to watch something genuinely beautiful die correctly."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "mayor-of-kingstown",
+    image: "/img/titles/mayor-of-kingstown.jpg",
+    title: "Mayor of Kingstown",
+    startYear: 2021,
+    status: "ongoing",
+    creator: "Taylor Sheridan and Hugh Dillon",
+    network: "Paramount+",
+    seasons: 3,
+    episodes: 30,
+    certificate: "TV-MA",
+    genres: ["crime","drama","thriller"],
+    cast: ["Jeremy Renner","Dianne Wiest","Hugh Dillon","Tobi Bamtefa"],
+    logline: "In a town whose only industry is incarceration, the McLusky brothers broker peace between gangs, guards, and the law — a diplomacy measured in body counts.",
+    synopsis: "Kingstown, Michigan exists for one reason: prisons. When the eldest McLusky — the 'mayor' who mediated between inmates, police, and the streets — is murdered, his brother Mike inherits the office nobody elected him to. Taylor Sheridan's darkest series examines incarceration as America's true factory town economics: every institution feeding on the system it claims to control, every truce temporary, every favor a debt. Jeremy Renner's Mike operates in the narrow space where corruption is the only form peacekeeping takes.",
+    whyWatch: "For Renner's best television performance and the most uncompromising examination of the prison economy on American screens — bleak, smart, and uniquely Sheridan.",
+    editorialScore: 7.8,
+    verdict: "Relentlessly grim and genuinely incisive — the prison industrial complex dramatized as company-town tragedy.",
+    keywords: ["Mayor of Kingstown","Mayor of Kingstown Paramount","Jeremy Renner series","Taylor Sheridan Kingstown"],
+    palette: ["#7a8c9a","#0c0f12","#c5d3dd"],
+    deepDive: [
+          {
+                "heading": "The company town of incarceration",
+                "paragraphs": [
+                      "Mayor of Kingstown's insight is economic before it is moral: in Kingstown, the prisons are the industry, so every citizen — guard, dealer, cop, mother — is a kind of employee of incarceration whether they admit it or not. The series dramatizes the prison economy as a closed loop nobody inside can afford to escape, and Mike McLusky's broker role is the perfect vantage: he is simultaneously the system's fixer, its critic, and its product. Renner plays him as exhaustion with a pulse — a man whose competence is indistinguishable from his doom.",
+                      "The series' violence is deliberately industrial rather than operatic: sudden, unglamorous, consequential. Season two's prison riot is among the most harrowing depictions of institutional collapse television has staged — the system's violence finally refusing to stay inside the walls designed for it."
+                ]
+          },
+          {
+                "heading": "Honest accounting of the darkness",
+                "paragraphs": [
+                      "The honest warnings are significant. This is one of the bleakest series in mainstream streaming — the violence is frequent and unflinching, hope is rationed, and the series' worldview, while coherent, can shade into nihilism where corruption reads as the only realism. Some plotting relies on escalation cycles that strain credibility across seasons — the town accumulates more carnage than any Michigan city could plausibly absorb. Character interiority beyond Mike sometimes thin; the women especially are underserved by early seasons.",
+                      "But for viewers who want crime television with an actual subject — not gangster glamour but the machinery of American incarceration — Kingstown is doing work no other series attempts. It is Sheridan at his most politically coherent: the system is the villain, everyone inside it is both victim and instrument, and the only question the show keeps asking is whether managing a machine like that is resistance or collaboration. It never answers cheaply."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "wandavision",
+    image: "/img/titles/wandavision.jpg",
+    title: "WandaVision",
+    startYear: 2021,
+    endYear: 2021,
+    status: "limited",
+    creator: "Jac Schaeffer",
+    network: "Disney+",
+    seasons: 1,
+    episodes: 9,
+    certificate: "TV-PG",
+    genres: ["sci-fi","drama","fantasy"],
+    cast: ["Elizabeth Olsen","Paul Bettany","Kathryn Hahn","Teyonah Parris"],
+    logline: "A grieving Avenger traps an entire town inside a shifting sitcom reality where her dead husband is alive — until the outside world notices.",
+    synopsis: "Wanda Maximoff and Vision are living the American sitcom dream — except Vision is dead, the decade keeps changing, and the laugh track is a cage. The MCU's first Disney+ series opens as a loving recreation of television history, episode by episode moving from I Love Lucy toward the present, while something is clearly wrong beneath the format. The truth — that the perfect life is Wanda's grief made manifest, imposed on the real town of Westview — turns the experiment into one of the strangest and saddest stories Marvel has ever told.",
+    whyWatch: "Because it is the MCU's most formally daring work — a sitcom-history lesson that is secretly a study of grief, and the launchpad for a decade of Marvel stories.",
+    editorialScore: 8.4,
+    verdict: "Marvel's boldest experiment — magnificent in concept and mostly magnificent in execution, with a finale that reverts to formula.",
+    keywords: ["WandaVision","WandaVision explained","Agatha Harkness","Marvel Disney+ series","Scarlet Witch"],
+    palette: ["#c85c5c","#140a0a","#f0d8d8"],
+    deepDive: [
+          {
+                "heading": "Grief in the shape of a laugh track",
+                "paragraphs": [
+                      "WandaVision's opening gambit remains the bravest thing the MCU has attempted: spend multiple episodes inside pitch-perfect sitcom pastiche — the Bewitched era, the Brady era, the Malcolm in the Middle era — trusting that the wrongness seeping through the formats would carry the mystery. It works because the recreation is genuinely loving rather than mocking, and because Olsen plays Wanda's denial as a low-frequency hum beneath the comedy. 'What is grief, if not love persevering' became an instant piece of the culture because the series earned it line by line.",
+                      "The formal experiment is also thematic: Wanda learned what family life was supposed to look like from American sitcoms in war-torn Sokovia, so her grief-construct takes the shape of her only template for happiness. That is genuinely sophisticated character writing inside a franchise not usually known for it, and Kathryn Hahn's Agatha — the season's other great creation — gives the piece its necessary voltage."
+                ]
+          },
+          {
+                "heading": "Where the formula reasserts itself",
+                "paragraphs": [
+                      "The honest reservation is the ending. After eight episodes of increasing emotional and formal daring, the finale defaults to the franchise's native grammar — sky-beam-adjacent CGI combat, power-set spectacle — which cannot help feeling smaller than the story it concludes. The series also raises ethical questions it declines to answer: Wanda enslaved a town's minds for weeks, and the narrative's sympathy, while honest to her grief, never fully reckons with the victims' accounting. Monica Rambeau's 'they'll never know what you sacrificed' is the line fans rightly debate.",
+                      "Even with those caveats, WandaVision matters — as proof the franchise could be formally experimental at scale, as Elizabeth Olsen's definitive showcase, and as the connective spine for everything the multiverse saga later attempted. It remains the best argument that the Disney+ era was worth having."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "daredevil-born-again",
+    image: "/img/titles/daredevil-born-again.jpg",
+    title: "Daredevil: Born Again",
+    startYear: 2025,
+    status: "ongoing",
+    creator: "Dario Scardapane",
+    network: "Disney+",
+    seasons: 1,
+    episodes: 9,
+    certificate: "TV-MA",
+    genres: ["action","crime","drama"],
+    cast: ["Charlie Cox","Vincent D'Onofrio","Deborah Ann Woll","Elden Henson"],
+    logline: "Matt Murdock rebuilds his life after everything falls apart — while Wilson Fisk takes the one office more dangerous than a criminal empire: the mayor's.",
+    synopsis: "Years after the Netflix series, Matt Murdock's world detonates in the opening minutes, and the lawyer-vigilante is forced to confront whether the mask or the man is the real identity. Meanwhile Wilson Fisk trades the underworld for Gracie Mansion, proving that power legitimized is power unleashed. Born Again restores the street-level MCU — bone-deep violence, moral wrestling, New York as a character — while asking what a hero owes a city that keeps breaking him.",
+    whyWatch: "Because the Cox-D'Onofrio duel is the best hero-villain pairing in Marvel's screen history, and the revival gives them the darkness their conflict requires.",
+    editorialScore: 8,
+    verdict: "A worthy resurrection — not the Netflix original's peak, but the closest Marvel has come since, and the best MCU series in years.",
+    keywords: ["Daredevil Born Again","Daredevil Disney+","Matt Murdock","Kingpin","Daredevil season 2"],
+    palette: ["#a83a3a","#120808","#e8b8b8"],
+    deepDive: [
+          {
+                "heading": "The gravity returns",
+                "paragraphs": [
+                      "Born Again's first achievement is tonal: after years of MCU weightlessness, the series restores consequence. Violence costs; injuries persist; the law is a system with rules rather than a backdrop. The premiere's opening loss is a genuine shock deployed with unusual cruelty — a statement that this revival intends to hurt. Cox and D'Onofrio resume their double act as if no time passed: the scene of the two of them simply talking across a diner table in the premiere generates more tension than most franchises manage in entire films, because both men are civilized surfaces over fault lines the other can see.",
+                      "The Fisk mayoralty is the season's sharpest idea — the recognition that the Kingpin's true dream was never crime but control, and that politics is control with better lighting. The parallel structure of Matt refusing the mask while Fisk refuses the gangster makes the season a genuine dual character study rather than a hero-show-with-villain."
+                ]
+          },
+          {
+                "heading": "Honest weight of the legacy",
+                "paragraphs": [
+                      "The honest accounting requires acknowledging the production's troubled path — the series was substantially retooled mid-production to align with the Netflix original, and seams show: some episodes carry inconsistent momentum, a few subplots resolve with visible compression, and the Muse arc, while effective, is thinner than the central dual narrative. The Netflix seasons at their peak — one and three especially — remain the high-water mark; this is very good rather than transcendent.",
+                      "But measured against the actual question fans asked — does it honor what came before — the answer is yes, emphatically. The hallway-fight grammar is intact, the moral seriousness is intact, and the central pairing remains the crown jewel of Marvel television. Born Again is the first MCU series in years that leaves you genuinely needing the next season rather than merely curious about it."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "ahsoka",
+    image: "/img/titles/ahsoka.jpg",
+    title: "Ahsoka",
+    startYear: 2023,
+    status: "ongoing",
+    creator: "Dave Filoni",
+    network: "Disney+",
+    seasons: 1,
+    episodes: 8,
+    certificate: "TV-14",
+    genres: ["sci-fi","fantasy","adventure"],
+    cast: ["Rosario Dawson","Natasha Liu Bordizzo","Mary Elizabeth Winstead","Ray Stevenson"],
+    logline: "The former Jedi apprentice hunts a map to the missing Grand Admiral Thrawn — and to Ezra Bridger, the friend who vanished stopping him.",
+    synopsis: "Ahsoka Tano walks the galaxy alone, carrying the failures of the Jedi and the wound of Anakin Skywalker's fall. When evidence surfaces of a path to Thrawn — the Empire's greatest surviving strategist, exiled to another galaxy — Ahsoka reunites with Sabine Wren and Hera Syndulla for a race against the dark-side adepts seeking the same map. Dave Filoni's series is functionally the live-action continuation of Rebels, with Ray Stevenson's final performance as the fallen Jedi Baylan Skoll at its center.",
+    whyWatch: "For Filoni's deepest mythology made flesh — and for Stevenson and Dawson's quiet gravity in a series that treats the Force as religion rather than power set.",
+    editorialScore: 7.9,
+    verdict: "Patient, reverent, occasionally inert — the Rebels sequel fans waited a decade for, at its best when it slows down enough to mean something.",
+    keywords: ["Ahsoka","Ahsoka series","Grand Admiral Thrawn","Ahsoka season 2","Star Wars Disney+"],
+    palette: ["#5c8ca8","#0a0f14","#c8dde8"],
+    deepDive: [
+          {
+                "heading": "The Force as faith",
+                "paragraphs": [
+                      "Ahsoka's most interesting quality is its patience with the mystical. Filoni treats the Force the way the best Star Wars always has — as a spiritual practice rather than a weapon system — and the series' best hours are its quietest: Ahsoka's training of Sabine, who cannot feel the Force the way the stories say she should, becomes a study of devotion without talent, faith without confirmation. The World Between Worlds episode, where Ahsoka confronts Anakin across the ruins of her own past, is the series' peak — the franchise finally addressing what it means that she walked away from the Jedi before they deserved it.",
+                      "Ray Stevenson's Baylan Skoll is the great loss the series now carries: a villain of genuine philosophical weight — a man who has concluded the cycle of light and dark is the true enemy — played with mournful gravity. His death after filming leaves the character's extraordinary setup unresolved in ways no recasting can fully answer."
+                ]
+          },
+          {
+                "heading": "Honest friction for newcomers",
+                "paragraphs": [
+                      "The series' accessibility problem is real: it is effectively Rebels season five, and viewers without that foundation meet characters mid-relationship, carrying weights the show assumes you already understand. The Witches of Dathomir material and the new-galaxy mythology are fascinating but thinly sketched. Some episodes are genuinely inert — momentum is not this show's native register — and Dawson's Ahsoka is so internally restrained that the performance sometimes reads as serenity where the script needs conflict.",
+                      "The honest verdict: for the Rebels audience, this is essential — the payoff of a decade of investment, with Thrawn's return finally realized in Lars Mikkelsen's cold perfection. For newcomers, it is beautiful, slow, and frequently opaque. Season two carries the burden of Baylan's unfinished story; how it answers will determine whether Ahsoka is remembered as a chapter or a legacy."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "obi-wan-kenobi",
+    image: "/img/titles/obi-wan-kenobi.jpg",
+    title: "Obi-Wan Kenobi",
+    startYear: 2022,
+    endYear: 2022,
+    status: "limited",
+    creator: "Joby Harold",
+    network: "Disney+",
+    seasons: 1,
+    episodes: 6,
+    certificate: "TV-14",
+    genres: ["sci-fi","adventure","drama"],
+    cast: ["Ewan McGregor","Hayden Christensen","Moses Ingram","Vivien Lyra Blair"],
+    logline: "Ten years after the Jedi fell, Obi-Wan hides in the Tatooine desert — until the one person he failed finds him, and the past comes hunting.",
+    synopsis: "The Empire's Inquisitors hunt surviving Jedi across the galaxy, and the Third Sister, Reva, has a personal fixation on the biggest prize of all. When young Leia Organa is kidnapped as bait, Obi-Wan Kenobi is pulled out of a decade of exile — a broken man who buried his lightsaber and his failure with Anakin in the same grave. The series builds to the confrontation fans waited seventeen years for: master and apprentice, one more time, with everything that word 'brother' was ever supposed to mean.",
+    whyWatch: "For the McGregor-Christensen reckoning — the single most anticipated confrontation in Star Wars television, and for Vivien Lyra Blair's astonishing young Leia.",
+    editorialScore: 7.3,
+    verdict: "Uneven but ultimately moving — two essential episodes wrapped in a series that often struggles to match them.",
+    keywords: ["Obi-Wan Kenobi","Obi-Wan series","Darth Vader Obi-Wan","Reva","Star Wars Disney+"],
+    palette: ["#c8955c","#14100a","#ecd8b0"],
+    deepDive: [
+          {
+                "heading": "The broken master",
+                "paragraphs": [
+                      "The series' best material is its first insight: Obi-Wan in exile is not a wise hermit but a traumatized man performing penance — working a desert butcher-line, refusing the Force, dreaming of everything he failed to prevent. McGregor plays the hollowness perfectly, and the series is at its best when it treats his recovery as the actual plot: the quest for Leia is, structurally, Obi-Wan relearning why he ever held a lightsaber. Vivien Lyra Blair's ten-year-old Leia is the series' genuine miracle — the performance is so precisely what young Leia Organa should be that it retroactively enriches the original films.",
+                      "And then there is the finale's confrontation. The Vader-Kenobi duel is what the entire production existed to deliver: the lava-lit rematch, the cracked helmet, Anakin's voice breaking through the machine — 'I am not your failure, Obi-Wan' — and the terrible mercy of Obi-Wan walking away from what his brother became. It is the best scene the Disney era has produced, full stop."
+                ]
+          },
+          {
+                "heading": "The honest measure of the padding",
+                "paragraphs": [
+                      "The honest assessment must hold the series' real weaknesses alongside that peak. The middle episodes sag badly — the pacing inflates a film's worth of story into six hours with visible filler, and the production design's television budget occasionally undercuts the scale the story demands. The Inquisitors are underwritten, with Reva's arc — the show's boldest swing — powerful in conception but rushed in execution. Plot logic bends frequently to position pieces for the finale.",
+                      "The correct frame is as a delivery mechanism for two essential hours — the premiere's broken-master portrait and the finale's reckoning — that justify the whole for any Star Wars viewer. It is not the series the material deserved at every step, but the moments it exists for genuinely land, and McGregor's embodiment of the character remains the franchise's steadiest asset. For completionists and prequel-generation viewers: essential. For skeptics: the finale alone is worth the price of the series."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "only-murders-in-the-building",
+    image: "/img/titles/only-murders-in-the-building.jpg",
+    title: "Only Murders in the Building",
+    startYear: 2021,
+    status: "ongoing",
+    creator: "Steve Martin and John Hoffman",
+    network: "Hulu / Disney+",
+    seasons: 5,
+    episodes: 50,
+    certificate: "TV-MA",
+    genres: ["comedy","crime","drama"],
+    cast: ["Steve Martin","Martin Short","Selena Gomez"],
+    logline: "Three true-crime-obsessed neighbors in a Manhattan apartment building start a podcast when one of their neighbors dies — and keep finding bodies.",
+    synopsis: "Charles-Haden Savage, a washed-up television detective; Oliver Putnam, a bankrupt Broadway director; and Mabel Mora, a young artist with secrets of her own, bond over their shared addiction to true-crime podcasts inside the Arconia, a grand old Upper West Side apartment building. When a resident dies suspiciously, they launch their own investigation — and podcast. Each season brings a new murder inside or adjacent to the building, a new roster of celebrity suspects, and a deepening portrait of three lonely people who found a family in homicide.",
+    whyWatch: "Because it is the warmest comedy-mystery ever made — murder as an excuse for one of television's most loveable found families, with a murderer's row of guest stars.",
+    editorialScore: 8.2,
+    verdict: "Comfort television executed at the highest level — the mystery is the excuse, the trio is the masterpiece.",
+    keywords: ["Only Murders in the Building","Only Murders Hulu","Steve Martin Martin Short","Only Murders season 5","Arconia"],
+    palette: ["#c87a5c","#141010","#f0d0b8"],
+    deepDive: [
+          {
+                "heading": "The chemistry as the actual subject",
+                "paragraphs": [
+                      "Only Murders' foundational achievement is casting as destiny: Martin and Short's fifty-year comic telepathy, set against Gomez's stone-dry millennial minimalism, creates a three-part harmony no other show possesses. The scripts understand that the mystery is scaffolding — the real content is three generations of loneliness discovering use for each other. The series is also quietly one of the best-directed comedies on television: the silent episode, the single-take experiments, the theatrical structure of the season-three backstage material all evidence a show that treats craft as seriously as comfort.",
+                      "The guest-star pipeline has become an event in itself — Streep, Galifianakis, Williams, Rudd, Lane — because actors can see what the show is: a place where comedy legends get to do real acting inside a hit."
+                ]
+          },
+          {
+                "heading": "Honest notes on the formula's limits",
+                "paragraphs": [
+                      "The honest reservations are structural. The building-as-crime-magnet premise grows more knowingly absurd each season — the show handles this with winks, but the mystery machinery has never been the point and sometimes shows it: red herrings are occasionally more mechanical than clever, and finales solve rather than astonish. Some seasons lean harder on celebrity guest energy than on the trio's interiority. Viewers allergic to whimsy will find the tone relentlessly cozy.",
+                      "But comfort is a genuine artistic achievement when executed at this level, and Only Murders never mistakes itself for something harder. It is the rare long-running comedy that understands its own engine exactly — the trio, the building, the annual corpse as an excuse to put them in a room — and at five seasons it has earned its place as the definitive easy-pleasure series of the streaming era. Put it on when the world is too much; that is not faint praise, it is the show's whole thesis about what television is for."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "3-body-problem",
+    image: "/img/titles/3-body-problem.jpg",
+    title: "3 Body Problem",
+    startYear: 2024,
+    status: "ongoing",
+    creator: "David Benioff, D.B. Weiss and Alexander Woo",
+    network: "Netflix",
+    seasons: 1,
+    episodes: 8,
+    certificate: "TV-MA",
+    genres: ["sci-fi","thriller","drama"],
+    cast: ["Jovan Adepo","John Bradley","Eiza González","Jess Hong","Benedict Wong"],
+    logline: "A chain of impossible suicides among the world's top physicists leads to a discovery that rewrites humanity's place in the universe — a first-contact crisis centuries in the making.",
+    synopsis: "During China's Cultural Revolution, astrophysicist Ye Wenjie makes a decision whose consequences arrive fifty years later: an alien civilization four light-years away is coming, and it cannot be stopped — only prepared for. In present-day London and Oxford, five scientists who once studied together confront the unraveling of physics itself, a mysterious game-like VR world, and the human factions already choosing between resistance and collaboration. Benioff and Weiss's adaptation of Liu Cixin's novel compresses a global story into one propulsive season.",
+    whyWatch: "Because it is the most ambitious science fiction premise ever put on television — executed by showrunners who know how to make the enormous feel personal.",
+    editorialScore: 8.3,
+    verdict: "Audacious, uneven, and genuinely gripping — the rare adaptation that improves its source's humanity while honoring its scale.",
+    keywords: ["3 Body Problem","3 Body Problem Netflix","three body problem explained","Liu Cixin series"],
+    palette: ["#7a9bb5","#0a0e14","#c8e0f5"],
+    deepDive: [
+          {
+                "heading": "The apocalypse at walking pace",
+                "paragraphs": [
+                      "3 Body Problem's radical premise is structural: the invasion arrives in four hundred years, which means nobody alive will see it — yet humanity must respond now. This generates a genuinely new flavor of science fiction dread: not the panic of imminent destruction but the vertigo of generational duty, where every career, friendship, and betrayal is suddenly measured against a clock longer than civilization. The show's smartest adaptation choice was centering the Oxford Five — turning Liu Cixin's diffuse global narrative into a group of friends whose diverging responses (denial, ambition, sacrifice, collaboration) personify humanity's options.",
+                      "The VR game sequences and the unfolding-of-the-proton finale are visual achievements that commit fully to the novel's strangest concepts — the show trusts its audience with real physics and real cosmic horror. Benedict Wong's Da Shi, a detective unimpressed by the universe's indifference, is the series' human anchor and its best performance."
+                ]
+          },
+          {
+                "heading": "Honest frictions of adaptation",
+                "paragraphs": [
+                      "The series carries visible seams. Compressing a culturally specific Chinese epic into an international ensemble loses some of the novel's intellectual texture — the Cultural Revolution opening is the strongest material in the season precisely because it is the most patient and the least explained. Some character work is functional; the romance threads are the weakest writing in the show. And the pace, relentless by design, occasionally costs the cosmic ideas the silence they need to land — the book's best passages are meditations, and television does not meditate easily.",
+                      "None of this should stop anyone. The first season accomplishes the hardest thing in adaptation: it makes an unfilmable premise not just comprehensible but urgent, and it ends with the story's true scope finally visible — a cliffhanger that is intellectual rather than arbitrary. For viewers who want science fiction that treats intelligence as a given rather than an obstacle, this is the most important entry in the genre since The Expanse."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "the-night-agent",
+    image: "/img/titles/the-night-agent.jpg",
+    title: "The Night Agent",
+    startYear: 2023,
+    status: "ongoing",
+    creator: "Shawn Ryan",
+    network: "Netflix",
+    seasons: 2,
+    episodes: 20,
+    certificate: "TV-MA",
+    genres: ["action","thriller","crime"],
+    cast: ["Gabriel Basso","Luciane Buchanan","Hong Chau","Fola Evans-Akingbola"],
+    logline: "A low-level FBI agent manning a dead White House phone line answers the one call that matters — and becomes the target of the conspiracy it exposes.",
+    synopsis: "Peter Sutherland's career stalled when his father was accused of treason; now he babysits a night-action phone that never rings. When it does, he is pulled into protecting Rose Larkin, a tech executive who stumbled onto a mole inside the White House itself. Shawn Ryan's adaptation of Matthew Quirk's novel is engineered propulsion: assassins, safehouses, and betrayals inside the institutions meant to be the protection. Season two widens the scope to international intelligence trafficking.",
+    whyWatch: "Because it is the best-executed airport-thriller television of the streaming era — no pretension, no wasted episode, relentless competence.",
+    editorialScore: 7.8,
+    verdict: "Pure propulsion executed with unusual discipline — the genre pleasure Netflix keeps trying to manufacture, here actually delivered.",
+    keywords: ["The Night Agent","Night Agent Netflix","Night Agent season 3","Peter Sutherland"],
+    palette: ["#8c7a5c","#0c0e12","#d8cdb4"],
+    deepDive: [
+          {
+                "heading": "Competence as a genre",
+                "paragraphs": [
+                      "The Night Agent understands something most thriller television forgets: momentum is a craft, not an accident. Shawn Ryan — who learned escalation mechanics on The Shield — builds episodes as interlocking countdowns, and the show almost never pauses to admire itself. Peter Sutherland is the anti-Bourne: institutional, earnest, defined by the fear of becoming his father, and that sincerity gives the machinery a pulse. The first season became one of Netflix's most-watched series ever not through novelty but through execution — the oldest trick in the genre, done without cynicism.",
+                      "The supporting casting is smarter than the material requires. Hong Chau's White House chief of staff operates in a register of quiet authority that elevates every scene she is in, and the season-one villains are constructed with enough interiority that the betrayals actually cost something."
+                ]
+          },
+          {
+                "heading": "Knowing what it is — honestly",
+                "paragraphs": [
+                      "The honest accounting: this is not prestige television and does not pretend to be. The conspiracy logic occasionally depends on institutions behaving as the plot requires; some dialogue exists to explain rather than to characterize; and season two's widening scope trades some of the original's tight siege-logic for sprawl. Viewers who need moral complexity in their thrillers will find the good-bad architecture too clean.",
+                      "But the correct measure of a show is against its ambition, and The Night Agent's ambition is to be unputdownable — a standard it meets episode after episode. In a streaming landscape full of thriller series that mistake darkness for depth, there is genuine craft in one that simply refuses to be boring. It is the genre equivalent of a perfectly engineered action film: you know exactly what it is, and it delivers exactly that, at full quality, every time."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "bridgerton",
+    image: "/img/titles/bridgerton.jpg",
+    title: "Bridgerton",
+    startYear: 2020,
+    status: "ongoing",
+    creator: "Chris Van Dusen",
+    network: "Netflix",
+    seasons: 3,
+    episodes: 24,
+    certificate: "TV-MA",
+    genres: ["drama","romance"],
+    cast: ["Nicola Coughlan","Jonathan Bailey","Simone Ashley","Adjoa Andoh","Julie Andrews"],
+    logline: "In an alternate Regency London of colorblind aristocracy and orchestral pop, the marriage market becomes a battlefield of wit, scandal, and genuinely earned desire.",
+    synopsis: "Shondaland's adaptation of Julia Quinn's novels follows the eight Bridgerton siblings through the London social season, each season devoted to one couple's collision with the marriage market — while the anonymous gossip sheet of Lady Whistledown weaponizes reputation itself. Beneath the spectacle of balls and scandals, the series is a machine for a single pleasure: watching two people engineered for each other take an entire season to stop resisting it.",
+    whyWatch: "Because it is the most-watched romance series ever made for a reason — the genre executed at full production scale with genuine writing craft underneath the surface lavishness.",
+    editorialScore: 7.5,
+    verdict: "Lavish, shameless, and frequently excellent at what it does — the romance genre at industrial scale, with real wit when it matters.",
+    keywords: ["Bridgerton","Bridgerton Netflix","Bridgerton season 4","Polin","Lady Whistledown"],
+    palette: ["#a8c8e8","#10131c","#e8dcc8"],
+    deepDive: [
+          {
+                "heading": "The romance machine, perfected",
+                "paragraphs": [
+                      "Bridgerton's achievement is taking the romance novel seriously as a form rather than a guilty pleasure. The central engine — desire obstructed, sustained across a season through longing looks, near-misses, and social catastrophe — is executed with a discipline that prestige dramas could learn from: every episode advances the wanting. The production design built a genuinely alternate Regency: colorblind casting as world-building rather than gesture, string-quartet pop covers that collapse two centuries into a single mood, costumes operating at fantasy rather than documentary register.",
+                      "Season two's slow burn between Anthony and Kate is the series at its best — proof that the format's power correlates directly with how long it makes you wait, and how honestly it earns the release. The chemistry-dependent structure means seasons live or die on their central pair, and the show knows it."
+                ]
+          },
+          {
+                "heading": "Honest accounting of the froth",
+                "paragraphs": [
+                      "The caveats are real and structural. The show's politics are decorative — the racial harmony of its alternate aristocracy is a fantasy premise the series rarely examines, which is either escapist license or a missed opportunity depending on your generosity. Subplots vary wildly in quality; the Featherington material oscillates between genuinely funny and filler. Some seasons' central obstacles are thinner than the wait demands, and the series' sweetness means real darkness never intrudes for long.",
+                      "Measured correctly, though, Bridgerton is the rare example of a genre target hit dead center at massive scale. It does not want to be prestige television — it wants to be the thing you cannot stop watching at midnight, executed with more wit and craft than its imitators ever manage. It knows exactly what it is selling, and the strange truth is that the sincerity underneath the fluff is what makes it work. Romance audiences have always known this; the rest of television is just catching up."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "baby-reindeer",
+    image: "/img/titles/baby-reindeer.jpg",
+    title: "Baby Reindeer",
+    startYear: 2024,
+    endYear: 2024,
+    status: "limited",
+    creator: "Richard Gadd",
+    network: "Netflix",
+    seasons: 1,
+    episodes: 7,
+    certificate: "TV-MA",
+    genres: ["drama","thriller"],
+    cast: ["Richard Gadd","Jessica Gunning","Nava Mau"],
+    logline: "A struggling comedian's act of kindness toward a vulnerable woman spirals into years of stalking — forcing him to confront the abuse he never processed.",
+    synopsis: "Donny Dunn buys Martha a cup of tea. It is the worst decision of his life. Richard Gadd's autobiographical limited series dramatizes his real experience of being stalked — but the series' true subject is not the stalker, it is the victim: the shame, the complicity of inaction, the sexual abuse by an industry mentor that left Donny unable to value his own safety, and the terrible arithmetic of empathy extended to someone who is destroying you. Jessica Gunning's Martha is the year's most unsettling performance.",
+    whyWatch: "Because it is the most honest depiction of male victimhood ever put on television — seven episodes that turned a true story into a cultural reckoning.",
+    editorialScore: 8.9,
+    verdict: "A harrowing act of self-excavation — one of the bravest series ever made, with performances to match.",
+    keywords: ["Baby Reindeer","Baby Reindeer Netflix","Richard Gadd","Martha Baby Reindeer","Baby Reindeer true story"],
+    palette: ["#8c6a5c","#0f0a08","#d8b8a8"],
+    deepDive: [
+          {
+                "heading": "The autobiography as exorcism",
+                "paragraphs": [
+                      "Baby Reindeer is built on an act of almost unheard-of artistic exposure: Gadd writes and plays himself at his most unflattering — weak, complicit in his own harm, addicted to the attention even as it destroys him. The series' central insight is that victimhood is not simple: Donny does not report Martha because parts of him are flattered, parts are afraid, and parts have been so damaged by prior abuse that he cannot locate the boundary. Episode four, the flashback to his grooming and assault by the writer who promised him a career, is among the most devastating hours of television ever broadcast — and it is the key to everything else.",
+                      "Gunning's Martha refuses the monster-villain template: she is terrifying precisely because she is recognizably human — lonely, broken, operating a logic of connection that reality keeps refusing. The final scene's inversion, Donny finally understanding what it is to be the vulnerable one offered a free kindness, is the most quietly devastating ending in recent memory."
+                ]
+          },
+          {
+                "heading": "The ethics of the real — honestly examined",
+                "paragraphs": [
+                      "The series' aftermath raised genuine questions that belong in any honest assessment. The real woman identified as Martha's inspiration was found by internet sleuths within days despite the fictionalization, and sued Netflix — the 'true story' framing collided with the ethical problem that art's truth and litigation's truth are different standards. The industry mentor's real-world counterpart became a subject of speculation the series neither confirmed nor answered for. None of this diminishes the work, but it complicates the genre: autofiction at this level of exposure is a real ethical frontier.",
+                      "What is beyond argument is the achievement: seven episodes without a wasted scene, two career-defining performances, and a male victimhood narrative executed without self-pity or self-exoneration. Baby Reindeer is the rare series that is simultaneously difficult to watch and impossible to stop watching — the year's defining limited series, and one that will be studied as both television and cultural document."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "the-good-place",
+    image: "/img/titles/the-good-place.jpg",
+    title: "The Good Place",
+    startYear: 2016,
+    endYear: 2020,
+    status: "ended",
+    creator: "Michael Schur",
+    network: "NBC",
+    seasons: 4,
+    episodes: 53,
+    certificate: "TV-14",
+    genres: ["comedy","fantasy"],
+    cast: ["Kristen Bell","Ted Danson","William Jackson Harper","Jameela Jamil","Manny Jacinto","D'Arcy Carden"],
+    logline: "A selfish woman dies and wakes in heaven by mistake — then must secretly learn how to be good in a perfect place that was never what it seemed.",
+    synopsis: "Eleanor Shellstrop's afterlife in 'the Good Place' is a clerical error she is desperate to protect. Michael Schur's sitcom begins as a high-concept comedy about ethics lessons as cover story, then detonates its own premise at the end of season one — and keeps detonating, reinventing itself across four seasons into television's most unlikely achievement: a half-hour network comedy that is genuinely a philosophy course, about what we owe each other, whether people can change, and what makes a life meaningful when eternity itself is the problem.",
+    whyWatch: "Because it is the smartest American sitcom of its generation — laugh-out-loud funny and philosophically serious at the same time, with one of the great endings in television history.",
+    editorialScore: 9.2,
+    verdict: "A perfect four-season construction — the rare comedy that becomes more profound the funnier it gets.",
+    keywords: ["The Good Place","The Good Place ending","The Good Place Netflix","Michael Schur","best comedy series"],
+    palette: ["#7ac8a8","#0a1410","#c8f0e0"],
+    deepDive: [
+          {
+                "heading": "The philosophy course hidden in a sitcom",
+                "paragraphs": [
+                      "The Good Place's central gamble was that moral philosophy could be a sitcom engine — and it won completely. Chidi's ethics lessons are never decoration: Kant, utilitarianism, contractualism, and existentialism are dramatized as actual plot mechanics, and the series trusts its audience to follow arguments most college courses struggle to teach. The genius move is structural: every season demolishes the previous one's premises, so the philosophical questions keep escalating — from 'can a bad person become good' to 'is goodness even measurable' to the final season's real subject: what makes anything matter in the face of eternity.",
+                      "The season-one finale twist — the Good Place is the Bad Place, and the humans were each other's torture — is the best structural reversal in sitcom history, not because it is surprising but because it is retroactively obvious: every joke was a clue. That is writing at a level almost no comedy attempts."
+                ]
+          },
+          {
+                "heading": "The ending as the argument's completion",
+                "paragraphs": [
+                      "The finale is the series' thesis completed: when the characters finally reach the real Good Place, they discover eternity perfect is eternity meaningless — joy without ending becomes a kind of oblivion. The solution the show arrives at, and the quiet episode in which each character chooses their ending, is the most emotionally honest treatment of death television has produced. 'Whenever you're ready' lands because the show spent four seasons earning the right to say it.",
+                      "The honest caveats are minimal: the middle seasons' Earth-bound material slightly dilutes the conceptual purity, some plot machinery (the reboots) requires charitable patience, and the show's relentless cleverness occasionally crowds out stillness — until the finale corrects exactly that. But as a construction — four seasons, constant reinvention, escalating ideas, perfect ending — The Good Place stands with the very best series of the century, comedy or otherwise. It made millions of people care about moral philosophy. Nothing else on television can say that."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "ripley",
+    image: "/img/titles/ripley.jpg",
+    title: "Ripley",
+    startYear: 2024,
+    endYear: 2024,
+    status: "limited",
+    creator: "Steven Zaillian",
+    network: "Netflix",
+    seasons: 1,
+    episodes: 8,
+    certificate: "TV-MA",
+    genres: ["crime","thriller","drama"],
+    cast: ["Andrew Scott","Johnny Flynn","Dakota Fanning"],
+    logline: "A small-time grifter in 1960s New York is hired to retrieve a wealthy man's son from Italy — and instead takes over his life, one murder at a time.",
+    synopsis: "Tom Ripley is a nobody with a gift for imitation. When a shipping magnate mistakes him for a friend of his drifting son Dickie Greenleaf, Tom travels to the Amalfi coast and discovers the life he was born to steal. Steven Zaillian's adaptation of Patricia Highsmith's novel is shot in severe, gorgeous black and white — a study of covetousness hardening into homicide, executed with the patience of a Caravaggio and the moral temperature of a morgue.",
+    whyWatch: "For Andrew Scott's coldly magnificent performance and the most visually disciplined television in years — Highsmith adapted with the severity she deserves.",
+    editorialScore: 8.6,
+    verdict: "A glacial, gorgeous nightmare — the anti-Thriller that is somehow more thrilling for refusing every convention.",
+    keywords: ["Ripley","Ripley Netflix","Andrew Scott Ripley","Talented Mr Ripley series","Patricia Highsmith"],
+    palette: ["#9a9a9a","#080808","#e0e0e0"],
+    deepDive: [
+          {
+                "heading": "The monochrome as moral instrument",
+                "paragraphs": [
+                      "Zaillian's decision to shoot in black and white is not an affectation — it is the adaptation's central interpretive act. Highsmith's novel is about surfaces and the self beneath them, and the monochrome photography makes every surface legible as a mask: the Italian sunlight becomes geometry, the sea becomes threat, Andrew Scott's face becomes a ledger of tiny calculations. The pacing is deliberately anti-modern — long stretches of procedure, the labor of murder and concealment rendered in real time — because the series understands that Highsmith's horror lives in the practicalities: how hard it is to kill a man, how much harder to stop being suspected.",
+                      "Scott plays Ripley as absence with appetite — never charismatic in the Damon or Malkovich mode, instead a hollow man watching himself improvise, and the effect is far closer to the novel's true chill. The murders are not stylish; they are ugly, exhausting, and irreversible, and the show forces you to sit inside their duration."
+                ]
+          },
+          {
+                "heading": "For whom the slow blade turns",
+                "paragraphs": [
+                      "The honest warning belongs first: this is television for patient viewers. Entire sequences pass without dialogue; the tempo is a deliberate provocation aimed at binge rhythm; anyone expecting thriller momentum will find it glacial. Some critics reasonably found the severity self-satisfied — the show is aware of its own beauty in ways that occasionally distance rather than immerse. And Dakota Fanning's Marge, though finally given more interiority than most adaptations allow her, remains more observer than participant by design.",
+                      "But for the viewer it is actually for, Ripley is an event: the most faithful-in-spirit Highsmith adaptation ever filmed, a masterclass in sustained dread, and proof that the limited series has become cinema's true successor for directors with a single sustained vision. The cat-and-mouse with Inspector Ravini in the final episodes is flawless procedural tension — the nightmare that the overlooked man is the one person who notices everything. It ends exactly where it must, with the mask holding and the abyss beneath it fully visible."
+                ]
+          }
+    ],
+  },
+  {
     slug: "the-queens-gambit",
     image: "/img/titles/the-queens-gambit.jpg",
     title: "The Queen's Gambit",
