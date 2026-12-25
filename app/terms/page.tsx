@@ -19,6 +19,9 @@ export default function TermsPage() {
         <p>Articles, reviews, scores, guides, and recommendations are provided for general information and entertainment. They reflect editorial opinion and judgment, not professional advice or guaranteed outcomes.</p>
         <p>Availability, age ratings, credits, and other movie information can change or vary by region. Readers should verify important details with the relevant service, distributor, or official source.</p>
       </StaticSection>
+      <StaticSection title="Independence and non-affiliation">
+        <p>MoviesMarvel is an independent editorial publication. It is not affiliated with, endorsed by, sponsored by, or connected to Marvel, Marvel Studios, Disney, Sony, or any film studio, distributor, streaming service, or production company. The similarity of any name to a studio or franchise is coincidental; nothing on this site is an official studio communication, and MoviesMarvel cannot accept, forward, or act on casting inquiries, scripts, or pitches intended for any studio.</p>
+      </StaticSection>
       <StaticSection title="Intellectual property">
         <p>Original MoviesMarvel text, design, and typographic artwork may not be republished in bulk or presented as your own without permission. Brief quotations with clear attribution and a link are generally acceptable for commentary or review.</p>
         <p>Movie titles, names, company names, and trademarks belong to their respective owners. Their use on this site is for editorial identification, criticism, and commentary only.</p>

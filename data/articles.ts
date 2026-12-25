@@ -41,6 +41,76 @@ export interface Article {
 }
 
 export const articles: Article[] = [
+  {
+    slug: "how-marvel-casting-works",
+    type: "explainer",
+    title: "How Marvel Casting Actually Works — and How to Spot the Scams",
+    excerpt: "How casting at the big studios genuinely works, what the real path for aspiring actors looks like, and the red flags of the scams that prey on exactly this dream.",
+    keywords: ["how Marvel casting works", "how to audition for Marvel", "Miles Morales live action casting", "Marvel casting calls", "casting scams", "how to become an actor"],
+    primaryGenre: "action",
+    publishedAt: "2026-12-25T14:00:00.000Z",
+    author: "features-desk",
+    readMin: 8,
+    movieSlugs: ["spider-man-across-the-spider-verse", "spider-man-brand-new-day", "avengers-endgame"],
+    sections: [
+      {
+        heading: "There is no inbox — casting is a profession, not a mailbox",
+        paragraphs: [
+          "The most important fact about Marvel Studios casting is also the least satisfying: there is no public email address, no open submission portal, and no casting team reading unsolicited letters. Marvel — like every major studio — casts through professional casting directors, and for most of the Marvel Cinematic Universe's history that has meant Sarah Finn, the casting director who has shaped the franchise's ensemble since the original Iron Man. Her office works the way all top-tier casting offices work: through relationships with talent agencies, managers, and the professional acting pipeline.",
+          "When a role needs filling, the casting director builds lists, reaches out to agents, holds sessions with represented actors, and occasionally — for specific roles, often young or unknown characters — conducts wider searches. Even those wider searches run through professional channels: agencies, acting schools, and sometimes vetted open calls announced through legitimate industry outlets. What never happens is a production reading fan mail and offering a role. This is not cruelty; it is arithmetic. A Marvel film is a hundred-million-dollar enterprise, and the people hired to carry it arrive with training, credits, and representation because the stakes demand it."
+        ]
+      },
+      {
+        heading: "The Miles Morales question, answered honestly",
+        paragraphs: [
+          "A large share of the casting mail floating around the internet concerns one character in particular: Miles Morales. The appetite is understandable — the animated Spider-Verse films made Miles one of the most beloved heroes in the world, and the demand for a live-action version is enormous and sincere. The honest state of play: as of this writing, no live-action Miles Morales casting has been officially announced. The character's future in live action is a matter of intense speculation, but speculation is all it is until the trades — Variety, The Hollywood Reporter, Deadline — report something official.",
+          "That distinction matters because the vacuum around Miles is exactly where the scams breed. When a beloved character has no confirmed casting, fraudsters invent casting calls for the role. If you see an open call for a live-action Miles Morales — or any major Marvel character — on social media or a random website, treat it as fraudulent until proven otherwise. Verify against the trade press. Real announcements of that magnitude are global entertainment news within the hour."
+        ]
+      },
+      {
+        heading: "The scam red flags every aspiring actor must know",
+        paragraphs: [
+          "Casting scams are a documented, large-scale problem — actors' unions and law enforcement have warned about them for years, and superhero franchises are the bait of choice because the dream is so powerful. The red flags are consistent. Money: legitimate auditions never cost anything — no registration fee, no casting fee, no workshop you must buy to be considered. Any request for payment is a scam, full stop. Channel: real casting happens through casting directors and agencies, not Instagram DMs, WhatsApp messages, or emails from generic addresses. Pressure: fraudsters manufacture urgency — limited spots, deadlines, secrecy — because urgency defeats judgment. And intimacy: any 'casting' that moves quickly toward revealing clothing, private meetings in non-professional settings, or personal information is not a casting at all and may be something worse.",
+          "The one-sentence version, worth memorizing: in legitimate casting, money flows toward the actor, never away from them. If anyone asks you to pay for the privilege of being considered, you are not being cast — you are being harvested."
+        ],
+        list: [
+          "Never pay any fee to audition or be 'registered' for a role",
+          "Verify every casting call against trade press and the production's official channels",
+          "Real casting directors have verifiable professional histories — look them up",
+          "Meetings happen in professional settings, often with others present",
+          "If a child is auditioning, a parent or guardian is always involved — this is law in most jurisdictions"
+        ]
+      },
+      {
+        heading: "The real path — what actually works",
+        paragraphs: [
+          "The unglamorous truth is that the actors who get cast in enormous franchises almost always arrive the same way: years of training, local theater, student films, small professional credits, and eventually an agent who believes in them. Tom Holland was a Billy Elliot stage veteran with years of training before Spider-Man. Shameik Moore — the voice of Miles Morales in the Spider-Verse films — worked for years in music, television, and film before the role. The overnight-discovery story is largely a myth the industry tolerates because it sells magazines; the reality is craft built in obscurity until opportunity finally has something to grab.",
+          "The practical steps are unglamorous but real: train seriously — acting classes, theater, wherever you are. Build credits anywhere — student films, community theater, short films, background work. Study the craft of auditioning itself, which is its own skill. When you have something to show, seek legitimate representation — real agents take a percentage of what you earn and never charge upfront. And use the legitimate casting platforms that working actors actually use in your region, where real productions post real calls with verifiable production companies attached. It is a long road. Everyone currently wearing a cape walked it."
+        ]
+      },
+      {
+        heading: "A note to the dreamers writing in",
+        paragraphs: [
+          "We received a letter recently that many readers will recognize themselves in: a young actor writing, with total sincerity, about what a hero means to him — about perseverance through illness, about continuing to pursue a dream even when life is not easy. The letter was addressed to Marvel's casting team, but it arrived here, at an independent movie publication that shares a syllable with a studio and nothing else.",
+          "This article exists partly for him and partly for everyone like him. The dream is legitimate. The path is real. But the path runs through training, craft, representation, and patience — not through inboxes, and never through anyone asking you for money. The heroes these actors play are defined by perseverance. The actors who play them almost always are too. If you are serious, start where you are: a class, a stage, a student film. That is how every single one of them began."
+        ]
+      }
+    ],
+    faq: [
+      { q: "Does Marvel Studios accept unsolicited casting submissions?", a: "No. Marvel Studios casts through professional casting directors — most prominently Sarah Finn — working with talent agencies and the professional acting pipeline. There is no public submission inbox." },
+      { q: "Has a live-action Miles Morales been cast?", a: "As of this writing, no live-action Miles Morales casting has been officially announced. Any open casting call for the role circulating online should be treated as fraudulent until verified through trade outlets like Variety or The Hollywood Reporter." },
+      { q: "Is MoviesMarvel affiliated with Marvel Studios?", a: "No. MoviesMarvel is an independent movie publication with no affiliation with Marvel, Disney, or any studio. We cover films and series editorially and cannot forward casting inquiries." },
+      { q: "What is the number-one sign of a casting scam?", a: "Any request for money. Legitimate auditions never charge fees — no registration, no mandatory paid workshop, no casting fee. In real casting, money flows toward the actor, never away." },
+      { q: "What is the realistic first step toward a professional acting career?", a: "Serious training where you live — acting classes, community or school theater, student films — followed by building credits and eventually seeking legitimate representation. Agents earn commission on your paid work and never charge upfront fees." }
+    ],
+    bottomLine: "Marvel casting happens through professional casting directors and agents — never through emails, websites, or paid open calls. The dream is real and the path exists, but it runs through training and craft. And the one rule that protects you from every scam: legitimate casting never asks you for money.",
+    takeaways: [
+      "No studio casts through unsolicited emails — casting directors and agents are the only real door",
+      "No live-action Miles Morales casting is officially announced — beware fake open calls exploiting the vacuum",
+      "Any audition that costs money is a scam — legitimate casting never charges actors",
+      "The real path: training, local credits, representation, patience — every franchise star walked it"
+    ]
+  },
 {
     slug: "the-dark-knight-vs-the-batman",
     type: "comparison",

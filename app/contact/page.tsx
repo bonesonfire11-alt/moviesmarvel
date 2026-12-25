@@ -49,6 +49,12 @@ export default function ContactPage() {
         </p>
       </StaticSection>
 
+      <StaticSection title="Casting and studio inquiries">
+        <p>
+          MoviesMarvel is an <strong className="text-white">independent publication</strong> — we are not affiliated with Marvel Studios, Disney, Sony, or any other studio, and we cannot forward casting inquiries, scripts, or pitches. Messages addressed to studio casting teams reach a critic&apos;s desk, not a producer&apos;s. If you are an aspiring actor, our explainer on <Link href="/articles/how-marvel-casting-works" className="font-bold text-amber-300 underline decoration-amber-300/40 underline-offset-4 hover:text-amber-200">how major-studio casting actually works — and how to spot the scams</Link> covers the real path and the red flags honestly.
+        </p>
+      </StaticSection>
+
       <StaticSection title="What not to send">
         <p>
           Please do not send confidential screeners, copyrighted image archives, scraped databases, or requests to publish undisclosed promotional content. MoviesMarvel does not publish paid praise presented as independent criticism, and unsolicited confidential materials should not be transmitted through general email.
