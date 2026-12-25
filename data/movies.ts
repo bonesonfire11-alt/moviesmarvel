@@ -1453,6 +1453,176 @@ export const movies: Movie[] = [
       }
     ],
   },
+  {
+    slug: "ray-gunn",
+    image: "/img/titles/ray-gunn.jpg",
+    title: "Ray Gunn",
+    year: 2026,
+    director: "Brad Bird",
+    cast: ["Brad Bird","Michael Giacchino","Nicole Paradis Grindle"],
+    runtimeMinutes: 108,
+    certificate: "PG",
+    genres: ["animation","sci-fi","crime"],
+    logline: "A private detective in a retro-futuristic city takes the case nobody else will touch — Brad Bird's decades-in-the-making animated noir.",
+    synopsis: "Ray Gunn is the project Brad Bird carried through twenty-five years of development: a science-fiction noir rendered in animation, set in a gleaming retro-future metropolis of finned cars and curved glass, where a private investigator takes a case that pulls him through the city's polished surface into the machinery underneath. After a limited theatrical and 70mm engagement, the film arrives on Netflix as the rarest object in modern animation — an original, adult-oriented noir from one of the form's genuine masters.",
+    whyWatch: "Because Brad Bird has never made a visually uninteresting film — and because original animated noir for grown-ups barely exists at all.",
+    editorialScore: 7.9,
+    verdict: "A gorgeous, moody original — animation as genre cinema rather than family product, with the craftsmanship that implies.",
+    keywords: ["Ray Gunn","Brad Bird Ray Gunn","Ray Gunn Netflix","animated noir","Brad Bird new film 2026"],
+    palette: ["#38bdf8","#020617","#f97316"],
+    deepDive: [
+      {
+        heading: "Twenty-five years to the screen",
+        paragraphs: [
+          "Ray Gunn carries one of the longest development histories in modern animation. Brad Bird conceived the project before The Iron Giant made his name, and it survived studio turnovers, regime changes, and the industry's structural hostility toward original animation — the kind of project that exists only because its author refused to abandon it. That genealogy matters to what the film is: a piece of personal filmmaking in a medium that almost never permits it, arriving with the accumulated conviction of decades. Bird has described animation as a medium rather than a genre his entire career; Ray Gunn is the thesis statement of that argument, animation pointed deliberately at the adult register the American industry reserves for live action.",
+          "The craft is exactly what the pedigree promises. The retro-futuristic city is production design as worldview — mid-century optimism curdled into something harder to trust — and the noir mechanics are played straight rather than as parody: the wrong client, the crooked money, the detective whose decency is his professional liability. Michael Giacchino's score leans into the genre's brass-and-shadow tradition with the same affection he brought to The Incredibles' jazz."
+        ]
+      },
+      {
+        heading: "The honest measure",
+        paragraphs: [
+          "The caveats are the ones the genre itself carries. Noir plotting is the most imitated structure in cinema, and the film's mystery is sturdier in atmosphere than in surprise — seasoned genre viewers will map the turns early. The tone is resolutely adult in sensibility though not in content, which creates an audience question the marketing never solved: too moody for the family-animation crowd, too animated for viewers who reflexively dismiss the medium. And the streaming-first reality means most audiences will meet the film on small screens that undersell exactly what the 70mm engagements were for.",
+          "None of which diminishes the essential fact: this is a major filmmaker working at full control in a corner of the medium he essentially had to will into existence. For anyone who cares what animation can be, Ray Gunn is the year's necessary viewing — imperfect, personal, and unlike anything else in the release calendar."
+        ]
+      }
+    ],
+  },
+  {
+    slug: "coyote-vs-acme",
+    image: "/img/titles/coyote-vs-acme.jpg",
+    title: "Coyote vs. Acme",
+    year: 2026,
+    director: "Dave Green",
+    cast: ["Will Forte","John Cena","Lana Condor"],
+    runtimeMinutes: 98,
+    certificate: "PG",
+    genres: ["comedy","animation"],
+    logline: "Wile E. Coyote finally sues the Acme Corporation for eighty years of defective products — and a washed-up lawyer takes the case of a cartoon lifetime.",
+    synopsis: "After a lifetime of catastrophic product failures — rocket skates that explode, anvils that arrive at the worst moment, painted tunnels that somehow work for everyone except him — Wile E. Coyote hires a down-on-his-luck attorney and sues the Acme Corporation in the most important courtroom battle in cartoon history. The film became famous before anyone saw it: completed, then shelved as a tax write-off, then rescued by public outcry in the most notorious studio controversy of the decade. It now arrives on Paramount+ as both a genuinely funny hybrid comedy and a monument to what the industry almost threw away.",
+    whyWatch: "Because the rescue story is part of the experience now — and because the film underneath it is a sharp, warm courtroom comedy that understands exactly why the Coyote matters.",
+    editorialScore: 7.7,
+    verdict: "Worth the fight it took to exist — a loving, clever Looney Tunes comedy with a surprisingly real heart.",
+    keywords: ["Coyote vs Acme","Coyote vs Acme movie","Wile E Coyote lawsuit","Coyote vs Acme Paramount+","Looney Tunes movie 2026"],
+    palette: ["#f97316","#431407","#fde047"],
+    deepDive: [
+      {
+        heading: "The film they tried to bury",
+        paragraphs: [
+          "No film of the decade arrived with stranger baggage. Completed in 2023, screened to strong test scores, and then shelved permanently as a tax write-off — the decision became the flashpoint of the streaming era's creative accounting, a finished movie destroyed for a ledger entry. The reversal, after sustained public fury, was almost as unprecedented as the shelving. Watching the film now means watching it with that history in frame, and the remarkable thing is how well it holds the weight: this is not a curiosity or a noble failure but a genuinely well-constructed comedy, which is precisely what made the shelving so obscene.",
+          "The premise is perfect Looney Tunes logic extended to feature length: take the cruelest running joke in cartoon history — the Coyote's suffering, inflicted by a corporation that never faces consequences — and ask what accountability would look like. The courtroom structure gives the film shape; the hybrid animation gives the Coyote room to be exactly what he has always been, silent and wounded and indestructible, the most sympathetic figure in the history of slapstick."
+        ]
+      },
+      {
+        heading: "The honest caveats",
+        paragraphs: [
+          "The film is a family comedy operating inside a familiar shape: the washed-up lawyer's redemption arc runs parallel to the Coyote's case, and the human material is more conventional than the cartoon material. Will Forte's weary sincerity carries the courtroom stretches; John Cena, as Acme's imposing counsel, continues his unbeaten streak as the best comic-sparring-partner in the hybrid genre. But viewers should expect the jokes to land harder than the emotions, and the satire of corporate impunity — pointed as it is, given the film's own history — stays safely inside family-film boundaries.",
+          "The real verdict is inseparable from the circumstance: a film the industry deemed more valuable dead than alive turned out to be funny, warm, and lovingly made. Its existence is a small victory for the idea that movies are something other than assets. See it for the Coyote, who deserved better for eighty years — and finally, in the only way cartoons allow, gets it."
+        ]
+      }
+    ],
+  },
+  {
+    slug: "i-play-rocky",
+    image: "/img/titles/i-play-rocky.jpg",
+    title: "I Play Rocky",
+    year: 2026,
+    director: "Peter Farrelly",
+    cast: ["Anthony Ippolito","Stephanie Hsu","Frank Stallone"],
+    runtimeMinutes: 112,
+    certificate: "PG-13",
+    genres: ["drama"],
+    logline: "The story of the unknown actor who wrote a script in three days, refused to sell it without himself attached — and became Rocky Balboa.",
+    synopsis: "Before Rocky was a monument it was a rejection letter nobody would read. I Play Rocky dramatizes the most legendary underdog production in Hollywood history: Sylvester Stallone, broke and unknown, writing the screenplay in a burst of desperation, then refusing offers that reached into the hundreds of thousands because the studios wanted a star — holding out for the right to play the role himself until United Artists finally gambled on the nobody. Peter Farrelly directs the production story as the mirror of the film itself: an underdog picture about the making of the ultimate underdog picture.",
+    whyWatch: "Because the true story behind Rocky is as good as Rocky — the rare Hollywood-insider film where the legend is actually true.",
+    editorialScore: 7.5,
+    verdict: "Warm, scrappy, and genuinely moving — a crowd-pleaser that earns its sentiment by telling a story too good to embellish.",
+    keywords: ["I Play Rocky","I Play Rocky movie","Rocky making of film","Stallone Rocky story","Peter Farrelly I Play Rocky"],
+    palette: ["#dc2626","#18181b","#fbbf24"],
+    deepDive: [
+      {
+        heading: "The underdog behind the underdog",
+        paragraphs: [
+          "The structural genius of the material is built in: Rocky's production story is itself a Rocky story. Stallone in 1975 was a failing actor with a partially paralyzed face, a new baby, and so little money he sold his dog. The script came fast because the desperation was real. And then the truly unbelievable part — the part no screenwriter would dare invent — the studios wanted the script badly and offered escalating money explicitly on condition that he not star in it, and he refused, at the exact moment refusal was most expensive. The film understands that this refusal is the emotional core: not ambition but identity, the insistence that the thing you are must not be negotiated away.",
+          "Anthony Ippolito — who played young Al Pacino in The Offer — carries the lead with the correct balance of swagger and terror, resisting the temptation to do an impression of the older Stallone in favor of the hungry, unformed version. Farrelly directs with the populist warmth of his best work rather than the broadness of his worst: the period detail is affectionate, the pacing is commercial, and the film has the good sense to let the legendary beats land without inflating them."
+        ]
+      },
+      {
+        heading: "The honest caveats",
+        paragraphs: [
+          "Films about famous films inherit a ceiling: the audience knows the ending, and the journey must carry what suspense cannot. I Play Rocky occasionally succumbs to the biopic's habitual sins — compression that flattens the messier truth, composite figures, a reverence that smooths the era's rougher edges — and viewers allergic to Hollywood self-mythology will find moments where the film loves its subject a little too openly. The second act's studio maneuvering is less compelling than the personal material it interrupts.",
+          "But the core story is genuinely one of the great ones, and the film tells it straight. Released to premium digital rental after its theatrical run, the honest guidance matches the format: essential viewing for anyone who loves Rocky or the mythology of how movies get made — and worth the rental cost precisely because the story itself is the spectacle."
+        ]
+      }
+    ],
+  },
+  {
+    slug: "the-further-mis-adventures-of-cliff-booth",
+    image: "/img/titles/the-further-mis-adventures-of-cliff-booth.jpg",
+    title: "The Further Mis-Adventures of Cliff Booth",
+    year: 2026,
+    director: "David Fincher",
+    cast: ["Brad Pitt","Timothy Olyphant","Elizabeth Debicki"],
+    runtimeMinutes: 128,
+    certificate: "R",
+    genres: ["crime","comedy","drama"],
+    logline: "Cliff Booth — stuntman, war veteran, and the most quietly dangerous man in Hollywood — drifts through the industry's margins in a new series of misadventures.",
+    synopsis: "David Fincher directs Brad Pitt in the continuation no one predicted and everyone immediately wanted: the further adventures of Cliff Booth, the stuntman whose placid surface covered capabilities the first film only hinted at. Written from Quentin Tarantino's script, the film follows Booth through the underbelly of the movie business he serves but never quite joins — part character study, part crime picture, part meditation on the men who do the dangerous work while the cameras point elsewhere.",
+    whyWatch: "Because Fincher directing Pitt in Tarantino's material is a combination cinema has never offered before — and because Cliff Booth is one of the great characters of the last decade.",
+    editorialScore: 8.1,
+    verdict: "A strange, confident, mesmerizing continuation — Fincher's discipline meets the character's shaggy soul, and the collision is fascinating.",
+    keywords: ["Cliff Booth movie","Further Mis-Adventures of Cliff Booth","Brad Pitt Cliff Booth","Fincher Cliff Booth Netflix","Once Upon a Time in Hollywood sequel"],
+    palette: ["#f59e0b","#111827","#67e8f9"],
+    deepDive: [
+      {
+        heading: "Three auteurs, one character",
+        paragraphs: [
+          "The film's central fascination is chemical. Cliff Booth was born of Tarantino's loosest, warmest filmmaking — a character defined by languor, by the long lazy line of a man entirely comfortable in his own skin. Fincher is cinema's most fastidious control freak, a director of dread precision. That the combination works at all is the surprise; that it works this well is the achievement. Fincher doesn't try to imitate the original film's hangout looseness — he tightens around it, and the tension between the character's ease and the camera's vigilance becomes the film's engine. Booth relaxing while Fincher's frame watches is a genuinely new register: warmth observed by suspicion.",
+          "Pitt, meanwhile, simply continues one of the great late-career performances. His Booth remains a masterpiece of minimalism — the confidence that never announces itself, the violence held in complete reserve, the man who has made peace with being the anonymous half of a famous partnership. If anything the years have deepened the register: the film is attentive to aging, to what happens to physical men when the work that defined them starts to disappear."
+        ]
+      },
+      {
+        heading: "The honest caveats",
+        paragraphs: [
+          "The film is episodic by design — mis-adventures, plural, is the accurate title — and viewers wanting a single propulsive plot will find instead a series of incidents held together by character. The middle passage drifts further than even the patient runtime justifies. And the legacy question hangs over everything: the original film's ending was perfect closure, and no continuation can fully escape the suspicion that the character was better left in 1969. The violence, when it comes, is abrupt and R-rated in the manner fans will expect.",
+          "But the verdict lands positive: this is not a cash-in but a genuine exploration, made by filmmakers who clearly loved the character too much to leave him alone and had the discipline to make that love interesting. The Netflix premiere follows a limited IMAX engagement — however you see it, this is the holiday season's essential cinephile viewing."
+        ]
+      }
+    ],
+  },
+  {
+    slug: "the-angry-birds-movie-3",
+    image: "/img/titles/the-angry-birds-movie-3.jpg",
+    title: "The Angry Birds Movie 3",
+    year: 2026,
+    director: "John Rice",
+    cast: ["Jason Sudeikis","Josh Gad","Danny McBride","Rachel Bloom"],
+    runtimeMinutes: 94,
+    certificate: "PG",
+    genres: ["animation","comedy","adventure"],
+    logline: "Red, Chuck and Bomb face a new threat to Bird Island — holiday family counterprogramming in the franchise's third flight.",
+    synopsis: "The Angry Birds franchise returns for a third theatrical round: Red's anger management remains a work in progress, Chuck's speed still outruns his judgment, and a new threat forces the flock beyond the island again. Jason Sudeikis, Josh Gad, and Danny McBride return to voice the core trio in the holiday corridor's designated family animation slot — the reliable counterprogramming for households that have already seen the season's bigger titles.",
+    whyWatch: "Because the voice cast's improvisational chemistry remains genuinely funny — and because holiday family options are a scarce resource in late December.",
+    editorialScore: 6.4,
+    verdict: "Exactly what it promises — energetic, brightly colored family entertainment with a few real laughs for the adults trapped in the theater.",
+    keywords: ["Angry Birds Movie 3","Angry Birds 3 2026","Angry Birds Movie 3 review","family movies December 2026","Red Chuck Bomb"],
+    palette: ["#e03828","#1c0a08","#f8c858"],
+    deepDive: [
+      {
+        heading: "A franchise that knows its lane",
+        paragraphs: [
+          "The Angry Birds films occupy a specific and honest position in family animation: not prestige, not Pixar, but reliable mid-budget entertainment engineered for the school-holiday window. The franchise's secret has always been its voice cast — Sudeikis' exasperated decency, Gad's mania, McBride's weaponized idiocy — allowed enough improvisational room that the films play better than their plots. The third installment understands the formula and executes it without apology: bright, fast, loud, ninety-four minutes, out.",
+          "To the series' credit, the animation itself has improved with each entry — the character animation on the birds is genuinely expressive comic work, and the action sequences have a slapstick clarity that honors the game's physics-trajectory origins without being enslaved to them."
+        ]
+      },
+      {
+        heading: "The honest caveats",
+        paragraphs: [
+          "Everything the franchise was ever criticized for remains true. The plot is scaffolding for gags; the emotional beats are machine-tooled; the humor aims at the youngest common denominator with occasional bones thrown over the kids' heads. Parents should calibrate: this is entertainment as childcare logistics, not cinema anyone will remember in a decade — and families with access to the stronger animated options of the season should prioritize those first.",
+          "Verdict for the actual use case: if it is late December, the children are restless, and the alternatives are exhausted, Angry Birds 3 does the job it was built for, with a handful of genuine laughs for the adults along for the ride. There are worse ways to spend a holiday afternoon, and the film knows better than to pretend otherwise."
+        ]
+      }
+    ],
+  },
 
 ];
 

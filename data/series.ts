@@ -5055,6 +5055,43 @@ export const series: Series[] = [
       }
     ],
   },
+  {
+    slug: "emily-in-paris",
+    image: "/img/titles/emily-in-paris.jpg",
+    title: "Emily in Paris",
+    startYear: 2020,
+    status: "ongoing",
+    creator: "Darren Star",
+    network: "Netflix",
+    seasons: 6,
+    episodes: 60,
+    certificate: "TV-MA",
+    genres: ["comedy","romance","drama"],
+    cast: ["Lily Collins","Philippine Leroy-Beaulieu","Ashley Park","Lucas Bravo"],
+    logline: "An American marketing executive exported to Paris, where the fashion is impeccable, the work is chaotic, and every romance arrives pre-complicated.",
+    synopsis: "Emily Cooper, a Chicago marketing executive with relentless optimism and no French, is sent to a Parisian agency where her American enthusiasm collides with French skepticism — professionally, culturally, romantically. Six seasons in, Darren Star's confection has become one of Netflix's most durable escapist machines: the love triangles have rotated, the fashion has escalated, the location has expanded toward Rome, and the audience has never stopped watching. Season six arrives December 24 as Netflix's designated holiday binge.",
+    whyWatch: "Because sometimes the correct answer is the glossy one — and this is the best-produced glossy escapism in streaming.",
+    editorialScore: 6.8,
+    verdict: "Escapism executed at the highest production level — sillier than its defenders admit, more watchable than its critics concede.",
+    keywords: ["Emily in Paris","Emily in Paris season 6","Emily in Paris Netflix","Lily Collins","Emily in Paris review"],
+    palette: ["#e04888","#180810","#f8c8e0"],
+    deepDive: [
+      {
+        heading: "The escapism industrial complex, perfected",
+        paragraphs: [
+          "Emily in Paris is best understood as precision-engineered escapism — and dismissing it on those terms misses how difficult the engineering is. Darren Star, who built Sex and the City and Younger on the same chassis, knows exactly what the machine requires: a protagonist whose confidence outruns her competence just enough to generate plot, a workplace that produces professional crises resolving in thirty minutes, romantic geometry that never resolves into stability, and a city photographed as pure aspiration. Six seasons in, the formula has not merely persisted but tightened — the show is arguably more sure of itself now than in its clumsy first season, when the cultural cluelessness read as insult rather than engine.",
+          "The performances are the durable asset. Lily Collins plays Emily's relentless positivity with enough self-awareness to keep it human, but the series belongs to Philippine Leroy-Beaulieu's Sylvie — one of the great comic creations in streaming television, a performance of withering French authority that the writers have wisely expanded every season. Ashley Park's Mindy remains the reliable warmth at the show's center."
+        ]
+      },
+      {
+        heading: "The honest assessment",
+        paragraphs: [
+          "The criticisms are all true and none of them matter to the audience the show is for. Paris is rendered as a theme park; the French characters exist in relation to American fantasy; the professional plots are weightless; the romantic drama resets so often that investment requires a tolerance for soap mechanics. Season six does not reinvent any of this — it polishes it. The Rome expansion freshens the location photography, the love triangles have rotated into new configurations, and the show remains what it has always been: the most expensive-looking comfort food in streaming.",
+          "Verdict: judge it as what it is rather than what it never attempted. As escapist holiday viewing — which is precisely what Netflix positions the December release to be — it remains unbeaten in its category. Viewers wanting substance should look elsewhere entirely; viewers wanting the television equivalent of a very good pastry should start here."
+        ]
+      }
+    ],
+  },
 
 ];
 

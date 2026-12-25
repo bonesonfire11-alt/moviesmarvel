@@ -24,6 +24,61 @@ export const recommendationLabels: Record<RecommendationLabel, string> = {
 };
 
 export const movieGuidance: Record<string, ViewingGuidance> = {
+  "ray-gunn": {
+    recommendation: "recommended",
+    mood: ["noir","stylish","melancholy"],
+    intensity: "moderate",
+    timeCommitment: "One 108-minute film",
+    rewatchValue: "high",
+    watchIf: ["You love Brad Bird's filmmaking","Animation aimed at adults interests you","Noir atmosphere is its own reward for you"],
+    skipIf: ["You want broad family comedy","Mystery plots that prioritize mood over surprise frustrate you"],    contentNotes: ["stylized noir violence","some peril","thematic material"],
+    similarSlugs: ["kpop-demon-hunters","spider-man-across-the-spider-verse"],
+
+  },
+  "coyote-vs-acme": {
+    recommendation: "recommended",
+    mood: ["playful","warm","satirical"],
+    intensity: "low",
+    timeCommitment: "One 98-minute film",
+    rewatchValue: "medium",
+    watchIf: ["You followed the shelving-and-rescue saga","Looney Tunes nostalgia means something to you","You want light comedy the whole room can watch"],
+    skipIf: ["Hybrid live-action cartoons irritate you","You have no attachment to the characters"],    contentNotes: ["cartoon slapstick violence throughout","mild peril","courtroom themes"],
+    similarSlugs: ["inside-out-2","kpop-demon-hunters"],
+
+  },
+  "i-play-rocky": {
+    recommendation: "recommended",
+    mood: ["inspiring","nostalgic","warm"],
+    intensity: "low",
+    timeCommitment: "One 112-minute film",
+    rewatchValue: "medium",
+    watchIf: ["Rocky means anything to you","Hollywood underdog stories appeal","You are fine paying premium rental pricing"],
+    skipIf: ["You can wait for subscription streaming","Biopics-about-movies strike you as industry self-love"],    contentNotes: ["mild language","period-appropriate smoking","brief boxing violence"],
+    similarSlugs: ["top-gun-maverick","the-accountant-2"],
+
+  },
+  "the-further-mis-adventures-of-cliff-booth": {
+    recommendation: "essential",
+    mood: ["cool","meandering","dangerous"],
+    intensity: "moderate",
+    timeCommitment: "One 128-minute film",
+    rewatchValue: "high",
+    watchIf: ["The original film is a favorite","Fincher or Pitt or Tarantino's writing draws you","Character studies beat plot machines for you"],
+    skipIf: ["You need tight plotting — this drifts by design","You never saw Once Upon a Time in Hollywood"],    contentNotes: ["strong violence","language throughout","drug use"],
+    similarSlugs: ["pulp-fiction","the-accountant-2"],
+
+  },
+  "the-angry-birds-movie-3": {
+    recommendation: "conditional",
+    mood: ["silly","loud","bright"],
+    intensity: "low",
+    timeCommitment: "One 94-minute film",
+    rewatchValue: "low",
+    watchIf: ["The kids need holiday entertainment","You enjoyed the first two","The voice cast's improv comedy works for you"],
+    skipIf: ["You have stronger animation options unwatched","Loud joke-a-minute pacing exhausts you"],    contentNotes: ["cartoon action and slapstick","mild rude humor","some loud sequences"],
+    similarSlugs: ["inside-out-2","encanto"],
+
+  },
   "encanto": {
     recommendation: "essential",
     mood: ["joyful","musical","tender"],
@@ -438,6 +493,17 @@ export const movieGuidance: Record<string, ViewingGuidance> = {
 };
 
 export const seriesGuidance: Record<string, ViewingGuidance> = {
+  "emily-in-paris": {
+    recommendation: "conditional",
+    mood: ["glossy","romantic","light"],
+    intensity: "low",
+    timeCommitment: "6 seasons · 60 episodes",
+    rewatchValue: "low",
+    watchIf: ["Escapist comfort viewing is the assignment","Fashion, Paris, and romantic geometry appeal","You want a holiday binge that asks nothing of you"],
+    skipIf: ["Cultural stereotypes in comedy grate on you","You need plot consequences to stick","Prestige drama is the only register you watch"],    contentNotes: ["sexual situations and references","language","alcohol use throughout"],
+    similarSlugs: ["bridgerton","sex-education"],
+
+  },
   "3-body-problem": {
     recommendation: "recommended",
     mood: ["cosmic","cerebral","propulsive"],

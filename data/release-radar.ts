@@ -131,6 +131,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
       waitIf: ["You prefer family animation with broad comedy", "You want more audience consensus first"],
       beforeWatching: "Because it is streaming after a limited theatrical run, this is a lower-risk home viewing experiment.",
     },
+        href: "/movies/ray-gunn",
     palette: ["#38bdf8", "#020617", "#f97316"],
   },
   {
@@ -156,6 +157,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
       waitIf: ["You have little nostalgia for Looney Tunes", "You dislike hybrid live-action animation comedy"],
       beforeWatching: "The production history is part of the interest, but the viewing commitment itself is low because it is already streaming.",
     },
+        href: "/movies/coyote-vs-acme",
     palette: ["#f97316", "#431407", "#fde047"],
   },
   {
@@ -181,6 +183,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
       waitIf: ["You can wait for a subscription-streaming window", "You are only mildly curious"],
       beforeWatching: "Premium VOD changes the decision: the question is not only quality but whether immediate access is worth rental cost.",
     },
+        href: "/movies/i-play-rocky",
     palette: ["#dc2626", "#18181b", "#fbbf24"],
   },
   {
@@ -206,6 +209,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
       waitIf: ["You prefer knowing whether the continuation justifies itself", "You are wary of legacy-character extensions"],
       beforeWatching: "The Netflix premiere is now live, but the honest recommendation is still interest-based rather than review-based until verified viewing is possible.",
     },
+        href: "/movies/the-further-mis-adventures-of-cliff-booth",
     palette: ["#f59e0b", "#111827", "#67e8f9"],
   },
   {
@@ -230,6 +234,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
       waitIf: ["You are choosing for adults only", "You want more evidence that the third entry improves the formula"],
       beforeWatching: "Judge it as family counterprogramming rather than as essential animation.",
     },
+        href: "/movies/the-angry-birds-movie-3",
     palette: ["#ef4444", "#450a0a", "#fde047"],
   },
   {
@@ -255,6 +260,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
       waitIf: ["You dropped out because of the writing or character repetition", "You are looking for a first-time series"],
       beforeWatching: "This is a continuation recommendation. New viewers should understand the tone and commitment before starting from season one.",
     },
+        href: "/series/emily-in-paris",
     palette: ["#fb7185", "#111827", "#facc15"],
   },
   {
@@ -279,6 +285,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
       waitIf: ["You are tired of game-world sequels", "You prefer waiting for family streaming convenience"],
       beforeWatching: "Theatrical value depends on audience and scale; the safest choice is a group that already enjoys the franchise formula.",
     },
+        href: "/movies/jumanji-open-world",
     palette: ["#16a34a", "#052e16", "#fbbf24"],
   },
 ];
