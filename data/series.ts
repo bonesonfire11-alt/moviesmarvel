@@ -27,6 +27,8 @@ export interface Series {
   palette: [string, string, string];
   /** Optional long-form editorial analysis rendered as prose sections on the entity page. */
   deepDive?: EditorialSection[];
+  /** Optional spoiler-gated discussion of endings and plot twists. Never written for unreleased titles. */
+  spoilerDive?: EditorialSection;
   /** Optional locally stored original/licensed editorial image. */
   image?: string;
 }
@@ -34,6 +36,13 @@ export interface Series {
 export const series: Series[] = [
   {
     slug: "foundation",
+    spoilerDive: {
+      heading: "The Empire falls — the Seldon plan survives its author",
+      paragraphs: [
+        "The series' central reveal restructures the entire frame: the clone emperors — Cleon after Cleon, the genetic dynasty ruling for centuries — are the empire's deepest weakness disguised as strength, a civilization that froze itself in the moment of its greatest power. The discovery that the Cleons diverged — Brother Day secretly edited, the clone line corrupted — is the series' thesis about empires: they fall not to invasion but to the entropy of their own foundations. Demerzel — the eternal robotic hand behind the throne, secretly bound by programming older than the dynasty she serves — is the series' tragic constant: the guardian who cannot stop guarding even as the thing she guards dissolves.",
+        "The Foundation itself survives its own prophecy: the First Crisis resolved not by force but by the demonstration of what the Empire no longer is — the outer kingdoms learning the center cannot protect them. Seldon's vault openings — the dead mathematician appearing at precisely the moments the plan requires — keep the series' central tension alive: whether the plan is prescience or prison, the future written or merely predicted. The Mule's arrival in the timeline — the mutant the mathematics cannot account for, the chaos agent of the psychohistorical equation — is the series' inheritance from Asimov's greatest twist: the plan is perfect except for the one thing it cannot predict. Season two's escalation — the Empire's fleet against the Foundation's faith — sets the long fall in motion: the empire is dying, the series keeps proving, and the only question is what the darkness costs."
+      ]
+    },
     image: "/img/titles/foundation.jpg",
     title: "Foundation",
     startYear: 2021,
@@ -71,6 +80,13 @@ export const series: Series[] = [
   },
   {
     slug: "pachinko",
+    spoilerDive: {
+      heading: "The marble that falls where it will",
+      paragraphs: [
+        "The series' deepest thread is Solomon's: the grandson, Harvard-educated, the one who was supposed to escape — and the revelation that escape is not available, the discrimination following every generation in a new costume. His deal with the yakuza-adjacent money is the series' tragedy repeating: the family survives through the same compromises every generation swore it would never repeat. Sunja's quiet endurance — the girl who sold her body of work, not herself, and carried the family through war and occupation — is the series' spine: the matriarch as the actual protagonist of a century.",
+        "The series' formal structure — the timelines interleaved, the granddaughter interviewing the grandmother — is its thesis: history is not past but continuous, the Occupation's humiliations visited on the present in real estate deals and promotions denied. Mozasu and Solomon carrying the pachinko empire forward — the business that is both salvation and stigma, the game fixed by design — completes the family's paradox: survival through the industry the respectable world despises, wealth built in the margins the law leaves open. The final seasons' emotional resolution — Sunja aging, the family scattered across nations and outcomes — lands the series' deepest truth: the marble falls where it falls, the game is rigged, and you play anyway. That is what survival means."
+      ]
+    },
     image: "/img/titles/pachinko.jpg",
     title: "Pachinko",
     startYear: 2022,
@@ -108,6 +124,13 @@ export const series: Series[] = [
   },
   {
     slug: "masters-of-the-air",
+    spoilerDive: {
+      heading: "The cost of daylight bombing",
+      paragraphs: [
+        "The series' central thesis is rendered in attrition: the 100th Bomb Group — the Bloody Hundredth — losing crews at rates the command insisted were acceptable, the daylight precision bombing doctrine costing a generation its best young men. The Schweinfurt-Regensburg mission is the series' devastation centerpiece: the formation shredded, the aircraft falling like the arithmetic predicted, the survivors unable to forget the empty chairs at breakfast. The series refuses triumphalism because the material refuses it: the war was won, and it was won like this, and the cost is the entire point.",
+        "The Stalag Luft thread completes the series' scope: the captured airmen's march west through the winter of 1945 — the evacuation as the Reich collapses — ending in liberation that is also disintegration, the men returning to a world that cannot know what they were. Rosie and Buck's parallel arcs resolve in the series' final accounting: the survivors carrying the dead home in memory, the mission count finally reached, the crew bond broken only by the war's end — which is to say, never completely. The closing epilogue text honors the real men: most of the 100th did not survive the tour. The series is the memorial."
+      ]
+    },
     image: "/img/titles/masters-of-the-air.jpg",
     title: "Masters of the Air",
     startYear: 2024,
@@ -146,6 +169,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-morning-show",
+    spoilerDive: {
+      heading: "The reckoning inside the building",
+      paragraphs: [
+        "The series' foundational detonation is the Mitch Kessler scandal: the anchor fired for sexual misconduct in the show's opening minutes, and the series' real subject revealed as not the predator but the structure — everyone who knew, everyone who benefited, everyone who chose the ratings. Bradley's arc is the audience's: the outsider who believes honesty is a weapon learning that the institution metabolizes honesty as content. Alex Levy — Aniston's career-best work — is the series' true center: the queen of the machine who must decide whether to be its victim or its author, the breakdown on air in season one as the mask finally slipping.",
+        "The later seasons escalate without losing the thread: the UBA sale, the billionaire capture of the news — Musk-figure Paul Marks buying the network and the truth simultaneously — is the series' bleakest argument: the media cannot report on power because power owns the media. Bradley's January 6th footage — the brother she protected, the crime she buried — destroying her credibility at the moment she needed it most, is the series' thesis about secrets: the institution is made of them, and the people inside are made of the institution. Cory's manipulation, the secret leverage, the boardroom knife-work: the news the show delivers is that the news was always the story, and it is never finished being told."
+      ]
+    },
     image: "/img/titles/the-morning-show.jpg",
     title: "The Morning Show",
     startYear: 2019,
@@ -183,6 +213,13 @@ export const series: Series[] = [
   },
   {
     slug: "jack-ryan",
+    spoilerDive: {
+      heading: "The analyst becomes the operation",
+      paragraphs: [
+        "Season one's Suleiman arc establishes the series' engine: the terrorist financing traced not through firefights but spreadsheets, Ryan's real weapon being the analyst's patience — the transaction patterns, the shell structures, the money trail as biography. The finale's bombing resolution — the hospital attack stopped — established the template: the intelligence work makes the violence possible, and the series never forgets the ordering. Greer's mentorship is the spine: the broken station chief rebuilding himself through the protégé who refuses to be broken the same way.",
+        "The later seasons escalate the scope while keeping the thesis: Venezuela's election manipulation in season two — the mining rights beneath the politics — season three's Sokol nuclear device and the rogue Russian faction proving the series' rule that the real enemy is usually inside the government being defended. Season four completes Ryan's arc: the analyst becoming the acting deputy director, the man who hated the institution inheriting it, the final conspiracy — the drug cartels fused with terrorist logistics — exposed from inside the machinery itself. The series ends where it always aimed: the intelligence officer's real job is not stopping the plot but surviving the system, and Ryan's victory is that he mostly does."
+      ]
+    },
     image: "/img/titles/jack-ryan.jpg",
     title: "Jack Ryan",
     startYear: 2018,
@@ -221,6 +258,13 @@ export const series: Series[] = [
   },
   {
     slug: "bosch",
+    spoilerDive: {
+      heading: "Everybody counts or nobody counts",
+      paragraphs: [
+        "The series' foundational case is personal before it is procedural: the bones of the boy in the woods — the child murderer case that opens the series — connecting backward to Bosch's own murdered mother, the detective's entire career reframed as one long answer to her unsolved killing. The Dollmaker trial in the first season establishes the series' legal realism: Bosch does not always win, the system does not always work, and the detective's integrity is measured by what he does when both are true. The shooting of the serial killer — the questionable death, the investigation turning inward — sets the pattern: Bosch's real antagonist is never the criminal but the institution that polices the police.",
+        "The later seasons escalate the institutional rot: the city hall corruption connecting upward through every case, Maddie's entrance into the department — the daughter following the father into the machine that nearly destroyed him — completing the series' generational frame. Bosch's departure from the LAPD in the final season is the only honest ending: the institution cannot hold him because his one rule — everybody counts or nobody counts — is not the institution's rule. The Legacy continuation confirms the character's truth: the badge was always just permission. The work continues without it, because the work was never the job."
+      ]
+    },
     image: "/img/titles/bosch.jpg",
     title: "Bosch",
     startYear: 2014,
@@ -259,6 +303,13 @@ export const series: Series[] = [
   },
   {
     slug: "deadwood",
+    spoilerDive: {
+      heading: "The camp becomes a town — the civilization costs",
+      paragraphs: [
+        "The series' central arc is civilization as transaction: Deadwood transitioning from lawless camp to annexed territory, and every episode demonstrating what the law costs — the violence it legitimizes, the men it protects, the informal justice it destroys without replacing. Hearst's arrival is the series' thesis given flesh: capital as pure appetite, the mining magnate who cannot be fought because his wealth is itself the law — the series' bleakest recognition being that the camp's informal order, brutal as it was, held more human truth than the corporate order replacing it.",
+        "The finale's contested ground — Bullock and Swearengen's alliance against Hearst's machine — is the series' final ironic alliance: the lawman and the criminal bound by what both understand about power. The cancellation's incompleteness became the series' strange truth: Deadwood ends mid-struggle because the struggle never ended, the town absorbed into the nation like every frontier before it. The Deadwood Movie, years later, provides the grace note: the fires of time, the characters aged, Swearengen dying as the railroad arrives — the frontier finally, irreversibly closed. 'The world ends at the horizon, and it ends at the end of your arms' — the series knew what it was: America in miniature, mud and gold and language, becoming what it became."
+      ]
+    },
     image: "/img/titles/deadwood.jpg",
     title: "Deadwood",
     startYear: 2004,
@@ -297,6 +348,13 @@ export const series: Series[] = [
   },
   {
     slug: "eighteen-eighty-three",
+    spoilerDive: {
+      heading: "The journey is the grave",
+      paragraphs: [
+        "The series' central tragedy is Elsa's: the daughter of the wagon train, the voice narrating from beyond death — the series reveals its own grammar early, the narration literally posthumous. Her death by the Lakota arrow — slow, fevered, carried as far as she can go — is the series' emotional core: the frontier taking its payment in the one life the audience was allowed to love completely. The spot where she dies becomes the choice: the Duttons burying her in the valley that becomes the ranch, the land claim written in a grave. The empire of the entire Yellowstone franchise is founded, the series argues, on a single death — the cost that makes everything after possible and nothing after free.",
+        "The rest of the journey distributes the frontier's arithmetic: the immigrants drowning at the river crossing, the smallpox, the banditry — the series cataloging the cost of westward expansion without the mythology's anaesthetic. James and Margaret carrying Elsa's memory north into the family that becomes the dynasty; Shea Brennan completing his promise — delivering his dead wife's dream to the ocean — then killing himself on the beach at journey's end: the guide's duty discharged, the guide's reason exhausted. The narration's final lines — Elsa's voice, at peace in the land that killed her — is the series' reconciliation: the frontier was cruel, and it was beautiful, and the two truths cannot be separated. That is the country's real inheritance."
+      ]
+    },
     image: "/img/titles/eighteen-eighty-three.jpg",
     title: "1883",
     startYear: 2021,
@@ -335,6 +393,13 @@ export const series: Series[] = [
   },
   {
     slug: "mayor-of-kingstown",
+    spoilerDive: {
+      heading: "The prison is the town",
+      paragraphs: [
+        "The series' central premise is its bleakest revelation: Kingstown's economy is incarceration — the prison is the industry, the industry is the town, and every institution bends around it. Mitch's murder in the pilot — the mayor in title killed within the first hour — installs Mike McLusky in the role he never wanted: the fixer between gangs, guards, cartels and law, the diplomat of a war zone wearing the costume of small-city politics. The series' thesis accumulates case by case: there is no order in Kingstown, only negotiations — temporary settlements between powers that would otherwise be at war.",
+        "The prison riot season is the series' escalation to war: the guards losing control, the inmates seizing the yard, the National Guard response ending in massacre — the state restoring order by the same violence order was supposed to prevent. Mike's compromises deepen season by season: the deals with Bunny — the gang leader whose prison throne is the town's real stability — representing the series' central moral corrosion: peace purchased through partnership with the very powers the law exists to fight. The McLusky family attrition — the mother shot in the riot's aftermath, the brothers ground down by the role — is the series' final argument: nobody wins in Kingstown. The best anyone manages is another day of managed catastrophe, and the management itself becomes the corruption."
+      ]
+    },
     image: "/img/titles/mayor-of-kingstown.jpg",
     title: "Mayor of Kingstown",
     startYear: 2021,
@@ -372,6 +437,13 @@ export const series: Series[] = [
   },
   {
     slug: "wandavision",
+    spoilerDive: {
+      heading: "The grief that built Westview",
+      paragraphs: [
+        "The series' central reveal restructures everything: Wanda created Westview — not as villainy but as grief too large for one mind, the sitcom fantasy constructed from the television she watched as a child in Sokovia, each decade an era of comfort she never got to live. Vision inside the hex is real and not real simultaneously: rebuilt from Wanda's memory of love, conscious enough to ask the terrible question — 'what am I?' — and the answer is the series' wound: he is the part of her that refuses to let go, given form and agency and none of the original's future. Agatha's reveal — the nosy neighbor as ancient witch, drawn by power she covets — is the plot's mechanism, but the series' real antagonist is bereavement itself: 'what is grief, if not love persevering' — the line that carried the whole series.",
+        "The ending costs everything the fantasy offered: the hex collapsing means Vision dying again — the white Vision restored but philosophically emptied, the memory without the love, flying away into the franchise's unresolved future — and the children, Tommy and Billy, dissolved with the town that invented them, their voices calling from somewhere in the multiverse. Wanda's final scene — studying the Darkhold, the corrupted magic, her sons' cries echoing — is the series' dangerous coda: the grief not resolved but weaponized, the Scarlet Witch mythology absorbing the tragedy into power. The series argues, braver than its franchise usually dares, that some losses cannot be processed — only survived, or not."
+      ]
+    },
     image: "/img/titles/wandavision.jpg",
     title: "WandaVision",
     startYear: 2021,
@@ -410,6 +482,13 @@ export const series: Series[] = [
   },
   {
     slug: "daredevil-born-again",
+    spoilerDive: {
+      heading: "The mask comes off — Fisk's city",
+      paragraphs: [
+        "The series' central escalation is institutional: Wilson Fisk achieving legally what he never could criminally — the mayoralty of New York, the kingpin becoming the state. The corruption no longer hides: the anti-vigilante task force, the surveillance apparatus, the city government wielded as the criminal enterprise's enforcement arm. Matt's season is the inverse mirror: the lawyer fighting the machine through a system the machine now owns, the double life collapsing as the city's tolerance for the mask evaporates. The death that opens the season — the loss that breaks Matt's restraint — is the series' wager: the hero stripped of his boundaries is more dangerous than the villain.",
+        "The finale's confrontation completes the series' inversion: the city under martial law in all but name, the vigilantes hunted, Fisk's empire legitimized — and the resistance forming in the only place left, the margins the empire cannot see. Vanessa's complicity fully revealed — the wife as partner in the enterprise, the refinement concealing appetite — closes the series' portrait of power as a joint venture. Matt surviving his fall — literal and moral — to rebuild in the wreckage is the Daredevil pattern renewed: the man without fear defined not by victory but by refusal to stay down. The season ends with the city lost and the fight continuing — the correct posture for a series that understands its hero's real superpower is endurance."
+      ]
+    },
     image: "/img/titles/daredevil-born-again.jpg",
     title: "Daredevil: Born Again",
     startYear: 2025,
@@ -447,6 +526,13 @@ export const series: Series[] = [
   },
   {
     slug: "ahsoka",
+    spoilerDive: {
+      heading: "The map to Thrawn — the exile returns",
+      paragraphs: [
+        "The series' central quest resolves in the worst victory: the enemy succeeding. The map to Thrawn — the galaxy-spanning search that structures the season — is recovered not by the heroes but by Baylan Skoll and Morgan Elsbeth, and the finale delivers what the entire series feared: Grand Admiral Thrawn's return from exile, the Empire's greatest strategic mind back in the galaxy with the remnant fleets at his command. Ezra Bridger's rescue — the lost Jedi found on Peridea, finally coming home after a decade — is the trade the series prices exactly: one friend returned, one catastrophe unleashed. Sabine's arc completes its Jedi thread: the Mandalorian who was never strong in the Force finally channeling it — the push that saves Ezra — proving the series' thesis that the Force is not pedigree but commitment.",
+        "Ahsoka herself remains the series' still center: the warrior who left the Order, carrying Anakin's ghost — literally, in the World Between Worlds sequence, the master appearing across time in the series' most mythic passage. The finale's separation — Ahsoka and Sabine stranded on Peridea while Thrawn escapes — is the correct cliffhanger for Filoni's long game: the victory is incomplete, the war barely beginning. Baylan's final shot — standing on the statue of the Mortis gods, the power beyond Jedi and Sith calling — plants the series' deepest thread: something older than the Empire or the Force's binary is stirring, and the next war may not be the one anyone prepared for."
+      ]
+    },
     image: "/img/titles/ahsoka.jpg",
     title: "Ahsoka",
     startYear: 2023,
@@ -484,6 +570,13 @@ export const series: Series[] = [
   },
   {
     slug: "obi-wan-kenobi",
+    spoilerDive: {
+      heading: "The rematch of the century — what remains of Anakin",
+      paragraphs: [
+        "The series' central confrontation is the duel the franchise built toward for seventeen years: Kenobi and Vader meeting again on the barren world, the master facing what his apprentice became. The fight's emotional payload is the mask breaking — literally, Vader's helmet cracked open, the burned face beneath, Anakin's voice and Vader's voice layered: 'I am what you made me.' Obi-Wan's apology — 'I'm sorry, Anakin. For all of it' — is the series' entire purpose in one exchange: the failure acknowledged, the friendship mourned, the person beneath the monster grieved as dead. Vader's answer — 'I killed Anakin Skywalker' — is the final severance, the dark side claiming authorship of its own corruption, letting Obi-Wan leave because the attachment is the last thing he can kill.",
+        "The Reva thread completes the series' mirror structure: the Third Sister — a youngling survivor of Order 66, hunting Vader to revenge the massacre she witnessed — discovering in the attempt on Luke that she has become the thing she hates. Her laying down the weapon over the unconscious boy is the series' thesis: the cycle breaks only when someone chooses to stop it. The finale's Tatooine coda is the saga's quietest grace: Obi-Wan ending his exile's loneliness — meeting Luke properly at last, Owen's hard permission — and Qui-Gon finally appearing in the desert, the master returned as promised, the lessons of the Force continuing past death. 'Hello there' never landed heavier. The watch begins again — but differently now."
+      ]
+    },
     image: "/img/titles/obi-wan-kenobi.jpg",
     title: "Obi-Wan Kenobi",
     startYear: 2022,
@@ -522,6 +615,13 @@ export const series: Series[] = [
   },
   {
     slug: "only-murders-in-the-building",
+    spoilerDive: {
+      heading: "The podcast is the evidence",
+      paragraphs: [
+        "Season one's resolution establishes the series' formula: Tim Kono's murder — staged as suicide — solved by the trio's podcast investigation itself becoming the mechanism of justice, the killer revealed as Jan the bassoonist, whose rage at being second chair metastasized into poison. The intimacy is the twist's sting: the killer was inside the building's small community all along, and the podcasters' real weapon was never detection but attention — the willingness to care about a neighbor nobody else looked at twice.",
+        "The seasons escalate the meta-structure: season two's framing of the trio themselves — Bunny's murder pinning them as suspects — turning the podcast into exoneration machinery; season three's theatrical layer, Ben Glenroy's death on opening night inside the theater inside the mystery, the killer revealed as a producer protecting her son — the showbiz satire sharpening as the stakes personalize. Each season closes with the next victim falling — the series' contract with its audience — and the pattern holds: the Arconia is a machine for generating mysteries because it is a machine for generating loneliness. The podcast endures because the friendship it built is the real solution: three people who found each other in the building's silence, solving crimes neither the police nor the audience could solve alone."
+      ]
+    },
     image: "/img/titles/only-murders-in-the-building.jpg",
     title: "Only Murders in the Building",
     startYear: 2021,
@@ -559,6 +659,13 @@ export const series: Series[] = [
   },
   {
     slug: "3-body-problem",
+    spoilerDive: {
+      heading: "The sophons are watching — the wallfacer answer",
+      paragraphs: [
+        "The series' central revelation is the surveillance itself: the sophons — protons unfolded into planet-scale intelligence, sent ahead of the invasion fleet — mean the aliens hear everything, always. Humanity's every plan is transparent before it forms; the only defense is what cannot be surveilled: the inside of a human mind. The Wallfacer project is the logical consequence: four people given unlimited resources and total secrecy, their strategies hidden inside their own skulls — the series' most elegant concept, war conducted through unspoken thought. Saul Durand's selection — the least willing, most broken of the four — is the adaptation's central restructure: the reluctant mind as the last refuge of strategy.",
+        "The countdown mystery resolves in the series' opening revelation: the nanofiber ship-slicing — the Panama canal operation, the vessel and crew cut to ribbons in the series' most technically audacious sequence — destroys the human collaborators but not the truth they served: the invasion is coming, four hundred years out, and the series' scope is generational. Ye Wenjie's arc completes the tragedy that began it: the scientist who answered the transmission — inviting the invasion in bitterness over the Cultural Revolution's destruction of her family — living long enough to see what her despair purchased. The Staircase Project — sending a human brain, Will Downing's, frozen into space toward the fleet — is the series' most haunting card: espionage at relativistic distances, love weaponized into an instrument of contact. The countdown continues. The dark forest waits."
+      ]
+    },
     image: "/img/titles/3-body-problem.jpg",
     title: "3 Body Problem",
     startYear: 2024,
@@ -596,6 +703,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-night-agent",
+    spoilerDive: {
+      heading: "The mole is at the top",
+      paragraphs: [
+        "The series' central conspiracy resolves in institutional betrayal: the metro bombing was not terrorism but cover — an assassination disguised as mass casualty, the target a single witness, and the operation reaching into the White House itself. The mole reveal — the trusted figure inside the Secret Service structure — is the series' engine: Peter Sutherland, the lowest man in the building, is the only person who cannot be part of it, because the conspiracy could not imagine anyone that small. Rose's role completes the pattern: the civilian tech executive as the investigation's real brain, the insider-outsider pairing that the genre requires delivered with unusual discipline.",
+        "Season two escalates the architecture: the chemical weapons thread — the sale of leverage-grade intelligence, the brokers inside the intelligence community itself — demonstrating the series' consistent thesis: the gravest threats to the republic are priced, not ideological. Peter's promotion into Night Action — the full agent status earned across season one's crucible — deepens rather than resolves the central tension: the closer to power, the more visible the rot. The finale leaves the machine intact and the agent inside it: the night desk phone rings, the next crisis begins, and the series' quiet point lands — the country is saved not by institutions but by individuals inside them who refuse, at cost, to become the institution's worst examples."
+      ]
+    },
     image: "/img/titles/the-night-agent.jpg",
     title: "The Night Agent",
     startYear: 2023,
@@ -633,6 +747,13 @@ export const series: Series[] = [
   },
   {
     slug: "bridgerton",
+    spoilerDive: {
+      heading: "The Whistledown unmasking",
+      paragraphs: [
+        "The series' central secret — Lady Whistledown's identity — is its most carefully constructed trap: Penelope Featherington, the wallflower the ton overlooks, revealed as the sharpest pen in London, the gossip sheet her power in a world that grants her none. The season-three arc is the collision the series built toward: Colin falling for the woman whose alter ego he despises, the revelation landing in the worst possible way — Penelope's secret exposed at the altar's edge, the engagement surviving only through the truth's brutal negotiation. The series' thesis completes: the gossip was never cruelty but authorship, the one form of power available to the invisible.",
+        "Each season's central romance obeys the pattern with variations: Daphne and Simon's consent crisis in season one — the deception about children that nearly destroys the marriage — resolved through honesty the genre rarely demands; Anthony and Kate in season two, the enemy-sisters' love triangle resolved by the bee-sting panic and the slow surrender of the viscount who swore off love; Francesca's later-season quiet match subverting every expectation of the romantic leads. Queen Charlotte's pursuit of Whistledown — the monarch versus the author, culminating in the truce of mutual recognition — is the series' smartest institutional thread: power recognizing power, both female, both disguised as ornament. The ton continues. The column continues. Authorship, the series insists, is its own coronation."
+      ]
+    },
     image: "/img/titles/bridgerton.jpg",
     title: "Bridgerton",
     startYear: 2020,
@@ -670,6 +791,13 @@ export const series: Series[] = [
   },
   {
     slug: "baby-reindeer",
+    spoilerDive: {
+      heading: "The truth behind the comedy",
+      paragraphs: [
+        "The series' central revelation is autobiographical: Donny's stalker Martha is real, and so is everything the series dares to show — the grooming and rape by the established writer Darrien, the abuse that hollowed Donny's defenses before Martha ever entered them. The structure is the thesis: the stalker comedy curdling into trauma testimony, the audience's laughter weaponized against itself. Martha — pitiable, monstrous, broken by her own unexamined losses — is the series' most dangerous portrait: the perpetrator as victim of her own unprocessed damage, sympathy extended precisely as far as accountability permits and no further.",
+        "The ending refuses every comfortable resolution: Martha convicted, imprisoned — and Donny, in the final scene, sitting in the pub listening to the voicemail he kept, weeping for the woman who destroyed years of his life — because the series' truth is that damage does not sort neatly into victim and villain. The bartender's kindness in the final frame — the small human grace after six episodes of violation — is the series' one offered thread of repair: the cycle breaks not through justice but through the choice, finally, to be honest about what happened. Gadd dramatized his own wound and refused to pretend it closed. The discomfort is the point. The series is the testimony, and testimony is not therapy."
+      ]
+    },
     image: "/img/titles/baby-reindeer.jpg",
     title: "Baby Reindeer",
     startYear: 2024,
@@ -708,6 +836,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-good-place",
+    spoilerDive: {
+      heading: "The afterlife is a test — and the test is rigged",
+      paragraphs: [
+        "Season one's finale is the twist that restructured television comedy: the Good Place was never the Good Place — the neighborhood is the Bad Place, an experimental torture chamber designed by Michael himself, the four humans torturing each other exactly as designed. Eleanor's realization — 'this is the Bad Place' spoken aloud — is the series' engine starting: every reset that follows, every erased memory, fails because ethics — the study of how to be good — keeps working. The reboots fail eight hundred times because even without memory, people learning to care about each other is itself the escape mechanism. Michael's conversion — the demon defecting to the humans — is the series' truest argument: goodness is not obedience but practice, available even to the architect of torture.",
+        "The finale earns its reputation as the genre's most complete ending: the system reformed — the test replaced by growth, the afterlife redesigned by the once-tortured — the humans arrive at the real Good Place and discover the final problem: eternity itself is torture, perfection without end dissolving into meaninglessness. The solution is the door: the option to end, to return one's energy to the universe — mortality as the final gift. Chidi walking through it, Eleanor following after her work is done, Jason already gone, Tahani choosing instead to become an architect — the endings are distributed by what each soul actually learned. Michael's reward — becoming human, the guitar, the ordinary life — is the series' final inversion: the immortal envying the mortal. 'Take it sleazy' — the last line — lands as the whole philosophy: existence is brief and strange, and that is exactly what makes it matter."
+      ]
+    },
     image: "/img/titles/the-good-place.jpg",
     title: "The Good Place",
     startYear: 2016,
@@ -746,6 +881,13 @@ export const series: Series[] = [
   },
   {
     slug: "ripley",
+    spoilerDive: {
+      heading: "The mirror and the borrowed life",
+      paragraphs: [
+        "The series' central horror is procedural: watching Tom Ripley kill Dickie Greenleaf — the boat, the oar, the rage that was always envy wearing friendship's costume — and then watching him become Dickie, the forgery of a life conducted with the craftsman's patience. The signature practiced until it matches, the voice modulated, the villa inhabited: Ripley's talent is not murder but performance, the complete fiction maintained across every encounter. The cat-and-mouse with Marge — the one person who knows, whose intuition is correct but unprovable — is the series' tension engine: the truth visible and useless, justice outmaneuvered by patience.",
+        "The ending completes Highsmith's coldest design: Ripley winning. Peter Smith-Kingsley's murder when discovery nears, the inspector's investigation closing without proof, the final frame of Tom stepping into the Venetian light free — the series honoring the novel's amoral arithmetic. Black and white photography is the correct verdict on the material: this is not a story of good and evil but of surface and depth, the beautiful facade maintained at the cost of everything human beneath it. The final mirror image — Ripley alone, reflecting — is the series' thesis: the borrowed life requires the borrower to disappear entirely, and what remains in the mirror is nobody at all."
+      ]
+    },
     image: "/img/titles/ripley.jpg",
     title: "Ripley",
     startYear: 2024,
@@ -784,6 +926,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-queens-gambit",
+    spoilerDive: {
+      heading: "The ceiling of the world, and what breaks it",
+      paragraphs: [
+        "The series' engine is the addiction under the genius: Beth's chess supremacy is chemically assisted — the tranquilizer pills from the orphanage, the green capsules that let her see the board on the ceiling. The middle chapters are the descending spiral the genre demands, but the series refuses the punishment ending: the Paris collapse — drunk, humiliated before Borgov — is the bottom she must reach, and the series is honest that reaching it is necessary, not sufficient. What actually saves her is people: Jolene arriving with the orphanage's ledger of obligation and love, Benny and the boys assembling the phone-tree brain trust in New York, Harry crossing the country unasked.",
+        "The final game against Borgov in Moscow is the thesis executed: the pills refused, the ceiling hallucination arriving unmedicated for the first time — the gift was never the chemistry. The adjourned game completed with the entire American chess community on the phone line — the players she defeated becoming her team — is the series' emotional argument: the lone genius narrative was always a lie, and Beth's victory is collective. The final scene — the walk through the Moscow park, the old men recognizing her, the invitation to play, 'let's play' in Russian — is the perfect ending: the world champion who spent the series escaping connection choosing it freely, the board as communion rather than combat."
+      ]
+    },
     image: "/img/titles/the-queens-gambit.jpg",
     title: "The Queen's Gambit",
     startYear: 2020,
@@ -822,6 +971,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-witcher",
+    spoilerDive: {
+      heading: "The law of surprise binds them all",
+      paragraphs: [
+        "The series' fractured first-season timeline resolves in its central revelation: the three threads — Geralt's hunts, Yennefer's transformation, Ciri's flight — are decades apart, converging at Sodden Hill. The Law of Surprise is the mechanism of destiny: Geralt claiming the child he never asked for as payment, Ciri becoming his fate long before they meet. The Battle of Sodden Hill closes the season in fire: Yennefer's forbidden fire magic consuming the Nilfgaardian advance at the cost of nearly consuming herself — the mage's power measured exactly in what it destroys of the wielder.",
+        "The later seasons escalate the stakes toward the source material's core war: Ciri's elder blood — the Hen Ikeir, the gene that makes her the key to the Conjunction and every world's door — making her the prize every power hunts. The Wild Hunt's arrival as whispered threat, Vilgefortz unmasked as the traitor-mage manipulating both sides, the Thanedd coup shattering the Brotherhood of Sorcerers — the pieces arrange toward the saga's endgame. Geralt's arc remains the constant: the mutant who claims no feelings betrayed by them constantly, the neutrality he preaches collapsing wherever Ciri is concerned. The series' core truth is the novels': destiny is real, but it is made of choices — and Geralt keeps choosing the child."
+      ]
+    },
     image: "/img/titles/the-witcher.jpg",
     title: "The Witcher",
     startYear: 2019,
@@ -859,6 +1015,13 @@ export const series: Series[] = [
   },
   {
     slug: "dexter",
+    spoilerDive: {
+      heading: "The code fails — the hurricane ending",
+      paragraphs: [
+        "The series' central architecture is the Code of Harry: kill only killers, never get caught — and the series' slow argument is that the code was always a fiction Dexter told himself, a ritual that managed but never cured the need. The peak of the mythology is season four: Trinity — Arthur Mitchell, the family man serial killer, the monster hiding successfully inside a perfect mask — is everything Dexter aspires to be, and the season's final image annihilates the aspiration: Rita dead in the bathtub, Harrison sitting in her blood exactly as Dexter once sat in his mother's. The monster came home. The mirroring is the series' thesis: there is no safe version of what he is.",
+        "The final season degrades everything: Deb discovering the truth, killing LaGuerta to protect him, drowning in the moral wreckage until the ending the series chose — Deb brain-dead after the shooting, Dexter pulling the plug and dropping her into the hurricane's sea, his final victim the person he loved most. The lumberjack epilogue — Dexter alive in self-exile, the punishment he chose over death — was the series' most contested choice, and New Blood corrected it: Harrison finding him, the code re-taught, and the son finally shooting the father when the mask slips — the dark passenger's inheritance refused at the last moment, the cycle broken by the bullet that ends it. Dexter dies as the series always promised he must: by the logic of his own code, executed by the one person he made in his image."
+      ]
+    },
     image: "/img/titles/dexter.jpg",
     title: "Dexter",
     startYear: 2006,
@@ -897,6 +1060,13 @@ export const series: Series[] = [
   },
   {
     slug: "narcos",
+    spoilerDive: {
+      heading: "The king of cocaine falls — the business continues",
+      paragraphs: [
+        "The series' central arc is Escobar's rise and disintegration, and its deepest insight is structural: Pablo is not defeated by the DEA but by the arithmetic of his own violence — every bomb, every murdered minister, every siege radicalizing the state against him. The Search Bloc, Los Pepes — the vigilante army of his enemies funded by the Cali cartel — the death squads doing what the law could not: the series is honest that Escobar was hunted down by a coalition that mirrored his own methods. The rooftop death — the king of cocaine shot fleeing across the tiles in his socks — is deliberately unglamorous: the empire ends not in a last stand but in a sprint, the myth shrunk to a man's final desperate meters.",
+        "The Murphy narration frames the whole series as a lesson the audience keeps failing: 'the bad guys never win' is not the point — the point is that killing the bad guy changes nothing about the business. Cali rises on cue in season three: the gentlemen of Cali — corporate, patient, embedded — proving that the cocaine trade is a market, not a man. Agent Peña's final scenes — watching the river, admitting the war he fought produced only the next generation of the same war — is the series' thesis statement. Narcos never romanticizes its monster; it romanticizes nothing. The cocaine won. It is still winning. The series is the ledger."
+      ]
+    },
     image: "/img/titles/narcos.jpg",
     title: "Narcos",
     startYear: 2015,
@@ -935,6 +1105,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-night-manager",
+    spoilerDive: {
+      heading: "Inside the worst man in the world",
+      paragraphs: [
+        "The series' central operation is le Carré's revenge fantasy executed with procedural patience: Jonathan Pine — the night manager whose hotel guest was murdered for knowing too much — inserted into Richard Roper's inner circle through a staged kidnapping rescue, the long con requiring him to become what the infiltration demands. The series' tension engine is double: the performance inside, and the bureaucratic war outside — the intelligence community itself compromised, Roper's protection reaching into Whitehall. Burr's investigation fighting her own service is the le Carré signature: the enemy of the operation is the institution running it.",
+        "The finale completes the trap with precision: the arms deal intercepted, the cargo seized at the border, Roper arrested — but the series' final beat is the correct one, the arms dealer taken away by his own clients, the buyers he failed, into a darkness the law never reaches. Pine's cost is the price le Carré always exacts: the performance leaves residue, the violence he enacted to maintain the cover unrecoverable. The reunion season, years later, picked up the truth the original ended on: Roper's death was reported, not certain — and the worst man in the world does not stay down. The sleeper wakes. The manager checks back in."
+      ]
+    },
     image: "/img/titles/the-night-manager.jpg",
     title: "The Night Manager",
     startYear: 2016,
@@ -973,6 +1150,13 @@ export const series: Series[] = [
   },
   {
     slug: "succession",
+    spoilerDive: {
+      heading: "Kendall was never going to win",
+      paragraphs: [
+        "The finale's boardroom vote is the series' entire architecture completing: Kendall, one vote from the crown, undone not by strength but by the family's one constant — when the moment of decision arrives, the Roys destroy each other. Shiv flipping her vote is not betrayal but recognition: she sees in that instant what the audience has always known, that Kendall in power is Logan repeated without Logan's competence. The physical fight that follows — the siblings brawling in the glass office like children — is the series' thesis made flesh: they are not titans, they are the damaged kids the money prevented from ever growing up.",
+        "The final distribution of fates is pitiless and exact: Roman, freed by losing everything, ordering a martini in a bar with the first genuine smile in the series — the sibling who never wanted it is the only one saved. Shiv, victorious and hollowed, taking Tom's hand in the car in a parody of her parents' marriage. And Kendall at the water's edge, trailed by the bodyguard, looking at the river — the ending the series promised from the pilot, the son who would trade everything for the throne losing even the permission to live without it. The water imagery that haunted every season — the drowning waiter, the boy in England, the sweat of every panic — closes over him at last. Logan's empire continues. It just no longer contains a single person he raised."
+      ]
+    },
     image: "/img/titles/succession.jpg",
     title: "Succession",
     startYear: 2018,
@@ -1011,6 +1195,13 @@ export const series: Series[] = [
   },
   {
     slug: "ozark",
+    spoilerDive: {
+      heading: "The family becomes the cartel",
+      paragraphs: [
+        "The series' final movement completes its long argument: the Byrdes do not escape the machine, they become it. Wendy's transformation is the true horror — from reluctant accomplice to the operation's most ruthless mind, willing to sacrifice her own brother Ben to the cartel when his bipolar disorder makes him a liability. Ben's death, arranged by Wendy and carried out by Nelson, is the series' moral point of no return, the moment the family stops being victims of circumstance and becomes the circumstance others fear.",
+        "The finale's last scene is the perfect noir button: the private investigator Mel Sattem, one revelation from exposing them, killed by Jonah — the son, the innocent, pulling the trigger that confirms the inheritance. Marty's dream of legitimacy dissolves in the final frames: the casino laundered, the FBI managed, the family intact and utterly corrupted. The cookie jar, the randomness, the car crash of the cold open — the series insisted throughout that survival was luck. The ending corrects it: survival was appetite. The screen cuts to black on a family the audience spent four seasons hoping would escape, finally indistinguishable from what they fled."
+      ]
+    },
     image: "/img/titles/ozark.jpg",
     title: "Ozark",
     startYear: 2017,
@@ -1049,6 +1240,13 @@ export const series: Series[] = [
   },
   {
     slug: "mindhunter",
+    spoilerDive: {
+      heading: "The interviews are the horror",
+      paragraphs: [
+        "The series' central irony is structural: the science succeeds and fails simultaneously. Holden's profile methodology works — it catches the ADT serviceman, it cracks cases — while the man wielding it corrodes, his arrogance escalating until the panic attack in the hospital collapses him entirely. The Kemper confrontation — the giant leaning down, half-embracing him, 'you came back' — is the series' thesis: you cannot study the abyss professionally. Holden flees the hospital corridor in the series' most vulnerable image, the profiler finally profiled.",
+        "Season two's Atlanta investigation is the methodology meeting its limits: the child murders resist the model, politics override science, and the real killer — Wayne Williams — is caught on a fiber and a splash, prosecuted for two murders while dozens remain officially unsolved. The series refuses closure because history refused it. And threading through everything, the ADT killer in Kansas — Dennis Rader, the BTK strangler — haunting the margins in vignettes, caught decades later in reality, is the show's cruelest card: the monsters the unit never catches, operating in plain sight while the bureaucracy congratulates itself. The cancellation leaves the series permanent and suspended, like the cases."
+      ]
+    },
     image: "/img/titles/mindhunter.jpg",
     title: "Mindhunter",
     startYear: 2017,
@@ -1087,6 +1285,13 @@ export const series: Series[] = [
   },
   {
     slug: "black-mirror",
+    spoilerDive: {
+      heading: "The anthology's darkest turns",
+      paragraphs: [
+        "The series' essential episodes each pivot on a technological trap closing: 'The Entire History of You' ends with the grain of memory technology destroying exactly what it promised to preserve — the protagonist cutting the implant from his own head with a razor, blind at last to the endless replay. 'White Christmas' layers its horrors: the cookie — a digital copy of a mind — condemned to millennia of subjective torture in a weekend of real time, and the real crime revealed only after the confession, the audience complicit in the interrogation. 'USS Callister' inverts the fantasy: the digital clones are the people, the captain is the monster, and escape is achieved by flying into the update patch that deletes the god.",
+        "'San Junipero' remains the great exception that proves the series' range: the afterlife is real, voluntary, and the rare happy ending — two women choosing eternity together in the simulation, the technology finally delivering what it promises. And 'Bandersnatch' made the medium itself the trap: the viewer's choices controlling Stefan toward inevitable disaster, the Netflix interface revealed as the nightmare, the audience cast as the puppet-master antagonist. Across every episode the grammar is identical: the technology works perfectly. That's the horror. It does exactly what we built it to do."
+      ]
+    },
     image: "/img/titles/black-mirror.jpg",
     title: "Black Mirror",
     startYear: 2011,
@@ -1124,6 +1329,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-expanse",
+    spoilerDive: {
+      heading: "The protomolecule was never the point",
+      paragraphs: [
+        "The series' central revelation reframes everything: the protomolecule is not a weapon but infrastructure — a terraforming tool of a dead civilization, hijacked by humans who mistake it for leverage. Miller's arc completes in the detective becoming the interface: consumed by the protomolecule on Eros, resurrected as its voice, the Investigator guiding Holden through a mystery Miller himself no longer fully understands. His final act — steering the Ring to shut down the alien defense system at the cost of his own semi-existence — is the noir ending the character always wanted: the case closed, the detective spent.",
+        "The final seasons distribute meaning across the political triptych: Earth humbled by the Free Navy's stealth asteroids — the rocks hidden in plain sight, millions dying — Mars hollowed by its own obsolescence, the Belt finally armed and immediately fracturing on class lines. Marco Inaros falls not to fleets but to his own pattern: the man who weaponized his son's love killed when Filip finally sees him clearly. And the ending honors the series' deepest theme: humanity inherits a ring network of a thousand worlds and immediately begins fighting over the toll booth. The epilogue's peace is deliberately fragile — the expedient species surviving itself again, barely, which the series always argued was the only kind of survival on offer."
+      ]
+    },
     image: "/img/titles/the-expanse.jpg",
     title: "The Expanse",
     startYear: 2015,
@@ -1162,6 +1374,13 @@ export const series: Series[] = [
   },
   {
     slug: "dune-prophecy",
+    spoilerDive: {
+      heading: "The sisterhood plants the future",
+      paragraphs: [
+        "The series' central revelation is the machinery of the Bene Gesserit at its founding: the breeding program, the millennia-long genetic architecture aimed at producing the Kwisatz Haderach — revealed here in its infancy, the Sisterhood still building the influence networks that the films' era takes as ancient fact. Valya Harkonnen's arc is the series' spine: the founder shaped by the family's destruction, the voice — the power of command — wielded as both weapon and inheritance. The tragedy threading the series is the cost of the design: sisters expendable in service of a plan none of them will live to see completed.",
+        "Desmond Hart is the series' destabilizing force: the soldier returned from Arrakis with a burning power no Sister can explain, immune to the Voice, executing sisters in fire — the series' central mystery being what the desert made of him. The finale's revelations restructure the board: the machine-thinking beneath his power, the enemies of the Sisterhood operating from deeper history, and the Emperor's house revealed as the true pivot point of the coming centuries. The series honors its source's core insight: the great powers of the Dune universe were not born but built — patiently, cruelly, across generations — and the Sisterhood's hands were always in the machinery. The prophecy is a project. The project has a body count."
+      ]
+    },
     image: "/img/titles/dune-prophecy.jpg",
     title: "Dune: Prophecy",
     startYear: 2024,
@@ -1206,6 +1425,13 @@ export const series: Series[] = [
   },
   {
     slug: "breaking-bad",
+    spoilerDive: {
+      heading: "The empire business ends in the lab",
+      paragraphs: [
+        "Ozymandias is the series' implosion point: Hank dead in the desert despite every plea, the money exhumed by Nazis, Holly crying 'mama' in the bathroom as Walt kidnaps her — the family he claimed to provide for destroyed entirely by his hand. Walt's phone call, the performance of monstrous abuse that is actually the opposite — exculpating Skyler with the fury she can't know is mercy — is the series' most complex scene: evil performed as love, love disguised as evil, both true simultaneously. 'I did it for me. I liked it. I was good at it, and I was really alive.' The confession in the finale is the series' entire retrospective thesis: the family was always the justification, never the reason.",
+        "Felina distributes death precisely: the ricin for Lydia in her stevia, the M60 in the trunk oscillating through the clubhouse — Walt's final machine, the engineer dying as he lived, solving the equation. Jesse refuses to execute him: the student finally free of the teacher's gravity, driving through the fence weeping and laughing in the series' most cathartic frame. And Walt alone among the lab equipment — touching the mask, the methylamine barrels, the apparatus of the one thing he was ever truly great at — falling as the camera lifts and the cops converge. He dies in the only place he was ever fully himself. Baby Blue plays. The empire was always this small."
+      ]
+    },
     image: "/img/titles/breaking-bad.jpg",
     title: "Breaking Bad",
     startYear: 2008,
@@ -1251,6 +1477,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-sopranos",
+    spoilerDive: {
+      heading: "The cut to black was the point all along",
+      paragraphs: [
+        "The finale's famous ending — the diner, the suspicious glances, Journey on the jukebox, the screen cutting to black mid-lyric — is not ambiguity but completion. Every element is planted: the Members Only jacket echoing the season's opening hit, Tony's own earlier reflection that you never hear it when it happens, Bobby's line in the boat — 'you probably don't even hear it when it happens' — recalled in flashback moments before. Whether the bullet comes or not is deliberately beside the point: the series ends in the permanent tense of Tony's life, the vigilance that never ends, the family dinner that is never simply dinner. Don't stop believing, cut off mid-word — the belief is what stops.",
+        "The true endings are distributed beforehand: Phil Leotardo executed at the gas station in front of his grandchildren, the SUV rolling over his skull — the war closed with characteristic banality-and-horror. Junior in the institution, the dementia complete, unable to remember he was ever boss — the series' most devastating image of what the life amounts to. And Melfi terminating therapy in the final season — the research concluding that sociopaths use therapy to become better criminals — retroactively indicts the entire series: we watched seven seasons of a man learning nothing, using insight as ammunition. The duck family that opened it all — the loss he feared most — was always the family he was busy destroying."
+      ]
+    },
     image: "/img/titles/the-sopranos.jpg",
     title: "The Sopranos",
     startYear: 1999,
@@ -1296,6 +1529,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-wire",
+    spoilerDive: {
+      heading: "The game stays the game",
+      paragraphs: [
+        "The final season's journalism thread completes the series' institutional map: the fabrications of Scott Templeton, the invented serial killer McNulty builds to force funding — the police department gaming the press gaming the police — demonstrating the series' final thesis: every institution rewards the lie that serves it. Freamon and McNulty's illegal wiretap gets the arrests and destroys them anyway; the cases are made and the careers are ended by the same acts. Omar's death — killed not in war but by a child in a convenience store, mid-cigarette-run — is the series' most deliberate insult to myth: the legend dies meaningless, and the street barely notices.",
+        "The closing montage is the verdict: Michael becomes the new Omar, Dukie becomes the new Bubbles, Sydnor becomes the new McNulty — the roles outlive the people, the machine reconstitutes itself with new parts. Marlo walks free and owns the corner of legitimate business he never wanted; Stringer's prophecy completed in the worst way. Bubbles ascending the stairs to his sister's table — the single redemption the series permits, earned across five seasons of degradation — is the proof that the cycle is not absolute, only nearly. The Greek's supply chain continues uninterrupted. The game is not rigged, the series insists — it is simply what it is, and it does not end because the institutions are us."
+      ]
+    },
     image: "/img/titles/the-wire.jpg",
     title: "The Wire",
     startYear: 2002,
@@ -1341,6 +1581,13 @@ export const series: Series[] = [
   },
   {
     slug: "game-of-thrones",
+    spoilerDive: {
+      heading: "The throne melts, the wheel breaks",
+      paragraphs: [
+        "Daenerys at the end of her arc — standing over the ashes of King's Landing, the city she came to liberate burned by her own hand — is the series' final argument about power: the breaker of chains consuming everything in the certainty of her own righteousness. The bells rang, the city surrendered, and she burned it anyway — the madness not sudden but structural, the logical end of a savior narrative fed by eight seasons of validation. Jon's dagger in the throne room is the franchise's hardest beat: love and duty finally impossible to reconcile, the queensguard ending as it began.",
+        "The aftermath distributes the realm with deliberate modesty: Bran the Broken — the memory of the world as king, chosen by council rather than conquest — is the series' strange, compromised utopianism: the wheel not smashed but slowed. Sansa's coronation in an independent North is the truer victory — the girl who learned politics from monsters outlasting them all. Arya west of Westeros, Jon exiled beyond the Wall in the world's most forgiving banishment — ending among the free folk where he was always most himself. Drogon melting the Iron Throne — the object of eight seasons of slaughter destroyed in dragonfire and grief — is the series' last symbolic mercy: the thing itself was always the cause."
+      ]
+    },
     image: "/img/titles/game-of-thrones.jpg",
     title: "Game of Thrones",
     startYear: 2011,
@@ -1386,6 +1633,13 @@ export const series: Series[] = [
   },
   {
     slug: "better-call-saul",
+    spoilerDive: {
+      heading: "Slippin' Jimmy, and the time machine",
+      paragraphs: [
+        "The finale's structure is confession as release: Jimmy reclaiming the courtroom not to perform but to unperform — dismantling his own sweet deal in front of everyone, admitting Kim's innocence, Chuck's truth, everything. The Saul Goodman persona, constructed across six seasons as armor, is publicly executed by its own author. 'James McGill' — the name he gives the court — is the first honest sentence he has spoken in years. The seven-and-a-half years become eighty-six, and the trade is correct: the sentence is the absolution.",
+        "The time machine motif completes the series' meditation: asked what he would change, Walt says regrets, Jesse says nothing, and Jimmy — reading the book in the cell, finally understanding — stops performing long enough to mourn Chuck honestly for the first time. The cigarette-sharing scene with Kim in the prison visiting room, mirroring the mailroom origin, closes the circle: the one relationship that was ever real survives the destruction of everything else, reduced to gestures but intact. Her fingers shaped like a gun as she leaves — his own gesture returned — is the series' last communication: I see you, still, the real one. Saul is dead. Jimmy, at ruinous cost, is alive."
+      ]
+    },
     image: "/img/titles/better-call-saul.jpg",
     title: "Better Call Saul",
     startYear: 2015,
@@ -1431,6 +1685,13 @@ export const series: Series[] = [
   },
   {
     slug: "chernobyl",
+    spoilerDive: {
+      heading: "The cost of lies",
+      paragraphs: [
+        "The trial testimony is the series' thesis spoken plainly: Legasov on the stand, explaining not just the reactor's flaw but the system's — the positive void coefficient hidden by the state, the AZ-5 button that became a detonator because the truth was classified — delivers the verdict on the entire Soviet mechanism. 'When the truth offends, we lie and lie until we can no longer remember it is even there. But it is still there. Every lie we tell incurs a debt to the truth. Sooner or later, that debt is paid.' The kicker is personal: Legasov sacrificing his career, health, and finally life — the tape recorded before his suicide — to ensure the reactors are fixed. The series is explicit: the hero is the man who chose the truth at maximum personal cost.",
+        "The series' final montage distributes the fates honestly: the liquidators — the miners tunneling bare-handed, the roof cleaners working in ninety-second shifts of lethal dose, the divers who opened the valves knowing — honored in text as the true preventers of continental catastrophe. Khomyuk, the composite character, standing for the dozens of scientists the state punished for accuracy. And the dogs of the exclusion zone, the telephone wires still strung, the city frozen: the final images insist the cost is not abstract. The series' last line lands the whole enterprise: the truth does not care about our needs or wants. It was always there — 'and it will wait, as it always does, for us to pay.'"
+      ]
+    },
     image: "/img/titles/chernobyl.jpg",
     title: "Chernobyl",
     startYear: 2019,
@@ -1476,6 +1737,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-office-us",
+    spoilerDive: {
+      heading: "The documentary ends, the ordinary endures",
+      paragraphs: [
+        "The finale's central miracle is structural honesty: the documentary-within-the-show finally airs, forcing every character to reckon with nine years of being watched — the premise itself becomes the content. Jim and Pam's resolution is deliberately anti-climactic in the best way: the grand gesture is unnecessary because the marriage is the gesture; their quiet exit to Austin, engineered with typical Jim craftiness, honors the series' central argument that the stakes were always small and therefore real. Dwight's ascension to manager — the destiny so absurd it became inevitable — completes with the series' best character arc: the authoritarian softened by genuine respect into something like wisdom.",
+        "Michael Scott's return — two lines, no warning, 'that's what she said' at the perfect moment — is the finale's masterstroke of restraint: the series understood that the ending required his presence and would be ruined by his centrality. The final talking heads distribute the thesis: 'there is a lot of beauty in ordinary things' — Pam's closing line, painted literally into the warehouse mural — is the entire series in one sentence. Creed's arrest, Andy's viral redemption, Erin's parents found in the audience: the endings are generous because the show understood something rare — that spending a decade with people, even fictional ones, even terrible ones, is itself the point."
+      ]
+    },
     image: "/img/titles/the-office-us.jpg",
     title: "The Office",
     startYear: 2005,
@@ -1521,6 +1789,13 @@ export const series: Series[] = [
   },
   {
     slug: "dark",
+    spoilerDive: {
+      heading: "The knot unties — the origin destroyed",
+      paragraphs: [
+        "The series' final revelation restructures everything: the entire knot — the thirty-three-year cycles, the intertwined families, the incestuous time loops — exists inside a wound in reality created by a single act of grief: Tannhaus, in the origin world, losing his son's family in 1971 and building a machine to undo it. Jonas and Martha are not heroes of their world but anomalies of a broken one — people who should never have existed, descendants of the accident itself. Their final act is the series' deepest inversion: not fighting to survive but choosing oblivion, traveling to the origin moment to prevent the deaths that created the machine — erasing themselves to restore the real world.",
+        "The ending's poignancy is total: the candlelit dinner in the untangled world — Hannah, Katharina, Peter, Bernadette, Wöller — ordinary happiness made luminous by everything it cost. Hannah's unborn child, the name hanging — Jonas — in a world where the original Jonas never existed: grief and grace in a single gesture. 'The world is a pair of light and shadow' — the series' recurring symmetry resolves at last: everything is connected, the series insisted, and the connection finally revealed is love impossibly resisting causality — two people who were the glitch, choosing to be deleted, meeting one last time in the void between worlds. 'We are a perfect match. Never believe anything else.'"
+      ]
+    },
     image: "/img/titles/dark.jpg",
     title: "Dark",
     startYear: 2017,
@@ -1566,6 +1841,13 @@ export const series: Series[] = [
   },
   {
     slug: "stranger-things",
+    spoilerDive: {
+      heading: "The party ends — the door closes",
+      paragraphs: [
+        "The final battle completes the series' architecture: Vecna — Henry Creel, Number One, the original child victim of Brenner's program — destroyed in the mindscape and the physical simultaneously, the villain revealed all along as the dark mirror of Eleven herself: the same origin, the opposite answer. Eleven's arc resolves in the series' central question — whether she is the monster or the hero — answered by choice rather than nature: the powers that came from suffering wielded, finally, for the people who taught her what being human means. Max's sacrifice and rescue — the heartbeat restarted through the cassette tape and the connection it represents — is the finale's emotional summit: music as lifeline, memory as the thing the monster cannot take.",
+        "The epilogue honors the series' true subject — growing up means losing things. The party's final game, the original basement, the campaign ending as the younger generation claims the table: childhood literally handed down. Eleven's fate is the series' most courageous ambiguity — the sacrifice at the gate, the possibility held open by the smallest evidence, the grief and hope allowed to coexist. Hopper's arc completes in the opposite direction: the father who lost a daughter given a second chance to be one. The final shot — the door closing on the empty basement — is the entire series in one image: the story is over because childhood is, and what remains is what the story was always about — the people at the table."
+      ]
+    },
     image: "/img/titles/stranger-things.jpg",
     title: "Stranger Things",
     startYear: 2016,
@@ -1611,6 +1893,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-last-of-us",
+    spoilerDive: {
+      heading: "The choice at Salt Lake",
+      paragraphs: [
+        "The finale's massacre is the series' entire thesis in violence: Joel learning that the cure requires Ellie's death — the surgery killing the host — and choosing, without hesitation or ambiguity, to destroy the world's hope rather than lose her. The hospital sequence is shot as horror because it is one: the audience inside Joel's objective while understanding its cost, the Fireflies gunned down not as villains but as people making the opposite impossible choice. Marlene's execution after she surrenders — 'you'll just come after her' — is the coldest logic in the series: love as total war.",
+        "The lie in the final scene is the wound that powers everything after: Ellie's demand — 'swear to me that everything you said about the Fireflies is true' — and Joel's 'I swear,' delivered straight, and her 'okay' that accepts and does not believe simultaneously. The ambiguity is the point: she knows, and she chooses to accept the lie because the alternative is unbearable — the same choice Joel made, mirrored. What the series does with this in its second season — Joel's death at Abby's hands, the consequence of the hospital arriving as golf-club violence in front of Ellie — completes the tragedy: the debt incurred at Salt Lake comes due, and the sequel's entire argument is whether vengeance can close what love opened. It cannot. That is the answer."
+      ]
+    },
     image: "/img/titles/the-last-of-us.jpg",
     title: "The Last of Us",
     startYear: 2023,
@@ -1655,6 +1944,13 @@ export const series: Series[] = [
   },
   {
     slug: "widows-bay",
+    spoilerDive: {
+      heading: "The island keeps its secrets",
+      paragraphs: [
+        "The series' mystery architecture turns on the town itself: Widow's Bay as the kind of New England island community where the insularity is the point — everyone knows everything about everyone, and the knowing is itself the cover. The investigation at the center peels the community's layered complicities: the death that opens the series is not the first, only the first that could not be absorbed. The outsider-insider tension — the investigator reading the silences the locals have practiced for generations — is the series' engine.",
+        "The resolution honors the genre's best tradition: the solution is not a person but a structure — the town's shared interest in a version of events that protects the wrong people, the silence purchased with belonging. The final episodes distribute consequences unevenly because that is the truth the series insists on: island justice is never courthouse justice. The water closes over the secrets the way it always has, and the series' final images — the ferries running, the summer people returning — are the correct ending: Widow's Bay absorbs its dead and continues, and the audience leaves knowing what the summer visitors never will."
+      ]
+    },
     image: "/img/titles/widows-bay.jpg",
     title: "Widow's Bay",
     startYear: 2026,
@@ -1701,6 +1997,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-pitt",
+    spoilerDive: {
+      heading: "Fifteen hours, one shift, no mercy",
+      paragraphs: [
+        "The series' real-time architecture is its thesis: fifteen episodes, one continuous ER shift, no time jumps, no escapes — the audience trapped inside the shift exactly as the staff is. Robby's arc is the spine: the attending physician running on fumes and grief, the anniversary of his mentor's death landing mid-shift, the panic attacks arriving between patients. The series' formal discipline — the medicine accurate to the procedure, the cases unsentimental — makes the emotional collapses land harder: this is not a show about heroic doctors but about people enduring a system designed beyond human capacity.",
+        "The final hours distribute the shift's cost: the mass casualty event — the shooting aftermath flooding the pit — testing every thread the season built, the interns broken in and the veterans broken down simultaneously. The patient deaths the series refuses to soften — the ones that arrive despite everything done right — are the point: the job is not victory but witness. Robby's final scenes — the shift ending, the debrief that never happens because the next shift is already arriving — complete the series' argument: there is no resolution in emergency medicine, only continuity. The doors keep opening. The shift is eternal. Someone has to stand in the pit."
+      ]
+    },
     image: "/img/titles/the-pitt.jpg",
     title: "The Pitt",
     startYear: 2025,
@@ -1745,6 +2048,13 @@ export const series: Series[] = [
   },
   {
     slug: "industry",
+    spoilerDive: {
+      heading: "The desk consumes them all",
+      paragraphs: [
+        "The series' founding trauma is the death that opens it: Hari — the graduate working himself to literal death on the trading floor, the sleeping pills and the all-nighters ending in the bathroom stall — establishing the series' thesis in blood: Pierpoint does not employ people, it consumes them. Harper's arc is the central corrosion: the self-made prodigy whose lies — the fabricated degree — are the industry's own values reflected back, success justifying everything. Her betrayals escalating season by season — Yasmin's trust spent, Eric's mentorship repaid in usurpation — chart the series' darkest argument: the industry doesn't corrupt the innocent, it selects for the already corruptible.",
+        "Season three completes the generational handoff in catastrophe: the Lumi IPO — the green-energy unicorn Yasmin midwifes and Harper shorts — collapsing in fraud, the desk profiting from the destruction of what it built. Eric's fall — the mentor fired by the institution he embodied, his final violent humiliation the series' most brutal sequence — proves the floor has no memory: yesterday's god is today's headcount reduction. The graduates who survived become the machine that nearly killed them, hiring the next intake. The series ends each season where it began: the phones ringing, the market indifferent, the bodies replaceable. The desk endures. Nothing else does."
+      ]
+    },
     image: "/img/titles/industry.jpg",
     title: "Industry",
     startYear: 2020,
@@ -1789,6 +2099,13 @@ export const series: Series[] = [
   },
   {
     slug: "rivals",
+    spoilerDive: {
+      heading: "The franchise war of Rutshire",
+      paragraphs: [
+        "The series' central conflict is Cooper's adaptation of Jilly Cooper's arena: the independent television franchise auction of 1980s Britain — the corrupt, champagne-soaked war for the broadcast license — structuring a season of betrayal and seduction across the Cotswolds. Rupert Campbell-Black and Declan O'Hara's rivalry is the spine: the showjumping aristocrat and the Irish intellectual fighting over women, business and class itself. The series' outrage engine is honest about its era: the sexism, the predation, the entitlement — rendered with the period's own glossy surface and the modern eye's verdict underneath.",
+        "The resolution completes Cooper's design: the franchise won through the alliance of the outsiders — the money the establishment despised beating the establishment at its own game. Cameron Cook — the American producer navigating the boys' club with sharper knives — is the series' secret weapon, and her victories the most satisfying. Tony Baddingham's fall is the thesis: the corrupt chairman destroyed not by scandal but by arithmetic, the empire of patronage collapsing when the money moves. The series closes where the genre demands — love distributed, enemies reconciled or ruined, the county absorbing its convulsions — but the franchise's real subject endures: class in Britain is not a ladder but a wall, and the only way through is to buy the wall itself."
+      ]
+    },
     image: "/img/titles/rivals.jpg",
     title: "Rivals",
     startYear: 2024,
@@ -1833,6 +2150,13 @@ export const series: Series[] = [
   },
   {
     slug: "wednesday",
+    spoilerDive: {
+      heading: "The monster was the teacher",
+      paragraphs: [
+        "The finale's central reveal restructures the season: Marilyn Thornhill — the kindly dorm mother, the only normie teacher who seemed to care — is Laurel Gates, the surviving member of the family destroyed by the Addams legacy, orchestrating the Hyde attacks all along. Tyler's reveal as the Hyde itself is the deeper cut: the love interest as the monster, the first boy Wednesday kissed revealed as the tortured weapon of her enemy — the series using the romance genre's grammar to spring the trap. The duel of the outcasts completes the theme: the school for monsters defending itself from the true monsters, the ordinary humans whose fear requires no transformation.",
+        "The resolution distributes the threads precisely: Wednesday's embrace of the visions she'd resisted — the first hug with Enid, the werewolf finally wolfing out to save her — marks the character's real arc: not becoming softer but becoming connected. Enid's transformation, triggered by the threat to her friend, inverts the series' own logic: the late-blooming wolf blooms precisely because she stops performing for others. And the final sting — the stalker texts, the threat unresolved — is the correct cliffhanger for a series whose heroine would be insulted by comfort. Wednesday ends the season as she began, alone by preference — but the preference now has exceptions, which is the entire distance the character was ever going to travel."
+      ]
+    },
     image: "/img/titles/wednesday.jpg",
     title: "Wednesday",
     startYear: 2022,
@@ -1876,6 +2200,13 @@ export const series: Series[] = [
   },
   {
     slug: "squid-game",
+    spoilerDive: {
+      heading: "The games end, the system doesn't",
+      paragraphs: [
+        "The final game is the series' moral architecture completed: Gi-hun, victorious through sacrifice — Jun-ho's mercy, the alliance, the coin-flip refusal — emerges with the fortune and finds it worthless, the money unreconcilable with what it cost. Il-nam's deathbed revelation is the franchise's darkest card: the old man was the Host, the architect, playing his own game for the thrill of it — and his final bet on human goodness, the freezing man on the street, lost and won ambiguously in the same instant. The dying bet — that no one would stop for a stranger — is the series' thesis question: whether the games create the cruelty or merely reveal it.",
+        "The series' ending refuses the closure the genre demands: Gi-hun's dye-job red, the return to the game, the turn away from the plane — the survivor becoming the resistance. Season two's infiltration and season three's completion destroy the facility but not the machine: the games are international, the VIPs replaceable, the final scene — another recruiter, another ddakji game, in another country — insisting the system is not a place but a market. Gi-hun's sacrifice at the end — dying to save the last players, the riot finally burning the operation down — completes his arc from the man who needed to survive to the man who chose not to. The front man's face, finally seen, is the brother's: the personal tragedy nested inside the systemic one. No one wins the game. The best anyone does is refuse it."
+      ]
+    },
     image: "/img/titles/squid-game.jpg",
     title: "Squid Game",
     startYear: 2021,
@@ -1920,6 +2251,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-crown",
+    spoilerDive: {
+      heading: "The institution outlives them all",
+      paragraphs: [
+        "The series' final movements resolve its central study: the Queen confronting the accumulated cost of the crown — the funerals mounting, the sister and mother lost in the same year, the children damaged by the institution she chose over them repeatedly. The imagined conversations with her younger selves — the series' boldest formal device — are the thesis spoken: she gave the crown everything, and the question the show asked across sixty episodes was never whether it was right but whether it was worth it. The answer it lands on is deliberately double: everything she was went into the institution, and the institution was the only thing about her that could never have been otherwise.",
+        "The finale's closing image — the Queen walking the length of Westminster alone, the crown's weight rendered in pace and silence — completes the series' consistent argument: monarchy is the long performance of a single life, and the performance consumes the performer. Charles' investiture, Diana's ghost still structuring the narrative years after her death, the modernizing pressure of the Blair years — the final seasons honored the series' real subject: not the family but the machine, and what the machine costs the humans inside it. The end arrives without revelation because the series' insight was never hidden: the crown endures. The people inside it do not. That exchange is the entire story."
+      ]
+    },
     image: "/img/titles/the-crown.jpg",
     title: "The Crown",
     startYear: 2016,
@@ -1964,6 +2302,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-boys",
+    spoilerDive: {
+      heading: "The supes are the symptom",
+      paragraphs: [
+        "Homelander's arc across the series is the anatomy of a fascist icon: from corporate mascot to open authoritarian, the turning point not violence but applause — the moment he lasers a civilian in broad daylight and the crowd cheers. That scene is the series' thesis in one image: power doesn't corrupt quietly, it corrupts through validation, and Vought's greatest product was never the supes but the consent manufacturing around them. Stormfront's unmasking as a literal Nazi — the franchise's least subtle and most necessary reveal — established the pattern the series keeps testing: how much can a supremacist ideology get away with when it wears the right brand.",
+        "Butcher's final trajectory mirrors what he hunts: the Temp-V destroying him, the tumor, the descent into exactly the ruthlessness he swore he was fighting — the series' constant question of whether opposing monsters requires becoming one, answered increasingly in the affirmative. Ryan is the battleground everything converges on: the boy with Homelander's powers and the choice of which father-figure shapes him — the series' real stakes, stripped of spectacle, is whether the cycle reproduces. Soldier Boy's revelation as Homelander's father closed the generational trap: violence begetting violence, the Superman myth as inherited abuse. The finale arrangements keep proving the same point: there is no clean victory over a system that monetizes power itself. There is only resistance, and the cost of it."
+      ]
+    },
     image: "/img/titles/the-boys.jpg",
     title: "The Boys",
     startYear: 2019,
@@ -2007,6 +2352,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-rings-of-power",
+    spoilerDive: {
+      heading: "Sauron walks among them — the rings are forged",
+      paragraphs: [
+        "The series' central reveal lands its long deception: Halbrand, the roguish king-companion Galadriel vouched for across a season, is Sauron himself — the enemy hidden in the alliance, the forge of the rings guided by the very hand they were meant to resist. The implications cascade backward through every scene: the manipulations were precise, the elves' salvation engineered as their corruption. Celebrimbor's forge completing the three elven rings — the purity preserved only because Galadriel's suspicion arrived in time — is the first battle lost and partially salvaged: the rings exist, which means everything in the legendarium that follows has begun.",
+        "Season two deepens the corruption: Annatar, the Lord of Gifts — Sauron's fair form — seducing Celebrimbor through his pride, the rings of men and dwarves forged under the deception, the smith's realization coming exactly too late. The siege of Eregion, Celebrimbor's death at the hand of his own unwitting collaboration, is the series' tragic core: evil in Tolkien is never conquest but corruption — the good work weaponized, the craftsman destroyed by his own virtue turned against him. The stranger's identity resolution — the wizard finally named — answers the series' longest tease, and the balancing of scales suggests the design: the darkness gathering requires the light to arrive. The second age's catastrophe is now fully in motion; the series knows the ending is written in the source and plays the long game of how it happens."
+      ]
+    },
     image: "/img/titles/the-rings-of-power.jpg",
     title: "The Lord of the Rings: The Rings of Power",
     startYear: 2022,
@@ -2050,6 +2402,13 @@ export const series: Series[] = [
   },
   {
     slug: "reacher",
+    spoilerDive: {
+      heading: "The arithmetic of violence",
+      paragraphs: [
+        "Season one's Margrave conspiracy resolves with characteristic Reacher economy: the counterfeiting operation — the entire town owned by Kliner, the federal investigator murdered, the corruption total — dismantled piece by piece through investigation punctuated by overwhelming force. The finale's burning of the police station, the systematic elimination of the operation — is the series' formula perfected: the detective work and the violence not as separate modes but as one continuous application of logic. Joe's murder — the brother whose death opened the series — avenged not with emotion but with completion: the case closed, the obligation discharged.",
+        "Season two and three repeat the structure with escalation: the 110th's own — the old unit — targeted in season two, the betrayal coming from inside the family, and Reacher's answer consistent: loyalty is the only sacred thing, and betrayal is the one crime he cannot leave alive. Season three's Zurin operation — the undercover infiltration, the Beck house, the arms pipeline to the old enemy Quinn — completes the series' deepest thread: the villain who killed his mentor Dominique years earlier finally reached through the longest game. Reacher's endings never offer transformation because the character is the fixed point — the world rearranges around him, never the reverse. He walks away down the highway every time. The road is the whole biography."
+      ]
+    },
     image: "/img/titles/reacher.jpg",
     title: "Reacher",
     startYear: 2022,
@@ -2093,6 +2452,13 @@ export const series: Series[] = [
   },
   {
     slug: "fallout",
+    spoilerDive: {
+      heading: "The vaults were the experiment",
+      paragraphs: [
+        "The season's central revelation restructures the entire wasteland: the vaults were never shelters — they were behavioral experiments, designed scarcity and social engineering run by Vault-Tec on captive populations, and worse, the apocalypse itself was policy: the corporations chose to end the world to inherit it, the bombs a business decision ratified in a boardroom. Cooper Howard's arc — the pre-war actor becoming the Ghoul across two centuries of radiation and cynicism — is the series' spine: the man who learned what his own wife helped plan, listening through the meeting door in the flashback that recontextualizes every bitter thing he has done since.",
+        "Lucy's journey inverts it perfectly: the vault idealist discovering her father's true role — the overseer as experiment administrator, Vault 33's democracy a managed fiction — and choosing to walk into the wasteland with the Ghoul anyway, her innocence not destroyed but weaponized. Maximus completes the triptych: the squire who wanted the armor's power learning in the finale that the Brotherhood's ideals are as hollow as everything else. Moldaver's cold fusion — unlimited energy as the end of scarcity, the one thing every power in the wasteland must control or kill — dying in the finale's chaos is the series' darkest joke: salvation existed, briefly, and the response was war for the patent. Season two inherits the correct question: not whether the world can be fixed, but who would even want it fixed."
+      ]
+    },
     image: "/img/titles/fallout.jpg",
     title: "Fallout",
     startYear: 2024,
@@ -2179,6 +2545,13 @@ export const series: Series[] = [
   },
   {
     slug: "invincible",
+    spoilerDive: {
+      heading: "The Viltrumite truth — think, Mark, think",
+      paragraphs: [
+        "The series' foundational twist remains the medium's most devastating: Omni-Man — the Superman analogue, the perfect father — massacring the Guardians of the Globe in the pilot's final minutes, then spending a season as the hero the world mourns with. The truth arriving is the series' thesis: the Viltrumites are not protectors but conquerors, Earth is not a home but an assignment, and Mark — the son — is not a legacy but a breeding program. The confrontation in the finale is the series' emotional summit: Nolan beating his son nearly to death across the planet's surface, the cities destroyed beneath them — then stopping, the memory of Mark's childhood breaking through centuries of imperial conditioning. 'Think, Mark! You'll outlast every fragile, insignificant being on this planet' — and the answer Mark gives, the answer that breaks him: 'I'd still have you.' Nolan weeping in orbit, fleeing rather than finishing it, is the series' hinge: the empire's perfect soldier defecting to nothing but the love he was not supposed to have.",
+        "The seasons after distribute the consequences: Mark inheriting the war his father started, the Viltrumite empire's arrival inevitable, the coalition of worlds forming around the son of the traitor. Nolan's arc in exile — the new family on the alien world, the second son, the redemption assembled slowly — is the series' most ambitious thread: can a genocide-scaled monster be forgiven? The series' answer is the same as its hero's: not forgiven, but fought for. Mark's refusal to become his father — the line drawn season after season at terrible cost — is the thesis the title promises: invincible not as a body but as a refusal. The war comes either way. What matters is who he is when it arrives."
+      ]
+    },
     image: "/img/titles/invincible.jpg",
     title: "Invincible",
     startYear: 2021,
@@ -2222,6 +2595,13 @@ export const series: Series[] = [
   },
   {
     slug: "tulsa-king",
+    spoilerDive: {
+      heading: "The general builds a new kingdom",
+      paragraphs: [
+        "The series' central engine is reinvention: Dwight Manfredi — the mafia capo who kept silent for twenty-five years in prison — rewarded with exile to Oklahoma and building a criminal empire from nothing but reputation, violence applied precisely, and the one skill the mob actually teaches: reading what people want. The expansion logic is the pleasure: the dispensary, the casino, the alliances with the locals the New York machine never bothered to understand. The series' consistent joke is structural: Tulsa is not the backwater the family assumed — it is the frontier, and frontiers reward the first professional to arrive.",
+        "The escalations keep the mob logic honest: the New York family's betrayal — the bosses' fear of the kingdom he built without permission — arriving as the inevitable bill. Waltrip's biker gang absorbed, the tribal alliances navigated, the federal attention compounding: each season tightens the vise the pilot loosened. The series' thesis is Dwight's own line of logic: loyalty is the only currency that doesn't inflate, and he spends it more carefully than the bosses who betrayed him. The final frames of each season — the kingdom larger, the threats closer — maintain the correct tension: the king of Tulsa is real, and a kingdom is a target."
+      ]
+    },
     image: "/img/titles/tulsa-king.jpg",
     title: "Tulsa King",
     startYear: 2022,
@@ -2265,6 +2645,13 @@ export const series: Series[] = [
   },
   {
     slug: "1923",
+    spoilerDive: {
+      heading: "The range war's generation",
+      paragraphs: [
+        "The series is the Yellowstone prequel's hardest chapter: the Duttons of the 1920s facing the convergence the era actually delivered — drought, the Depression's leading edge, the livestock empires collapsing, and the sheepmen-war that becomes the season's violence engine. Jacob Dutton's near-fatal wounding in the ambush — the machine-gun attack that opens the war — is the thesis in miniature: the West of this generation is being stolen not by guns but by banks, and the banks hire the guns. Cara's letters — the matriarch holding the ranch through the winter of Jacob's recovery — are the series' backbone: the empire survives because the women refuse to let it die.",
+        "Spencer's odyssey is the series' second spine: the war-haunted hunter crossing half the world — Africa to London to the Atlantic — trying to reach the family before it finishes bleeding out. The homecoming the season builds toward is costly in the Taylor Sheridan way: arrival is not rescue, only inheritance. The final episodes distribute the Sheridan arithmetic: the villains punished at scale, the family mauled beyond recovery, the land held at the only price it is ever held at — everything. The winter that ends the season is the metaphor the series insists on: the Duttons endure like the land endures, scarred and reduced and unbroken, which is not the same thing as winning."
+      ]
+    },
     image: "/img/titles/1923.jpg",
     title: "1923",
     startYear: 2022,
@@ -2309,6 +2696,13 @@ export const series: Series[] = [
   },
   {
     slug: "landman",
+    spoilerDive: {
+      heading: "The patch runs on blood and lawyers",
+      paragraphs: [
+        "The series' world is the Permian Basin's real machinery: the landmen — the fixers who negotiate the leases, manage the roughnecks, launder the friction between the oil companies and everyone they run over. Tommy Norris is the archetype: the company man whose job is solving problems that officially cannot exist. The pilot's explosion — the pump-jack accident, the deaths, the lawsuit machinery grinding instantly — establishes the series' arithmetic: the oil business runs on human cost carefully externalized, and the landman's craft is keeping the accounting invisible.",
+        "The threads converge on the cartel collision: the smuggling routes crossing the patch, the money intersecting, the violence arriving exactly where the profit is thickest. Tommy's family — the ex-wife returning, the son entering the business, the daughter drowning in the town the money built — is the series' domestic mirror: the industry consumes families the same way it consumes land. The finale's arrangements — the deals closed, the bodies counted, the leases signed over the wreckage — complete the series' thesis: the boom continues because the boom is the economy, and the economy doesn't mourn. The patch pumps on. Someone has to hold the paperwork together. That someone pays in everything but money."
+      ]
+    },
     image: "/img/titles/landman.jpg",
     title: "Landman",
     startYear: 2024,
@@ -2352,6 +2746,13 @@ export const series: Series[] = [
   },
   {
     slug: "star-trek-strange-new-worlds",
+    spoilerDive: {
+      heading: "The captain who knows his end",
+      paragraphs: [
+        "The series' deepest thread is Pike's foreknowledge: the accident he saw in Discovery — the vision of his own future, crippled in the delta radiation accident — hanging over every command decision. The season-one finale confronts it directly: the alternate timeline where he avoids his fate, the Romulan war it causes, the lesson that his sacrifice is the load-bearing wall of the future. Pike's acceptance — choosing the chair he cannot escape because the alternative is worse for everyone else — is the series' nobility engine: leadership as the willingness to carry the end you know is coming.",
+        "The episodic structure is the series' strength: the Gorn arc — the horror-species hunting La'an's past — escalating across seasons to the cliffhanger abduction; the Lower Decks crossover proving the franchise's range; 'Subspace Rhapsody,' the musical episode, as the genre flexibility the format permits. Spock and Chapel, Uhura's grief and growth, Una facing trial for the Illyrian truth — the ensemble carries the original series' legacy by deepening what it only sketched. The series' thesis is the oldest Trek thesis, renewed: the future is worth believing in, and the people building it pay for the belief in advance. Pike knows exactly what it costs. He commands anyway."
+      ]
+    },
     image: "/img/titles/star-trek-strange-new-worlds.jpg",
     title: "Star Trek: Strange New Worlds",
     startYear: 2022,
@@ -2395,6 +2796,13 @@ export const series: Series[] = [
   },
   {
     slug: "yellowjackets",
+    spoilerDive: {
+      heading: "The wilderness chooses — the hunt never ended",
+      paragraphs: [
+        "The series' central revelation structure is dual-timeline corrosion: the 1996 crash survivors in the wilderness descending into ritual cannibalism across nineteen months, intercut with the adults they became — the secret holding them together and poisoning everything. The wilderness scenes escalate with deliberate dread: the first winter's starvation, the seances becoming religion, the hunt ritual — the card draw, the queen of hearts — establishing the series' darkest mechanism: they chose. Whatever the wilderness is — supernatural force or collective madness — the killings were performed by the girls themselves, masks and all. Pit Girl — the girl hunted and impaled in the pilot's cold open — is the series' longest shadow: the victim whose identity the structure withholds because her death is the point of no return.",
+        "The adult timeline mirrors the rot: Shauna's violence barely domesticated, Misty's pathology blooming into murder, Taissa's sleepwalking altar — the wilderness never left them because they never left it. Lottie's cult — the compound, the purple people, the ritual renewed — and her death push the series' central question: is the darkness supernatural or simply what people become when civilization is subtracted? The series refuses to answer because the answer doesn't matter — either way, the women carry it. Natalie's death — the syringe meant for Lisa, Misty's mistake — is the adult timeline's cruelest cost: the survivor who escaped the most dying for a stranger. The wilderness, the series insists, is still hungry. It always was them. That was always the answer."
+      ]
+    },
     image: "/img/titles/yellowjackets.jpg",
     title: "Yellowjackets",
     startYear: 2021,
@@ -2438,6 +2846,13 @@ export const series: Series[] = [
   },
   {
     slug: "special-ops-lioness",
+    spoilerDive: {
+      heading: "The program consumes its operators",
+      paragraphs: [
+        "The series' premise is the CIA's real Lioness logic taken to fiction's extreme: female operatives inserted into the families of terror finance — the wives and daughters befriendable where no male agent could go. Cruz's arc is the spine: the Marine recruited, stripped of her life, inserted into the orbit of the target's daughter — and the series honest about what the insertion costs. Her relationship with the target's family — the genuine affection weaponized — is the series' core tension: the operator falling for the people she is sent to betray, the betrayal arriving exactly on schedule.",
+        "The finale completes the operation's arithmetic: the target eliminated, the network disrupted — and the cost distributed across the innocent. Joe's parallel exhaustion — the station chief balancing the program against her own disintegrating family — is the series' thesis embodied: the work consumes everything, and the consumption is the strategy. Kaitlyn Meade's line is the series' thesis: they use women because women are what the targets cannot imagine as weapons. The program continues. The operators rotate through and out, diminished. The series honors them precisely by refusing to pretend the honor is free."
+      ]
+    },
     image: "/img/titles/special-ops-lioness.jpg",
     title: "Special Ops: Lioness",
     startYear: 2023,
@@ -2481,6 +2896,13 @@ export const series: Series[] = [
   },
   {
     slug: "severance",
+    spoilerDive: {
+      heading: "The goats, the testing floor, and Gemma",
+      paragraphs: [
+        "The season one's finale is the series' masterstroke of structure: the innies activating the overtime contingency, waking inside their outies' lives — Helly discovering she is an Eagan, the heir to the company torturing her, giving the gala speech that detonates the whole project on live television. 'Everything they tell you about severance is a lie' — broadcast by the person meant to embody its truth. Mark waking at his sister's wedding, holding the photograph: his outie's wife, dead in the world outside, is Ms. Casey, the wellness counselor he has been talking to inside. The recognition lands in the final second — 'she's alive' — the severance barrier revealed not as a wall but a theft.",
+        "Season two answers with cruelty: Gemma is alive, imprisoned on the testing floor below, her innies rotated through simulated rooms — the dentist, the airplane, the dread scenarios — each calibrated to measure the barrier's integrity. The purpose redefines everything: the severed floor was not producing work, it was producing proof — the refinement of fear, grief, pain into sellable compliance. Mark's reintegration, the two selves bleeding into each other, becomes the series' deepest question: if the barrier fails, which man remains? The finale's choice — the innie Mark, knowing Gemma's escape means his own death, helping her anyway — is the series' thesis about identity: the self the company claims doesn't exist commits the most human act in the show. Irving at the train, Burt's impossible mercy, the goats revealed as sacrifice-grade innocence: every thread pays off in the same verdict. The company was never refining data. It was refining people — and the people are done being refined."
+      ]
+    },
     image: "/img/titles/severance.jpg",
     title: "Severance",
     startYear: 2022,
@@ -2524,6 +2946,13 @@ export const series: Series[] = [
   },
   {
     slug: "ted-lasso",
+    spoilerDive: {
+      heading: "The belief was the whole trick",
+      paragraphs: [
+        "The series' final season completes its inversion of sports-story grammar: Richmond wins everything except the league — the one game they needed falling short — and the show insists this is not failure. The entire apparatus was never about the trophy: Ted's real mission, invisible even to him for three seasons, was the reassembly of broken people — Nate's ego, Jamie's arrogance, Roy's rage, Rebecca's revenge, his own panic. The final montage of each character continuing — Roy in the manager's office, Jamie matured into generosity, Keeley's empire expanding — proves the thesis: the scoreboard was the least important measurement in the building.",
+        "Ted's panic attacks — the series' quietest and most important thread — resolve in the admission that the job was never London: his son is home, and home is the answer. The finale's airport goodbye, no grand speech, just the accumulated weight of what changed, honors the series' deepest discipline: sentiment earned rather than seized. Nate's redemption — the prodigal kit man returning through humility, washing the windows he once commanded — is the show's most controversial grace, and the correct one: the villain of season two was a hurt person acting from injury, and the series never believed people are their worst moments. 'Be curious, not judgmental' — the dart scene's wisdom — turns out to be the entire show. The final shot of Ted watching Henry's soccer game is the whole answer: the belief was never in the outcome. It was in the people. It worked."
+      ]
+    },
     image: "/img/titles/ted-lasso.jpg",
     title: "Ted Lasso",
     startYear: 2020,
@@ -2567,6 +2996,13 @@ export const series: Series[] = [
   },
   {
     slug: "slow-horses",
+    spoilerDive: {
+      heading: "The Park burns the losers",
+      paragraphs: [
+        "The series' architecture is betrayal by institution: Slough House exists not to rehabilitate failures but to bury them — and every season proves the dump is more honest than the headquarters. Season one's Cicada kidnapping revealed the false-flag operation run by the Park itself; season two's sleeper agents — Katinsky's long game, the poisoned diamond — ended with Lamb's oldest loyalty exacted at a railway track; season three's file theft exposed that the tiger-team operation against Slough House was ordered from inside the building. The pattern is the thesis: the real enemy of the service is the service.",
+        "River Cartwright keeps learning the same lesson at scale: competence is irrelevant inside a machine that runs on blame. Lamb — flatulent, abusive, brilliant — is the series' dark moral center: the spymaster who understands the game completely and protects his broken charges with a ferocity the Park never shows anyone. His darkest card remains the thread the series returns to: what he did in Berlin, what he knows about everyone's files, the debts he collects without asking. Each season ends the same way: the slow horses save the day, the Park takes the credit and distributes the blame, and nothing changes except the body count. The institution survives. The losers keep being the only honest people in it."
+      ]
+    },
     image: "/img/titles/slow-horses.jpg",
     title: "Slow Horses",
     startYear: 2022,
@@ -2610,6 +3046,13 @@ export const series: Series[] = [
   },
   {
     slug: "silo",
+    spoilerDive: {
+      heading: "The screen is the lie",
+      paragraphs: [
+        "The series' foundational reveal lands in season one's finale: Juliette, sent out to clean — the death sentence that is actually a gift — sees what every cleaner sees: the lush green world projected on her visor, the illusion designed to ensure everyone cleans the lens before they die. But she climbs over the ridge, past the range of the lie, and the truth arrives in the series' most devastating image: the real world is a poisoned ruin, a crater landscape of corpses — and the skyline in the distance is dotted with other silos. Dozens. The isolation was never singular. The prisoners are a population, farmed across the landscape, each silo believing itself the last of humanity.",
+        "Season two escalates the rebellion to its logical war: the mechanical uprising, Bernard's control exposed as stewardship of a manual written by the founders — a system designed to produce stability through managed ignorance. Solo — the lone survivor of Silo 17, the silo that tore itself apart — is the series' proof of the alternative: the truth doesn't free people, it detonates them. The finale's revelation that the silos' overseers answer to something above — the algorithm, the legacy system controlling even the jailers — reframes the entire structure: the jailers are prisoners too, the system operates its own keepers. Juliette's return through the ruined silo, carrying the truth in both directions, sets the series' central war: not truth versus lies, but truth versus stability — and the series keeps insisting the audience examine which side they'd actually choose."
+      ]
+    },
     image: "/img/titles/silo.jpg",
     title: "Silo",
     startYear: 2023,
@@ -2653,6 +3096,13 @@ export const series: Series[] = [
   },
   {
     slug: "for-all-mankind",
+    spoilerDive: {
+      heading: "The space race that never ended",
+      paragraphs: [
+        "The series' alternate history pivots on its cascade logic: the Soviets landing first doesn't end the race — it permanently militarizes and industrializes space, and every season shows the cost of the dream continuing. The darkest turn is the one the series never flinches from: the sacrifices mount in direct proportion to the ambition. Gordo and Tracy's death on the moon — the spacewalk sacrifice, holding the airlock seam with their own bodies — established the series' grammar: heroism here is expensive, and the bill is always personal. Season two's Jamestown crisis — American and Soviet bases shooting at each other on the lunar surface while the commanders refuse their orders — is the show's thesis: the frontier belongs to the people actually standing on it, not the nations that sent them.",
+        "The Mars era distributes the consequences across generations: the asteroid capture disaster, Kelly's search for life on Mars actually finding it — the samples proving biology — and the series' boldest stroke, the Helios labor strike and the bombing of the Johnson Space Center. The attack on the building itself — the archive of the entire space age burning — is the series' darkest mirror: the terrestrial politics the frontier was supposed to escape arriving at the frontier's door. Danielle Poole's arc, the first woman and first Black commander building toward leadership of the whole enterprise, carries the series' quiet answer: the future is built by whoever shows up and refuses to leave. The final images — the Mars colonies permanent, humanity genuinely interplanetary — complete the alternate history's argument: the race never ended because expansion never ends. It just changes what it costs."
+      ]
+    },
     image: "/img/titles/for-all-mankind.jpg",
     title: "For All Mankind",
     startYear: 2019,
@@ -2696,6 +3146,13 @@ export const series: Series[] = [
   },
   {
     slug: "shrinking",
+    spoilerDive: {
+      heading: "Grief, unlicensed",
+      paragraphs: [
+        "The series' central transgression is its premise: Jimmy, drowning in his wife's death, abandons therapeutic protocol entirely — telling patients what he actually thinks — and the show spends two seasons proving the method is both exactly what some people need and exactly the violation it sounds like. Sean's arc is the proof and the warning: the violent vet stabilized by being treated as a person rather than a case, then nearly destroyed when the therapeutic boundary collapses in the other direction. The series is honest about its own trick: Jimmy's rule-breaking works in the specific way grace works — unpredictably, at cost, and only because the relationships underneath are real.",
+        "Season two's engine is the collision Jimmy has been avoiding: Louis — the drunk driver who killed Tia — arriving in the waiting room, forcing the series' real subject. Jimmy's rage at the forgiveness being asked of him — and Alice's parallel fury, the daughter processing her mother's death through the same impossible arithmetic — is the show's most honest writing: forgiveness as coercion is just another violence. The resolution refuses the easy version: nobody absolves cleanly, and the series' final position is that grief is not a problem to solve but a weight to carry together. Paul's Parkinson's progression — the mentor facing his own diminishment, finally accepting the care he spent his career dispensing — completes the ensemble's thesis: everybody shrinks. The only failure is pretending you don't."
+      ]
+    },
     image: "/img/titles/shrinking.jpg",
     title: "Shrinking",
     startYear: 2023,
@@ -2739,6 +3196,13 @@ export const series: Series[] = [
   },
   {
     slug: "andor",
+    spoilerDive: {
+      heading: "The manifesto, the sacrifice, the spark",
+      paragraphs: [
+        "The prison arc is the series' thesis in miniature: Narkina 5, the factory floor where the Empire's justice is revealed as pure extraction — sentences extended arbitrarily, the men building parts for the machine that imprisons them. The breakout is the series' greatest sequence: not heroics but logistics, the uprising succeeding because one floor manager finally counts correctly — the guards are few because the prisoners are many. 'I would rather die trying to take them down than die giving them what they want.' Kino Loy — Andy Serkis's floor boss, the collaborator radicalized by betrayal — drowning at the shore because he never learned to swim, is the series' cruellest grace note: liberation has a price list, and it is not evenly distributed.",
+        "The finale distributes the pieces toward the known future: Cassian committed fully — 'I'm done running' — the reluctant rebel becoming the instrument the Rebellion requires. Maarva's funeral recording igniting the Ferrix riot: the dead woman sparking the uprising, the Empire's posthumous authority defied by the community it brutalized — 'fight the Empire' as eulogy and battle cry simultaneously. Nemik's manifesto surviving him — the young ideologue's words literally weaponized — is the series' argument about revolutions: they are built from texts and funerals, not heroes. Season two carries the threads to their documented end: the Ghorman massacre radicalizing a generation, Luthen and Kleya's expendability laid bare, and Cassian walking into the corridor of Rogue One — the series' final achievement being that the sacrifice there now carries the weight of everything the audience watched him lose. He never stops being afraid. He acts anyway. That, the series insists, is what a rebellion actually is."
+      ]
+    },
     image: "/img/titles/andor.jpg",
     title: "Andor",
     startYear: 2022,
@@ -2783,6 +3247,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-mandalorian",
+    spoilerDive: {
+      heading: "The child chooses — the way out and back",
+      paragraphs: [
+        "The series' central relationship completes its first arc in the season two finale: Luke Skywalker arriving — the single most guarded secret in modern television — to take Grogu for training, and Din removing his helmet, breaking the Creed he has never violated, so the child can see his face once before leaving. The entire series recontextualizes in that gesture: the armor was never the man, the Creed was never the love. 'This is the Way' inverted — the Way yields to the attachment it forbade, and the series argues the attachment was the worthier creed all along.",
+        "The reunion in The Book of Boba Fett — Grogu choosing the chainmail over the lightsaber, the attachment Luke refuses to forbid him — sets the trilogy's real question: not whether the child becomes a Jedi but what he becomes instead. Season three completes Din's parallel arc: the Armorer's orthodoxy confronted by the living creed, the retaking of Mandalore — Bo-Katan's darksaber and the unity of the fractured tribes — resolving in the homestead ending: the warrior and the foundling on Nevarro, the contract hunter semi-retired into fatherhood. Moff Gideon's clones — the Force-sensitive replication of himself — destroyed in the base's collapse, close the Empire's threat with franchise-appropriate finality. The series ends where it was always pointed: a Mandalorian and his apprentice, which is to say a father and his son, doing small jobs in a big galaxy. The quest was the home all along."
+      ]
+    },
     image: "/img/titles/the-mandalorian.jpg",
     title: "The Mandalorian",
     startYear: 2019,
@@ -2826,6 +3297,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-bear",
+    spoilerDive: {
+      heading: "Yes, chef — the kitchen costs everything",
+      paragraphs: [
+        "The series' pivotal revelation is structural: the restaurant opening in season two's finale — the locked freezer door trapping Carmy inside his own head during the most important service of his life — is the thesis dramatized: the man who holds everything together through control cannot escape the machinery of his own perfectionism. His spiral inside the freezer — the imagined voices, the self-hatred inventory — is the series' darkest interior sequence, and its cost is exact: the dinner succeeds because the family he built carries it without him. Richie's transformation — the chaos agent becoming the front-of-house perfectionist, Forks as the series' best hour — is the counter-proof: the restaurant can make people better, sometimes, if they let it.",
+        "Season three distributes the bill: Carmy's cruelty escalating as the pressure compounds, Claire lost to his own self-destruction, the partnership with Cicero fracturing on money and trust. The finale's Ever dinner — the funeral meal for the greatest restaurant, the chefs who defined the era eulogizing their own sacrifices — is the series looking in a mirror: everyone in that room gave everything to the craft, and the question hanging over every plate is whether it was worth it. Sydney's decision — the offer from another kitchen, Carmy's instability weighed against loyalty — is season four's inheritance. The series never answers whether the restaurant succeeds because its real answer is already given: every one of them is changed by the work. The cost is the point. 'Every second counts' means exactly what it says."
+      ]
+    },
     image: "/img/titles/the-bear.jpg",
     title: "The Bear",
     startYear: 2022,
@@ -2869,6 +3347,13 @@ export const series: Series[] = [
   },
   {
     slug: "shogun",
+    spoilerDive: {
+      heading: "The sacrifice was the strategy",
+      paragraphs: [
+        "The series' central turn is Mariko's death — and its meaning: her charge at the gates of Osaka, the impossible escape attempt she knew would fail, was the correct move in Toranaga's deeper game. Her death — blown apart at the final barrier, dying as her faith and duty finally reconciled — is not tragedy but strategy: the proof of Ishido's hostage-taking, the outrage that unbinds Toranaga's hands. 'Why tell a dead man the future?' — Toranaga's line — conceals the series' deepest secret: the surrender was never real. The Crimson Sky plan was always ready; what was required was the moral authority to unleash it, and Mariko's corpse provides exactly that.",
+        "The finale completes the chess match in silence: Toranaga revealing to Yabushige — and only to him, in the moment of his execution — what the audience has suspected: every event since the first episode was arranged, the shipwrecked Englishman a pebble deliberately thrown to start the avalanche. Blackthorne's arc resolves in the inverse direction: the barbarian who came to conquer a horizon choosing instead to be mastered by it — the ship he burns, the life he trades away, the Japan that remakes him completely. The series ends where the history it mirrors begins: Toranaga marching toward Sekigahara, toward the shogunate, the title the series bears. The final irony is Blackthorne never knowing the full design — the audience alone learns what the hero never does. It is the most honest ending prestige television has produced in years: the great game is visible only from above."
+      ]
+    },
     image: "/img/titles/shogun.jpg",
     title: "Shogun",
     startYear: 2024,
@@ -2912,6 +3397,13 @@ export const series: Series[] = [
   },
   {
     slug: "loki",
+    spoilerDive: {
+      heading: "The throne at the end of time",
+      paragraphs: [
+        "The series' finale is the MCU's most complete character transformation: Loki — the villain introduced a decade earlier as a would-be king — given everything he claimed to want and choosing the opposite. The temporal loom failing, the multiverse dying, every timeline branching into oblivion, the only fix is the sacrifice the character's entire arc has been quietly building: someone must hold the branches manually, forever, alone. Loki ascending the staircase, taking the dying timelines into his hands and dragging them into the throne at the end of time — becoming the god of stories, the eternal lonely weaver of the tree Yggdrasil — is the inversion of everything he ever demanded: the throne accepted not as power but as burden, the crown as cell. 'I know what I want. I know what kind of god I need to be. For you. For all of us.'",
+        "The cost distributes through the ensemble: He Who Remains revealed as neither devil nor savior but a tired man who ended the multiversal war by committing atrocity and maintaining it through boredom — the Kang variants his death unleashes being the franchise's future threat. Sylvie's arc resolves in the question the finale asks explicitly: whether free will is worth the chaos it costs — and the answer is yes, provisionally, at the price of a guardian. Mobius finally seeing the life the TVA took from him, choosing to watch rather than reclaim it, is the series' quietest devastation. The final shot — Loki alone in the tree's heart, holding everything, perhaps forever — is the rarest thing the franchise has produced: an ending with genuine weight. The god of mischief becomes the god of sacrifice. The glorious purpose was real. It was just never what he thought."
+      ]
+    },
     image: "/img/titles/loki.jpg",
     title: "Loki",
     startYear: 2021,
@@ -2956,6 +3448,13 @@ export const series: Series[] = [
   },
   {
     slug: "special-ops",
+    spoilerDive: {
+      heading: "The nineteen-year manhunt",
+      paragraphs: [
+        "The series' structure is the chase itself: Himmat Singh, the RAW officer who spent nineteen years hunting the mastermind of the 2001 Parliament attack — the sixth man who walked out of the operation and vanished. The interrogation frame — Himmat narrating his career to the audit committee — is the series' engine: the account of a manhunt conducted across decades, continents, and the patience of institutional memory. The revelation structure is the thriller's pleasure: the identity of the sixth man hidden inside the operations the audience watches, the hunter unaware how close the quarry has been.",
+        "The finale's payoff — Ikhlaq Khan exposed at last, the mask removed from the face the series carefully planted — completes the design: the mastermind hidden inside the frames of respectability, protected by the very complacency the attacks exploited. Himmat's vindication is the series' thesis: the audit committee's skepticism collapsing as the evidence lands — the career that looked like waste revealed as the only thread holding the case. The series ends with the hunter and the hunted finally face to face across nineteen years of patience: terrorism as a long game, counterterrorism as a longer one. Himmat's final posture — the work continuing, because the network is never one man — is the correct espionage truth: capture is never closure, only a chapter."
+      ]
+    },
     image: "/img/titles/special-ops.jpg",
     title: "Special Ops",
     startYear: 2020,
@@ -2999,6 +3498,13 @@ export const series: Series[] = [
   },
   {
     slug: "aarya",
+    spoilerDive: {
+      heading: "The reluctant queenpin",
+      paragraphs: [
+        "The series' engine is transformation under duress: Aarya — the mother who wanted nothing to do with the family pharmaceutical-crime business — pulled into its center by her husband's murder and discovering, season by season, that the competence was always there. The first season's arc is the genre's familiar pleasure executed with unusual discipline: the assassination conspiracy inside the family itself, the brother-in-law and the father and the business partners all suspect — the threat domestic before it is ever criminal. Her rise is measured in betrayals survived.",
+        "The later seasons complete the corrosion the premise promises: the mother becoming the don, the children inheriting the war, the business decisions indistinguishable from executions. Aarya killing Jawahar — the revenge exacted personally — is the threshold; everything after is consolidation. The series' thesis is the crime genre's oldest: there is no clean version of this power. Aarya's final position — the empire hers, the family shattered, the guns she picked up to protect her children now aimed by them — completes the design. She won. The series is honest about what she won: a throne in a burning house, and no way back to the woman who never wanted any of it."
+      ]
+    },
     image: "/img/titles/aarya.jpg",
     title: "Aarya",
     startYear: 2020,
@@ -3043,6 +3549,13 @@ export const series: Series[] = [
   },
   {
     slug: "criminal-justice",
+    spoilerDive: {
+      heading: "The system is the sentence",
+      paragraphs: [
+        "The series' first season adapts the structure precisely: Aditya — the cab driver accused of murdering his passenger after one night of bad decisions — entering the judicial machine and being transformed by it. The series' power is procedural patience: the jail becoming the real education, the boy hardened into something the system manufactured. Madhav Mishra — the small-time lawyer with the big conscience — is the series' moral engine: the defense as craft practiced in the margins, the cases won not by brilliance but by refusing to abandon the client everyone else processed. The verdict is almost beside the point: by the time it arrives, the system has already imposed its sentence.",
+        "The subsequent seasons repeat the architecture with new defendants — the celebrity accused, the honor killing, each season a different corner of Indian criminal justice examined at eye level. The constant is the thesis: the machinery runs on the poor and the unlucky, and the Mishras of the world are the only friction in it. The series' most honest beat is its refusal of exoneration fantasy: even when the defense wins, the defendant leaves changed — the prison years unrecoverable, the truth of the night lost even to the accused. Justice in the series is not a destination but a practice, conducted case by case by the few lawyers who treat it as one."
+      ]
+    },
     image: "/img/titles/criminal-justice.jpg",
     title: "Criminal Justice",
     startYear: 2019,
@@ -3086,6 +3599,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-wheel-of-time",
+    spoilerDive: {
+      heading: "The Dragon's path darkens",
+      paragraphs: [
+        "The series' central mythology lands its first payload: Rand revealed as the Dragon Reborn — not through glory but through terror, the channeling that marks him as a man who will inevitably go mad, the magic itself carrying the rot of the Dark One's corruption. The season one's finale — the battle at Tarwin's Gap, Rand channeling beyond his control — establishes the series' core wound: the savior is the danger, the power is the poison. Moiraine losing her connection to the One Power — cut off, stilled in effect if not in fact — is the cost accounting the series insists on: every victory here exacts its price from the people paying closest attention.",
+        "Season two deepens the trap: the Seanchan invasion — an empire built on leashed channelers, the a'dam collars enslaving the women who would rule the world — reframes the series' central question of power and control into horror. Egwene collared — the strongest of the young generation broken and rebuilding herself inside the enslavement — is the series' finest arc: resistance as education, the victim learning the weapon. Rand walking the line between the Dragon's duty and madness, the Forsaken waking as lieutenants of the coming shadow, Lanfear's ancient obsessive love complicating everything — the pieces arrange toward the Last Battle the mythology promises. The series knows its destination is fourteen books deep: the wheel weaves as the wheel wills, and the weaving is the point."
+      ]
+    },
     image: "/img/titles/the-wheel-of-time.jpg",
     title: "The Wheel of Time",
     startYear: 2021,
@@ -3130,6 +3650,13 @@ export const series: Series[] = [
   },
   {
     slug: "good-omens",
+    spoilerDive: {
+      heading: "The ineffable divorce",
+      paragraphs: [
+        "Season one's central miracle is the swap: Aziraphale and Crowley, tried and condemned by their respective sides — the angel for fraternizing, the demon for treason — escaping execution through the body-swap Agnes Nutter's prophecy arranged centuries before, holy water and hellfire rendered harmless against the wrong vessels. The antichrist, Adam, choosing not to end the world — the boy deciding he is neither heaven's nor hell's instrument but his own — is the series' thesis: the ineffable plan is defeated by the simple human refusal to play assigned roles. 'I don't see why it matters what side I'm on. I'm just me.'",
+        "Season two's ending is the series' true heartbreak: the Metatron offering Aziraphale the supreme power in heaven — and the angel, believing he can finally change the system from inside, accepting. Crowley's confession — 'nothing lasts forever, but I thought we might' — answered with a kiss that is also a goodbye: the six-thousand-year partnership fracturing on the one difference neither can bridge. The angel goes up; the demon stays down; and the series ends its second act in the cruelest possible arrangement for two beings who were only ever good when they were together. The final image — Crowley alone in the Bentley, driving away from everything — is the question the third act inherits: whether the ineffable plan has room for reconciliation, or whether heaven wins the angel and loses everything that made him worth having."
+      ]
+    },
     image: "/img/titles/good-omens.jpg",
     title: "Good Omens",
     startYear: 2019,
@@ -3174,6 +3701,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-marvelous-mrs-maisel",
+    spoilerDive: {
+      heading: "The spotlight and what it cost",
+      paragraphs: [
+        "The series' final movement completes its central study: Midge achieving everything — the national television breakthrough, the fame — and the show honest about what it costs: the marriage long dead, the children raised largely by others, the relationships consumed by the ambition that made her. The Gordon Ford show sequence — her breakthrough interview delivered on live television, the monologue that makes her — is the series' thesis articulated: the woman who was told to sit in the corner grabbing the microphone on the biggest stage and refusing, finally, to be anything less than the whole show.",
+        "The flash-forward finale is the series' truest device: the decades compressed, Susie and Midge old and successful and — in the final scene — alone together across the country, the phone call in the night ending with both women watching the same show, laughter across the distance. The marriage never comes back; the great loves fade; what endures is the partnership that built the career — the friendship the series always argued was the real love story. Abe's arc completes in death and forgiveness; Rose's in her own belated selfhood. The finale's title is the verdict: four minutes, the length of a stand-up set — everything the character ever wanted was compressed into the length of time it takes to tell the truth in front of strangers. She was always the marvelous one. The show was honest about what being marvelous cost."
+      ]
+    },
     image: "/img/titles/the-marvelous-mrs-maisel.jpg",
     title: "The Marvelous Mrs. Maisel",
     startYear: 2017,
@@ -3220,6 +3754,13 @@ export const series: Series[] = [
 
   {
     slug: "the-underground-railroad",
+    spoilerDive: {
+      heading: "The railroad is real — and so is the cost",
+      paragraphs: [
+        "The series' central conceit — the underground railroad as literal subterranean train — pays its purpose in every episode: the magical realism insisting that the escape was not metaphor but engineering, built by hand, tunnel by tunnel, by people the nation said could build nothing. Cora's journey across the states is the picaresque of American atrocity: South Carolina's eugenics utopia — the sterilization revealed beneath the benevolence — North Carolina's white separatist terror, the Tennessee scorched earth. Ridgeway, the slave catcher hunting her, is the series' dark counterweight: the man who failed to catch her mother defining his entire existence by the failure.",
+        "The ending's hard-won grace is earned at maximum price: the Valentine farm — the Black community's experiment in self-determination — destroyed in a raid, massacre answering aspiration, the series refusing to pretend that the violence ended at emancipation's promise. Cora killing Ridgeway at the terminus — the hunter finally dying at the end of his own line — releases her into the final sequence: the wagon west, the unknown road, the freedom that is neither safe nor guaranteed but hers. The series closes where it always aimed: the railroad was real because people made it real, and the only direction left is forward."
+      ]
+    },
     image: "/img/titles/the-underground-railroad.jpg",
     title: "The Underground Railroad",
     startYear: 2021,
@@ -3265,6 +3806,13 @@ export const series: Series[] = [
   },
   {
     slug: "homecoming",
+    spoilerDive: {
+      heading: "The memory they tried to erase",
+      paragraphs: [
+        "Season one's central mechanism is the degradation of memory itself: the Homecoming facility medicating soldiers into forgetting their trauma — and their service — so they can be redeployed without resistance. Heidi's awakening is the series' inverted mystery: she is both investigator and perpetrator, the caseworker who administered the program she can no longer remember joining, her own memory the evidence she is searching for. The revelation that she dosed herself — the final act of a conscience that could not continue — is the series' central irony: the erasure worked perfectly, even on the eraser.",
+        "Walter Cruz — the patient who became the case — walking free at the end while the machine reconstitutes around his absence completes the series' first movement: one man saved, the system unbothered. Colin's reckoning — the company man's execution ordered by the corporation he served, the chemistry he invented turned against him in the final sequence — is the series' revenge fantasy delivered cold. Season two widens the frame without softening the verdict: Geist's berry-red mind-control chemistry is not rogue science but corporate product, the military-industrial complex literalized as a wellness brand. The series' smallness is the point: the conspiracy is banal, the victims are file numbers, and the resistance is a caseworker with a conscience and a military that forgot she ever believed in it."
+      ]
+    },
     image: "/img/titles/homecoming.jpg",
     title: "Homecoming",
     startYear: 2018,
@@ -3310,6 +3858,13 @@ export const series: Series[] = [
   },
   {
     slug: "carnival-row",
+    spoilerDive: {
+      heading: "The wings, the killing, the border",
+      paragraphs: [
+        "The series' central revelation restructures its romance: the serial killer hunting fae is not a person but a construct — the Darkasher, a corpse-golem assembled from the dead and animated by the master of dark magic — and the master is Piety Breakspear herself, the chancellor's mother, killing to fulfill a prophecy about her son's ascension. The personal cost lands in the romance thread: Philo's secret — the wings he cut off as a child to pass as human, the self-mutilation that is the series' entire metaphor for assimilation — finally exposed to Vignette, the lover he abandoned to war and lie. His revelation is hers mirrored: she kept her wings and lost everything else; he cut his off and lost himself.",
+        "The final season completes the series' political allegory in tragedy: the ghetto walls closing, the fae segregated and scapegoated as the republic slides toward racial purity politics — the fantasy machinery rendering the twentieth century's worst logic in horns and wings. Philo and Vignette's ending — choosing each other across a divide the entire society is engineered to prevent — is the series' answer and admission: love doesn't defeat the system, it merely survives it, and only sometimes. The Row endures as it began — a borderland of the unwanted — the series closing on the truth its premise always contained: the monsters were never the fae. They were the humans, all along, and the wings were never the difference that mattered."
+      ]
+    },
     image: "/img/titles/carnival-row.jpg",
     title: "Carnival Row",
     startYear: 2019,
@@ -3356,6 +3911,13 @@ export const series: Series[] = [
 
   {
     slug: "the-terminal-list",
+    spoilerDive: {
+      heading: "The list completes — the conspiracy was the cure",
+      paragraphs: [
+        "The series' central revelation is the bio-pharmaceutical horror beneath the conspiracy: Reece's team was sacrificed not for money or politics but for data — a covert experimental treatment for a battlefield trauma drug tested on operators without consent, the tumor in Reece's own head the evidence. The CEO, the secretary, the chain of command: everyone who signed off becomes a name on the list. Reece's method is the series' grammar: not rage but process — the sniper, the knife, the explosives — grief expressed as operational tempo.",
+        "The final kill is the series' moral complication: the Secretary of Defense — the highest name — dying not by violence but by choice forced upon her, the accountability arriving without the catharsis. Reece's family — wife and daughter murdered in the conspiracy's cover-up — is never avenged in a way that returns anything: the series insists the list is not justice but arithmetic, the closing of accounts the dead cannot witness. The final shot — Reece sailing into the fog, the mission complete and the man emptied — is the correct ending for what the series actually is: not revenge fantasy but a study of what remains when the only thing a man is trained for is the thing that destroyed everything he trained to protect."
+      ]
+    },
     image: "/img/titles/the-terminal-list.jpg",
     title: "The Terminal List",
     startYear: 2022,
@@ -3400,6 +3962,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-legend-of-vox-machina",
+    spoilerDive: {
+      heading: "The Chroma Conclave burns",
+      paragraphs: [
+        "The Briarwood arc completes the series' foundation in vengeance: Percy's demon bargain — the smoke entity Orthax feeding his revenge — resolved in the choice to let the final target live, the vengeance abandoned at the cost of the power it fed. The Whitestone liberation is the party's formation: the family of misfits becoming what the campaign of the original players made them — not heroes by nature but by accumulation of choices. Scanlan's arc carries the series' secret weight: the clown's cowardice revealed as the fear of the father he never was, Sam Riegel's performance finding the grief under the jokes.",
+        "The Chroma Conclave — the four dragons destroying Emon in a single hour — is the series' dramatic peak: the world-ending threat that forces Vox Machina from mercenaries to saviors. Umbrasyl's death, the Vestiges assembled, Keyleth completing her Aramenté — the druid's impossible education in leadership — and Vax's deal with the Raven Queen: the threads converge on the finale's sacrifice, the champion chosen by death herself. Raishan's betrayal — the diseased dragon consuming her siblings' power — proves the series' rule: even dragons are lesser than the thing that made them monsters. The endings are costly because the source material was: these were real people at a real table, rolling real dice, and the series preserves the tabletop's deepest truth — the story mattered because loss was always possible."
+      ]
+    },
     image: "/img/titles/the-legend-of-vox-machina.jpg",
     title: "The Legend of Vox Machina",
     startYear: 2022,
@@ -3444,6 +4013,13 @@ export const series: Series[] = [
   },
   {
     slug: "cross",
+    spoilerDive: {
+      heading: "The pattern is personal",
+      paragraphs: [
+        "The series' central case — the killer targeting the powerful, the murders connected by a logic only Cross can read — pivots on the detective's real investigation: the death of his own wife, the loss that the Patterson novels always placed at the character's center. Alex Cross in this iteration is built from the forensic psychology up: the profiler whose gift is entering the killer's logic paying for the gift with his own peace. The finale's confrontation — the killer revealed as someone inside the frame of trust — completes the series' thesis: the distance between the investigator and the investigated is thinner than the profession admits.",
+        "The family thread is the counterweight the series insists on: Cross's children, his mother Nana Mama — the household as the real detective story, how a man who reads monsters for a living raises humans. The season's resolution closes the case while deliberately opening the wound: the city produces killers at the rate the institution produces failures, and Cross's final position is the series' ongoing argument — the work is never done because the work is people, and people keep breaking. The case closes. The detective continues. The pattern, the series knows, repeats."
+      ]
+    },
     image: "/img/titles/cross.jpg",
     title: "Cross",
     startYear: 2024,
@@ -3489,6 +4065,13 @@ export const series: Series[] = [
 
   {
     slug: "x-men-97",
+    spoilerDive: {
+      heading: "Genosha falls — tolerance extinction",
+      paragraphs: [
+        "The series' devastation centerpiece is the Genosha massacre: the mutant nation's gala — Magneto and Rogue dancing, the community at its highest joy — annihilated mid-celebration by the Wild Sentinel, tens of thousands of mutants killed in minutes. Gambit's death — charging the Sentinel, the kiss farewell, exploding it from inside — is the series' sacrifice summit: the rogue finally the hero he always insisted he wasn't. The episode is the franchise's thesis rendered in catastrophe: no matter how much the mutants build, the world's machinery of hatred scales to match. Magneto holding the dying — the master of magnetism helpless at genocide — is the series' darkest inversion of power.",
+        "The aftermath completes the season's escalation: Bastion revealed — the human-Sentinel hybrid, the product of a century of Sentinel programming — leading Operation Zero Tolerance, the genocide industrialized and franchised. Magneto's response — the global EMP, the planet plunged into darkness, the mutant declaring war on the human world that murdered his people — forces the X-Men's final split: the team fracturing over whether he is wrong. The finale's time-displaced ending — the team scattered across eras, the past and future both needing saving — honors the comics' sprawl while the core argument lands intact: tolerance was never the question. Survival is. And survival, the series insists, is a fight that never finishes being lost and won."
+      ]
+    },
     image: "/img/titles/x-men-97.jpg",
     title: "X-Men '97",
     startYear: 2024,
@@ -3533,6 +4116,13 @@ export const series: Series[] = [
   },
   {
     slug: "moon-knight",
+    spoilerDive: {
+      heading: "The many minds of Marc Spector",
+      paragraphs: [
+        "The series' central revelation is structural: the identity confusion is not a gimmick but the subject — Marc Spector and Steven Grant are alters of one dissociative mind, formed in the childhood trauma of his brother's death and his mother's abuse. The series' boldest sequence — the psychiatric hospital in episode five — reframes everything before it as possibly hallucination, then commits to the braver answer: both are real, the supernatural and the illness, the mind protecting itself with gods because the truth was unsurvivable. The tomb memory — the child at the cave, the brother drowning — is the wound everything armors.",
+        "The finale resolves the immediate war while planting the darkest card: Harrow defeated, Ammit sealed — but the third alter revealed, Jake Lockley, the violent one neither Marc nor Steven knew existed, still serving Khonshu as his executioner. The god never released them; the deal was a lie within the truth. The series' final image — the white suit, the limo, the clean killings — is the correct ending for a story about fractured identity: the piece of Marc built for violence remains in service, and the mind's peace is as illusory as the sanity the hospital promised. The moon god keeps his knight. The knight never escapes the moon."
+      ]
+    },
     image: "/img/titles/moon-knight.jpg",
     title: "Moon Knight",
     startYear: 2022,
@@ -3578,6 +4168,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-bad-batch",
+    spoilerDive: {
+      heading: "The clones the Empire discarded",
+      paragraphs: [
+        "The series' core thread is Omega: the unmodified female clone — the sister, genetically, of every clone trooper — hunted because her blood is the key to the Empire's cloning future. The Batch's arc across the series is the slow dissolution of the unit: Crosshair choosing the Empire — the loyalty-programmed brother becoming the family's wound — and the long, costly road back. Tech's death — sacrificing himself on the rail line, falling into the clouds so the family escapes — is the series' sacrifice summit: the cold-logic clone performing the warmest act in the series.",
+        "The final season completes the rescue architecture: Omega captured, the Tantiss vault — the Empire's clone experiments on children — revealed in its full horror, and the Batch's final mission being not a war operation but a family operation: get the children out. The finale distributes the ending honestly: the Empire falls years later, the war continues elsewhere, but the Batch's war ends at Pabu — the quiet island, the clones aging fast and finally free, Omega grown and flying off to the Rebellion. The last scene — Hunter watching her go, the father releasing the daughter — is the series' true subject: not the Empire or the war, but what family means among people manufactured to be interchangeable. They were never interchangeable. That was the entire point."
+      ]
+    },
     image: "/img/titles/the-bad-batch.jpg",
     title: "Star Wars: The Bad Batch",
     startYear: 2021,
@@ -3624,6 +4221,13 @@ export const series: Series[] = [
 
   {
     slug: "skeleton-crew",
+    spoilerDive: {
+      heading: "At Attin — the hidden mint world",
+      paragraphs: [
+        "The series' central mystery resolves in its best idea: At Attin — the impossibly ordered, green-lawned suburb the children escape from — is one of the lost mint worlds of the Old Republic, hidden for generations behind the Barrier, its citizens maintaining a planetary treasure vault without knowing it, their entire civilization a bookkeeping function mistaken for a society. The Supervisor — the planet's voice of authority — is revealed as the automated system's remnant, the government literally running on autopilot for centuries. The children's home is a safety-deposit box that forgot it was one.",
+        "Jod Na Nawood's arc is the series' moral spine: the Force-sensitive pirate — the closest thing to a Jedi the children find — revealed as exactly what survival made him: charming, selfish, ultimately incapable of the sacrifice the children believe adults owe them. His betrayal at the vault — and the children's victory through the solidarity the adventure taught them — completes the series' Amblin logic: the adults fail, the kids succeed, and homecoming is sweeter for having been doubted. The Barrier falling in the finale — At Attin opened to the galaxy for the first time in generations — is the correct ending: the mint world rejoins the Republic it outlived, and the children who saved it stand at the exact border of childhood and whatever comes next."
+      ]
+    },
     image: "/img/titles/skeleton-crew.jpg",
     title: "Star Wars: Skeleton Crew",
     startYear: 2024,
@@ -3668,6 +4272,13 @@ export const series: Series[] = [
   },
   {
     slug: "bluey",
+    spoilerDive: {
+      heading: "The play is the point — and the end of play",
+      paragraphs: [
+        "The series' deepest threads are the quiet ones: Bandit and Chilli's parenting as a continuous act of improvised theater — the games that are never just games, each episode's play encoding the emotional lesson the family needs. 'Sleepytime' is the series' acknowledged masterpiece: Bingo's dream journey through the solar system — away from and back to the mother's warmth, scored to Jupiter — is children's television operating at the level of pure cinema: the universe as the family, security as the gravity that allows exploration.",
+        "The longest shadow is 'The Sign' — the house-for-sale arc in which the Heelers nearly move away — because it confronts what the series always implied: childhood is finite, the games end, the family home is temporary. The resolution — the sale falling through, the house theirs again — is the correct mercy for the audience the series actually serves, but the series is honest about the cost: one day the playing stops. 'Cricket,' 'Rain,' 'Onesies' — the episodes that adults weep through — all carry the same payload: the magic is not in the dogs or the games but in attention — parents fully present, briefly, in the only years when presence is everything. The series' spoiler is the one every parent already knows: it doesn't last. That is why it matters."
+      ]
+    },
     image: "/img/titles/bluey.jpg",
     title: "Bluey",
     startYear: 2018,
@@ -3712,6 +4323,13 @@ export const series: Series[] = [
   },
   {
     slug: "percy-jackson",
+    spoilerDive: {
+      heading: "The lightning thief unmasked",
+      paragraphs: [
+        "Season one completes Riordan's first novel faithfully: the theft of Zeus's master bolt is the war-trigger, and the reveal is the series' moral trap — the thief is Luke, the beloved camp counselor, the friendly older-brother figure, working for Kronos all along. His betrayal lands in the final episode: the son of Hermes — the god of thieves — stealing not for greed but for the grievance the series carefully built: the gods' neglect of their children, the broken promises, the demigods treated as tools. Luke's villainy is sympathetic because the series insists the gods earned it — which is exactly what makes him dangerous.",
+        "Percy's arc completes its first movement in the denial of the easy ending: the bolt returned, the war averted — but the summer ends with everything changed. Grover off to search for Pan, Annabeth finally attempting a relationship with her father, and Percy returning to the mortal world knowing the sea god's son cannot have a normal life. The capture-the-flag truths, Medusa's basement, the Lotus Casino time trap — the adventures are the surface. The series' real subject is the one Riordan built the franchise on: the gods are terrible parents, the children survive anyway, and loyalty between the abandoned is the only divinity that ever shows up on time."
+      ]
+    },
     image: "/img/titles/percy-jackson.jpg",
     title: "Percy Jackson and the Olympians",
     startYear: 2023,
@@ -3757,6 +4375,13 @@ export const series: Series[] = [
 
   {
     slug: "abbott-elementary",
+    spoilerDive: {
+      heading: "The school that refuses to lose",
+      paragraphs: [
+        "The series' central romance — Janine and Gregory — resolves its slow burn across three seasons of near-misses: the timing wrong, the other relationships, the growth each needed before the other made sense. The season-three finale finally lands them — the kiss earned not by grand gesture but by accumulated mutual becoming — and season four does the braver thing: it shows the relationship working, the romance integrated into the workplace rather than destroying the comedy. The series' thesis holds: the school is the relationship that matters most, and every romance must fit inside it.",
+        "The systemic thread is the series' spine: charter-school invasion, the district's chronic starvation of funding, Ava's miraculous evolution from incompetent grifter principal to the school's fiercest defender — each season tests the building's survival and the staff's answer is always the same: they stay. The finale arcs honor the mockumentary's real subject — public education as an act of collective stubbornness. The teachers who could leave don't; the students the system failed get taught anyway; the building itself, underfunded and overloved, stands in for every institution that survives purely because the people inside it refuse to let it die. That refusal, the series insists week after week, is the entire miracle."
+      ]
+    },
     image: "/img/titles/abbott-elementary.jpg",
     title: "Abbott Elementary",
     startYear: 2021,
@@ -3801,6 +4426,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-old-man",
+    spoilerDive: {
+      heading: "The spy who was someone else",
+      paragraphs: [
+        "The series' central revelation restructures everything: Dan Chase is not a retired CIA man but a defector — a soldier who switched sides in Afghanistan thirty years ago, married the warlord's daughter, and built an entire American life on a false identity. The past arriving is personified in Hamzad — the Afghan warlord, once his mentor, now the most powerful man in the region — whose pursuit is not simple revenge but something more dangerous: unfinished business, a debt of loyalty and betrayal neither man has settled. Emily's true identity — the daughter Chase raised who is actually Hamzad's blood — is the series' hinge: the family is the battlefield.",
+        "Season two completes the inversion: Chase and Harper — the FBI hunter becoming the ally — traveling into Afghanistan itself, the hunter and the hunted descending together into the country that made them. Emily's capture and her own re-education inside Hamzad's world is the series' darkest thread: the daughter learning her true parentage from the man who claims her. The finale's resolutions are Sheridan-adjacent in their cost: the old scores settled in blood, the family neither saved nor lost but permanently reconfigured. The old man of the title is finally honest about what he was: not a hero in hiding but a man who betrayed every side at least once — and the series ends on the only peace available to such men, the vigil that never ends."
+      ]
+    },
     image: "/img/titles/the-old-man.jpg",
     title: "The Old Man",
     startYear: 2022,
@@ -3846,6 +4478,13 @@ export const series: Series[] = [
   },
   {
     slug: "greys-anatomy",
+    spoilerDive: {
+      heading: "Twenty seasons of loss — the hospital endures",
+      paragraphs: [
+        "The series' defining architecture is attrition: the deaths of nearly every beloved character across two decades — George under the bus, the plane crash taking Lexie and Mark, Derek's death in the series' most contested episode — each loss restructuring the hospital and the audience's relationship to it. Derek's death is the series' fulcrum: the neurosurgeon dying not in surgery but in a car crash compounded by medical incompetence — the man who saves brains lost to a failure to scan one — is the series' cruelest irony and its thesis: medicine is fallible, the system fails even its gods. Meredith's survival arc — drowning, bomb, shooting, plane crash, COVID — is the series' constant: she endures because someone must carry the hospital's memory.",
+        "The later seasons complete the generational handoff: the new interns mirroring the original five, Meredith leaving Seattle — the house burning down as the literal destruction of the show's original container — and returning part-time as the series' elder stateswoman. The finale logic the series maintains is consistency itself: the hospital is the protagonist, the doctors rotate through, and the medicine — the cases, the impossible surgeries, the losses — continues regardless. Grey Sloan endures because the series' real argument is that institutions outlive everyone who loves them, and loving them anyway is the work. Twenty seasons in, the elevator doors still open. That is the whole point."
+      ]
+    },
     image: "/img/titles/greys-anatomy.jpg",
     title: "Grey's Anatomy",
     startYear: 2005,
@@ -3891,6 +4530,13 @@ export const series: Series[] = [
 
   {
     slug: "star-trek-picard",
+    spoilerDive: {
+      heading: "The final generation gathers one last time",
+      paragraphs: [
+        "The series' three seasons are three distinct arguments about legacy: season one's synthetic-ban conspiracy — the androids outlawed after the Mars attack, Picard fighting the Federation's fear — resolving in the death and resurrection of Picard himself, the admiral's consciousness transferred to a synthetic body. Season two's Borg Queen timeline — Q's final test, the fascist Confederation future — ends in Q's farewell: the omnipotent tormentor dying, his final gift the confirmation that Picard was always the point, the trial of humanity ending in love. 'Even gods have favorites.'",
+        "Season three completes the design: the Next Generation cast reuniting in full — the Enterprise-D itself restored for the final battle — against the Borg-Changeling alliance, the assimilated fleet turning Starfleet's own youth against it. Jack Crusher — Picard and Beverly's secret son, the Borg's intended messenger — rescued from the collective is the series' thesis: the next generation inherits the war but not the trauma. The final scene — the crew at the poker table, the game continuing — is the correct ending: not death or triumph but the family intact, playing cards as the stars go by. The legacy characters earned the ending the series gave them: the adventure over, the table full, the captain finally at rest among friends."
+      ]
+    },
     image: "/img/titles/star-trek-picard.jpg",
     title: "Star Trek: Picard",
     startYear: 2020,
@@ -3936,6 +4582,13 @@ export const series: Series[] = [
   },
   {
     slug: "star-trek-discovery",
+    spoilerDive: {
+      heading: "The spore drive to the far future",
+      paragraphs: [
+        "The series' foundational gambit is the mutiny: Michael Burnham — the first mutineer in Starfleet history — beginning the series as the franchise's first genuinely disgraced protagonist, the Vulcan-raised human whose logic-triggered betrayal starts the Klingon war. Her arc across five seasons is the franchise's longest redemption: from mutineer to captain, the chair she finally takes in the series' closing era. The spore drive — the mycelial network, the instantaneous jump technology — is the series' signature: Star Trek's exploration ethic literalized as a biological web connecting the galaxy, defended as sacred once its exploitation's cost becomes clear.",
+        "The jump to the 32nd century restructures everything: the Burn — the day all dilithium went inert, the Federation collapsing in a single moment — giving the series its best problem: rebuilding the idea of the Federation in an era that forgot why it mattered. The revelation of the Burn's origin — the traumatized Kelpien child Su'Kal, his scream shattering the galaxy's warp capability — is the series' most Trek answer: the cataclysm was not malice but pain, and the solution is not punishment but healing. The series finale completes Burnham's arc in the captain's chair and beyond — the epilogue flashing forward to her as admiral, the ship sent on its final mission, the franchise's first Black woman captain carrying the whole arc of the series' argument: the Federation is worth rebuilding because it was never the ships. It was always the promise."
+      ]
+    },
     image: "/img/titles/star-trek-discovery.jpg",
     title: "Star Trek: Discovery",
     startYear: 2017,
@@ -3981,6 +4634,13 @@ export const series: Series[] = [
   },
   {
     slug: "halo",
+    spoilerDive: {
+      heading: "The Master Chief unmasked",
+      paragraphs: [
+        "The series' central deviation is its thesis: the Master Chief removing his helmet in the first episode — John-117 as a face, a person, rather than the games' silent protagonist — because the series' real subject is what the Spartan program cost the humanity it saved. The stolen children, the chemical and surgical augmentation, the emotional suppression pellets — the UNSC's super-soldiers revealed as child soldiers polished into icons. John's arc is the suppression failing: the artifact's touch awakening memory, the pellet removed, the weapon becoming a man mid-war.",
+        "The Covenant war escalates across both seasons toward the ring itself: Makee — the human raised by the Covenant, the mirror of John — as the series' tragic counterweight, the same kidnapping logic applied by the other side. The Fall of Reach in season two is the series' devastation centerpiece: the Spartans' homeworld glassed, most of the Spartan-IIs dying in the defense, the franchise's canon catastrophe rendered at last. Keyes' sacrifice, the survivors scattering, the final arrival at the ring — the series ends its second season exactly where the games begin: Halo discovered, the war at its pivot, and the Chief finally whole enough to be the hero the iconography always promised. The helmet goes back on. But now the audience knows the man inside it — which was the entire point."
+      ]
+    },
     image: "/img/titles/halo.jpg",
     title: "Halo",
     startYear: 2022,
@@ -4027,6 +4687,13 @@ export const series: Series[] = [
 
   {
     slug: "your-honor",
+    spoilerDive: {
+      heading: "The judge becomes the criminal",
+      paragraphs: [
+        "The series' premise is its corrosion engine: Michael Desiato — the respected New Orleans judge — covering up his son Adam's hit-and-run, the victim being the son of the city's most dangerous crime boss. Every episode tightens the logic: each lie requires a worse one, each protection destroys another innocent. The series' bleakest thread is what the cover-up costs others: the young Black man framed for the crime, the family destroyed — the judge's privilege literalized as someone else serving his son's sentence. Adam's death — shot at the end of season one — is the series' verdict arriving: the sin cannot be covered, only paid.",
+        "Season two completes the destruction: Michael in prison, then working as a fixer for the very crime family his cover-up empowered — the corrosion finishing what it started. The finale's arrangement — the judge accepting a return to the bench as a compromised man, the power structure absorbing his crimes rather than punishing them — is the series' correct cynicism: in New Orleans as the series renders it, corruption is not an aberration but weather. The honor of the title is revealed as the series' longest irony: the judge never had it when it mattered, and recovering it was never an option the system offered. The gavel falls. The machine continues."
+      ]
+    },
     image: "/img/titles/your-honor.jpg",
     title: "Your Honor",
     startYear: 2020,
@@ -4072,6 +4739,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-offer",
+    spoilerDive: {
+      heading: "The movie they barely made",
+      paragraphs: [
+        "The series is The Godfather's production as survival epic: Ruddy's producing apprenticeship conducted under fire from every direction — the studio wanting to cheapen everything, the mob threatening to shut it down, the director nearly fired weekly. The central revelation structure is how close the masterpiece came to mediocrity: Brando almost rejected, Pacino almost fired, Coppola nearly replaced — every element the film is now inseparable from was contested to the brink. Evans and Ruddy's war for the film's soul is the spine: the mogul and the producer fighting over what they are even making — art or product — the answer turning out to be both, barely.",
+        "The mob thread completes the film's strange symbiosis: Joe Colombo — the real mob boss — first opposing then embracing the production, the word 'mafia' bargained out of the script in exchange for peace. The irony is the series' best: the film that defined the American gangster was itself made under the gangsters' supervision. The finale's premiere — the lines around the block, the masterpiece confirmed — lands the series' argument: great films are not made by vision but by survival, the masterpiece emerging from an avalanche of near-disasters. The Godfather exists because a handful of stubborn people refused, on a daily basis, to let it be worse. The offer the title means was never really about the money. It was about what you refuse to refuse."
+      ]
+    },
     image: "/img/titles/the-offer.jpg",
     title: "The Offer",
     startYear: 2022,
@@ -4117,6 +4791,13 @@ export const series: Series[] = [
   },
   {
     slug: "lawmen-bass-reeves",
+    spoilerDive: {
+      heading: "The most dangerous marshal in the West",
+      paragraphs: [
+        "The series' central arc is the real Reeves' legend rendered in the Sheridan register: the escaped slave becoming the most effective deputy marshal in Indian Territory — three thousand arrests, a reputation for never being outdrawn — while the nation he serves refuses him every protection it grants his white peers. The Judge Parker thread is the spine: the hanging judge of Fort Smith and his most reliable marshal, the law as a shared faith between two men the era never intended to be equals. Reeves' method — the disguises, the patience, the gun as last resort — is the series' procedural pleasure: the lawman as craftsman.",
+        "The cost accounting is the series' honesty: the family fractured by the service — the wife enduring his absences, the son's own path corrupted — and the Reconstruction promises collapsing around him. The final movements honor the history's weight: Reeves serving into his seventies, the West closing, the legend outliving the man precisely because the man never stopped being what the legend claimed. The series' thesis is the Western genre's hardest: the law in Indian Territory was not justice but force applied toward order — and Bass Reeves, denied every other citizenship the nation offered, became its most honest instrument anyway."
+      ]
+    },
     image: "/img/titles/lawmen-bass-reeves.jpg",
     title: "Lawmen: Bass Reeves",
     startYear: 2023,
@@ -4163,6 +4844,13 @@ export const series: Series[] = [
 
   {
     slug: "presumed-innocent",
+    spoilerDive: {
+      heading: "The prosecutor in the dock",
+      paragraphs: [
+        "The series adapts Turow's architecture faithfully: Rusty Sabich — the Chicago prosecutor accused of murdering his colleague and mistress Carolyn Polhemus — is the engine of a mystery whose deepest subject is not whodunit but what the accusation reveals about everyone. The evidence is genuinely damning — the affair, the obsession, the presence — and the series plays the ambiguity honestly: Rusty may be innocent of the murder and guilty of everything adjacent to it. The trial sequences are the genre's pleasure executed at prestige level: the machinery of prosecution turned against the prosecutor.",
+        "The final reveal restructures everything: the killer is Barbara — the wife — murdering not in passion but in preservation, the family she refused to lose defended with a hammer. Rusty's own discovery — realizing, protecting, participating in the cover-up after the fact — completes the series' thesis: the family survives by becoming complicit, the truth buried inside the marriage it threatened. The presumed-innocent title completes its irony: everyone is guilty of something, and the law's verdict is almost irrelevant to the moral one. The Sabichs endure — damaged, compromised, intact — which the series argues is the most honest ending the genre allows: not justice but continuation."
+      ]
+    },
     image: "/img/titles/presumed-innocent.jpg",
     title: "Presumed Innocent",
     startYear: 2024,
@@ -4207,6 +4895,13 @@ export const series: Series[] = [
   },
   {
     slug: "hijack",
+    spoilerDive: {
+      heading: "Seven hours in real time",
+      paragraphs: [
+        "The series' premise is its discipline: a hijacked flight from Dubai to London, seven episodes matching seven hours of flight time, the tension clock never cheating. Sam Nelson — the corporate negotiator trapped in economy — is the series' engine: not an action hero but a professional talker applying negotiation craft to survival, his weapon the same skill he uses in boardrooms: understanding what the other side actually wants. The hijackers' own desperation — coerced, their families held — is the series' moral complication: the villains are victims of the real architects.",
+        "The resolution completes the design: the conspiracy reaching back to organized crime, the hijacking as leverage for imprisoned bosses, and Sam's final gambit — the negotiation conducted at gunpoint as the plane runs out of runway and options — succeeding through the one thing the violence could not account for: people choosing, at cost, to resist. The real-time structure pays off in the finale's final minutes: seven hours of accumulated tension released in minutes of consequence. The passengers land. Sam — bloodied, exhausted, unchanged in everything but what he now knows about himself — walks away into the arrivals hall. The series' thesis is the genre's best version: heroism here was never violence. It was attention, empathy, and nerve."
+      ]
+    },
     image: "/img/titles/hijack.jpg",
     title: "Hijack",
     startYear: 2023,
@@ -4251,6 +4946,13 @@ export const series: Series[] = [
   },
   {
     slug: "defending-jacob",
+    spoilerDive: {
+      heading: "The son they couldn't know",
+      paragraphs: [
+        "The series' central mechanism is parental epistemology: Andy and Laurie Barber — the prosecutor and the mother — defending their son Jacob against the murder charge while confronting the evidence that they never knew him at all. The murder gene — the violence heredity threading through Andy's own father, the imprisoned killer — is the series' dark question made literal: what if cruelty is inheritance? The evidence accumulates with genre precision: the knife, the pornography, the story Jacob wrote describing the murder in detail. The case collapses on a technicality — and the series' real horror begins: freedom without certainty.",
+        "The final movement is the series' devastating answer: Laurie, unable to live inside the doubt — the second death, the new suspicion — driving the car into the wall with Jacob inside, the mother's verdict delivered without a court. Jacob survives, brain-damaged, the question permanently unanswerable; Andy's final narration — the grand jury testimony, the decision not to indict his wife — completes the series' corrosion: the family that survives is held together by the lies they now share. The ending refuses the genre's catharsis because the series' subject is the doubt itself: not whether Jacob did it, but whether love can survive not knowing. It cannot. That is the verdict the series actually renders."
+      ]
+    },
     image: "/img/titles/defending-jacob.jpg",
     title: "Defending Jacob",
     startYear: 2020,
@@ -4296,6 +4998,13 @@ export const series: Series[] = [
   },
   {
     slug: "black-bird",
+    spoilerDive: {
+      heading: "Inside the mind of a serial killer",
+      paragraphs: [
+        "The series' premise is the true story it adapts: Jimmy Keene — the convicted drug dealer offered freedom in exchange for a confession extraction — inserted into maximum security to befriend Larry Hall, the suspected serial killer of young women whose conviction is about to collapse on appeal. The engine is the relationship: the con man's performance meeting the killer's hunger to be witnessed. Hall is the series' disturbing achievement — a man whose evil is inseparable from his loneliness, confessing because confession is the only intimacy he has ever been offered.",
+        "The extraction succeeds in the series' most dangerous sequences: the map, the burial sites, the details only the killer could know — pulled from Hall not by trickery but by the oldest con in the world: friendship, performed so long it becomes partially real. The falconry thread — the birds the killer keeps, the digging, the dream-logic of his confessions — is the series' visual poetry of predation. Keene earns his freedom at the cost the series insists on: the months inside Hall's mind leave residue, the killer's voice a permanent tenant. Hall's conviction holds. The victims' families receive what the system rarely gives them — answers — and the series closes on its thesis: evil here is not mystery but banality, a broken man with a van, and the only thing that ever stopped him was someone finally willing to listen."
+      ]
+    },
     image: "/img/titles/black-bird.jpg",
     title: "Black Bird",
     startYear: 2022,
@@ -4342,6 +5051,13 @@ export const series: Series[] = [
 
   {
     slug: "dark-matter",
+    spoilerDive: {
+      heading: "The box, the multiverse, the other Jasons",
+      paragraphs: [
+        "The series adapts Crouch's central machine faithfully: the box — the superposition device that lets a mind choose its branch of the multiverse — and the revelation that the abductor is Jason himself: Jason2, the version who chose the career over the family, crossing into the life he abandoned and deciding to keep it. The thriller engine is the inversion of the genre: the enemy is not a stranger but the self, the life being stolen not by force but by a man who believes he is owed it. The multiverse architecture — infinite doors, infinite Chicagos, each a consequence of one different choice — is the series' visual and philosophical spine.",
+        "The resolution completes the design honestly: there is no single victor because there is no single Jason — the finale's multiplication, dozens of Jasons converging on the original's life, each equally 'real,' each equally convinced the family is his. The family's escape — fleeing through the box together into an unknown branch — is the correct ending for the series' argument: identity in the multiverse is not physics but choice — the Jason who stays, who chooses the family every time, is the real one not because of continuity but because of commitment. The door closes behind them. The world they land in is unknown. What matters, the series insists, is only that they chose it together."
+      ]
+    },
     image: "/img/titles/dark-matter.jpg",
     title: "Dark Matter",
     startYear: 2024,
@@ -4386,6 +5102,13 @@ export const series: Series[] = [
   },
   {
     slug: "monarch-legacy-of-monsters",
+    spoilerDive: {
+      heading: "The hollow earth inheritance",
+      paragraphs: [
+        "The series' dual timeline is its architecture: Monarch's founding generation in the 1950s — the science first encountering the titans, the military secrecy calcifying around it — intercut with the present-day Shaw family uncovering the inheritance. The revelation structure is generational: the grandfather's disappearance in the past becoming the present's central mystery, the axis between eras being the hollow earth itself — the titan realm beneath the surface where time runs differently. Shaw senior's survival — decades passed in hours — is the series' boldest card: the family reunion spanning sixty years of the surface's time.",
+        "The monster ecology is the franchise's expansion: the frost vark, the ion dragon — new titans extending the MonsterVerse bestiary — but the series' real subject is institutional: Monarch as the organization that knew, and what knowledge costs across generations. The finale's arrangements — the hollow earth breach widening, the axis between the surface and the deep irreversibly open, the Kong-sized silhouette of what comes next — set the series' inheritance honestly: the titans are not invaders but the planet's original inhabitants, and humanity's entire history is a footnote in theirs. Monarch endures. The family continues. The deep, the series insists, is patient."
+      ]
+    },
     image: "/img/titles/monarch-legacy-of-monsters.jpg",
     title: "Monarch: Legacy of Monsters",
     startYear: 2023,
@@ -4430,6 +5153,13 @@ export const series: Series[] = [
   },
   {
     slug: "invasion",
+    spoilerDive: {
+      heading: "The aliens arrive in the silence",
+      paragraphs: [
+        "The series' alien invasion is deliberately peripheral: the invasion rendered through ordinary people across the planet — the sheriff in Oklahoma, the soldiers in Afghanistan, the children in London, the family in Japan — none of whom ever see the whole picture because the whole picture is not available at ground level. The series' boldest choice is its pace: the invasion as slow dread, the aliens glimpsed in fragments — the spines, the sound, the impossible physics — the horror of the incomplete. Aneesha's family arc is the spine: the mother protecting her children across the collapsing infrastructure, the alien shard the children carry becoming the thread of connection.",
+        "The escalation across seasons resolves toward the contact thesis: the invasion is not conquest but something stranger — the aliens' interest in the children, the hive-mind's logic incomprehensible in human terms, the possibility that communication rather than victory is the endgame. The military threads collapse in the series' honest arithmetic: humanity's weapons are inadequate not because of technology but because the enemy's nature is misunderstood. The series ends its movements in the silence it began with: the invasion ongoing, the planet changed, and the survivors' real weapon turning out to be the thing the genre usually forgets — the refusal to stop protecting each other."
+      ]
+    },
     image: "/img/titles/invasion.jpg",
     title: "Invasion",
     startYear: 2021,
@@ -4475,6 +5205,13 @@ export const series: Series[] = [
 
   {
     slug: "mythic-quest",
+    spoilerDive: {
+      heading: "The game is the people",
+      paragraphs: [
+        "The series' emotional architecture outruns its comedy premise: the workplace sitcom about a game studio repeatedly landing episodes of genuine devastation. 'A Dark Quiet Death' — the standalone episode following a different couple's game across decades, the art compromised by commerce until nothing remains — is the series' thesis in miniature: creative work is the negotiation between vision and survival, and survival usually wins. The C.W. backstory episode — the young writer in the 1970s, the friendship with the co-author, the betrayal — retroactively deepens the show's grumpiest joke into its saddest man.",
+        "The Ian-Poppy arc is the series' spine: the creative partnership between the narcissist visionary and the actual genius, the codependency examined with unusual honesty — their worst instincts enabled by the same bond that produces the work. The finale movements distribute the ensemble's growth honestly: David finally learning to wield power, Rachel and Dana's ambition-outgrowing-the-nest, Brad's expulsion and return. The series' final position is its consistent argument: the game — any game, any creative work — is ultimately just the excuse for the people. The servers shut down eventually. The partnerships are the only persistent world."
+      ]
+    },
     image: "/img/titles/mythic-quest.jpg",
     title: "Mythic Quest",
     startYear: 2020,
@@ -4520,6 +5257,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-afterparty",
+    spoilerDive: {
+      heading: "The same night, eight ways",
+      paragraphs: [
+        "The series' central mechanism is its genre-hopping structure: each character's testimony rendered in a different film genre — the musical, the action movie, the psychological thriller, the animated fantasy — the same night of the murder refracted through each witness's self-image. Season one's solution lands the design: the killer revealed as the one whose genre never quite fit — the testimony itself as the evidence, the way people tell stories being the confession. Xavier's death — the pop star pushed from the balcony — solved through the accumulation of incompatible truths.",
+        "Season two's wedding mystery repeats the architecture with the genre grammar expanded: the film noir, the heist, the Jane Austen romance. The final reveal — the killer hidden inside the family drama, the victim's own machinations complicating the inheritance — completes the series' thesis: murder here is never alien but intimate, the violence emerging from the same relationships the comedy celebrates. Detective Danner's return across seasons is the structural pleasure: the investigator who understands that stories are evidence, that everyone is unreliable, and that the truth is assembled not from facts but from the shape of the lies people choose."
+      ]
+    },
     image: "/img/titles/the-afterparty.jpg",
     title: "The Afterparty",
     startYear: 2022,
@@ -4565,6 +5309,13 @@ export const series: Series[] = [
   },
   {
     slug: "platonic",
+    spoilerDive: {
+      heading: "The friendship survives the wreckage",
+      paragraphs: [
+        "The series' central argument is its premise tested: Will and Sylvia — the male-female friendship resumed in midlife — is real, and the series proves it by destroying everything around it. Will's divorce — the separation the friendship catalyzes without causing — is the engine: the series honest that rekindled intensity exposes what the marriages had stopped providing. Sylvia's arc is the mirror: the suburban stasis disrupted not by romance but by being seen again — the friendship functioning as a mirror both characters had forgotten they needed.",
+        "The resolution honors the premise's difficulty: the friendship survives precisely because the series refuses the romantic out. The final movements — Will's business saved, Sylvia's career igniting, the friendship recalibrated to sustainable intensity — land the series' thesis: the platonic in the title is not a limitation but a category of love the culture barely has language for. The wreckage the friendship caused — the divorce, the disruption — turns out to have been necessary wreckage: the lives they rebuild are better than the ones the friendship detonated. The series ends where it must: two people on the other side of the collapse, still each other's favorite person, the friendship intact because it was never the problem. It was the diagnostic."
+      ]
+    },
     image: "/img/titles/platonic.jpg",
     title: "Platonic",
     startYear: 2023,
@@ -4610,6 +5361,13 @@ export const series: Series[] = [
 
   {
     slug: "sex-education",
+    spoilerDive: {
+      heading: "The clinic closes — the education completes",
+      paragraphs: [
+        "The series' final movements resolve its central relationships with unusual generosity: Otis and Maeve — the will-they-won't-they spanning four seasons — ending not in union but in correct separation: Maeve in America pursuing the writing career she earned, the final letter — the confession of what she taught him — closing the series' longest arc with honesty: some loves are transformations rather than destinations. Eric's arc completes the series' spiritual thread: the calling — his unexpected path toward faith and identity reconciled — giving the series' most joyful character its most surprising destination.",
+        "The school's final season — the Cavendish college, the sex-positive utopia testing the series' optimism against institutional reality — ends with the clinic's legacy distributed: every character carrying forward some piece of the honesty Otis's kitchen-table clinic taught. Jean's arc — the therapist mother whose own intimacy issues seeded everything — resolving in the late-life baby and the writing, completes the generational frame. The series' final position is its consistent thesis: sex education was never about sex — it was about shame, and the dismantling of shame as a communal project. The clinic closes. The education, the series insists, is permanent."
+      ]
+    },
     image: "/img/titles/sex-education.jpg",
     title: "Sex Education",
     startYear: 2019,
@@ -4655,6 +5413,13 @@ export const series: Series[] = [
   },
   {
     slug: "never-have-i-ever",
+    spoilerDive: {
+      heading: "The grief becomes the future",
+      paragraphs: [
+        "The series' architecture resolves across four seasons: Devi's grief — the father's death that opened the series — slowly transforming from engine of chaos into engine of drive. The love triangle — Paxton versus Ben, the series' central romantic engine — resolves in the series' most mature choice: Ben, the rival, the intellectual equal, the relationship built on competition becoming the one that fits. Paxton's own graduation arc — the popular boy confronting the limits of ease — is the series' generosity extended even to its obstacles: everyone in this world gets to grow up.",
+        "The finale completes the design: Princeton achieved — the dream the father carried for her — and the series' final scenes landing its real subject: Devi scattering her father's ashes properly at last, the grief finally metabolized into inheritance. The mother-daughter arc — Nalini's own growth from grieving enforcer to independent woman — is the series' secret spine. The final narration — John McEnroe's voice signing off — closes the series on its thesis: the chaos was never the point. The point was a girl carrying unbearable loss and outgrowing it without losing herself. She did. The series was the proof."
+      ]
+    },
     image: "/img/titles/never-have-i-ever.jpg",
     title: "Never Have I Ever",
     startYear: 2020,
@@ -4700,6 +5465,13 @@ export const series: Series[] = [
   },
   {
     slug: "formula-1-drive-to-survive",
+    spoilerDive: {
+      heading: "The paddock's real dramas",
+      paragraphs: [
+        "The series' method is access: the microphones inside the paddock capturing what the broadcast never shows — the team principals' profane calculations, the drivers' fear metabolized into aggression, the contracts negotiated in motorhomes at midnight. The 2021 season finale — Abu Dhabi, the Verstappen-Hamilton title decided on the last lap after the safety-car controversy — is the series' peak document: the most contested finish in modern F1 history captured from inside both garages, the heartbreak and the euphoria separated by a garage wall. The series doesn't editorialize; it doesn't need to — the access is the argument.",
+        "The recurring threads are the series' real subject: the midfield warriors fighting for careers — the seats lost, the contracts not renewed, the young drivers ground up by the machine — are the honest accounting the podium hides. Guenther Steiner's emergence as the series' unlikely star — the profane philosopher of the paddock — is the series' gift to culture. Red Bull's dominance era, the cost-cap cheating scandal, Ricciardo's decline and exit: the series chronicles the sport's real currency — not speed but leverage. The spoiler discussion for a documentary is what it documents: the sport is brutal, beautiful, and substantially unfair, and the series' cameras are the closest the public will ever get to its truth."
+      ]
+    },
     image: "/img/titles/formula-1-drive-to-survive.jpg",
     title: "Formula 1: Drive to Survive",
     startYear: 2019,
@@ -4745,6 +5517,13 @@ export const series: Series[] = [
 
   {
     slug: "our-planet",
+    spoilerDive: {
+      heading: "The planet as it actually is",
+      paragraphs: [
+        "The series' method is patience: camera teams waiting months for the sequences the series is built of — the walrus hauled out on cliffs they never climbed before because the sea ice is gone, falling to their deaths in the series' most devastating sequence. That scene — the walruses tumbling from the rocks — is the series' thesis in one image: the climate crisis rendered not as statistics but as bodies. Attenborough's narration is the frame: the planet's abundance documented with full wonder, then the ledger read aloud — what has been lost, what is being lost, what remains recoverable.",
+        "The series' structure is its argument: each habitat — forests, oceans, ice worlds, grasslands — rendered at peak beauty before the fracture is shown. The camera-trap intimacy — the orangutan family, the hunting painted wolves, the impossible blue-green algae bloom from space — is the case for what is at stake. The final movements turn to the restoration thread: the rewilding projects, the forests recovering, the Chernobyl exclusion zone blooming as unintended proof of the planet's resilience. The series' final position is its honest urgency: the planet will recover — the question is whether the recovery includes us. The documentary doesn't answer. It shows, and the showing is the answer."
+      ]
+    },
     image: "/img/titles/our-planet.jpg",
     title: "Our Planet",
     startYear: 2019,
@@ -4789,6 +5568,13 @@ export const series: Series[] = [
   },
   {
     slug: "beckham",
+    spoilerDive: {
+      heading: "The price of being the brand",
+      paragraphs: [
+        "The documentary's central revelation is the cost ledger of fame: Beckham's career rendered not as triumph but as survival — the 1998 World Cup red card and the years of national hatred that followed, the death threats, the effigy hung in London — the series' most harrowing thread being what the country's most famous man endured from his own country. The Manchester United years are the foundation: the class of '92, Ferguson's fury and protection, the marriage of football and celebrity that invented the modern athlete-brand. The boot incident — Ferguson kicking the boot that cut Beckham's eye — is the ending of the marriage rendered in one image.",
+        "The documentary's honesty is its access: the Victoria interview threads, the marriage examined under the weight of the affairs allegations — the 'difficult' period both finally address, without detail but without denial. Madrid, Milan, LA, Paris — the later career as the brand consuming the player — completes the arc. The final movements are the series' most affecting: the son of the Leytonstone gas fitter crying at the kitchen table where the dream began, the work ethic never extinguished, the obsessive practice rendered as both gift and compulsion. The documentary's thesis is its title: Beckham is a person underneath the brand — and the person, it turns out, never stopped being the boy who just wanted to play."
+      ]
+    },
     image: "/img/titles/beckham.jpg",
     title: "Beckham",
     startYear: 2023,
@@ -4834,6 +5620,13 @@ export const series: Series[] = [
   },
   {
     slug: "the-night-manager-in",
+    spoilerDive: {
+      heading: "The infiltrator in the arms dealer's house",
+      paragraphs: [
+        "The Indian adaptation transplants le Carré's structure with precision: Shaan — the night manager of the Dhaka hotel — recruited after the arms dealer's transaction costs the life of the child he failed to protect. Shelly Rungta — the arms dealer as philanthropist-in-disguise — is the adaptation's achievement: the villain whose charm is indistinguishable from his evil, the empire built on the commerce of regional wars. The infiltration arc honors the original: the staged rescue, the slow penetration of the inner circle, the performance corroding the performer.",
+        "The resolution completes the design within the adaptation's own register: the arms shipment intercepted, the empire dismantled — but the series honors le Carré's truth that such men are hydra-headed. The cost thread is the adaptation's own: the collateral damage of the war economy rendered in the subcontinent's actual geography — the border conflicts, the proxy wars, the small countries where the merchandise is tested. Shaan's ending — the mission complete, the self only partially recovered — is the correct espionage verdict: infiltration is a debt the mind repays slowly, and the night manager never quite finishes checking out."
+      ]
+    },
     image: "/img/titles/the-night-manager-in.jpg",
     title: "The Night Manager (IN)",
     startYear: 2023,
@@ -4878,6 +5671,13 @@ export const series: Series[] = [
   },
   {
     slug: "rudra",
+    spoilerDive: {
+      heading: "The cop and the abyss",
+      paragraphs: [
+        "The series adapts Luther's architecture into Mumbai: Rudra — the brilliant, self-destructive detective — pursuing killers whose darkness he recognizes because he carries a version of it himself. The Aliyah thread is the series' engine as in the original: the psychopath scholar — the killer too clever to catch — becoming first his nemesis, then his strangest relationship: the murderer and the detective locked in mutual fascination, each the only mind the other finds adequate. Her escapes and returns structure the series' cat-and-mouse inverted: the mouse keeps coming back.",
+        "The case-of-the-week architecture carries the series' real argument: each killer is a different answer to the same question — what the city does to the people it breaks. Rudra's marriage disintegrating under the weight of the job is the genre's familiar cost rendered with Devgn's particular gravity. The series' thesis is the Luther inheritance faithfully translated: the detective's gift is his curse — he can think like the monsters because the distance between them is thinner than the law admits. The abyss looks back. In Mumbai as in London, the cop keeps staring into it — because someone has to, and no one else will pay the price."
+      ]
+    },
     image: "/img/titles/rudra.jpg",
     title: "Rudra: The Edge of Darkness",
     startYear: 2022,
@@ -4923,6 +5723,13 @@ export const series: Series[] = [
 
   {
     slug: "the-empire",
+    spoilerDive: {
+      heading: "The Mughal throne's bloody arithmetic",
+      paragraphs: [
+        "The series adapts the Empire of the Moghul novels' central saga: Babur — the prince of a dying Central Asian kingdom — conquering Hindustan not through destiny but through the arithmetic of survival: lose Ferghana, lose Samarkand twice, and have nowhere left to go but south. The series' engine is dynastic: the throne as the family curse, every succession a war. Babur's deathbed — the legend of him trading his life for Humayun's, walking the circle around his dying son — is the series' mythic pivot: the empire saved by the father's sacrifice, the cost the family pays in every generation.",
+        "Humayun's arc completes the dynasty's fragility: the empire inherited and immediately besieged — the brothers conspiring, the Sher Shah Suri rising in Bengal — the series honest about the Mughal truth: the throne survived not through competence but through the inability of enemies to coordinate. The series' visual ambition — the battles, the courts, the opulence rendered at Indian television's highest scale — is the argument: the empire was real, magnificent, and soaked in the blood of every family that held it. The final position is the history's own: the throne endures. The men who sit on it mostly don't."
+      ]
+    },
     image: "/img/titles/the-empire.jpg",
     title: "The Empire",
     startYear: 2021,
@@ -4967,6 +5774,13 @@ export const series: Series[] = [
   },
   {
     slug: "grahan",
+    spoilerDive: {
+      heading: "The riot that never ended",
+      paragraphs: [
+        "The series' structure is dual-timeline reckoning: Amrita — the investigating officer in the present — assigned to the cold cases of the 1984 anti-Sikh riots, discovering in the files what her own family history conceals. The revelation is the series' engine: her father — the honest cop she worshipped — was there, and what he did or failed to do in the chaos is the wound the investigation reopens. The series is the rare mainstream Indian production to confront 1984 directly: the pogroms' organization, the police complicity, the state's failure rendered at human scale.",
+        "The resolution distributes the history honestly: there is no justice available thirty years later — the powerful protected, the witnesses dead or terrorized — and the series' courage is refusing the catharsis the genre demands. Amrita's final position — the truth established, the cases unsolvable, the family broken by what the investigation cost — is the series' thesis: the riot never ended because it was never answered. The eclipse of the title is the metaphor completed: the darkness passes, the light returns, and everyone agrees to pretend the shadow was never there. The series exists because pretending is the wound."
+      ]
+    },
     image: "/img/titles/grahan.jpg",
     title: "Grahan",
     startYear: 2021,
@@ -5012,6 +5826,13 @@ export const series: Series[] = [
   },
   {
     slug: "escaype-live",
+    spoilerDive: {
+      heading: "The app that monetizes desperation",
+      paragraphs: [
+        "The series' premise is the satire made literal: Escaype Live — the livestreaming app offering a fortune to whoever generates the most engagement — is the attention economy's logic pushed to its terminal point: people broadcasting their desperation because desperation is what performs. The contestants are the series' conscience: the small-town dreamers, the debtors, the marginal — each streaming their lives toward a prize that requires escalating extremity. The series' engine is the question of how far each will go, and the answers are the series' indictment: as far as the money points.",
+        "The final movements complete the tragedy the premise promises: the dark web thread — the app's most dangerous content migrating into genuine crime — and the company executives' calculations exposed: the deaths are engagement, the suffering is metrics, and the machine is indifferent by design. Krishna Rangarajan — the app's creator confronting what he built — is the series' Frankenstein thread. The series' thesis lands in its final position: the app is not an aberration but the logical product of the attention market, and the streamers destroying themselves for the prize are not fools but the market's most honest participants. The series ends with the stream still running. Of course it does. It never stops."
+      ]
+    },
     image: "/img/titles/escaype-live.jpg",
     title: "Escaype Live",
     startYear: 2022,
@@ -5057,6 +5878,13 @@ export const series: Series[] = [
   },
   {
     slug: "emily-in-paris",
+    spoilerDive: {
+      heading: "The American stays — the French verdict",
+      paragraphs: [
+        "The series' central romantic architecture resolves its long triangle across the seasons: Gabriel and Emily's will-they-won't-they surviving Camille's marriage trap — the wedding abandoned at the altar when the truth of the arrangement surfaces — the relationships finally forced into honesty. Alfie's exit is the series' mature thread: the British banker correctly identifying that he is the placeholder, and the series generous enough to let him be right with dignity. The pregnancy thread — Camille's fabricated pregnancy collapsing — is the series' soap machinery at its most openly operatic, and the series knows it: the melodrama is the pleasure.",
+        "The final movements relocate the series' center: Rome — the new office, the new love interest in Marcello — completing the series' actual thesis: Emily is not a love story but a migration story, the American building a self the old country couldn't contain. Sylvie's arc — the French boss whose mentorship-by-hostility becomes genuine alliance — is the series' best relationship. The final position is the franchise's honest answer: Emily stays because the staying is the point — the fantasy the series sells is not romance but permission, the license to reinvent yourself somewhere beautiful. Paris endures. The hats remain terrible. The audience keeps watching because the fantasy is the product, and the product knows exactly what it is."
+      ]
+    },
     image: "/img/titles/emily-in-paris.jpg",
     title: "Emily in Paris",
     startYear: 2020,

@@ -22,6 +22,8 @@ export interface Movie {
   palette: [string, string, string];
   /** Optional long-form editorial analysis rendered as prose sections on the entity page. */
   deepDive?: EditorialSection[];
+  /** Optional spoiler-gated discussion of endings and plot twists. Never written for unreleased titles. */
+  spoilerDive?: EditorialSection;
   /** Optional locally stored original/licensed editorial image. */
   image?: string;
 }
@@ -29,6 +31,13 @@ export interface Movie {
 export const movies: Movie[] = [
   {
     slug: "encanto",
+    spoilerDive: {
+      heading: "The cracks were always the family",
+      paragraphs: [
+        "Bruno's truth is the film's emotional core revealed in the walls: the missing uncle never left — he spent ten years living inside the house's walls, patching the cracks he was blamed for predicting, eating with rats, close enough to hear his family at dinner through the plaster. The vision that destroyed his life was ambiguous all along: Mirabel in front of the cracked casa, the future unsettled, the glass still forming — but the family, trained by Abuela to fear uncertainty, chose to read catastrophe and exile the messenger. 'We don't talk about Bruno' was never about Bruno. It was about a family that would rather lose a son than tolerate what it cannot control.",
+        "The house falling is the miracle's necessary death: Casita cracks apart precisely when Mirabel and Abuela finally say the true things to each other — 'the miracle is not the magic, it's you' inverted into accusation and grief — because the magic was sustained by the same pressure that was breaking the family. Abuela's history, finally shown — Pedro's death, the miracle born of trauma and loss — reframes her tyranny as fear fossilized into love. The ending's restoration is the film's thesis completed: the house rebuilt by the whole town, the door knob placed by Mirabel's hand, the magic returning not when the family performs its roles but when it is finally seen whole — Bruno restored, Isabela imperfect, Luisa unburdened, Mirabel at the center not because she has no gift but because she is the gift: the one who saw."
+      ]
+    },
     image: "/img/titles/encanto.jpg",
     title: "Encanto",
     year: 2021,
@@ -63,6 +72,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "inside-out-2",
+    spoilerDive: {
+      heading: "Anxiety builds a new self — and nearly breaks it",
+      paragraphs: [
+        "The film's central mechanism is the sense-of-self: the crystalline belief system formed from Riley's memories, chiming 'I'm a good person' — and Anxiety's coup consists of replacing it with a new one built from every anxious projection of failure, chiming 'I'm not good enough.' The horror is how reasonable it all is: Anxiety is not a villain but a protector operating on bad intelligence, convinced that preparation is survival. Her control-room collapse — the frozen, spinning tornado of panic during the championship game, Anxiety literally unable to stop the machine she built — is the most accurate depiction of a panic attack cinema has produced, rendered in the visual language of a twelve-year-old's interior.",
+        "The resolution is the film's thesis: the original emotions cannot simply restore the old self, because the old self no longer fits. Joy's acceptance — that she cannot choose which memories shape Riley, that the bad ones belong in the belief system too — produces the film's wisest image: the sense of self reforming not as one pure note but as something variegated, contradictory, alive. 'I'm a good person' and 'I'm not good enough' held simultaneously: adolescence itself, the capacity for self-complexity that is the price and prize of growing up. The final beat — Anxiety given her own chair, tea, and a job she can actually do, projecting reasonable outcomes instead of catastrophes — completes the film's consistent wisdom: no emotion is the enemy. Integration, not control, is the whole of mental health. Even the post-credits deep dark secret turns out to be gentle: Riley's is that she burned a hole in the rug. The weight we carry is usually kinder than we fear."
+      ]
+    },
     image: "/img/titles/inside-out-2.jpg",
     title: "Inside Out 2",
     year: 2024,
@@ -97,6 +113,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "dune",
+    spoilerDive: {
+      heading: "The vision was the trap",
+      paragraphs: [
+        "The film's deepest architecture is the corruption of prophecy: Paul's visions are not destiny but engineering — the Bene Gesserit's Missionaria Protectiva seeding religious myth across primitive worlds for centuries, a designed messiah infrastructure waiting for a designed messiah. The crystalline horror is that Paul knows: the breeding program that produced him was meant to produce the Kwisatz Haderach one generation later, a controllable instrument, and his mother broke the chain by bearing a son. When the Reverend Mother tests him with the box — pain as the measure of human over animal — the film establishes its true subject: whether anyone can be master of their own myth, or only manufactured by it.",
+        "The desert power sequences complete the transfer of Arrakis's meaning: the Fremen are not primitive but adapted, their civilization a technology of survival the Empire cannot even parse. Jamis's funeral — the water ceremony, Paul's tears shed over a man he killed, 'the gift of water' — is the film's moral pivot: the moment Paul becomes truly Fremen is marked in grief freely given, and the Fremen reading it as sign. The final duel's aftermath contains the prophecy's poison: Paul ascending as religious figure rather than merely duke, the holy war glimpsed in visions stretching ahead — billions dying in his name — already visible, already too late to prevent. The film ends with the victory achieved and the catastrophe begun. Part Two inherits the bill."
+      ]
+    },
     image: "/img/titles/dune.jpg",
     title: "Dune",
     year: 2021,
@@ -139,6 +162,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "dune-part-two",
+    spoilerDive: {
+      heading: "The holy war begins — the victory is the warning",
+      paragraphs: [
+        "The film's central act of destruction is not atomic but spiritual: Paul drinking the Water of Life — the poison no man has survived — and waking as the Kwisatz Haderach in full, seeing all the futures at once, is the moment the man is consumed by the myth. What follows is the fulfillment the audience has been primed to cheer, and Villeneuve makes the cheering curdle: the southern fundamentalists' fervor, the Fedaykin fanaticism, the galaxy-spanning jihad Paul has spent both films trying to avoid becoming inevitable precisely because of the path to power survival required. 'I see possible futures all the time. And in so many, our enemies prevail. But I do see a way. There is a narrow way through.' The narrow way is the tragedy — survival itself demanded the messiah.",
+        "The finale distributes the costs with precision: Feyd-Rautha's death in the knife duel, the Emperor kneeling, the Sardaukar broken — the revenge complete, the throne claimed through marriage to Irulan while Chani watches the man she loves become the institution he hated. Chani's departure across the desert — the film's great deviation, and its best one — is the refusal the book's ending needed: someone who loved Paul Atreides enough to reject Muad'Dib. Her final glare is the film's true verdict on everything the audience just witnessed. And the Fremen armies boarding the Guild ships, the holy war launching toward the unbelieving galaxy as the credits arrive: the ending offers no comfort because Herbert wrote none. The hero won. That was always the catastrophe."
+      ]
+    },
     image: "/img/titles/dune-part-two.jpg",
     title: "Dune: Part Two",
     year: 2024,
@@ -181,6 +211,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "oppenheimer",
+    spoilerDive: {
+      heading: "The chain reaction that never stopped",
+      paragraphs: [
+        "The Trinity test is the film's terrifying centerpiece, but its meaning detonates in the quiet aftermath: Oppenheimer's speech to the cheering crowd, where the floor shakes, faces peel away, and a girl's charred corpse appears beneath his feet — the victory celebration hallucinated as the apocalypse it inaugurated. The film's structural argument is that the atomic bomb was two explosions: the physical one over Japan, and the political one inside America, and Oppenheimer is destroyed by both. The security hearing — the kangaroo proceeding that strips his clearance — is the second bomb, detonated by Strauss's petty vindictiveness over a humiliation years old. 'Is it possible they never spoke of you again?' Einstein's corridor warning frames the entire ending: they will punish you, then forgive you when it serves them, and it will never be for you.",
+        "The final scene closes the loop the film opened with: the conversation with Einstein by the pond, revealed at last. Not politics, not revenge — physics. 'When I came to you with those calculations, we worried we might start a chain reaction that would destroy the world. I believe we did.' The horror of the ending is the reframe of everything: the bomb worked, the war ended, the hero was right — and none of it matters, because the real chain reaction was never the atmosphere igniting. It was the arms race, the certainty of escalation, the world permanently rearranged around the bomb's existence. Strauss loses his cabinet confirmation in the same instant — irony complete, the petty man undone by the cruelty he thought was power — and the film cuts to black on Oppenheimer's face, staring at the future he authored."
+      ]
+    },
     image: "/img/titles/oppenheimer.jpg",
     title: "Oppenheimer",
     year: 2023,
@@ -222,6 +259,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-batman",
+    spoilerDive: {
+      heading: "Vengeance becomes something else",
+      paragraphs: [
+        "The Riddler's bombshell — Thomas Wayne's alliance with Falcone, the murder of a journalist bought with mayoral money, Renewal corrupted from a charity into a slush fund — is engineered to detonate the film's premise: if the father was dirty, what was the son's war ever for? Bruce's entire mythology of his parents' saintly martyrdom collapses, and the film's answer is its meaning: the symbol matters more than the man who inspired it. The revelation that Bruce himself is the Riddler's final target — the orphan whose pain was public property, whose privilege exempted him from the suffering of the city's other orphans — forces the film's real question: not who is the Batman, but what is he for?",
+        "The answer arrives in the flooded arena: Bruce descending into the water, literally leading Gotham's survivors out of the dark with a flare — the imagery completing his arc from creature of vengeance to instrument of hope. 'Vengeance won't change the past. Mine or anyone else's. I have to become more.' The voiceover inversion — the opening's 'I am vengeance' recontextualized — is the film's entire project in one line. Selina's departure, two motorcycles diverging in the mirror, closes the story the way the genre rarely dares: the city saved, the hero transformed, and nothing resolved. Gotham remains Gotham. The flood recedes. What changes is what the signal means."
+      ]
+    },
     image: "/img/titles/the-batman.jpg",
     title: "The Batman",
     year: 2022,
@@ -264,6 +308,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "everything-everywhere-all-at-once",
+    spoilerDive: {
+      heading: "The bagel, the rocks, and choosing anyway",
+      paragraphs: [
+        "Jobu Tupaki's origin is the film's tragic engine: Evelyn's own daughter, pushed too hard through the multiverse by the Alphaverse Evelyn until her mind shattered across all realities at once — the villain is the mother's ambition fracturing the child. The bagel is not a weapon but a philosophy made object: everything, literally everything, collapsed onto one point until nothing matters — Joy's nihilism isn't malice, it's exhaustion, the logical end of experiencing every possible version of existence and finding them all equally weightless. Her real search was never destruction: she was looking for an Evelyn who could feel what she feels, someone who could finally see her.",
+        "The rock universe — two stones on a cliff, communicating in silence and subtitles — is the film's thesis in its purest form: stripped of everything, the choice to be kind remains. Evelyn's answer to nihilism is not optimism but commitment: knowing everything means nothing, she chooses to stay anyway. 'Then I will cherish these few specks of time.' The tax-office reconciliation — Evelyn explaining her daughter to the universe in the language of smallness, of laundry and taxes — is the film's final argument: the multiverse was always a metaphor for regret, for the lives unlived, and the answer was never to escape into them but to be present in the one you have. Even the hot-dog-finger universe gets its love story. Every universe does. That's the point."
+      ]
+    },
     image: "/img/titles/everything-everywhere-all-at-once.jpg",
     title: "Everything Everywhere All at Once",
     year: 2022,
@@ -305,6 +356,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "top-gun-maverick",
+    spoilerDive: {
+      heading: "The impossible mission and the borrowed time",
+      paragraphs: [
+        "The mission — the canyon run, the bomb strike, the climb at mach speed pulling impossible Gs — is the film executing its thesis in real time: the young pilots fail the simulation repeatedly, and Maverick succeeds by proving it can be flown, not just survived. The real target was never the uranium plant; it was the time compression — the margin shrinking with every training run — and the film's honest answer is that the mission is a suicide run that no training can fully redeem. What saves them is the thing the Navy tried to retire: instinct, feel, the human factor the drones render obsolete. The dogfight against the fifth-generation fighters in a museum-piece F-14 is the fantasy made flesh — the old machine, the old man, the analog soul outlasting the future.",
+        "Rooster's arc completes the film's ghost structure: the son of Goose finally understanding in the air what he could not accept on the ground — that Maverick pulling his papers was not betrayal but a promise to a dying mother, and that the death he blamed on his mentor was the risk they all choose. The stolen F-14, the two of them flying home in the machine that started everything, closes the loop with unapologetic sentiment: 'It's not the plane, it's the pilot.' And Penny — the admiral's daughter Maverick was always warned about, finally no longer off-limits in any way that matters — gets the film's last word on second chances. The sunset flight is borrowed time made visible: the era ends, but not today."
+      ]
+    },
     image: "/img/titles/top-gun-maverick.jpg",
     title: "Top Gun: Maverick",
     year: 2022,
@@ -347,6 +405,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "spider-man-across-the-spider-verse",
+    spoilerDive: {
+      heading: "Canon events and the trap of the hero's script",
+      paragraphs: [
+        "The film's central revelation is a trap built from the audience's own expectations: canon events — the uncle who must die, the captain who must fall, the suffering that must shape every Spider-person — are the story formula enforced as physics. Miguel O'Hara, himself a man who replaced a dead counterpart and watched that universe collapse, has built the Spider-Society on the altar of necessity: the canon must hold, or reality unravels. Miles learning that he is the original anomaly — that the spider that bit him came from another universe, that his existence as Spider-Man is itself the glitch, that his Peter Parker died because of him — is the cruelest possible turn: the hero told he is the mistake.",
+        "The film's answer is Miles' refusal: 'Everyone keeps telling me how my story is supposed to go. Nah. I'ma do my own thing.' His escape — improvised, electric, incomplete — lands him not home but in Earth-42, the universe his spider came from: a world without a Spider-Man, where his father is dead, his uncle lives, and the other Miles Morales is the Prowler. The cliffhanger is structural courage — the film ends mid-crisis, two Miles facing each other across the hero-villain divide that canon insists is fixed. And Gwen, assembling the band of renegade Spiders for the rescue, reframes the entire question the sequel must answer: whether love — for a son, a father, a friend — can rewrite the story that canon says cannot change."
+      ]
+    },
     image: "/img/titles/spider-man-across-the-spider-verse.jpg",
     title: "Spider-Man: Across the Spider-Verse",
     year: 2023,
@@ -389,6 +454,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "mad-max-fury-road",
+    spoilerDive: {
+      heading: "The green place was never there — so they went back",
+      paragraphs: [
+        "The film's structural masterstroke is that the entire chase outward is for nothing: the Green Place is a poisoned swamp of crows and mud, the many mothers reduced to a handful of survivors on motorbikes, the hope that powered the flight literally turned to dust. Furiosa's scream across the wasteland — the film's emotional nadir, wordless and enormous — is the moment the film abandons the fantasy of elsewhere. Max's radical proposal is the inversion that makes the film immortal: go back. The only home is the one you must take. The return journey over the same road transforms the chase from escape to assault, and the Citadel — the fortress they fled — becomes the prize.",
+        "The ending distributes meaning precisely: Immortan Joe's death is handled with fitting contempt — his mask ripped away, the god revealed as a diseased old man — but the film's real climax is quieter: Max transfusing his own blood into Furiosa, name finally spoken ('Max. My name is Max'), the universal donor completing what the War Boy started. Nux's sacrifice — 'witness me' inverted at last into a death that means something he chose — caps the film's deepest arc: the throwaway boy who wanted only to be witnessed dying instead for someone else's survival. And then the film's final act of integrity: Max disappears into the crowd as Furiosa ascends. It was never his story. He simply made sure it could be hers."
+      ]
+    },
     image: "/img/titles/mad-max-fury-road.jpg",
     title: "Mad Max: Fury Road",
     year: 2015,
@@ -431,6 +503,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "interstellar",
+    spoilerDive: {
+      heading: "The bookshelf was always the answer",
+      paragraphs: [
+        "The tesseract is the film's thesis made architecture: love as a force that operates across dimensions gravity cannot. Cooper inside the black hole, behind the bookshelf of his daughter's bedroom across all of time, is the moment the film reveals its hand — the ghost of Murph's childhood was her father all along, the gravitational anomalies were love encoded in physics, and 'they' who built the tesseract are humanity itself, evolved beyond four dimensions, reaching back to save itself. The bootstrap paradox is deliberate: humanity creates the conditions of its own survival, and the NASA coordinates Cooper receives are the mission he is already on.",
+        "The devastating cost is measured in time: twenty-three years of messages in a single viewing — Murph aging past her father in the time it takes him to watch a screen — remains the most emotionally efficient sequence in modern sci-fi. Murph solving gravity with the watch's Morse-coded quantum data, the daughter completing the equation her father transmits from inside infinity, closes the loop the film spent three hours building: 'love is the one thing we're capable of perceiving that transcends dimensions of time and space.' Brand alone on Edmunds' planet, building the future, while Cooper steals a ship to reach her — the ending refuses the reunion it spent the film earning, trading it for the one thing the film values more: the next act of faith."
+      ]
+    },
     image: "/img/titles/interstellar.jpg",
     title: "Interstellar",
     year: 2014,
@@ -595,6 +674,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-shawshank-redemption",
+    spoilerDive: {
+      heading: "The poster was the confession",
+      paragraphs: [
+        "The escape is cinema's greatest structural magic trick: the film never lies to you, it simply never shows you the right wall. Andy's nineteen years of tunneling are hidden in plain sight — the rock hammer dismissed as a hobby, the posters of Rita Hayworth, Marilyn Monroe and Raquel Welch marking the decades of excavation, the geology knowledge casual conversation. When the warden tears the poster down, the reveal recontextualizes every quiet scene that preceded it: Andy's serenity was never patience, it was progress. The film's deepest trick is that the same scenes play as despair on first viewing and as triumph on the second.",
+        "The final act's symmetry is total. Norton's suicide in the office where he held all the power; the ledger swapped for the Bible with the hollowed-out hammer inside — 'salvation lay within' as literal instruction; Red breaking parole to keep a promise, the inverse of the institutionalization that killed Brooks. The Zihuatanejo reunion is earned precisely because the film withholds it until hope itself was the thesis. Brooks' letter — 'I don't like it here. I'm tired of being afraid all the time' — is the film's dark counterweight: the same freedom that saves Red kills the man who no longer remembers how to want it."
+      ]
+    },
     image: "/img/titles/the-shawshank-redemption.jpg",
     title: "The Shawshank Redemption",
     year: 1994,
@@ -636,6 +722,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-godfather",
+    spoilerDive: {
+      heading: "The door closes on Kay",
+      paragraphs: [
+        "The baptism sequence is the film's thesis in pure montage: Michael renouncing Satan in a church while his soldiers execute the heads of the five families across the city — the sacrament and the slaughter cut together until they are the same act. It is the moment Michael becomes the devil he is renouncing, and Coppola makes sure the audience commits the same sin of admiration: the sequence is thrilling precisely because it is monstrous. Carlo's garroting, Barzini on the courthouse steps, Moe Greene through the eye — the violence is the coronation.",
+        "The final shot is the entire tragedy in a single image: Kay watches through the office door as Michael receives the capo's kiss on his hand — the true godfather acknowledged — and the door slowly closes on her face, shutting her and the audience out of the family forever. Everything before was the corruption of a son; the closing door is the completion of it. Vito's death in the garden, playing monsters with his grandson moments before collapsing, is the film's one mercy — the old don dies in sunlight, in play, in the life he built the empire to protect. Michael inherits the empire and loses exactly that life."
+      ]
+    },
     image: "/img/titles/the-godfather.jpg",
     title: "The Godfather",
     year: 1972,
@@ -677,6 +770,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-dark-knight",
+    spoilerDive: {
+      heading: "The ferries pass; the city doesn't deserve it",
+      paragraphs: [
+        "The ferry sequence is the Joker's real experiment and the film's moral center: two boats, each wired to explode, each holding the detonator to the other — a prisoner's dilemma engineered to prove that civilization is a skin that peels off under pressure. The film's answer is the one genuine hope it offers: neither the citizens nor the prisoners can do it, and the big man on the prison ferry throws the detonator out the window — the criminal class outperforming the respectable one. But the film is too honest to end there: the same night produces Harvey Dent's fall, which is the Joker's actual victory. He never needed the ferries to explode; he needed the white knight to break.",
+        "Harvey's transformation is the tragedy the title means — the dark knight is not Batman but the inversion of Gotham's bright one. Two-Face's coin, once a father's lucky charm, becomes chance replacing justice: the perfect corruption of the man who said you make your own luck. The ending is the genre's boldest structural choice — Batman absorbing Harvey's crimes to preserve the lie Gotham needs, becoming the villain to protect the hero's myth. Gordon's final narration over the manhunt — 'he's the hero Gotham deserves, but not the one it needs right now' — completes the film's central inversion: the good must sometimes be the lie, and the true guardian must accept being hated."
+      ]
+    },
     image: "/img/titles/the-dark-knight.jpg",
     title: "The Dark Knight",
     year: 2008,
@@ -719,6 +819,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "pulp-fiction",
+    spoilerDive: {
+      heading: "The case, the miracle, and the walk out",
+      paragraphs: [
+        "The briefcase is cinema's most famous MacGuffin precisely because Tarantino never fills it — the golden glow, the combination 666, the awe on every face that opens it. It doesn't matter what it is; it matters what it does to everyone who sees it. The miracle in the apartment is the film's theological hinge: bullets that should kill Jules and Vincent pass through them, and where Vincent dismisses it as luck, Jules reads divine intervention and chooses to walk the earth. The same event, two interpretations — and the film quietly confirms Jules' reading through what follows: Vincent, who rejects the miracle, dies on a toilet reading pulp fiction, executed by his own carelessness and Butch's borrowed gun.",
+        "The diner finale completes Jules' arc in the film's most controlled scene: the same robbery that opened the film, now reframed through a man who has decided to change. 'The truth is, you're the weak, and I am the tyranny of evil men — but I'm trying, Ringo. I'm trying real hard to be the shepherd.' The Ezekiel speech he once recited as theater finally means something, and he lets the thieves leave with his wallet rather than kill them — buying back his soul for fifteen hundred dollars. The non-linear structure is the meaning: the film ends not with death but with the two killers walking out of the diner, breakfast finished, in the only timeline where grace was possible."
+      ]
+    },
     image: "/img/titles/pulp-fiction.jpg",
     title: "Pulp Fiction",
     year: 1994,
@@ -760,6 +867,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "titanic",
+    spoilerDive: {
+      heading: "The door, the diamond, and the life she chose",
+      paragraphs: [
+        "The ending answers the film's secret structure: it was never a love story about Jack, it was a life story about Rose. Jack's death in the freezing water — the door that famously fits one — is the film's most debated frame, but the real meaning is in what Rose does with the life he buys her: the photographs on her dresser show everything — flying a plane, riding horses at the pier, acting, children, adventure — the entire existence she promised him she would live. 'A woman's heart is a deep ocean of secrets' — the diamond she carried for eighty-four years was never about wealth; it was the proof that her life after Titanic was hers, won and owned.",
+        "The Heart of the Ocean going over the rail is the film's final act of meaning: Rose returns the diamond to the sea not as sentiment but as refusal — the last vestige of the gilded cage Cal represented, dropped into the same water that took the man who freed her from it. The dream ending — Rose dying or dreaming her way back to the Grand Staircase, where every victim of the sinking applauds and Jack waits at the clock — completes the film's argument: the love was real because the life was real. The mirror-image frame of the opening, the ship restored, is the film's one concession to forever — and it works because everything before it insisted on mortality."
+      ]
+    },
     image: "/img/titles/titanic.jpg",
     title: "Titanic",
     year: 1997,
@@ -801,6 +915,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "avatar",
+    spoilerDive: {
+      heading: "Eywa answers — the network was real",
+      paragraphs: [
+        "The film's spiritual pivot is the moment the science becomes literal: the Na'vi neural network is not metaphor but mechanism — the trees actually are connected, the ancestors actually are stored, and Grace, dying, passes through the link toward Eywa: 'I'm with her, Jake. She's real.' The assassination of the Tree of Souls' assault preparation — Hometree falling in fire and slow motion, the single most expensive image of grief in blockbuster history — is the film's necessary atrocity: the stakes must be genocidal for the scale of what follows to mean anything.",
+        "The final battle's secret structure is the planet itself fighting back: the hammerhead titanotheres and viperwolves joining at the moment of maximum despair — Neytiri's realization that Eywa heard Jake's prayer — completes the film's argument that the network is the protagonist. Quaritch's death, two arrows through the chest delivered by Neytiri in the wreckage of his own suit, closes the colonizer's arc with fitting directness. And the transfer ending — Jake abandoning his human body entirely, reborn permanently into his avatar, eyes opening in the final frame — is the film's thesis made flesh: the transformation is total, the alien becomes native, and the audience, having spent three hours inside the same technology of empathy, is the metaphor. You were Jake. The eyes opening are yours."
+      ]
+    },
     image: "/img/titles/avatar.jpg",
     title: "Avatar",
     year: 2009,
@@ -843,6 +964,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "avengers-endgame",
+    spoilerDive: {
+      heading: "The snap reversed, the arc completed",
+      paragraphs: [
+        "The portals sequence — every hero of a decade arriving through golden rings while Cap finally says the words — is the payoff of twenty-two films of architecture, but the film's real power is in its endings, plural, each earned separately. Tony's snap is the completion of the arc that began in a cave: the selfish man who learned to love the thing he built more than himself, ending where he began — 'I am Iron Man,' the line that launched the universe repurposed as epitaph. The funeral by the lake, the entire world filing past, is the genre's most operatic moment of collective grief, and Pepper's 'you can rest now' permits the audience the same.",
+        "Cap's ending is the quieter miracle: returning the stones, then choosing the life he traded away — the dance with Peggy, the ordinary decades, the old man on the bench passing the shield to Sam. The film's final image, the long-deferred dance in the small house, is the answer to the question the whole saga asked: what does the hero deserve? Thor's arc resolves in abdication — the king who was never happiest ruling handing Asgard to Valkyrie and joining the cosmos — and Natasha's sacrifice on Vormir, the trade the film forbids anyone from undoing, is the cost the victory is measured in. 'Part of the journey is the end.' The universe continues precisely because its founders finished."
+      ]
+    },
     image: "/img/titles/avengers-endgame.jpg",
     title: "Avengers: Endgame",
     year: 2019,
@@ -885,6 +1013,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "jurassic-park",
+    spoilerDive: {
+      heading: "The raptors in the kitchen and what control means",
+      paragraphs: [
+        "The kitchen sequence — two children hiding from velociraptors among the stainless steel — is the film's thematic payload disguised as a set piece: the raptors are not monsters but intelligences, testing, learning, coordinating, opening doors. Crichton's whole argument lives in that scene: the park failed not because the fences broke but because the premise was wrong — you cannot own a thing that thinks. 'They were all female,' the film's quietest horror, dissolves in Wu's own laboratory: life found a way through frog DNA, sex change in single-sex environments, the control mechanism itself becoming the vector of collapse. Every system Hammond built failed through the same arithmetic: the belief that nature is engineering.",
+        "The finale distributes judgment precisely: the T-rex saving the humans in the visitor center — the tyrant of the island breaking through the skeleton of her own kind as the banner falls, 'when dinosaurs ruled the earth' — is the film's perfect irony, the king reclaiming her kingdom from the pretenders. Hammond's arc completes in silence: the man who 'spared no expense' eating melting ice cream in a empty park, flea circus reduced to autobiography. And Malcolm, the film's Cassandra, vindicated in every particular — the chaos theoretician as the film's true hero, the only one who understood that the park was never a system but a prayer. The final shot of pelicans in flight, actual dinosaurs that survived, is Spielberg's gentle coda: the power never needed resurrecting. It was here all along."
+      ]
+    },
     image: "/img/titles/jurassic-park.jpg",
     title: "Jurassic Park",
     year: 1993,
@@ -1053,6 +1188,13 @@ export const movies: Movie[] = [
   },
 {
   slug: "inception",
+    spoilerDive: {
+      heading: "The top doesn't matter — that's the point",
+      paragraphs: [
+        "The final shot — the spinning top wobbling, perhaps, as the screen cuts to black — is the most argued frame of the century, and the argument is the design. The film plants the evidence everywhere: the wedding ring Cobb wears in dreams and never in reality (absent in the final scene), the children who finally turn and show their faces, the totem that was never his — it was Mal's, meaning it can only tell him whether he is in someone else's dream, not his own. But Nolan's true answer is in Cobb's action: he doesn't wait to see. He walks away from the top to his children. Reality, the film argues, is not what is verifiable but what you choose to commit to — the same leap of faith he begged Mal to take, taken correctly.",
+        "The entire inception job is the mirror of Cobb's own therapy: the idea planted in Fischer — that his father wanted him to build something for himself — is the idea Cobb must accept about Mal, that her death was not his fault. The deepest cut of the film is that inception worked on Cobb first: Mal's certainty that the world was false was an idea he planted in her, and it never stopped spinning. Ariadne's name is the key Nolan leaves in plain sight — she is the maze-maker who leads him out. The kick structure collapsing into a single synchronized moment — van, hotel, fortress, snow — remains the most mechanically perfect action climax ever constructed, each layer's gravity literally dependent on the one above."
+      ]
+    },
   image: "/img/titles/inception.jpg",
   title: "Inception",
   year: 2010,
@@ -1112,6 +1254,13 @@ export const movies: Movie[] = [
 },
 {
   slug: "the-prestige",
+    spoilerDive: {
+      heading: "The man in the box was the price",
+      paragraphs: [
+        "Every magic trick, the film tells you, has three acts — and the film itself is the trick, its own prestige hidden until the final montage: Angier's rows of water tanks, each holding a drowned duplicate, the hats in the forest, the bird in the cage. 'The Transported Man' was never a trick of illusion but of atrocity: every night Angier materialized across the theater while the man he had been seconds before dropped into a tank and drowned — a suicide repeated a hundred times, each performance requiring the new man to carry the memory of choosing it. 'It took courage to climb into that machine every night, not knowing if I'd be the man in the box or the prestige.' The horror is that both are him, every time.",
+        "Borden's secret is the counterpoint and the film's crueler trick: no machine at all, just twin brothers living half a life each — sharing the wife, the mistress, the wounds, the fingers. 'We each loved one of them,' one twin explains at the gallows, and the entire film reorders: the erratic affections, the devotion and the coldness alternating day by day, the knot he couldn't remember tying. Fallon, the silent manager, was the other man all along — the disguise hiding in plain sight in every frame. The final image of the tanks, rows upon rows of drowned Angiers, against the surviving Borden twin collecting his daughter: obsession measured in corpses on one side, in amputated lives on the other. The film's question was never how the tricks were done but what each man was willing to pay — and the answer is everything, in currency the audience only understands in the last five minutes."
+      ]
+    },
   image: "/img/titles/the-prestige.jpg",
   title: "The Prestige",
   year: 2006,
@@ -1291,6 +1440,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "kpop-demon-hunters",
+    spoilerDive: {
+      heading: "The idol's secret war",
+      paragraphs: [
+        "The film's central reveal structure mirrors its heroines' double lives: the biggest girl group on the planet are secretly hereditary demon hunters, and the film's cleverest turn is that the two callings are the same — the fandom's devotion is literally protective magic, the lightsticks at every concert unknowingly reinforcing the barrier that holds the underworld back. Rumi's secret — the demon heritage she hides even from her bandmates, visible in the patterns creeping across her skin — becomes the film's real subject: the idol industry as a machine for hiding anything human, and the cost of a perfection that permits no truth.",
+        "The finale resolves both wars at once: the demon king's infiltration of the industry itself — the rival boy band revealed as the enemy's vanguard, fame itself weaponized — collapses in a final concert that is also a battle, the first fight the group wins by being seen as they truly are rather than as the image requires. The music-as-magic mechanic pays off completely: the songs the audience has been enjoying all along were the weapons, which means the audience was the weapon. The post-credits door left open for the sequel is deserved — this is the most original animated premise in years, and the film knows exactly what it has."
+      ]
+    },
     image: "/img/titles/kpop-demon-hunters.jpg",
     title: "KPop Demon Hunters",
     year: 2025,
@@ -1332,6 +1488,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-accountant-2",
+    spoilerDive: {
+      heading: "What the brothers never say",
+      paragraphs: [
+        "The film's emotional payload lands in its final movement: the rescue assault on the compound — Christian and Braxton operating as a single unit for the first time since childhood, the autistic planner and the sociopathic hitter finally synchronized — resolves the film's true subject, which was never the trafficking conspiracy but whether two men shaped by the same brutal father can build a relationship neither was taught the language for. The finale's quietest beat matters most: Braxton choosing, at real cost to himself, the family he spent the film circling — the violence was never the point, only the vocabulary.",
+        "The conspiracy resolution is competent scaffolding, but the ending's real weight is domestic: the brothers' final scene, easy with each other in a way the opening couldn't have permitted — the film's promise kept in rhythm and glance rather than dialogue. The thread deliberately left open — the network behind the operation, seeded for the third film — positions the sequel as continuation of a story that understands its own engine: two broken men, extremely good at violence, slowly learning the other thing."
+      ]
+    },
     image: "/img/titles/the-accountant-2.jpg",
     title: "The Accountant 2",
     year: 2025,
@@ -1414,6 +1577,13 @@ export const movies: Movie[] = [
   },
   {
     slug: "the-tinder-swindler",
+    spoilerDive: {
+      heading: "The con behind the prince — and the women who fought back",
+      paragraphs: [
+        "The documentary's central revelation is the machinery: Shimon Hayut — presenting himself as Simon Leviev, son of the diamond king — was not a seducer improvising but the operator of a Ponzi romance: each woman's money funding the lifestyle that seduced the next. The private jets, the bodyguards, the threats of enemies — every element of the fantasy financed by the previous victim's credit lines. The film's structure mirrors the con itself: the fairy tale first, the architecture of the lie revealed only after the audience has felt its pull. Cecilie — the first victim to speak — establishes the pattern that repeats across the film: the love bombing, the sudden 'emergency,' the credit cards maxed in the name of protection.",
+        "The ending is the film's essential fury: the victims, abandoned by every institution — banks treating them as willing participants, police uninterested, the law categorizing systematic fraud as a series of loans between friends — becoming their own investigators. Pernilla and the journalists of VG — the Norwegian newspaper that traced the con across continents — cornering Hayut in the final sequence is the film's revenge: the hunter hunted by the women he discarded. And the documentary's final sting is its most important truth: Hayut served five months. He was free, unrepentant, and — at the film's release — living openly as a celebrity while his victims carried the debts for years. The film is not a caper. It is a ledger of what romantic fraud actually costs and who actually pays. The con man became famous. The women became evidence. That imbalance is the documentary's real subject."
+      ]
+    },
     image: "/img/titles/the-tinder-swindler.jpg",
     title: "The Tinder Swindler",
     year: 2022,

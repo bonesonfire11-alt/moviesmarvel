@@ -13,6 +13,7 @@ import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
 import { StarRating } from "@/components/engage/star-rating";
 import { CommentsSection } from "@/components/engage/comments-section";
+import { SpoilerGate } from "@/components/articles/spoiler-gate";
 import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import { getGenre } from "@/data/genres";
 import { getMovie, movies } from "@/data/movies";
@@ -179,6 +180,22 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
                     ))}
                   </div>
                 ))}
+              </section>
+            ) : null}
+            {movie.spoilerDive ? (
+              <section className="mt-12 rounded-2xl border border-rose-300/15 bg-rose-300/[0.03] p-6 sm:p-8">
+                <p className="text-[11px] font-black uppercase tracking-[0.22em] text-rose-300">Spoiler zone</p>
+                <h2 className="mt-2 font-display text-3xl font-black text-white">{movie.spoilerDive.heading}</h2>
+                <p className="mt-3 text-sm leading-6 text-zinc-500">The section below discusses the ending and major plot turns of {movie.title} in detail. Do not open it before watching.</p>
+                <div className="mt-5">
+                  <SpoilerGate label={`Reveal the ${movie.title} spoiler discussion`}>
+                    {movie.spoilerDive.paragraphs.map((paragraph, idx) => (
+                      <p key={idx} className="mt-4 leading-8 text-zinc-300 first:mt-0">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </SpoilerGate>
+                </div>
               </section>
             ) : null}
             <section className="mt-10 rounded-xl border border-white/10 bg-white/[0.04] p-6">
