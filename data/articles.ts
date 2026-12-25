@@ -4204,8 +4204,8 @@ export const articles: Article[] = [
     "publishedAt": "2026-12-24T10:00:00.000Z",
     "author": "film-desk",
     "readMin": 11,
-    "movieSlugs": [],
-    "seriesSlugs": [],
+    "movieSlugs": ["kpop-demon-hunters"],
+    "seriesSlugs": ["bridgerton", "stranger-things"],
     "sections": [
       {
         "heading": "The list that ends the arguments",
@@ -4290,7 +4290,7 @@ export const articles: Article[] = [
     "author": "film-desk",
     "readMin": 10,
     "movieSlugs": [],
-    "seriesSlugs": [],
+    "seriesSlugs": ["the-rings-of-power", "blade-runner-2099", "the-terminal-list", "invincible", "bosch", "the-legend-of-vox-machina"],
     "sections": [
       {
         "heading": "The year nobody saw coming",
