@@ -10,6 +10,8 @@ import { MovieCard } from "@/components/cards/movie-card";
 import { ViewingGuidancePanel } from "@/components/cards/viewing-guidance";
 import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
+import { StarRating } from "@/components/engage/star-rating";
+import { CommentsSection } from "@/components/engage/comments-section";
 import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import { getGenre } from "@/data/genres";
 import { getMovie, movies } from "@/data/movies";
@@ -191,6 +193,13 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
             </div>
           </aside>
         </div>
+        <div className="mt-14 grid gap-6 lg:grid-cols-[minmax(0,300px)_1fr]">
+          <StarRating type="movie" slug={movie.slug} />
+          <div className="min-w-0">
+            <CommentsSection type="movie" slug={movie.slug} />
+          </div>
+        </div>
+
         {similar.length ? (
           <section className="mt-14 border-t border-white/10 pt-10">
             <h2 className="font-display text-3xl font-black text-white">More like this</h2>

@@ -8,6 +8,8 @@ import { MovieCard } from "@/components/cards/movie-card";
 import { ReleaseCard } from "@/components/cards/release-card";
 import { SeriesCard } from "@/components/cards/series-card";
 import { ButtonLink } from "@/components/ui/button";
+import { PollWidget } from "@/components/engage/poll-widget";
+import { platforms } from "@/data/platforms";
 import { Container, Section } from "@/components/ui/container";
 import { articleTypeLabels, type Article } from "@/data/articles";
 import { getAuthor } from "@/data/authors";
@@ -313,6 +315,26 @@ export default function HomePage() {
         <SectionHeading eyebrow="Year in film" title="Best movies of 2026" href="/articles/best-movies-2026" />
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {best2026.map((movie) => <MovieCard key={movie.slug} movie={movie} />)}
+        </div>
+      </Section>
+
+      <Section className="border-y border-white/10 bg-white/[0.025]">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:items-start">
+          <div>
+            <PollWidget slug="best-streaming-series-2026" />
+          </div>
+          <div>
+            <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-300">Streaming hubs</p>
+            <h2 className="mt-2 font-display text-2xl font-black text-white">What to watch, platform by platform</h2>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              {platforms.map((p) => (
+                <Link key={p.slug} href={"/streaming/" + p.slug} className="group rounded-xl border border-white/10 p-4 transition hover:border-white/25" style={{ background: "linear-gradient(135deg, " + p.palette[0] + "14, transparent 55%)" }}>
+                  <h3 className="font-display text-lg font-black text-white group-hover:text-amber-200">{p.name}</h3>
+                  <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-zinc-500">{p.tagline}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </Section>
 

@@ -21,6 +21,7 @@ import { getGenre } from "@/data/genres";
 import { articlePath, formatDate, getArticle, getFranchisesForArticle, getMoviesForArticle, getRelatedArticles, getSeriesForArticle } from "@/lib/content";
 import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl, siteConfig } from "@/lib/site";
+import { CommentsSection } from "@/components/engage/comments-section";
 
 export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));
@@ -383,6 +384,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               </div>
             ) : null}
           </aside>
+        </div>
+
+        <div className="mt-14 max-w-3xl">
+          <CommentsSection type="article" slug={article.slug} />
         </div>
 
         {relatedArticles.length ? (

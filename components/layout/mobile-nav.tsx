@@ -9,6 +9,7 @@ const items = [
   { href: "/series", label: "Series" },
   { href: "/franchises", label: "Franchises" },
   { href: "/genres", label: "Genres" },
+  { href: "/streaming", label: "Streaming" },
   { href: "/latest", label: "Latest" },
   { href: "/tonight", label: "Tonight" },
   { href: "/choose", label: "Choose For Me" },

@@ -3,6 +3,7 @@ import { Search } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { BrandLockup } from "./logo";
 import { MobileNav } from "./mobile-nav";
+import { platforms } from "@/data/platforms";
 
 const navItems = [
   { href: "/movies", label: "Movies" },
@@ -54,6 +55,23 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
+            <div className="group relative shrink-0">
+              <Link href="/streaming" className="whitespace-nowrap rounded-full px-2 py-2 text-[13px] font-bold text-zinc-300 transition hover:bg-white/[0.06] hover:text-amber-200 xl:px-2.5 xl:text-sm">
+                Streaming ▾
+              </Link>
+              <div className="invisible absolute left-1/2 top-full z-50 w-52 -translate-x-1/2 pt-2 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <div className="overflow-hidden rounded-xl border border-white/10 bg-zinc-950/98 shadow-2xl backdrop-blur-xl">
+                  {platforms.map((p) => (
+                    <Link key={p.slug} href={"/streaming/" + p.slug} className="block px-4 py-2.5 text-sm font-bold text-zinc-300 transition hover:bg-white/[0.06] hover:text-amber-200">
+                      {p.name}
+                    </Link>
+                  ))}
+                  <Link href="/streaming" className="block border-t border-white/10 px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-amber-300 transition hover:bg-white/[0.06]">
+                    All streaming hubs →
+                  </Link>
+                </div>
+              </div>
+            </div>
           </nav>
           <div className="flex shrink-0 items-center gap-2">
             <Link href="/search" className="inline-flex h-10 items-center gap-2 rounded-full border border-white/10 bg-white/[0.05] px-3 text-sm font-bold text-zinc-300 transition hover:border-amber-300/40 hover:text-amber-200 xl:px-4" aria-label="Search MoviesMarvel">

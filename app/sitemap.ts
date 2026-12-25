@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { authors } from "@/data/authors";
 import { franchises } from "@/data/franchises";
 import { genres } from "@/data/genres";
+import { platforms } from "@/data/platforms";
 import { movies } from "@/data/movies";
 import { series } from "@/data/series";
 import { articlePath, getArticles } from "@/lib/content";
@@ -23,6 +24,7 @@ const staticRoutes = [
   { path: "/awards/2026", priority: 0.76 },
   { path: "/franchises", priority: 0.85 },
   { path: "/genres", priority: 0.78 },
+  { path: "/streaming", priority: 0.85 },
   { path: "/articles", priority: 0.86 },
   { path: "/reviews", priority: 0.9 },
   { path: "/best", priority: 0.85 },
@@ -46,6 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...authors.map((author) => ({ url: absoluteUrl(`/authors/${author.slug}`), priority: 0.55, changeFrequency: "monthly" as const })),
     ...franchises.map((franchise) => ({ url: absoluteUrl(`/franchises/${franchise.slug}`), lastModified: new Date(franchise.updatedAt), priority: 0.82, changeFrequency: "monthly" as const })),
     ...genres.map((genre) => ({ url: absoluteUrl(`/genres/${genre.slug}`), priority: 0.75, changeFrequency: "weekly" as const })),
+    ...platforms.map((platform) => ({ url: absoluteUrl(`/streaming/${platform.slug}`), priority: 0.85, changeFrequency: "weekly" as const })),
     ...movies.map((movie) => ({ url: absoluteUrl(`/movies/${movie.slug}`), priority: 0.8, changeFrequency: "monthly" as const })),
     ...series.map((item) => ({ url: absoluteUrl(`/series/${item.slug}`), priority: 0.8, changeFrequency: "monthly" as const })),
     ...getArticles().map((article) => ({

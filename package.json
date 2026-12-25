@@ -21,6 +21,7 @@
     "audit:deep": "node scripts/audit-deep.mjs"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "@vercel/analytics": "2.0.1",
     "lucide-react": "1.66.0",
     "next": "16.5.3",
