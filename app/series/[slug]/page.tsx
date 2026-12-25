@@ -151,6 +151,20 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
               <p className="mt-4 text-lg leading-8 text-zinc-300">{item.synopsis}</p>
               <p className="mt-4 text-lg leading-8 text-zinc-400">{item.whyWatch}</p>
             </section>
+            {item.deepDive?.length ? (
+              <section className="mt-12">
+                {item.deepDive.map((block) => (
+                  <div key={block.heading} className="mt-10 first:mt-0">
+                    <h2 className="font-display text-3xl font-black text-white">{block.heading}</h2>
+                    {block.paragraphs.map((paragraph, idx) => (
+                      <p key={idx} className="mt-4 leading-8 text-zinc-300 first:mt-5">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                ))}
+              </section>
+            ) : null}
             <section className="mt-10 rounded-xl border border-white/10 bg-white/[0.04] p-6">
               <h2 className="font-display text-2xl font-black text-white">Key credits</h2>
               <div className="mt-5 grid gap-5 sm:grid-cols-2">

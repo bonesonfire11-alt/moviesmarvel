@@ -20,7 +20,7 @@ export async function GET(req: NextRequest) {
       average: Math.round((rows[0]?.avg ?? 0) * 10) / 10,
       mine: mine[0]?.rating ?? null,
     });
-  } catch (e) {
+  } catch {
     return NextResponse.json({ error: "unavailable" }, { status: 503 });
   }
 }
@@ -49,7 +49,7 @@ export async function POST(req: NextRequest) {
       average: Math.round((rows[0]?.avg ?? 0) * 10) / 10,
       mine: Math.round(rating),
     });
-  } catch (e) {
+  } catch {
     return NextResponse.json({ error: "unavailable" }, { status: 503 });
   }
 }

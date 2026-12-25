@@ -132,6 +132,11 @@ for (const item of series) {
   if (item.editorialScore < 0 || item.editorialScore > 10) error(`${label}: editorial score outside 0-10`);
   if (words(`${item.synopsis} ${item.whyWatch} ${item.verdict}`) < 65) warn(`${label}: entity editorial text is thin`);
   checkPalette(label, item.palette);
+  if (item.deepDive) {
+    const dw = item.deepDive.reduce((n, sec) => n + words(sec.paragraphs.join(" ")), 0);
+    if (!Array.isArray(item.deepDive) || item.deepDive.length < 2) error(`${label}: deepDive needs at least two sections`);
+    else if (dw < 250) warn(`${label}: deepDive is thin (${dw} words)`);
+  }
 }
 
 const paragraphOwners = new Map();
@@ -229,6 +234,11 @@ for (const item of releaseRadar) {
   if (item.href?.startsWith("/movies/") && !movieSlugs.has(item.href.replace("/movies/", ""))) error(`${label}: movie link target does not exist`);
   if (item.href?.startsWith("/series/") && !seriesSlugs.has(item.href.replace("/series/", ""))) error(`${label}: series link target does not exist`);
   checkPalette(label, item.palette);
+  if (item.deepDive) {
+    const dw = item.deepDive.reduce((n, sec) => n + words(sec.paragraphs.join(" ")), 0);
+    if (!Array.isArray(item.deepDive) || item.deepDive.length < 2) error(`${label}: deepDive needs at least two sections`);
+    else if (dw < 250) warn(`${label}: deepDive is thin (${dw} words)`);
+  }
 }
 
 const validCoverageStages = new Set(["pre-release", "release-day", "spoiler-window", "follow-up", "evergreen-update"]);

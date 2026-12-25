@@ -1,5 +1,10 @@
 export type SeriesStatus = "ended" | "ongoing" | "limited";
 
+export interface EditorialSection {
+  heading: string;
+  paragraphs: string[];
+}
+
 export interface Series {
   slug: string;
   title: string;
@@ -20,6 +25,8 @@ export interface Series {
   verdict: string;
   keywords: string[];
   palette: [string, string, string];
+  /** Optional long-form editorial analysis rendered as prose sections on the entity page. */
+  deepDive?: EditorialSection[];
   /** Optional locally stored original/licensed editorial image. */
   image?: string;
 }
@@ -242,6 +249,29 @@ export const series: Series[] = [
     editorialScore: 8.3,
     verdict: "A culturally enormous adventure-horror series with uneven stretches but enduring ensemble appeal and unusually broad cross-generational reach.",
     keywords: ["Stranger Things", "popular Netflix series", "sci-fi web series", "best streaming shows"],
+    deepDive: [
+            {
+                  "heading": "The show that defined streaming's first decade",
+                  "paragraphs": [
+                        "Stranger Things began as an act of curation — Spielberg's wonder, Carpenter's dread, Stephen King's small-town cruelty, filtered through the Duffer Brothers' genuine affection rather than irony — and became something no one manufactured before: a generation's shared television memory. The synthesis worked because it was never pastiche. The kids were written as actual kids, profane and loyal and terrified, and the Upside Down was simple enough to be mythic: the dark reflection of everything familiar, always one wrong door away.",
+                        "Watching the ensemble grow up on screen became part of the text. Millie Bobby Brown's Eleven remains the anchor — a weapon learning to be a person — but the show's deepest bench is the older generation: David Harbour's Hopper, a broken man rebuilt by fatherhood, and Winona Ryder's Joyce, whose refusal to be reasonable is the series' moral engine. When people describe this show with love, they are usually describing these people."
+                  ]
+            },
+            {
+                  "heading": "Scale earned and occasionally fumbled",
+                  "paragraphs": [
+                        "The series' evolution from intimate horror to apocalyptic war is both its ambition and its tension. Season one is a perfect miniature. The fourth season — with its Vecna origin and the running-up-that-hill sequence that briefly became the world's emotional common ground — proved the show could operate at blockbuster scale without losing the characters inside the spectacle. The stretching of episodes to feature length is indulgent, occasionally visibly so, but the payoffs are engineered with unusual care: this is a show that plants in season one and harvests in the finale era.",
+                        "The final season closes the loop on television's defining streaming original, and it knows what the audience is owed: not subversion, not cleverness, but the completion of a promise made in 2016 to a group of kids on bikes."
+                  ]
+            },
+            {
+                  "heading": "The viewing calculus",
+                  "paragraphs": [
+                        "The honest caveats: middle seasons sag under their own sprawl, the teen drama is real teen drama, and anyone allergic to nostalgia-as-content should stay away because nostalgia is the load-bearing material. The horror is intense for younger viewers — the monsters are genuinely scary and the deaths genuinely hurt.",
+                        "For everyone else: this is a cornerstone. Five seasons of increasingly gigantic, increasingly sincere adventure that never stopped being about the small things — friendship, loyalty, the terror and necessity of growing up. Start at the beginning, obviously. There is no other correct answer."
+                  ]
+            }
+      ],
     palette: ["#dc2626", "#111827", "#22d3ee"],
   },
   {
@@ -263,6 +293,29 @@ export const series: Series[] = [
     editorialScore: 8.7,
     verdict: "A strong prestige survival drama whose best episodes are intimate, brutal, and emotionally durable.",
     keywords: ["The Last of Us", "popular HBO series", "best web series", "post-apocalyptic show"],
+    deepDive: [
+            {
+                  "heading": "The adaptation that ended an argument",
+                  "paragraphs": [
+                        "For thirty years the video-game adaptation was a punchline; The Last of Us closed the question permanently. Craig Mazin and Neil Druckmann understood that the game's power was never the infected — it was the long, patient accumulation of love between two broken people moving through a ruined world. The series reproduces the game's architecture where it matters and expands where television is stronger: entire episodes given to stories the game could only imply, most famously the third episode's self-contained love story at the end of the world — sixty minutes that stand among the finest hours television has produced.",
+                        "Pedro Pascal's Joel is a study in armored grief, and Bella Ramsey's Ellie is the miracle the casting required: abrasive, funny, feral, and slowly revealed as the show's entire moral weight. Their chemistry carries the series the way the game carried its players — you would follow them anywhere, which is precisely what the story then weaponizes."
+                  ]
+            },
+            {
+                  "heading": "The nerve of the second season",
+                  "paragraphs": [
+                        "Season two adapts the most divisive material in modern gaming — and does not flinch. Without spoiling what a new viewer deserves to meet unprepared: the season is about what violence does to the people who survive it, structured as a mirror that forces the audience to inhabit the other end of the first season's most controversial choice. It is confrontational storytelling executed with total conviction, and the arguments it produces are the point, not a flaw.",
+                        "The infected remain the genre's most frightening not because of the clickers' design — though the practical-effects work is extraordinary — but because the show never forgets they were people. Every horror beat is also a small tragedy. That is the whole show in miniature: the apocalypse as a series of endings that all used to be somebody's ordinary life."
+                  ]
+            },
+            {
+                  "heading": "Before you begin",
+                  "paragraphs": [
+                        "The violence is severe and the emotional damage worse — this is a show that will hurt you on purpose and you will thank it. Game knowledge is unnecessary; the adaptation is fully self-sufficient. The first episode is feature-length and demands commitment, but the reward arrives almost immediately.",
+                        "This is essential viewing: the definitive video-game adaptation and one of the best dramas of the decade, full stop. Season three cannot arrive fast enough."
+                  ]
+            }
+      ],
     palette: ["#65a30d", "#1a2e05", "#f97316"],
   },
   {
@@ -367,6 +420,29 @@ export const series: Series[] = [
     editorialScore: 8.1,
     verdict: "A gothic crowd-pleaser executed with far more craft than franchise spinoffs usually bother with.",
     keywords: ["Wednesday Netflix", "Wednesday season 2", "Jenna Ortega series", "best Netflix series"],
+    deepDive: [
+            {
+                  "heading": "A spinoff that outgrew its franchise",
+                  "paragraphs": [
+                        "Wednesday arrived carrying the burden of a beloved property and solved it in the least expected way: by treating the Addams daughter not as a gimmick but as a person. Jenna Ortega's performance is the entire gambit — she plays Wednesday's emotional flatline as a discipline rather than an absence, so that the microscopic cracks (a twitch before a lie, a half-second of hesitation when Enid is hurt) register as seismic events. It is precision comic acting of a kind television rarely attempts, and it made the character bigger than the franchise that spawned her.",
+                        "Tim Burton directed the opening movement and his fingerprints are the series' foundation: Nevermore Academy rendered as living gothic storybook, all spires and fog and wrought iron, with production design doing more world-building than the exposition. The show understands that Wednesday Addams is an aesthetic before she is a character, and it protects that aesthetic at feature-film cost."
+                  ]
+            },
+            {
+                  "heading": "More heart than it admits",
+                  "paragraphs": [
+                        "Beneath the murder mystery and the monster plot, the series runs a sneaky-sincere coming-of-age story about a person learning that invulnerability is a kind of poverty. Enid Sinclair — the rainbow to Wednesday's shadow — is written as comic relief and quietly becomes the emotional center: the friendship arc across both seasons is the show's most engineered payoff, and it lands because the show never lets Wednesday name it. The romance threads are weaker, and the show knows it — they exist to be endured, dissected, and occasionally weaponized, which is at least true to the character.",
+                        "Season two sharpens the formula: the mystery is better constructed, the family material deepens (Catherine Zeta-Jones and Luis Guzman commit fully), and the show grows more confident about letting its heroine be wrong — genuinely, consequentially wrong — about people."
+                  ]
+            },
+            {
+                  "heading": "The honest picture",
+                  "paragraphs": [
+                        "The plotting is the weak link: mysteries rely on convenient visions and late-reveal villains rather than fair-play deduction, and anyone expecting tightly fair-whodunit construction will be frustrated. The tone also walks a line — much of the audience is young teenagers while the material drifts toward genuine darkness — and occasionally the show cannot decide how scary it wants to be.",
+                        "None of it matters much in practice. This is a performance, an aesthetic, and a friendship carrying a perfectly competent genre plot, and the result is one of the most watchable things Netflix has ever manufactured. Watch with the family; the teens have already seen it twice."
+                  ]
+            }
+      ],
     palette: ["#a855f7", "#0f0a14", "#e9d5ff"],
   },
   {
@@ -388,6 +464,29 @@ export const series: Series[] = [
     editorialScore: 8.7,
     verdict: "A brutal, precisely engineered phenomenon that earned every record it broke.",
     keywords: ["Squid Game Netflix", "Squid Game season 3", "Korean thriller series", "best Netflix series"],
+    deepDive: [
+            {
+                  "heading": "The machinery of spectacle",
+                  "paragraphs": [
+                        "Squid Game's central insight is architectural: violence is most disturbing when it is beautiful. Hwang Dong-hyuk built the games inside pastel dream-logic — the Escher staircases, the oversized doll, the playground color grading — so that the brutality lands as violation of innocence rather than action-movie noise. Every game is a childhood memory weaponized, which is the entire thesis compressed into production design: the systems that betray us arrive dressed as the things that once delighted us.",
+                        "The structure is equally deliberate. The players are not contestants; they are the indebted, the invisible, the people capitalism has already processed into numbers — the games merely formalize what was already true. That is why the violence never feels like entertainment even when it is spectacular: every death has a ledger behind it, a debt, a daughter, a reason the person was desperate enough to return after learning the rules."
+                  ]
+            },
+            {
+                  "heading": "Gi-hun as a moral experiment",
+                  "paragraphs": [
+                        "Lee Jung-jae's Seong Gi-hun is the rare protagonist whose arc runs backward through the audience's expectations. He begins as a charming disaster — a gambler, a liar, a terrible father — and the games strip him down to the one thing the system did not price: the refusal to stop caring about strangers. Season one's ending, with its shock-dyed hair and boarded plane reversed at the gate, is the pivot: the survivor choosing to re-enter the machine not as a player but as a saboteur.",
+                        "The later seasons complete the experiment honestly. Season two's rebellion fails; season three forces Gi-hun into positions where his goodness itself becomes the instrument the game uses against others. The finale is divisive precisely because it refuses the heroic exit — but it is honest about what one man's decency can and cannot do against a machine with infinite customers. The final scene's implication, that the game outlives every protagonist, is the only truthful ending the premise ever had."
+                  ]
+            },
+            {
+                  "heading": "Before you press play",
+                  "paragraphs": [
+                        "The violence is graphic and frequent, but it is never weightless — the show's whole point is that you feel every one. Season one is close to perfect television; seasons two and three are very good with visible seams, slower where the first was relentless, and occasionally repetitive in their arguments. The dub exists but the subtitled original is the correct choice: the performances carry half the meaning.",
+                        "Watch it if you want the defining blockbuster of the streaming era handled by someone with something to say. Skip it if screen violence is a hard line — this is one of those shows where the warning is not ceremonial."
+                  ]
+            }
+      ],
     palette: ["#ec4899", "#140510", "#67e8f9"],
   },
   {
@@ -429,6 +528,29 @@ export const series: Series[] = [
     editorialScore: 8.6,
     verdict: "Savage, funny, and uncomfortably relevant — the anti-superhero series that outlasted the trend it mocks.",
     keywords: ["The Boys Prime Video", "The Boys final season", "Homelander", "best Prime Video series"],
+    deepDive: [
+            {
+                  "heading": "The satire that keeps being right",
+                  "paragraphs": [
+                        "The Boys began in 2019 as a provocation: what if superheroes were exactly as corrupt as the celebrity-industrial complex that would inevitably own them? Five years of culture later, the premise reads less like cynicism than like documentation. Vought International is a vertically integrated machine of content, politics, and violence — a studio, a news operation, and a private army sharing one balance sheet. The show understood early that power in this century is narrative power, and Homelander is its perfect instrument: a man whose strength is absolute and whose inner life is a frightened child's, performing certainty for a crowd that cannot afford to doubt him.",
+                        "Antony Starr's performance is the engine everything else orbits. Homelander is written as a monster and played as a wound — the smile that holds one second too long, the warmth that curdles visibly when worship falters. It is one of the defining television performances of the era precisely because it never lets spectacle simplify him."
+                  ]
+            },
+            {
+                  "heading": "Beneath the blood, a show about the powerless",
+                  "paragraphs": [
+                        "The violence is famous, and deliberately intolerable — the show wants you flinching, because its subject is what power does to bodies. But the emotional architecture belongs to the victims and the compromised: Hughie's grief curdling into vengefulness and back; Starlight's slow, expensive education in what the institution actually is; Butcher's war consuming the man supposedly waging it. The series keeps asking the same question in different costumes — what does resistance cost when the machine owns the story?",
+                        "That question is why the comedy lands. The Boys is frequently hilarious in the bleakest possible register, because laughter is the only posture left to people without power. The satire of superhero culture is the surface; underneath is a show about the comedy and horror of being small inside systems that never blink."
+                  ]
+            },
+            {
+                  "heading": "Honest caveats",
+                  "paragraphs": [
+                        "The show's appetite for shock sometimes outruns its discipline. There are sequences — you will know them when you reach them — engineered more for the reaction video than the story, and middle seasons occasionally spin in place waiting for the endgame. The violence is genuinely extreme: gore, sexual violence as theme, bodies as props in someone else's narrative. This is not a warning label formality; it is a real filter. Viewers who cannot sit with that material should trust the instinct and watch something else.",
+                        "For those who can: the final-season-era episodes are the tightest the show has been, because the ending is finally in sight and every character's bill is coming due at once."
+                  ]
+            }
+      ],
     palette: ["#dc2626", "#120404", "#fca5a5"],
   },
   {
@@ -489,6 +611,29 @@ export const series: Series[] = [
     editorialScore: 8.5,
     verdict: "The rare adaptation that satisfies devotees and newcomers simultaneously — witty, violent, and unexpectedly moving.",
     keywords: ["Fallout Prime Video", "Fallout season 2", "video game adaptation", "best sci-fi series"],
+    deepDive: [
+            {
+                  "heading": "How you actually adapt a game",
+                  "paragraphs": [
+                        "Every failed game adaptation makes the same mistake: it adapts the plot and loses the texture. Fallout did the opposite. The series adapts the feeling of wandering the wasteland — the tonal whiplash between ultraviolence and corporate cheer, the retro-futurist Americana rotting in the sun, the sense that every ruined building contains a story written in objects — and builds an original story inside it. The result satisfies players, who recognize the world in their bones, and newcomers, who simply get one of the strangest, funniest, most confident sci-fi westerns in years.",
+                        "The three-protagonist structure is the engine. Lucy is the vault's idealism given legs — her decency continuously stress-tested against a world with no use for it. Maximus embodies the Brotherhood's machinery of borrowed glory. And the Ghoul, Walton Goggins' two-hundred-year-old gunslinger, is both the show's coolest surface and its broken heart: every flashback to Cooper Howard, the actor who sold the apocalypse with a smile, deepens the tragedy underneath the swagger."
+                  ]
+            },
+            {
+                  "heading": "Craft worth the subscription alone",
+                  "paragraphs": [
+                        "The production design is arguably the best in streaming. Sets are practical wherever possible — real power-armor suits, real pip-boys, real vault cafeterias aged two centuries — and the effects serve the world rather than replacing it. The violence is cartoon-excessive in the precise register of the games: slapstick and horrific in the same frame, a tone almost impossible to hold that the show holds effortlessly. And beneath the splatter, the writing is doing something genuinely sly: the Vault-Tec corporate material is the best satire of tech-feudalism on television, hiding inside a cowboy show.",
+                        "Season two widens the map to New Vegas — fan-service territory handled with unusual discipline — and deepens the question the first season planted: the bombs were not just a tragedy, they were a business model. It is rare for a franchise this size to be this angry at the right targets."
+                  ]
+            },
+            {
+                  "heading": "Viewing notes",
+                  "paragraphs": [
+                        "The gore is real — heads explode like the games intend — but the tone keeps it comic rather than cruel. No game knowledge is required; everything necessary is taught. The first episode is the weakest (pilot compression), so judgment should be reserved until the second, when the three leads' stories begin to rhyme.",
+                        "Watch it if you want proof that franchise television can have personality, politics, and practical craft at once. It is the easiest recommendation on this list."
+                  ]
+            }
+      ],
     palette: ["#facc15", "#131003", "#60a5fa"],
   },
   {
@@ -509,6 +654,29 @@ export const series: Series[] = [
     editorialScore: 8.4,
     verdict: "A worthy heir to the franchise — patient, gorgeous, and philosophically serious.",
     keywords: ["Blade Runner 2099", "Blade Runner series", "Prime Video sci-fi", "Michelle Yeoh series"],
+    deepDive: [
+            {
+                  "heading": "The franchise learns to breathe again",
+                  "paragraphs": [
+                        "Extending Blade Runner is a uniquely dangerous assignment. The original is atmosphere canonized as scripture; 2049 succeeded by reverence executed at genius level. Blade Runner 2099 takes the third path: it inherits the world's grammar — the rain, the vertical poverty, the question of what counts as a soul — and tells a smaller, stranger, more intimate story inside it. Michelle Yeoh's Olwen is a blade runner of a very different era, one in which the job has curdled into something closer to garbage collection of the unwanted, and the series is wise enough to make her complicity the subject rather than the setting.",
+                        "Hunter Schafer's Cora is the necessary counterweight: fugitive, mirror, question mark. Their cat-and-mouse is less about pursuit than recognition — two people on opposite sides of an artificial line discovering the line was never real. That is the oldest Blade Runner move, but it is executed here with patience the films never had time for."
+                  ]
+            },
+            {
+                  "heading": "Noir first, spectacle second",
+                  "paragraphs": [
+                        "The series' best decision is scale. Rather than competing with 2049's monumental imagery, 2099 goes inward: cramped interiors, faces in close-up, the city as weather system pressing against the windows. The noir structure is honored with discipline — an investigation that is actually an excavation of self, a femme-fatale-shaped absence at the center, and revelations priced in what they cost rather than what they explain.",
+                        "It is not flawless. Middle episodes occasionally confuse slowness with depth, and viewers expecting Villeneuve-scale spectacle will find the intimacy unfamiliar. But the ambition is real: this is the first extension of the universe that understands the original was never about the future — it was about memory, mortality, and who gets counted as a person. Those questions have not aged at all."
+                  ]
+            },
+            {
+                  "heading": "Entry requirements",
+                  "paragraphs": [
+                        "Watching the two films first meaningfully deepens the experience — the series assumes the world is known, even though its story is self-contained. The pace is meditative even by prestige-TV standards; this is a show for viewers who consider atmosphere a form of content. Violence is present but restrained compared to the genre's norms.",
+                        "Watch it if the films meant something to you, or if you want the year's most serious piece of science-fiction television. It is the rare franchise extension made by people who loved the original correctly — which is to say, they refused to merely repeat it."
+                  ]
+            }
+      ],
     palette: ["#f97316", "#0d0803", "#67e8f9"],
   },
   {
@@ -549,6 +717,29 @@ export const series: Series[] = [
     editorialScore: 8.0,
     verdict: "Sheridan's most watchable crime series — leaner, funnier, and more charming than its premise suggests.",
     keywords: ["Tulsa King Paramount Plus", "Tulsa King season 3", "Sylvester Stallone series", "Taylor Sheridan shows"],
+    deepDive: [
+            {
+                  "heading": "Stallone's second act is the show",
+                  "paragraphs": [
+                        "Tulsa King works for one reason above everything: Sylvester Stallone, in his seventies, doing the loosest and most self-aware work of his career. Dwight Manfredi is a gangster out of time — twenty-five years in prison, released into a world of apps and legal weed — and Stallone plays the displacement as comedy of dignity. The man will not be embarrassed; he simply re-imposes reality on whatever room he enters. There is meta-pleasure in watching an icon of one era navigate another, and the show is smart enough to make that the text rather than the subtext.",
+                        "Taylor Sheridan's fingerprints are all over the machinery — competence as drama, criminal enterprise as small-business logistics — but Tulsa King is looser and funnier than his other series. The Tulsa setting is the joke and the point: a capo building an empire out of a weed dispensary, a cafe, and a crew of people the world had already written off. The show believes in second acts with total sincerity."
+                  ]
+            },
+            {
+                  "heading": "The pleasure of competence",
+                  "paragraphs": [
+                        "The weekly engine is watching Dwight solve problems — not with superpowers but with presence, arithmetic, and fifty years of reading rooms. The threat escalation is classic Sheridan: local nuisance to organized opposition to genuine danger, each season tightening the vice. Season three is the strongest because the ensemble is now a family the audience has invested in — Tyson the driver, Bodhi the displaced hippie-accountant, Mitch the ex-con bar owner — and the jeopardy lands on people rather than plot points.",
+                        "The show is not deep, and it does not pretend otherwise. What it is, instead, is expertly made pleasure: short episodes, clean stakes, a lead performance that never stops being enjoyable, and just enough heart under the hood to make the violence mean something when it comes."
+                  ]
+            },
+            {
+                  "heading": "Before you start",
+                  "paragraphs": [
+                        "Expect violence with consequences but nothing nihilistic — this is crime comfort food, not Ozark. The tonal balance leans comic; if you need your crime drama grim and prestige-serious, this is the wrong address. Also worth knowing: the show gets better as it goes. Season one is solid setup; by season three the machine runs on pure ensemble chemistry.",
+                        "Watch it in the evening with nothing heavy on your mind. That is exactly what it is for, and it does the job better than almost anything else on Paramount+."
+                  ]
+            }
+      ],
     palette: ["#b45309", "#140e03", "#fbbf24"],
   },
   {
@@ -670,6 +861,29 @@ export const series: Series[] = [
     editorialScore: 9.3,
     verdict: "A masterpiece of control — the rare series that is simultaneously a perfect mystery box and a perfect character study.",
     keywords: ["Severance Apple TV", "Severance explained", "Severance season 2", "best Apple TV series"],
+    deepDive: [
+            {
+                  "heading": "The premise that reframes everything",
+                  "paragraphs": [
+                        "The severance procedure is a high-concept device that most shows would use for a season of mystery-box manipulation and then exhaust. Severance instead treats it as a philosophical instrument. If your work self remembers nothing of home and your home self remembers nothing of work, which one is the person? The show's answer unfolds with unusual patience: both are, and the tragedy is that only one of them is allowed a life. Mark's innie falls in love. His outie is grieving a wife who turns out to be less gone than he believes. The same face carries two entirely separate suffering people, and the series never lets you forget it.",
+                        "What elevates the premise above sci-fi puzzle-making is how precisely it maps onto ordinary experience. Anyone who has ever been a slightly different person at the office — quieter, more compliant, strangely erased — recognizes the innie immediately. Lumon is not a fantastical dystopia; it is the modern workplace with the volume raised just enough to see it clearly. The retro-future production design, all analog terminals and corporate liturgy, makes the company feel less like fiction than like memory of every job that ever asked for more than it admitted."
+                  ]
+            },
+            {
+                  "heading": "Craft operating at another level",
+                  "paragraphs": [
+                        "Ben Stiller's direction is the most controlled visual storytelling in contemporary television. Corridors are composed as traps; the green carpet and fluorescent light become a psychological condition rather than a location. The editing withholds ruthlessly — scenes end one beat before comfort, and the season-two finale stretches a single corridor run into one of the most agonizing suspense sequences the medium has produced. Nothing is decorative. The endless office exists to make small human gestures — a handshake, a photograph, a smuggled hug — feel enormous.",
+                        "The performances match the formality. Adam Scott plays two men with the same face and makes them legible in the set of his shoulders. Britt Lower's Helly turns rebellion into something physical and involuntary. And Patricia Arquette's Cobel is a study in devotion curdled into something unnameable — the rare antagonist whose pain explains nothing and everything."
+                  ]
+            },
+            {
+                  "heading": "Worth knowing before you commit",
+                  "paragraphs": [
+                        "The pacing is deliberate to the point of confrontation. Severance does not chase you; it waits for you, and viewers accustomed to plot-dense television sometimes bounce off the first two episodes. The correct expectation is not a thriller with answers on a schedule but a slow accumulation of dread that pays out in sudden, devastating clarity. Season one ends on the best cliffhanger of the decade; season two rewards everything it set up.",
+                        "It is also genuinely sad in ways that sneak up on you. Beneath the corporate surrealism this is a show about grief — about what people will amputate from themselves to stop hurting, and what it costs. Come for the mystery; stay because Mark and Helly and Irving become people you are not willing to leave inside that building."
+                  ]
+            }
+      ],
     palette: ["#0ea5e9", "#02101a", "#a5f3fc"],
   },
   {
@@ -791,6 +1005,29 @@ export const series: Series[] = [
     editorialScore: 9.4,
     verdict: "The best Star Wars storytelling since 1980 and one of the finest political dramas television has produced.",
     keywords: ["Andor Disney Plus", "Andor season 2", "best Star Wars series", "best sci-fi drama"],
+    deepDive: [
+            {
+                  "heading": "Star Wars with the myth removed",
+                  "paragraphs": [
+                        "Tony Gilroy's first decision was the radical one: no Jedi, no destiny, no chosen bloodline. Andor is about the machinery of fascism and the arithmetic of resisting it — who pays, what it costs, and how ordinary people become capable of extraordinary violence in both directions. Cassian Andor begins the series as a thief who kills two men in an alley and ends it as something the rebellion cannot afford to lose. The transformation is not epiphany; it is erosion, pressure, and eventually choice. That is a harder thing to write than a lightsaber duel, and the show never flinches from it.",
+                        "The prison arc of season one — Narkina 5, with its sterile floors electrocuting the barefoot — is already canonical television: a perfect machine-metaphor for exploitation, resolved in a break sequence built on nothing but architecture, timing, and one man's speech. Andy Serkis's Kino Loy delivering 'never more than twelve' and then the truth about his own future is as good as the medium gets."
+                  ]
+            },
+            {
+                  "heading": "The writing is the special effect",
+                  "paragraphs": [
+                        "What separates Andor from every other franchise extension is that its memorable moments are speeches, decisions, and silences rather than action beats. Luthen Rael's monologue about damning himself with the condemned — using the tools of the enemy to fight the enemy — is the moral center of the entire series, and it is just a man in a shop talking. Maarva's funeral hologram turns a small town's grief into insurrection with words alone. Even the ISB scenes — bureaucrats in white rooms competing over jurisdiction — are written like chess, because the show understands that empires are run by middle managers before they are run by villains.",
+                        "The two-season structure means all of it lands. Season two accelerates through four years in three-episode movements, each one a compressed film, until the timeline touches Rogue One and Cassian's ending retroactively becomes the most earned sacrifice in the franchise."
+                  ]
+            },
+            {
+                  "heading": "Entry guidance",
+                  "paragraphs": [
+                        "The opening three episodes move at a walking pace, and viewers who need immediate momentum should know the show's compression works in triptychs — every third episode detonates what the previous two assembled. Push through the first movement and the series does not let go again. No franchise knowledge is required beyond the broadest strokes; arguably it plays better without it, because the pleasure here is watching politics and character rather than hunting connections.",
+                        "One honest caveat: this is not warmth. Rogue One's ending is known, and Andor uses that knowledge the way tragedy uses fate. The hope in this show is real but it is expensive, and nobody you love gets it for free."
+                  ]
+            }
+      ],
     palette: ["#b91c1c", "#120303", "#94a3b8"],
   },
   {
@@ -831,6 +1068,29 @@ export const series: Series[] = [
     editorialScore: 8.8,
     verdict: "A pressure-cooker masterpiece — the most awarded series in the Disney bundle by a distance.",
     keywords: ["The Bear FX", "The Bear season 4", "best drama series", "Jeremy Allen White"],
+    deepDive: [
+            {
+                  "heading": "Television as a panic attack, by design",
+                  "paragraphs": [
+                        "The Bear's formal invention is intensity as texture. The editing cuts inside the rhythm of a working kitchen — tickets spitting, pans firing, voices overlapping — until the viewer's nervous system syncs with the brigade's. The famous single-take episode of season one is not a stunt; it is the thesis. This is what the work feels like from inside: no pauses, no forgiveness, beauty and terror in the same motion. Christopher Storer comes from this world, and it shows in every detail — the taped shoes, the burned towels, the liturgy of 'corner' and 'behind' that the show teaches you without ever explaining.",
+                        "But the kitchen is the delivery system, not the subject. The Bear is about grief metabolized through work: Carmy is a chef who learned excellence in abusive kitchens and cannot separate the craft from the damage. Every episode that slows down — and the show earns its quiet ones — reveals the question underneath the chaos: is the restaurant saving these people or finishing what their families started?"
+                  ]
+            },
+            {
+                  "heading": "An ensemble without a weak link",
+                  "paragraphs": [
+                        "Jeremy Allen White does the most exposed leading work on television — Carmy's panic lives visibly under his skin in every frame — but the series' depth is the ensemble. Ayo Edebiri's Sydney is the show's conscience and its future, watching her mentor replicate the exact toxicity he escaped. Ebon Moss-Bachrach's Richie arc, from human obstruction to a man who finds dignity in service, is the most satisfying character transformation in recent comedy-drama. Even the recurring players — Matty Matheson's Fak, Oliver Platt's unhurried menace as Cicero — are written with the density of leads.",
+                        "The Christmas flashback episode ('Fishes') is the proof of concept: a single dinner table with a dozen characters, each carrying a decade of history, detonating in slow motion. It is as finely engineered as anything television has produced this decade."
+                  ]
+            },
+            {
+                  "heading": "Know what you're signing up for",
+                  "paragraphs": [
+                        "This is comedy only by awards-category technicality. The stress is real, sustained, and sometimes unbearable — viewers who watch television to decompress should approach in small doses. The middle seasons also divide audiences: the fork-in-the-road episodes that leave the restaurant for character studies are either the show's greatest strength or self-indulgence, depending on your patience for atmosphere over momentum.",
+                        "What is not in dispute is the ceiling. When The Bear is at its best — the review episode, the finale services, the quiet scenes of people trying to love each other in a language of food — there is nothing else like it. Yes, chef."
+                  ]
+            }
+      ],
     palette: ["#0ea5e9", "#03101a", "#fca5a5"],
   },
   {
@@ -851,6 +1111,29 @@ export const series: Series[] = [
     editorialScore: 9.1,
     verdict: "A landmark adaptation — arguably the best limited-series-scale production of the decade.",
     keywords: ["Shogun FX", "Shogun Disney Plus", "best limited series", "Hiroyuki Sanada"],
+    deepDive: [
+            {
+                  "heading": "The rare adaptation that improves the premise",
+                  "paragraphs": [
+                        "James Clavell's novel is told through English eyes; the series makes the decisive correction of decentering them. Shogun is a Japanese story in which the shipwrecked John Blackthorne is the audience's confusion made flesh — useful, limited, rarely the most important person in the room. The production committed to that inversion structurally: the majority of the series is in Japanese with subtitles, the political machinery belongs entirely to Toranaga and his rivals, and the translation scenes themselves become drama, meaning negotiated and sometimes betrayed in the space between languages.",
+                        "Hiroyuki Sanada's Toranaga is a career-crowning performance — a man playing weak while being lethal, whose silences carry more information than most actors' monologues. Anna Sawai's Mariko matches it: loyalty, faith, and forbidden feeling compressed into stillness until the stillness itself becomes the show's most devastating register. When her story crests, it produces the best single episode of television of its year."
+                  ]
+            },
+            {
+                  "heading": "Patience as spectacle",
+                  "paragraphs": [
+                        "The craft is total. Cosimo Jarvis's production design builds Osaka Castle and Ajiro's harbor at tangible scale; the costumes carry actual social information; even the weather is written. But the series' real luxury is time. Shogun trusts conversations — ten-minute scenes of two people measuring each other across a tea ceremony — because it understands that in a world where a wrong word means death, dialogue is action. The violence, when it comes, is abrupt and terrible and over in seconds, exactly as it should be.",
+                        "It swept the awards season because there was no serious competition: this is the closest television has come to the texture of the great historical epics without sacrificing serialization's depth. Calling it a masterpiece is not inflation; it is measurement."
+                  ]
+            },
+            {
+                  "heading": "How to watch it",
+                  "paragraphs": [
+                        "Watch in the original language track with subtitles — the dub undermines the entire architecture of translation-as-drama. Give it two episodes: the first is necessarily heavy with orientation, and by the second the trap of the premise closes and the series never releases pressure again. The violence is brief but brutal, including ritual death treated with appropriate gravity.",
+                        "One season, complete, perfect — though a continuation has been announced. Watch it before the discourse about season two begins; this is the rare show whose first movement deserves to be experienced as the sealed object it was made to be."
+                  ]
+            }
+      ],
     palette: ["#b91c1c", "#100303", "#d6d3d1"],
   },
   {

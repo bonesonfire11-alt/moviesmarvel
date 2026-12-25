@@ -21,7 +21,7 @@ export async function GET(req: NextRequest) {
     }
     const polls = await sql`SELECT slug, question, options, active FROM polls WHERE active = true ORDER BY created_at DESC LIMIT 5`;
     return NextResponse.json({ polls });
-  } catch (e) {
+  } catch {
     return NextResponse.json({ error: "unavailable" }, { status: 503 });
   }
 }
@@ -46,7 +46,7 @@ export async function POST(req: NextRequest) {
     const votes = await sql`SELECT option_index, COUNT(*)::int AS count FROM poll_votes WHERE poll_slug = ${slug} GROUP BY option_index`;
     const total = votes.reduce((s, v) => s + (v.count as number), 0);
     return NextResponse.json({ ok: true, results: votes, total, mine: optionIndex });
-  } catch (e) {
+  } catch {
     return NextResponse.json({ error: "unavailable" }, { status: 503 });
   }
 }

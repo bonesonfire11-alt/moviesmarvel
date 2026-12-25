@@ -177,9 +177,9 @@ function addImageField(dataPath, slug) {
   const objectEnd = text.indexOf(`${newline}  },`, objectStart);
   const objectText = text.slice(objectStart, objectEnd);
   if (objectText.includes("image:")) return false;
-  const markerRe = new RegExp(`slug: \"${slug}\",?
-`);
-  text = text.replace(markerRe, (m) => `${m}    image: \"/img/titles/${slug}.jpg\",${newline}`);
+  const markerRe = new RegExp(`slug: "${slug}",\\r?\\n`);
+  if (!markerRe.test(text.slice(objectStart, objectStart + 80))) return false;
+  text = text.replace(markerRe, (m) => `${m}${imageLine}${newline}`);
   fs.writeFileSync(dataPath, text);
   return true;
 }

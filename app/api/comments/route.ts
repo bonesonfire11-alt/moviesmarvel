@@ -26,7 +26,7 @@ export async function GET(req: NextRequest) {
       ORDER BY created_at DESC LIMIT 50
     `;
     return NextResponse.json({ comments: rows, count: rows.length });
-  } catch (e) {
+  } catch {
     return NextResponse.json({ error: "unavailable" }, { status: 503 });
   }
 }
@@ -64,7 +64,7 @@ export async function POST(req: NextRequest) {
       RETURNING id, nickname, body, created_at
     `;
     return NextResponse.json({ ok: true, comment: inserted[0] });
-  } catch (e) {
+  } catch {
     return NextResponse.json({ error: "unavailable" }, { status: 503 });
   }
 }

@@ -1,3 +1,8 @@
+export interface EditorialSection {
+  heading: string;
+  paragraphs: string[];
+}
+
 export interface Movie {
   slug: string;
   title: string;
@@ -15,6 +20,8 @@ export interface Movie {
   verdict: string;
   keywords: string[];
   palette: [string, string, string];
+  /** Optional long-form editorial analysis rendered as prose sections on the entity page. */
+  deepDive?: EditorialSection[];
   /** Optional locally stored original/licensed editorial image. */
   image?: string;
 }
@@ -407,6 +414,29 @@ export const movies: Movie[] = [
     editorialScore: 8.1,
     verdict: "A huge, continuity-heavy event film that works best when Doom's menace cuts through the multiversal crowd management.",
     keywords: ["Avengers Doomsday", "December 2026 movies", "MCU multiverse", "latest movie releases"],
+    deepDive: [
+            {
+                  "heading": "The inversion the MCU needed",
+                  "paragraphs": [
+                        "Every long-running franchise eventually faces the same crisis: the audience knows the rhythms too well. Doomsday's answer is the boldest the MCU has attempted — cast the franchise's foundational face as its endgame villain. Robert Downey Jr.'s Doctor Doom is not a stunt but a thesis: the same intelligence, the same certainty, the same conviction that the world needs saving by someone willing to decide what saving means. The film's best scenes are the ones where the heroes cannot cleanly argue against him, because Battleworld — his patchwork refuge built from the debris of dying universes — is monstrous in method and seductive in logic.",
+                        "The Russo brothers direct with the discipline of their best work: the enormous canvas — three universes of characters, incursions, a collapsing multiverse — is organized around emotional stakes rather than spectacle geography. Chris Evans' return carries the film's heaviest material, and the cost demanded of Steve Rogers is the kind of choice that will be argued about for years."
+                  ]
+            },
+            {
+                  "heading": "The crowd management problem, mostly solved",
+                  "paragraphs": [
+                        "The honest structural challenge is arithmetic: this many heroes cannot all be protagonists. The film solves it better than Infinity War did by choosing its centers — Doom, Steve, the Fantastic Four's reluctant alliance — and letting the ensemble operate as constellation rather than queue. Some favorites are glorified cameos; that is the price of coherence, and the film pays it knowingly.",
+                        "Where it soars is the operatic register: Doom's throne world rendered as twisted mosaic of stolen realities, the captured heroes used as living currency, and a tribute sequence for a departed screen legend that plays with total sincerity and lands as the film's emotional peak. The single post-credits scene — no spoiler here except to say it involves red, green, and dinosaurs — is the most gleeful table-setting Marvel has done in years."
+                  ]
+            },
+            {
+                  "heading": "How to approach it",
+                  "paragraphs": [
+                        "Homework matters: the film assumes familiarity with the Fantastic Four's introduction, the Thunderbolts outcome, and the broad shape of the multiverse saga. Viewers walking in cold will follow the plot but miss the weight. This is absolutely a theatrical film — the scale is the substance in a way that streaming compression genuinely diminishes.",
+                        "For the faithful: essential, the best Avengers film since Endgame and the first that makes Secret Wars feel necessary rather than inevitable. For the lapsed: this is the re-entry point you were waiting for. Our full breakdown is in the ending-explained analysis linked below."
+                  ]
+            }
+      ],
     palette: ["#7c3aed", "#111827", "#fbbf24"],
   },
   {
@@ -610,6 +640,29 @@ export const movies: Movie[] = [
     editorialScore: 8.2,
     verdict: "A genuine animated phenomenon — the rare streaming original that built a franchise-sized audience overnight.",
     keywords: ["KPop Demon Hunters", "Netflix most watched movie", "KPop Demon Hunters songs", "best animated movies 2025"],
+    deepDive: [
+            {
+                  "heading": "The phenomenon nobody scheduled",
+                  "paragraphs": [
+                        "Every few years a film arrives from outside the franchise economy and simply takes over the culture. KPop Demon Hunters is that film for the streaming era: no pre-sold audience, no theatrical marketing machine, just a word-of-mouth avalanche that made it Netflix's most-watched animated feature. The formula sounds like a studio-note fever dream — a K-pop girl group that hunts demons between concerts — but execution is everything, and the execution understands both halves of its premise completely. The music is written and staged as actual K-pop, with choreography-level attention in the animation. The mythology treats idol culture as a genuine folk framework: devotion as power, performance as protection, shame as the demon's way in.",
+                        "That last idea is the film's engine. Rumi's secret — the patterns on her skin that mark her as part demon — turns a bubbly musical into a story about hiding the parts of yourself you believe make you unlovable, in an industry that monetizes flawlessness. Kids will track the action. Adults will recognize the metaphor operating at full sincerity underneath."
+                  ]
+            },
+            {
+                  "heading": "Craft that justifies the numbers",
+                  "paragraphs": [
+                        "The animation style borrows the right lessons from the Spider-Verse revolution without imitating it: concert sequences rendered as pure kinetic color, demon world intrusions that visibly corrupt the palette, character animation that stays elastic and expressive rather than realistic. The soundtrack is not a gimmick — the songs are genuine chart-grade K-pop produced by people who know the genre, which is why the music escaped the film and charted independently.",
+                        "The voice cast carries the emotion honestly: Arden Cho's Rumi holds the film's secret with visible cost, and the Saja Boys are written as a mirror rather than a cartoon — what HUNTR/X could become if performance consumed the performers entirely. Even the comedy relief lands, because the film is confident enough to be silly in the exact moments sincerity needs a valve."
+                  ]
+            },
+            {
+                  "heading": "The verdict for different audiences",
+                  "paragraphs": [
+                        "For families: this is the easiest yes of the year — kinetic enough for kids, sincere enough for adults, and short enough for a weeknight. For animation fans: essential, a genuine expansion of what mainstream Western animation can look and sound like. For viewers skeptical of the premise: the first concert sequence is the test — if the opening number does not convert you, the film will not.",
+                        "The sequel was inevitable the week the numbers landed. Watch it now, before the franchise machinery inevitably learns the wrong lessons from its success."
+                  ]
+            }
+      ],
     palette: ["#d946ef", "#12031a", "#67e8f9"],
   },
 ];
