@@ -19,8 +19,11 @@ import { getSeries as findSeries, series } from "@/data/series";
 import { getSeriesCommitment, getSeriesGuidance } from "@/data/viewing-guidance";
 import { getVersusForEntity } from "@/data/versus";
 import { getArticlesForSeries, getFranchisesForSeries, getSeries, getMovies } from "@/lib/content";
+import { getRatingAggregate } from "@/lib/ratings-db";
 import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
+
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return series.map((item) => ({ slug: item.slug }));
@@ -77,7 +80,19 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
     .filter((candidate) => candidate.genres.some((genre) => item.genres.includes(genre)))
     .sort((a, b) => b.editorialScore - a.editorialScore)
     .slice(0, 4);
+  const ratingAggregate = await getRatingAggregate("series", item.slug);
   const seriesJsonLd = {
+    ...(ratingAggregate && ratingAggregate.count >= 5
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: ratingAggregate.average,
+            ratingCount: ratingAggregate.count,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        }
+      : {}),
     "@context": "https://schema.org",
     "@type": "TVSeries",
     name: item.title,

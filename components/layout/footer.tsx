@@ -49,6 +49,8 @@ const sections = [
     links: [
       { href: "/contact", label: "Contact" },
       { href: "/watchlist", label: "Watchlist" },
+      { href: "/my-taste", label: "My taste" },
+      { href: "/polls", label: "Reader polls" },
       { href: "/search", label: "Search" },
       { href: "/roadmap", label: "Product roadmap" },
       { href: "/feed.xml", label: "RSS feed" },

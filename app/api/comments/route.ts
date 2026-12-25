@@ -20,10 +20,20 @@ export async function GET(req: NextRequest) {
     const slug = req.nextUrl.searchParams.get("slug");
     if (!type || !slug) return NextResponse.json({ error: "type and slug required" }, { status: 400 });
     const sql = getDb();
+    const fp = fingerprint(req);
     const rows = await sql`
-      SELECT id, nickname, body, created_at FROM comments
-      WHERE page_type = ${type} AND page_slug = ${slug} AND status = 'approved'
-      ORDER BY created_at DESC LIMIT 50
+      SELECT c.id, c.nickname, c.body, c.created_at,
+        COALESCE(rc.count, 0)::int AS reactions,
+        CASE WHEN mine.comment_id IS NOT NULL THEN true ELSE false END AS reacted
+      FROM comments c
+      LEFT JOIN (
+        SELECT comment_id, COUNT(*) AS count FROM comment_reactions GROUP BY comment_id
+      ) rc ON rc.comment_id = c.id
+      LEFT JOIN (
+        SELECT comment_id FROM comment_reactions WHERE fingerprint = ${fp}
+      ) mine ON mine.comment_id = c.id
+      WHERE c.page_type = ${type} AND c.page_slug = ${slug} AND c.status = 'approved'
+      ORDER BY reactions DESC, c.created_at DESC LIMIT 50
     `;
     return NextResponse.json({ comments: rows, count: rows.length });
   } catch {

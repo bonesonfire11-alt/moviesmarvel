@@ -18,7 +18,8 @@
     "generate:visuals:audit": "node scripts/generate-visuals.mjs --slugs=avatar,mad-max-fury-road,spider-man-across-the-spider-verse,the-last-of-us,the-office-us,the-pitt,widows-bay,the-shawshank-redemption,fatherland,better-call-saul",
     "audit:site": "node scripts/audit-site.mjs",
     "audit:responsive": "node scripts/audit-responsive.mjs",
-    "audit:deep": "node scripts/audit-deep.mjs"
+    "audit:deep": "node scripts/audit-deep.mjs",
+    "audit:availability": "node scripts/audit-availability.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",

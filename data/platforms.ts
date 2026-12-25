@@ -45,9 +45,9 @@ export const platforms: StreamingPlatform[] = [
       {
         genre: "crime",
         picks: [
-          { title: "Ozark", year: 2017, genres: ["crime", "drama", "thriller"], note: "A financial advisor laundering cartel money — tension engineering in Breaking Bad's lineage." },
-          { title: "Mindhunter", year: 2017, genres: ["crime", "thriller", "drama"], note: "David Fincher's FBI profiler procedural — cold, precise, genuinely disturbing." },
-          { title: "Narcos", year: 2015, genres: ["crime", "drama", "history"], note: "The Pablo Escobar saga that launched Netflix's international crime empire." },
+          { title: "Ozark", year: 2017, genres: ["crime", "drama", "thriller"], note: "A financial advisor laundering cartel money — tension engineering in Breaking Bad's lineage.", entitySlug: "ozark", entityType: "series" },
+          { title: "Mindhunter", year: 2017, genres: ["crime", "thriller", "drama"], note: "David Fincher's FBI profiler procedural — cold, precise, genuinely disturbing.", entitySlug: "mindhunter", entityType: "series" },
+          { title: "Narcos", year: 2015, genres: ["crime", "drama", "history"], note: "The Pablo Escobar saga that launched Netflix's international crime empire.", entitySlug: "narcos", entityType: "series" },
           { title: "The Night Agent", year: 2023, genres: ["crime", "action", "thriller"], note: "Competence-porn spy thriller that became a surprise chart-topper.", trending: true },
         ],
       },
@@ -55,7 +55,7 @@ export const platforms: StreamingPlatform[] = [
         genre: "drama",
         picks: [
           { title: "Breaking Bad", year: 2008, genres: ["crime", "drama", "thriller"], note: "Streaming on Netflix in most regions — the essential television drama.", entitySlug: "breaking-bad", entityType: "series" },
-          { title: "The Queen's Gambit", year: 2020, genres: ["drama"], note: "Chess as cinematic spectacle — a perfectly constructed seven-episode arc." },
+          { title: "The Queen's Gambit", year: 2020, genres: ["drama"], note: "Chess as cinematic spectacle — a perfectly constructed seven-episode arc.", entitySlug: "the-queens-gambit", entityType: "series" },
           { title: "Bridgerton", year: 2020, genres: ["drama", "romance"], note: "Shondaland's Regency romance machine — Season 4 among 2026's most-watched returns.", trending: true },
           { title: "Baby Reindeer", year: 2024, genres: ["drama", "thriller"], note: "Richard Gadd's autobiographical stalking drama — uncomfortable and impossible to abandon." },
         ],
@@ -73,8 +73,8 @@ export const platforms: StreamingPlatform[] = [
         genre: "sci-fi",
         picks: [
           { title: "3 Body Problem", year: 2024, genres: ["sci-fi", "mystery", "thriller"], note: "Liu Cixin's hard-sci-fi epic adapted with real ambition — strange and escalating." },
-          { title: "Black Mirror", year: 2011, genres: ["sci-fi", "thriller"], note: "Technology anxiety as anthology — the highs are all-timers." },
-          { title: "The Witcher", year: 2019, genres: ["sci-fi", "fantasy", "action"], note: "Monster-of-the-week fantasy now in its post-Cavill era." },
+          { title: "Black Mirror", year: 2011, genres: ["sci-fi", "thriller"], note: "Technology anxiety as anthology — the highs are all-timers.", entitySlug: "black-mirror", entityType: "series" },
+          { title: "The Witcher", year: 2019, genres: ["sci-fi", "fantasy", "action"], note: "Monster-of-the-week fantasy now in its post-Cavill era.", entitySlug: "the-witcher", entityType: "series" },
           { title: "Ripley", year: 2024, genres: ["crime", "thriller"], note: "Andrew Scott in monochrome Highsmith — the year's most visually precise limited series." },
         ],
       },
@@ -121,7 +121,7 @@ export const platforms: StreamingPlatform[] = [
           { title: "The Marvelous Mrs. Maisel", year: 2017, genres: ["drama", "comedy"], note: "Amy Sherman-Palladino's rapid-fire period comedy — the most decorated Prime original." },
           { title: "The Underground Railroad", year: 2021, genres: ["drama", "history"], note: "Barry Jenkins adapting Colson Whitehead — devastating, essential television." },
           { title: "The Pitt", year: 2025, genres: ["drama"], note: "Real-time ER drama that revived the procedural for streaming — a breakout hit.", entitySlug: "the-pitt", entityType: "series" },
-          { title: "The Expanse", year: 2015, genres: ["drama", "sci-fi"], note: "Rescued by Amazon after cancellation — the hardest sci-fi televised, complete." },
+          { title: "The Expanse", year: 2015, genres: ["drama", "sci-fi"], note: "Rescued by Amazon after cancellation — the hardest sci-fi televised, complete.", entitySlug: "the-expanse", entityType: "series" },
         ],
       },
       {
@@ -139,7 +139,7 @@ export const platforms: StreamingPlatform[] = [
           { title: "Homecoming", year: 2018, genres: ["thriller", "drama", "mystery"], note: "Sam Esmail's paranoid puzzle — season one is controlled dread perfected." },
           { title: "Bosch", year: 2014, genres: ["thriller", "crime"], note: "The longest-running, most consistent crime drama in streaming." },
           { title: "Cross", year: 2024, genres: ["thriller", "crime"], note: "Aldis Hodge as Alex Cross — Patterson's detective finally done right." },
-          { title: "The Night Manager", year: 2016, genres: ["thriller", "crime"], note: "Le Carré with Hiddleston and Laurie — prestige espionage that holds up." },
+          { title: "The Night Manager", year: 2016, genres: ["thriller", "crime"], note: "Le Carré with Hiddleston and Laurie — prestige espionage that holds up.", entitySlug: "the-night-manager", entityType: "series" },
         ],
       },
     ],
@@ -220,7 +220,7 @@ export const platforms: StreamingPlatform[] = [
         genre: "crime",
         picks: [
           { title: "Mayor of Kingstown", year: 2021, genres: ["crime", "drama", "thriller"], note: "Jeremy Renner brokers peace in a prison town — Sheridan's darkest series." },
-          { title: "Dexter", year: 2006, genres: ["crime", "thriller", "drama"], note: "Showtime's serial-killer classic plus its revival sequels — all in one place now." },
+          { title: "Dexter", year: 2006, genres: ["crime", "thriller", "drama"], note: "Showtime's serial-killer classic plus its revival sequels — all in one place now.", entitySlug: "dexter", entityType: "series" },
           { title: "Your Honor", year: 2020, genres: ["crime", "drama", "thriller"], note: "Bryan Cranston's judge compromises everything — Breaking Bad echoes done respectably." },
           { title: "The Offer", year: 2022, genres: ["crime", "drama", "history"], note: "The making of The Godfather as prestige drama — chaotic, insider fun." },
         ],
@@ -326,7 +326,7 @@ export const platforms: StreamingPlatform[] = [
         picks: [
           { title: "Game of Thrones", year: 2011, genres: ["fantasy", "drama", "action"], note: "The complete phenomenon streams here for Indian audiences — still the benchmark.", entitySlug: "game-of-thrones", entityType: "series" },
           { title: "The Last of Us", year: 2023, genres: ["drama", "horror", "action"], note: "HBO's masterpiece adaptation — the definitive video-game series.", entitySlug: "the-last-of-us", entityType: "series" },
-          { title: "Succession", year: 2018, genres: ["drama", "comedy"], note: "The Roy family endgame — HBO's sharpest drama streams exclusively here in India." },
+          { title: "Succession", year: 2018, genres: ["drama", "comedy"], note: "The Roy family endgame — HBO's sharpest drama streams exclusively here in India.", entitySlug: "succession", entityType: "series" },
         ],
       },
     ],

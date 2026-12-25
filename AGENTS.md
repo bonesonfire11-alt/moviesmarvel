@@ -82,3 +82,44 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 ## AdSense readiness
 
 Infra is pre-built: `NEXT_PUBLIC_ADSENSE_CLIENT` activates the script, `ADSENSE_PUBLISHER_ID` activates ads.txt. Set both in Vercel env only after AdSense approval arrives — never before.
+
+## Growth-system lanes (added during the engagement build-out)
+
+### Personalization (no accounts — deliberate)
+
+- `/api/ratings/mine` returns the caller's own ratings + global consensus by fingerprint. `lib/use-my-ratings.ts` is the client hook.
+- `components/personal/because-you-rated.tsx` renders the personalized homepage rail — it renders NOTHING until the reader has rated at least one title 4+ stars. Never wrap it in forced visibility.
+- `/my-taste` (`components/personal/taste-profile.tsx`) is the reader's private taste profile. It is `noindex` — it is a retention/engagement surface, not an SEO asset.
+- The fingerprint model (salted IP+UA hash) is the correct scale-appropriate identity. Do not add user accounts — friction would kill the lightweight engagement loop (documented skip decision).
+
+### Engagement inventory
+
+- Star ratings: `components/engage/star-rating.tsx` + `/api/ratings`. `aggregateRating` schema is injected into movie/series JSON-LD once an entity reaches 5+ votes (`lib/ratings-db.ts`); entity pages are ISR (`revalidate = 86400`) so schema refreshes daily.
+- Comments: `/api/comments` with rate limiting + moderation. Reactions (`/api/comments/react`, table `comment_reactions`) are agree-upvotes, toggleable, optimistic UI. Comments are sorted reactions-first.
+- Polls: `/api/polls` + `/polls` archive (`/api/polls/archive`). EDITORIAL LANE: rotate the active poll weekly, tied to the release calendar — closing one means setting `active=false` in Neon and inserting the next question. Closed polls stay visible in the archive with final verdicts; when a poll closes with a decisive result, consider a mini-article covering the outcome (engagement-to-content flywheel).
+- Watchlists: localStorage (`moviesmarvel-watchlist-v1`) + shareable snapshots (`/api/watchlist-share`, table `shared_watchlists`, public pages at `/w/[id]`). Shared pages are the viral loop — keep them fast and clean.
+- Spoiler gates remember reader preference in localStorage (`moviesmarvel-spoiler-open`) — the "always reveal" opt-in is per-device, reversible from any revealed gate.
+
+### Google Discover optimization
+
+- `max-image-preview: large` is set at the root layout; every entity/article passes 1200px-wide og images. Do not regress either — Discover eligibility depends on both.
+- Discover traffic rewards freshness + emotionally compelling headlines on trending entertainment events. The velocity lane below feeds it.
+
+### Velocity coverage lane (standing)
+
+When a trailer drops, casting breaks, a finale airs, or a renewal/cancellation lands for a covered franchise or entity: same-day publish a short breakdown article (600-900 words is fine — velocity matters more than length here), internally link the relevant entity pages, and update the entity's deepDive if the news materially changes its context. The anticipation entities (Odyssey, Dune Part Three, Doomsday, Brand New Day) are pre-indexed assets — convert each to a full verdict within days of release. Never fake having watched something unreleased; anticipation framing is the house style.
+
+### Where-to-watch verification lane (quarterly)
+
+- `npm run audit:availability` — mechanical pass: broken entity links in platform picks, cross-platform duplicates flagged for verification, dead-end wiring coverage per platform. Run in every content session; it must exit 0 before shipping platform changes.
+- Quarterly manual pass (calendar it): for each platform's hero picks, open the platform's live catalog/search and confirm the title is actually streaming there in the US. Correct or remove stale attributions — wrong where-to-watch info erodes editorial trust faster than any other error class.
+
+### Entity expansion lane
+
+- `npm run audit:availability` reports the dead-end inventory. Convert dead-end picks to full entities in priority order of search demand. Every new entity MUST ship with: logline/synopsis/whyWatch/verdict, deepDive (250+ words enforced by validator), viewing guidance entry, and a generated image passing the visual audit (no text, no people, no franchise iconography).
+
+### Documented skip decisions
+
+- **User accounts**: skipped deliberately. Fingerprint-based identity covers ratings/polls/comments/reactions with zero signup friction; accounts would suppress participation volume at this stage.
+- **Forum**: skipped. Comments-per-entity is the correct community surface at current scale; forums need moderation staff the publication doesn't have.
+- **Native app**: skipped permanently for a content publication — the web is the product; installable PWA polish may be revisited but is not prioritized.

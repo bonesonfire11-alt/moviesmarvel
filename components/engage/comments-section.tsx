@@ -1,8 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { ThumbsUp } from "lucide-react";
 
-type Comment = { id: number; nickname: string; body: string; created_at: string };
+type Comment = { id: number; nickname: string; body: string; created_at: string; reactions?: number; reacted?: boolean };
 
 function timeAgo(iso: string): string {
   const s = Math.floor((Date.now() - new Date(iso).getTime()) / 1000);
@@ -33,6 +34,31 @@ export function CommentsSection({ type, slug, discussionPrompt }: { type: "artic
     // eslint-disable-next-line react-hooks/set-state-in-effect -- legitimate async data fetching
     load();
   }, [load]);
+
+  async function react(commentId: number) {
+    // optimistic toggle
+    setComments((cs) =>
+      (cs ?? []).map((c) =>
+        c.id === commentId
+          ? { ...c, reacted: !c.reacted, reactions: (c.reactions ?? 0) + (c.reacted ? -1 : 1) }
+          : c
+      )
+    );
+    try {
+      const r = await fetch("/api/comments/react", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ commentId }),
+      });
+      if (!r.ok) throw new Error();
+      const data = await r.json();
+      setComments((cs) =>
+        (cs ?? []).map((c) => (c.id === commentId ? { ...c, reacted: data.reacted, reactions: data.count } : c))
+      );
+    } catch {
+      load(); // resync on failure
+    }
+  }
 
   async function post(e: React.FormEvent) {
     e.preventDefault();
@@ -117,6 +143,21 @@ export function CommentsSection({ type, slug, discussionPrompt }: { type: "artic
                 <span className="text-xs text-zinc-600">{timeAgo(c.created_at)}</span>
               </div>
               <p className="mt-1.5 whitespace-pre-wrap text-sm leading-relaxed text-zinc-300">{c.body}</p>
+              <div className="mt-2.5 flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => react(c.id)}
+                  aria-label={c.reacted ? "Remove your upvote" : "Upvote this comment"}
+                  className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-bold transition ${
+                    c.reacted
+                      ? "border-amber-300/50 bg-amber-300/15 text-amber-200"
+                      : "border-white/10 bg-white/[0.03] text-zinc-400 hover:border-amber-300/30 hover:text-amber-200"
+                  }`}
+                >
+                  <ThumbsUp className="size-3" aria-hidden />
+                  {(c.reactions ?? 0) > 0 ? c.reactions : ""} {c.reacted ? "Agreed" : "Agree"}
+                </button>
+              </div>
             </div>
           ))
         )}

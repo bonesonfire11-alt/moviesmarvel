@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { BookmarkX, Compass, Trash2 } from "lucide-react";
 import { EditorialArt } from "@/components/cards/editorial-art";
 import { readWatchlist, writeWatchlist, type WatchlistEntry } from "./watchlist-button";
+import { ShareWatchlistButton } from "./share-watchlist-button";
 
 export function WatchlistClient() {
   const [entries, setEntries] = useState<WatchlistEntry[] | null>(null);
@@ -43,6 +44,7 @@ export function WatchlistClient() {
     <div>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/[0.04] p-4">
         <p className="text-sm text-zinc-400"><span className="font-black text-white">{entries.length}</span> saved title{entries.length === 1 ? "" : "s"} in this browser</p>
+        <ShareWatchlistButton entries={entries} />
         <button type="button" onClick={() => writeWatchlist([])} className="inline-flex items-center gap-2 rounded-full border border-rose-300/25 px-3 py-1.5 text-xs font-black text-rose-200 transition hover:border-rose-300/50">
           <Trash2 className="size-3.5" aria-hidden /> Clear list
         </button>

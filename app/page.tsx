@@ -9,6 +9,7 @@ import { ReleaseCard } from "@/components/cards/release-card";
 import { SeriesCard } from "@/components/cards/series-card";
 import { ButtonLink } from "@/components/ui/button";
 import { PollWidget } from "@/components/engage/poll-widget";
+import { BecauseYouRated } from "@/components/personal/because-you-rated";
 import { platforms } from "@/data/platforms";
 import { Container, Section } from "@/components/ui/container";
 import { articleTypeLabels, type Article } from "@/data/articles";
@@ -378,6 +379,10 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+      </Section>
+
+      <Section>
+        <BecauseYouRated movies={getMovies()} series={getSeries()} />
       </Section>
 
       <Section>

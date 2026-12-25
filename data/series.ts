@@ -33,6 +33,384 @@ export interface Series {
 
 export const series: Series[] = [
   {
+    slug: "the-queens-gambit",
+    image: "/img/titles/the-queens-gambit.jpg",
+    title: "The Queen's Gambit",
+    startYear: 2020,
+    endYear: 2020,
+    status: "limited",
+    creator: "Scott Frank and Allan Scott",
+    network: "Netflix",
+    seasons: 1,
+    episodes: 7,
+    certificate: "TV-MA",
+    genres: ["drama"],
+    cast: ["Anya Taylor-Joy","Bill Camp","Marielle Heller","Thomas Brodie-Sangster"],
+    logline: "An orphaned chess prodigy rises through the male-dominated tournament circuit of the 1960s while addiction moves in parallel with genius.",
+    synopsis: "Beth Harmon learns chess in the basement of a Kentucky orphanage from a custodian who recognizes what she is before she does. The limited series follows her from provincial tournaments to the world championship in Moscow, tracking a double movement: the external ascent through a game the establishment does not want her to win, and the internal erosion as the tranquilizers the orphanage fed her become the addiction she cannot put down.",
+    whyWatch: "Because it made chess cinematic in a way nobody thought possible, and because Anya Taylor-Joy's performance is one of the decade's defining screen portraits of genius and its costs.",
+    editorialScore: 9,
+    verdict: "A near-perfect limited series — seven episodes with the completeness of a great novel.",
+    keywords: ["The Queen's Gambit","Beth Harmon","The Queen's Gambit Netflix","best limited series"],
+    palette: ["#c9a86a","#14100a","#e8d5a8"],
+    deepDive: [
+          {
+                "heading": "Making the invisible cinematic",
+                "paragraphs": [
+                      "Chess is silent, interior, and static — everything cinema is not supposed to be able to dramatize. Scott Frank's solution was not to decorate the game but to choreograph it: matches are shot as physical contests, with camera movement building around Beth's stillness, editing rhythms matching calculation depth, and the famous ceiling-visualization sequences turning pure cognition into spectacle. The series trusts viewers to feel the game's stakes without understanding its rules — a bet almost no sports drama has ever won this completely.",
+                      "The period craft is total: the production design moves from institutional Kentucky through midcentury Cincinnati, Las Vegas, Paris, and Moscow with a precision that makes the decade itself a character. But the design is never the point — it is always in service of a story about a woman learning that being the best in the world at something does not, by itself, make a life."
+                ]
+          },
+          {
+                "heading": "Genius, addiction, and the honest ending",
+                "paragraphs": [
+                      "Taylor-Joy plays Beth as a closed system slowly learning it has inputs — the wide-set eyes doing more acting in silence than most performers manage in monologue. The series is honest about addiction in a way prestige drama often isn't: the tranquilizers and alcohol are not obstacles to her genius, they are entangled with it, and the show refuses the easy arc where sobriety is simply the price of victory. What saves her, in the end, is not willpower but the discovery that she is not alone — the orphanage basement, Jolene, the Kentucky chess club all return as the film's emotional arithmetic resolves.",
+                      "The honest caveats are mild. The final episode tips toward sentimentality the earlier episodes were too disciplined for — the Moscow ending crowd-pleases in ways the rest of the series carefully avoided. Some opponents are functional rather than human. But as a complete construction — seven episodes, no waste, a beginning and an end that rhyme — The Queen's Gambit is the standard by which limited series should be measured."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "the-witcher",
+    image: "/img/titles/the-witcher.jpg",
+    title: "The Witcher",
+    startYear: 2019,
+    status: "ongoing",
+    creator: "Lauren Schmidt Hissrich",
+    network: "Netflix",
+    seasons: 4,
+    episodes: 32,
+    certificate: "TV-MA",
+    genres: ["fantasy","action","adventure"],
+    cast: ["Henry Cavill","Liam Hemsworth","Anya Chalotra","Freya Allan"],
+    logline: "A mutated monster hunter, a sorceress rebuilding herself, and a princess with uncontrollable power converge on a continent sliding toward war.",
+    synopsis: "Geralt of Rivia hunts monsters for coin in a world where the monsters are frequently better company than the people paying. When his path binds by destiny to Ciri — the Cintran princess whose elder blood makes her the most hunted person on the Continent — and to Yennefer, the sorceress whose own transformation cost her everything, the three become a found family at the center of a collision between Nilfgaard's empire, the Northern Kingdoms, the elves' fading civilization, and the wild hunt beyond.",
+    whyWatch: "For the best monster-of-the-week craft on television wrapped inside a slow-burning epic — and for Cavill's Geralt, a performance of genuine devotion to the source material.",
+    editorialScore: 7.6,
+    verdict: "Gloriously uneven — magnificent when it trusts its characters, lost when it chases franchise sprawl.",
+    keywords: ["The Witcher","The Witcher Netflix","Geralt of Rivia","The Witcher season 4","The Witcher watch order"],
+    palette: ["#8a7f5c","#0f0d08","#d4c9a0"],
+    deepDive: [
+          {
+                "heading": "The monster hunter who outgrew his show",
+                "paragraphs": [
+                      "Henry Cavill's Geralt is the series' irreplaceable asset — a performance built on genuine love for Sapkowski's novels, down to the vocal register, the physical economy, and the insistence that Geralt's gruffness is armor over a moral core the world keeps trying to use up. The first season's fragmented timeline structure, confusing to many viewers on arrival, now reads as the show's most interesting formal gamble: three stories converging across decades, with the convergence itself the payoff.",
+                      "The show is at its best in the Witcher register — the monster contracts, the moral puzzles where every choice is a lesser evil, the Continent's grubby, lived-in texture. When it operates there, it is the best fantasy television since the early years of Game of Thrones. The second season's Kaer Morhen material and the family it slowly assembles — Geralt, Yennefer, Ciri — are genuinely moving in a way the genre rarely achieves."
+                ]
+          },
+          {
+                "heading": "Honest accounting of the franchise sprawl",
+                "paragraphs": [
+                      "The caveats are significant and honest accounting matters. The series' quality tracks almost exactly with how close it stays to Sapkowski's actual stories: the further the writers' room strays into invention — mage politics, invented antagonists, lore-triangulation — the more generic the result. Season three's splitting of the family undermines the show's strongest asset. Cavill's departure after season three — reportedly over fidelity disagreements — is the loudest warning a fanbase can receive, and Liam Hemsworth's recast Geralt in season four is competent work entering a role defined by someone else's devotion.",
+                      "The viewing guidance is therefore granular: seasons one and two are essential genre television, season three is for the invested, and the post-Cavill era is for those who love the world enough to accept the transition. The animated spinoffs and Blood Origin are skippable for all but completists. The games remain the definitive Geralt adaptation — but the best hours of this series are the closest anyone has come on screen."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "dexter",
+    image: "/img/titles/dexter.jpg",
+    title: "Dexter",
+    startYear: 2006,
+    endYear: 2013,
+    status: "ended",
+    creator: "James Manos Jr.",
+    network: "Showtime",
+    seasons: 8,
+    episodes: 96,
+    certificate: "TV-MA",
+    genres: ["crime","thriller","drama"],
+    cast: ["Michael C. Hall","Jennifer Carpenter","John Lithgow","Julie Benz"],
+    logline: "A blood-spatter analyst for Miami Metro police is also a serial killer — one trained by his cop father to hunt only those who deserve it.",
+    synopsis: "Dexter Morgan is the perfect colleague: quiet, reliable, first to bring donuts. He is also a compulsive killer, channeling an urge he cannot escape through the Code of Harry — the rules his adoptive father built to aim his darkness at murderers who escape the law. Across eight seasons the series walks the tightrope of making its audience complicit: rooting for a monster, dreading his exposure, and watching the code erode as every season's big bad — the Ice Truck Killer, the Bay Harbor Butcher investigation, Trinity — forces the mask closer to cracking.",
+    whyWatch: "For Michael C. Hall's defining performance and the Trinity season — one of the single greatest seasons of crime television ever aired.",
+    editorialScore: 8.2,
+    verdict: "Two essential seasons, one immortal one, and a long decline into one of television's most infamous endings — worth it for the peak.",
+    keywords: ["Dexter","Dexter Morgan","Dexter seasons ranked","Trinity killer","Dexter ending"],
+    palette: ["#a34a4a","#120a0a","#e0b0b0"],
+    deepDive: [
+          {
+                "heading": "The complicity machine",
+                "paragraphs": [
+                      "Dexter's radical proposition is narratological: the first-person voiceover — Hall's dry, detached interior monologue — makes the audience the only ones who know him, and therefore his accomplices. The show weaponizes dramatic irony better than any crime series before or since: every conversation at Miami Metro is a bomb the viewer can see and the characters cannot. The Code of Harry is the series' moral puzzle-box — a genuinely interesting framework about justice, vigilantism, and whether control can ever redeem compulsion — and the show is at its best when it takes the code seriously enough to test it.",
+                      "Season four is the peak of the form. John Lithgow's Trinity Killer — Arthur Mitchell, family man and murderer, the monstrous mirror of everything Dexter pretends to be — is one of the great performances in television history, and the season's structure, Dexter befriending the monster to learn how he balances the mask, is a masterclass in escalating dread. The finale's final minute remains the most devastating single scene the series ever produced."
+                ]
+          },
+          {
+                "heading": "The honest shape of the decline",
+                "paragraphs": [
+                      "The honest viewing guidance requires the truth: Dexter is one of the most front-loaded series in television history. Seasons one, two, and four are essential — the Ice Truck Killer's intimacy, the Bay Harbor Butcher's inversion (the hunter hunted), Trinity's perfection. Season three sags, seasons five and six are watchable decline, and seasons seven and eight abandon the show's own logic so thoroughly that the finale — the lumberjack ending — became a cultural byword for betraying an audience. The culprit was structural: the writers protected Dexter from consequences past the point the premise could bear, and a show about a killer who must eventually face exposure lost its nerve.",
+                      "The correct approach for newcomers: watch through season four without exception, treat the remainder as optional extras, and know that the 2021 revival (New Blood) exists as a partial correction — itself divisive, but at least willing to end the story the original finale refused to. Even with the decline, Hall's performance and the peak seasons secure Dexter's place in the crime canon. Few shows have ever been this good at making you root for the monster — and fewer have so completely documented why that was dangerous."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "narcos",
+    image: "/img/titles/narcos.jpg",
+    title: "Narcos",
+    startYear: 2015,
+    endYear: 2017,
+    status: "ended",
+    creator: "Chris Brancato, Carlo Bernard and Doug Miro",
+    network: "Netflix",
+    seasons: 3,
+    episodes: 30,
+    certificate: "TV-MA",
+    genres: ["crime","drama"],
+    cast: ["Wagner Moura","Pedro Pascal","Boyd Holbrook","Alberto Ammann"],
+    logline: "The rise and fall of Pablo Escobar and the Medellín cartel, told through the DEA agents who hunted him and the country he held hostage.",
+    synopsis: "In 1980s Colombia, a cocaine trade worth more than most national economies makes Pablo Escobar one of the richest and most dangerous men alive. Narcos dramatizes the real hunt: DEA agents Murphy and Peña embedded in a country where the cartel's reach extends into the police, the judiciary, and the presidency itself — where plata o plomo, silver or lead, is the only political philosophy that matters. The third season turns to the Cali cartel, the quieter empire that succeeded where Escobar's loud one failed.",
+    whyWatch: "For Wagner Moura's extraordinary Escobar and a true-crime epic that takes the systems — money, logistics, corruption — as seriously as the violence.",
+    editorialScore: 8.4,
+    verdict: "The gold standard of the narco-drama genre — Moura's Escobar alone justifies the series, and the Cali season is undersung.",
+    keywords: ["Narcos","Narcos Netflix","Pablo Escobar series","Narcos watch order","best crime series Netflix"],
+    palette: ["#b0955c","#12100a","#dcc890"],
+    deepDive: [
+          {
+                "heading": "The empire as system",
+                "paragraphs": [
+                      "Narcos' decisive choice was to treat the drug trade as an industry rather than a carnival. The narration — Holbrook's weary DEA voiceover — walks viewers through the economics with documentary patience: how the cocaine moves, how the money launders, how corruption scales from a border guard to a presidential campaign. The result is a crime series that teaches you how power actually works, with the violence arriving as consequence rather than spectacle.",
+                      "Wagner Moura's Escobar is the center and the achievement. The Brazilian actor gained the weight, learned the Spanish, and built a performance of terrifying contradictions: the genuine tenderness with his family, the populist warmth with Medellín's poor, and the absolute void underneath — a man who could order a bombing and attend his daughter's birthday in the same afternoon, without visible friction. It is one of the great villain performances in television precisely because it refuses to be one."
+                ]
+          },
+          {
+                "heading": "Escobar's long shadow — and what survives him",
+                "paragraphs": [
+                      "The first two seasons form a complete arc — the rise, the impossible peak, the siege, the rooftops — and the series was honest enough to end Escobar's story where history ended it. The third season is the test most viewers don't expect it to pass: without Moura, the show turns to the Cali cartel's four godfathers and discovers a different and arguably more frightening subject — what happens when the business sheds the personality cult and becomes purely corporate. Pacho Herrera and the Rodriguez brothers are less charismatic than Escobar and more frightening for it.",
+                      "Honest caveats: the narration is divisive — some viewers find the constant voiceover over-explains what the drama is already showing, and the accent politics (Moura's Portuguese-inflected Spanish) bothered some Colombian viewers. The series compresses and rearranges history liberally; it is a dramatization with real bodies, and families of victims have reasonably objected to the genre itself. But as popular history — a doorway into understanding how the drug war actually functioned — Narcos remains the essential text of its genre, and Moura's performance alone secures its canon position."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "the-night-manager",
+    image: "/img/titles/the-night-manager.jpg",
+    title: "The Night Manager",
+    startYear: 2016,
+    endYear: 2016,
+    status: "limited",
+    creator: "David Farr",
+    network: "BBC / AMC",
+    seasons: 1,
+    episodes: 6,
+    certificate: "TV-MA",
+    genres: ["thriller","crime","drama"],
+    cast: ["Tom Hiddleston","Hugh Laurie","Olivia Colman","Elizabeth Debicki"],
+    logline: "A hotel night manager and former soldier is recruited by British intelligence to infiltrate the inner circle of the world's most charming arms dealer.",
+    synopsis: "Jonathan Pine's quiet life running the night desk of a Cairo luxury hotel ends when a guest passes him documents linking the philanthropist arms dealer Richard Roper to a weapons sale — and the woman who trusted him is murdered for it. Recruited by intelligence operative Angela Burr, Pine reinvents himself as a criminal to enter Roper's world: a sunlit Mediterranean empire of yachts and estates where every kindness is leverage and trust is the only currency. Le Carré's novel becomes a six-part duel between Hiddleston's infiltrator and Laurie's monster.",
+    whyWatch: "Because it is the finest le Carré adaptation ever made for television — six episodes without a wasted scene, and Hugh Laurie's career-best performance.",
+    editorialScore: 8.8,
+    verdict: "A perfect limited-series thriller — the gold standard for how to adapt le Carré.",
+    keywords: ["The Night Manager","The Night Manager BBC","le Carré series","Hugh Laurie Roper","best spy series"],
+    palette: ["#5c7a8c","#0a1014","#b8d0dd"],
+    deepDive: [
+          {
+                "heading": "The duel at the center",
+                "paragraphs": [
+                      "The Night Manager is built on a single structural insight: espionage is not action but performance, and the series' true suspense engine is watching Hiddleston's Pine sustain a mask inside rooms where one wrong micro-expression is death. The direction luxuriates in the contrast — Roper's world is gorgeously sunlit, all Balearic villas and linen, because le Carré understood that the worst men do not live in shadows; they live in the best hotels. Laurie's Roper is the great screen villain of the 2010s: magnetic, funny, genuinely charming, and utterly without bottom — a man who sells the weapons that destroy countries while remaining sincerely devoted to his dinner parties.",
+                      "Olivia Colman's Burr is the series' moral spine — a mid-level intelligence officer fighting Whitehall's own collusion as hard as she fights Roper — and her pregnancy, far from incidental, becomes the story's quiet thesis about what is worth protecting. The adaptation is the model of compression done right: le Carré's interiority is converted into behavioral precision, every glance doing the work pages of prose did."
+                ]
+          },
+          {
+                "heading": "Perfection in six parts, honestly caveated",
+                "paragraphs": [
+                      "The series' completeness is its greatest virtue — six episodes, every thread resolved, no franchise appetite. The final movement, in which Pine's cover and Burr's operation simultaneously approach collapse in the Egyptian desert, is thriller architecture of the highest order: the resolution depends not on firepower but on the precise leverage of a corrupted arms deal being unwound by the people it was meant to enrich.",
+                      "The honest caveats are few. Pine's romance with Jed, Roper's mistress, is the adaptation's most conventional element — the one place the series reaches for genre furniture. Some viewers find the middle episodes' tradecraft patience slow; the show demands you invest in procedure. The 2024 announcement of a continuation raises the obvious worry about a perfect thing being reopened. But what exists is self-contained and essentially flawless — the series to hand anyone who asks what television espionage can do at its best, and the answer to the eternal question of how you adapt le Carré: seriously, patiently, and with actors this good."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "succession",
+    image: "/img/titles/succession.jpg",
+    title: "Succession",
+    startYear: 2018,
+    endYear: 2023,
+    status: "ended",
+    creator: "Jesse Armstrong",
+    network: "HBO",
+    seasons: 4,
+    episodes: 39,
+    certificate: "TV-MA",
+    genres: ["drama","comedy"],
+    cast: ["Brian Cox","Jeremy Strong","Sarah Snook","Kieran Culkin","Matthew Macfadyen"],
+    logline: "The aging patriarch of a global media empire refuses to name a successor, turning his children into permanent contestants for a throne that corrodes everyone it touches.",
+    synopsis: "Logan Roy built Waystar Royco into one of the most powerful media companies on earth, and his four children — Kendall, Shiv, Roman, and the semi-exiled Connor — orbit him in various states of hunger, damage, and self-delusion. Across four seasons the question of succession becomes less a business problem than an autopsy of what immense wealth does to a family: every alliance is temporary, every vulnerability is leverage, and love and power are so entangled that the characters can no longer tell them apart.",
+    whyWatch: "Because it is the defining television drama of its era — a Shakespearean tragedy performed as a boardroom farce, written with a density of insult, heartbreak, and behavioral precision that rewards both first viewing and obsessive rewatching.",
+    editorialScore: 9.8,
+    verdict: "The best television series of the modern era — a perfect four-season construction that ended exactly when it should have.",
+    keywords: ["Succession","Succession HBO","Succession ending","best HBO series","Logan Roy"],
+    palette: ["#d4a373","#101418","#e8e0d0"],
+    deepDive: [
+          {
+                "heading": "Tragedy performed as farce",
+                "paragraphs": [
+                      "Succession's structural genius is that it understood the Roys deserved both mockery and mourning, and it never let the audience settle into just one. The comedy is savage — the insult writing is arguably the best in television history, a poetry of contempt honed across the writer's room's British satire pedigree — but the show never forgot that these monsters were children once, and it shows you the bruises at the exact moments you are most enjoying their cruelty. The camera grammar reinforces it: the restless zooms and handheld intrusions make every room feel surveilled, as if power itself were eavesdropping.",
+                      "The series also understood institutional power with a precision no other drama has matched. Waystar's business is never backdrop: the cruises scandal, the shareholder revolts, the GoJo acquisition are dramatized as genuine systems with their own logic, and the children's tragedy is partly that they inherited the appetite for the game without ever being taught its rules — because Logan never intended to teach anyone anything that would make them dangerous."
+                ]
+          },
+          {
+                "heading": "A perfect ending, honestly earned",
+                "paragraphs": [
+                      "The third episode of the final season is the single finest hour of television this century produced — a death staged in real time, with no music-video grandeur, just confusion, denial, and the terrible ordinary logistics of loss — and the finale that followed refused every easy catharsis. Kendall's ending is the only one the show ever had available: he was promised the empire at age seven, and the show's insight is that a promise like that is not ambition but poison. The final image of him, emptied out beside the water, is the entire series in one frame.",
+                      "Honest caveats are few. The first season's early episodes are still finding the tone — the comedy is broader, the cruelty less shaded. Some supporting players (Willa, Kerry) remain instruments rather than people. And the show's relentless psychological realism means it offers almost no one to simply like; viewers who need a rooting interest may find four seasons of exquisite damage exhausting. But as a complete construction — four seasons, thirty-nine episodes, no filler, no decline, ending at the exact apex — Succession stands alone. It is the rare series that makes the rest of the canon look slightly careless."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "ozark",
+    image: "/img/titles/ozark.jpg",
+    title: "Ozark",
+    startYear: 2017,
+    endYear: 2022,
+    status: "ended",
+    creator: "Bill Dubuque and Mark Williams",
+    network: "Netflix",
+    seasons: 4,
+    episodes: 44,
+    certificate: "TV-MA",
+    genres: ["crime","drama","thriller"],
+    cast: ["Jason Bateman","Laura Linney","Julia Garner","Ruth Langmore"],
+    logline: "A financial adviser forced to launder cartel money relocates his family to the Missouri Ozarks, where every solution creates a worse problem.",
+    synopsis: "Marty Byrde's laundering operation for a Mexican cartel collapses in Chicago, and his desperate pitch — wash half a billion dollars in the cash-rich summer economy of the Lake of the Ozarks — drags his wife Wendy and their two children into a criminal enterprise none of them can escape. Across four seasons the Byrdes climb from prey to operators, corrupting or destroying nearly everyone they touch: the local Langmore clan, the Snell heroin empire, the FBI, and ultimately each other.",
+    whyWatch: "For Laura Linney's career-transforming performance and one of the great escalation engines in television — a show that never once lets its characters solve a problem cleanly.",
+    editorialScore: 8.6,
+    verdict: "A relentlessly tense crime machine elevated into something more by Linney and Garner — imperfect at the end, but gripping for four full seasons.",
+    keywords: ["Ozark","Ozark Netflix","Ozark ending explained","Wendy Byrde","best Netflix crime series"],
+    palette: ["#4a7c8c","#0a1218","#9fc5cf"],
+    deepDive: [
+          {
+                "heading": "The escalation engine",
+                "paragraphs": [
+                      "Ozark's formal achievement is structural: no series of the streaming era built a better cause-and-effect machine. Every episode is a chain of desperate improvisations whose consequences arrive two or three episodes later like delayed shrapnel, and the writers almost never cheat — the Byrdes don't escape situations, they convert them into different, more dangerous situations. The cold, desaturated blue-green color grade does more than look distinctive: it renders the Ozarks as a moral aquarium, everyone visible, everyone trapped.",
+                      "The show's deepest subject is marriage as a criminal partnership. Marty and Wendy's relationship — the accountant's caution against the political operative's ambition — becomes the series' true engine, and the power slowly migrating from him to her is dramatized with unusual patience. By the final season the inversion is complete: Wendy is the one with the appetite, and Marty the one doing arithmetic on the cost."
+                ]
+          },
+          {
+                "heading": "Two performances that outgrew the show",
+                "paragraphs": [
+                      "Laura Linney's Wendy Byrde is one of the defining performances of the streaming era — a woman discovering that she is not merely capable of ruthlessness but energized by it, and Linney plays the awakening without a single false note of villainy. Julia Garner's Ruth Langmore, all razored intelligence and inherited fatalism, became the show's moral center almost against its own design; her final-season arc is the only part of the ending that lands with full tragic force.",
+                      "The caveats are real. The series finale is widely and fairly criticized — the last-minute narrative swerve protects the Byrdes at the cost of the show's own logic of consequences, the very thing that made it credible. The middle seasons occasionally repeat their own beats (cartel pressure, casino complication, federal tightening). And the show's unrelenting grimness offers little of the dark humor that leavened Breaking Bad's descent. But for sustained, engineered tension across forty-four episodes, Ozark is Netflix's best crime drama — the rare binge object that was also, most of the time, genuinely good television."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "mindhunter",
+    image: "/img/titles/mindhunter.jpg",
+    title: "Mindhunter",
+    startYear: 2017,
+    endYear: 2019,
+    status: "ended",
+    creator: "Joe Penhall",
+    network: "Netflix",
+    seasons: 2,
+    episodes: 19,
+    certificate: "TV-MA",
+    genres: ["crime","thriller","drama"],
+    cast: ["Jonathan Groff","Holt McCallany","Anna Torv","Cameron Britton"],
+    logline: "Two FBI agents and a psychologist pioneer criminal profiling in the late 1970s by interviewing the serial killers nobody wanted to understand.",
+    synopsis: "In 1977, FBI instructor Holden Ford convinces veteran agent Bill Tench and psychologist Wendy Carr that the bureau's assumptions about motiveless murder are wrong. Their research — extended interviews with incarcerated killers like Ed Kemper, Jerry Brudos, and eventually the BTK investigation — invents the vocabulary of modern profiling while corroding the people doing the inventing. David Fincher directed the pilot and shaped the series' glacial, precise aesthetic across both seasons.",
+    whyWatch: "Because it is the most controlled crime series ever made for streaming — Fincher's craft applied to a subject most shows exploit, treated here with unnerving intellectual seriousness.",
+    editorialScore: 9.1,
+    verdict: "A masterpiece interrupted — two near-perfect seasons that ended too early and remain essential anyway.",
+    keywords: ["Mindhunter","Mindhunter Netflix","Mindhunter season 3","David Fincher series","Ed Kemper Mindhunter"],
+    palette: ["#5c6b5e","#0c100c","#a8b5a0"],
+    deepDive: [
+          {
+                "heading": "The horror of understanding",
+                "paragraphs": [
+                      "Mindhunter's central inversion is what separates it from every serial-killer procedural before or since: the violence is almost entirely off-screen, and the horror lives in the language. The Kemper interviews — long, static, two-handed scenes shot with Fincher's obsessive symmetry — are the most disturbing sequences in modern television precisely because nothing happens in them except a man explaining himself clearly. Cameron Britton's Kemper is not a monster-performance but a terrifying act of reasonableness, and the show's thesis emerges through him: evil is not alien, it is a series of choices, and understanding it does not make you safe from it.",
+                      "Fincher and his directors built the most disciplined visual system in streaming — every frame composed, no camera movement without meaning, a palette of institutional greens and browns that makes even beauty look like evidence. The BTK cold-open interludes, wordless and unexplained for nearly two seasons, remain one of the boldest structural gambles any show has taken."
+                ]
+          },
+          {
+                "heading": "The cost of the work",
+                "paragraphs": [
+                      "The series is equally a study of what proximity to this material does to the studiers. Holden's arc from idealist to something colder is charted through small behavioral erosion; Bill's family absorbs the violence he imports home like secondhand smoke; Wendy's isolation inside the institutional machinery is the show's quietest tragedy. Season two's Atlanta child murders investigation is the most morally serious treatment of the politics of murder television has produced — the show understood that which victims a society chooses to care about is itself a verdict.",
+                      "The honest caveat is the ending that isn't one: season two concludes mid-arc, the BTK thread deliberately unresolved, and Fincher's departure means a third season is almost certainly never coming. Viewers allergic to unfinished business should know that going in. What exists, though, is nineteen episodes with barely a weak hour — and the interviews alone are a permanent contribution to the form. Mindhunter is the rare series whose cancellation feels like an actual cultural loss rather than a business event."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "black-mirror",
+    image: "/img/titles/black-mirror.jpg",
+    title: "Black Mirror",
+    startYear: 2011,
+    status: "ongoing",
+    creator: "Charlie Brooker",
+    network: "Netflix",
+    seasons: 7,
+    episodes: 33,
+    certificate: "TV-MA",
+    genres: ["sci-fi","thriller","drama"],
+    cast: ["Various — anthology","Daniel Kaluuya","Bryce Dallas Howard","Cristin Milioti"],
+    logline: "An anthology of standalone nightmares about technology's collision with human nature — each episode a different future, a different cast, a different way the machines win.",
+    synopsis: "Charlie Brooker's anthology examines what happens when technology amplifies rather than replaces human weakness: social ratings that formalize cruelty, memories that can be replayed and weaponized, digital copies of consciousness that can be enslaved, entertainment systems that consume their audiences. Episodes range from intimate one-room horror to feature-length science fiction, united by a single question — not what the technology does, but what we will use it to do to each other.",
+    whyWatch: "Because its best episodes are permanent cultural reference points — and because nothing else on television so reliably turns the device in your hand into the subject of the story.",
+    editorialScore: 8.7,
+    verdict: "Uneven as anthologies always are, but at its peak — National Anthem, White Christmas, San Junipero, USS Callister — the defining technology fiction of the century.",
+    keywords: ["Black Mirror","Black Mirror episodes ranked","best Black Mirror episodes","Black Mirror Netflix"],
+    palette: ["#8c9bab","#0a0d12","#d6e4f0"],
+    deepDive: [
+          {
+                "heading": "The anthology as cultural prophecy",
+                "paragraphs": [
+                      "Black Mirror's real subject was never technology — it is the speed at which humans adapt their cruelty and their vanity to new tools. The premiere episode, a prime minister blackmailed into an unthinkable broadcast, announced the thesis: the future will not be imposed on us; we will scroll it into existence. Fifteen years later, episodes like Nosedive (social credit as pastel tyranny) and Fifteen Million Merits (resistance metabolized into content) read less like speculation than documentary with the names changed.",
+                      "The anthology form is the show's engine and its insurance policy. Each episode can commit fully to a single premise — take it further than a serialized drama could survive — and the failures don't compound. It also means the show can move across registers: the tender afterlife romance of San Junipero, the feature-length interactivity of Bandersnatch, the Star Trek deconstruction of USS Callister share a banner but almost nothing else."
+                ]
+          },
+          {
+                "heading": "Honest accounting of a variable canon",
+                "paragraphs": [
+                      "The ranking debate is the point of the show, but the honest distribution matters for newcomers. The essential tier: The National Anthem, The Entire History of You, White Christmas, San Junipero, USS Callister, and the first season's entire run. The Netflix era is more variable — for every USS Callister there is an episode that mistakes a twist for a thesis — and the later seasons occasionally repeat premises the show already executed better. The technology-anxiety formula became familiar enough that the show began parodying itself, not always intentionally.",
+                      "The viewing advice is simple: this is the one series where cherry-picking is the correct strategy, and the ensemble nature means there is no continuity cost. Start with White Christmas for the show at maximum density, San Junipero for proof it can break your heart instead of just chilling it, and The Entire History of You for the purest statement of the thesis — the device is never the villain; the memory was always the weapon."
+                ]
+          }
+    ],
+  },
+  {
+    slug: "the-expanse",
+    image: "/img/titles/the-expanse.jpg",
+    title: "The Expanse",
+    startYear: 2015,
+    endYear: 2022,
+    status: "ended",
+    creator: "Mark Fergus and Hawk Ostby",
+    network: "Prime Video",
+    seasons: 6,
+    episodes: 62,
+    certificate: "TV-14",
+    genres: ["sci-fi","drama","thriller"],
+    cast: ["Steven Strait","Dominique Tipper","Wes Chatham","Shohreh Aghdashloo"],
+    logline: "Two centuries from now, a missing woman and a conspiracy pull a ship's crew, a detective, and a diplomat into the cold war between Earth, Mars, and the Belt — until something older than humanity changes the terms.",
+    synopsis: "Humanity has colonized the solar system without escaping itself: Earth and Mars maintain a paranoid peace while the exploited Belt suffocates between them. When the Canterbury's destruction and the disappearance of Julie Mao entangle the crew of the Rocinante with detective Miller and UN undersecretary Avasarala, they uncover the protomolecule — an alien technology that rewrites every assumption. Across six seasons the series builds from noir mystery to system-wide war to something stranger, with physics treated as a character rather than an inconvenience.",
+    whyWatch: "Because it is the most rigorously constructed science fiction television ever made — the rare space epic where politics, physics, and people all obey consistent rules.",
+    editorialScore: 9,
+    verdict: "The hard science fiction epic the genre spent decades waiting for — rescued by its fans once, and worth every rescue.",
+    keywords: ["The Expanse","The Expanse Prime Video","best sci-fi series","The Expanse books","Rocinante"],
+    palette: ["#7c94a8","#050a10","#c8dcf0"],
+    deepDive: [
+          {
+                "heading": "Physics as a character",
+                "paragraphs": [
+                      "The Expanse's foundational commitment is consequentialism applied to everything. Space travel obeys thrust, mass, and time; wounds in vacuum kill the way vacuum actually kills; a railgun round arrives before you hear the gun. This rigor is not pedantry — it is the source of the show's tension, because audiences can trust that problems cannot be solved by narrative convenience. When the Rocinante survives an engagement, it survives for reasons the show has taught you to verify.",
+                      "The same rigor governs the politics. The Belt is not a metaphor but a fully imagined colonial economy — water, air, and labor extracted upward, language and identity forming in the margins — and the series' great political insight is that liberation movements fracture under the weight of their own justice. The Belter factions are the most sophisticated treatment of insurgency in genre television since Battlestar Galactica."
+                ]
+          },
+          {
+                "heading": "The long build, honestly assessed",
+                "paragraphs": [
+                      "The show's human core accretes slowly and then permanently. The Rocinante's crew — Holden's idealism curdling into leadership, Naomi carrying the Belt's trauma in her spine, Amos as the show's strange moral instrument, Alex holding the whole found-family together — becomes one of television's great ensembles almost invisibly. And Shohreh Aghdashloo's Avasarala, weaving profanity and statecraft into a single instrument, is simply one of the best characters the genre has produced.",
+                      "Honest caveats: the first four episodes are notoriously slow, worldbuilding-forward, and the reason many viewers bounce off — the standard advice (persist through episode four, where the show's spine snaps into focus) is correct. Season five narrows to a disaster-thriller register some find a step down from the system's-expanse peak of seasons three and four. And the final season, compressed to six episodes, resolves the immediate war while deliberately leaving the deepest alien mystery to the books — an ending that is honest about its own incompleteness. But the middle of this series — seasons two through four — is as good as science fiction television gets, full stop."
+                ]
+          }
+    ],
+  },
+  {
     slug: "dune-prophecy",
     image: "/img/titles/dune-prophecy.jpg",
     title: "Dune: Prophecy",

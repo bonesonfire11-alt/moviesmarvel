@@ -86,6 +86,16 @@ const genreVisuals = {
 const STYLE = "Original cinematic editorial key art, photorealistic but slightly painterly, dramatic practical lighting, premium magazine cover quality, wide 16:9 composition, center-weighted environment or object, atmospheric depth, clean darker negative space across the lower third for a title overlay. Environment and objects only: absolutely no people, faces, bodies, humanoid silhouettes, characters, creatures, or actor likenesses. Absolutely no readable text, letters, numbers, logos, posters, billboards, signs, copyrighted character designs, franchise iconography, costumes, or objects uniquely associated with an existing franchise. Do not imitate a specific film poster.";
 
 const promptOverrides = {
+  succession: "Empty corporate boardroom at dusk high above a city, long polished table reflecting cold window light, single leather chair at the head, power and emptiness, no people",
+  ozark: "Still dark lake water at dawn surrounded by wooded hills, a lone empty dock, blue-green cold palette, ominous rural stillness, no buildings with signage",
+  mindhunter: "Empty institutional interrogation room with a plain table and two chairs, cold green fluorescent light, cigarette smoke haze in still air, 1970s government interior, no people",
+  "black-mirror": "Dark empty room lit only by the cold glow of a large blank screen, faint static light reflections on walls, technological unease, minimalist composition",
+  "the-expanse": "Vast asteroid belt vista with a single small spacecraft silhouetted against a distant sun, cold blue-black space, industrial science fiction scale, no readable markings",
+  "the-queens-gambit": "Chess pieces on a board in dramatic low window light, 1960s interior bokeh, single white queen piece in focus, cold war elegance, shallow depth of field",
+  "the-witcher": "Misty medieval forest path at dawn with twisted ancient trees, distant ruined stone keep, monster-haunted atmosphere, cold silver light through fog, empty path",
+  dexter: "Open dark ocean water at night with a distant tiny city glow on the horizon, humid tropical atmosphere, single empty small boat wake trailing across black water, moonless noir mood, no buildings close",
+  narcos: "Colombian hillside estate overlooking a city valley at dusk, tropical haze, distant city lights, 1980s excess and danger implied through scale, empty terrace",
+  "the-night-manager": "Luxury Mediterranean villa terrace at golden hour overlooking the sea, empty infinity pool, quiet menace beneath beauty, elegant spy-thriller atmosphere",
   "top-gun-maverick": "Cinematic aviation atmosphere above clouds at golden hour, distant jets as tiny abstract silhouettes, vast sky, speed implied through cloud movement, mentoring and legacy mood, no cockpit detail",
   "breaking-bad": "Empty southwestern desert landscape at dusk under a green-amber storm sky, distant mesas, lonely roadside atmosphere, moral tension, cinematic restraint",
   "the-wire": "Empty American rowhouse street at dusk with wet pavement, distant port cranes, cold sodium light, institutional urban atmosphere, no readable signs",

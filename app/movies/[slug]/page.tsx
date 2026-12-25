@@ -19,8 +19,11 @@ import { getMovie, movies } from "@/data/movies";
 import { getMovieGuidance, getMovieWatchOrderComplexity, watchOrderComplexityLabels } from "@/data/viewing-guidance";
 import { getVersusForEntity } from "@/data/versus";
 import { formatRuntime, getArticlesForMovie, getFranchisesForMovie, getMovies, getSeries } from "@/lib/content";
+import { getRatingAggregate } from "@/lib/ratings-db";
 import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
+
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return movies.map((movie) => ({ slug: movie.slug }));
@@ -73,7 +76,19 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
     ? curatedSimilar.slice(0, 4)
     : getMovies().filter((candidate) => candidate.slug !== movie.slug && candidate.genres.some((genre) => movie.genres.includes(genre))).slice(0, 4);
   const crossTypeSeries = getSeries().filter((candidate) => candidate.genres.some((genre) => movie.genres.includes(genre))).sort((a, b) => b.editorialScore - a.editorialScore).slice(0, 4);
+  const ratingAggregate = await getRatingAggregate("movie", movie.slug);
   const movieJsonLd = {
+    ...(ratingAggregate && ratingAggregate.count >= 5
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: ratingAggregate.average,
+            ratingCount: ratingAggregate.count,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        }
+      : {}),
     "@context": "https://schema.org",
     "@type": "Movie",
     name: movie.title,
