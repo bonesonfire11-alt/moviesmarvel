@@ -1,5 +1,7 @@
 import Link from "next/link";
 import type { PlatformPick } from "@/data/platforms";
+import { getMovie } from "@/data/movies";
+import { getSeries } from "@/data/series";
 import { EditorialArt } from "./editorial-art";
 
 export function PlatformPickCard({
@@ -12,10 +14,17 @@ export function PlatformPickCard({
   palette: [string, string, string] | string[];
 }) {
   const href = pick.entitySlug ? `/${pick.entityType === "movie" ? "movies" : "series"}/${pick.entitySlug}` : null;
+  const entity = pick.entitySlug
+    ? pick.entityType === "movie"
+      ? getMovie(pick.entitySlug)
+      : getSeries(pick.entitySlug)
+    : undefined;
+  const entityImage = entity?.image;
+  const entityPalette = entity?.palette;
   const inner = (
     <div className="group flex h-full flex-col overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] transition duration-300 hover:-translate-y-1 hover:border-amber-300/40 hover:bg-white/[0.065]">
       <div className="relative aspect-[16/10] border-b border-white/10">
-        <EditorialArt title={pick.title} eyebrow={`${pick.year}`} palette={palette} compact />
+        <EditorialArt title={pick.title} eyebrow={`${pick.year}`} palette={entityPalette ?? palette} image={entityImage} compact />
         {pick.trending && (
           <span className="absolute right-2.5 top-2.5 z-10 rounded-full bg-amber-400/90 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-zinc-950">
             trending
