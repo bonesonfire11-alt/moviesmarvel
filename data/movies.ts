@@ -448,146 +448,147 @@ export const movies: Movie[] = [
     palette: ["#dc2626", "#111827", "#38bdf8"],
   },
 {
-  "slug": "inception",
-  "image": "/img/titles/inception.jpg",
-  "title": "Inception",
-  "year": 2010,
-  "director": "Christopher Nolan",
-  "cast": [
+  slug: "inception",
+  image: "/img/titles/inception.jpg",
+  title: "Inception",
+  year: 2010,
+  director: "Christopher Nolan",
+  cast: [
     "Leonardo DiCaprio",
     "Joseph Gordon-Levitt",
     "Elliot Page",
     "Tom Hardy"
   ],
-  "runtimeMinutes": 148,
-  "certificate": "PG-13",
-  "genres": [
+  runtimeMinutes: 148,
+  certificate: "PG-13",
+  genres: [
     "sci-fi",
     "action",
     "thriller"
   ],
-  "logline": "A dream-infiltrating thief accepts one last impossible job: plant an idea inside a corporate heir's mind without being caught by his own guilt.",
-  "synopsis": "Dom Cobb leads a team that enters shared dreams to steal secrets, but Saito's offer of a return home requires the far riskier act of inception. The mission descends through layered dream worlds while Cobb's memories of Mal threaten the architecture, the schedule, and the distinction between emotional truth and constructed reality.",
-  "whyWatch": "Inception remains a rare mainstream blockbuster that treats audience attention as part of the spectacle: practical-feeling action, editorial precision, Hans Zimmer's sound design, and a genuinely durable ending argument all reinforce one another.",
-  "editorialScore": 8.8,
-  "verdict": "Over-explanatory in places, but still a brilliantly engineered dream heist whose emotional ending is richer than its reputation as a simple puzzle.",
-  "keywords": [
+  logline: "A dream-infiltrating thief accepts one last impossible job: plant an idea inside a corporate heir's mind without being caught by his own guilt.",
+  synopsis: "Dom Cobb leads a team that enters shared dreams to steal secrets, but Saito's offer of a return home requires the far riskier act of inception. The mission descends through layered dream worlds while Cobb's memories of Mal threaten the architecture, the schedule, and the distinction between emotional truth and constructed reality.",
+  whyWatch: "Inception remains a rare mainstream blockbuster that treats audience attention as part of the spectacle: practical-feeling action, editorial precision, Hans Zimmer's sound design, and a genuinely durable ending argument all reinforce one another.",
+  editorialScore: 8.8,
+  verdict: "Over-explanatory in places, but still a brilliantly engineered dream heist whose emotional ending is richer than its reputation as a simple puzzle.",
+  keywords: [
     "Inception ending explained",
     "Inception review",
     "Christopher Nolan",
     "dream heist movie"
   ],
-  "palette": [
+  palette: [
     "#38bdf8",
     "#020617",
     "#fbbf24"
   ]
 },
 {
-  "slug": "the-prestige",
-  "image": "/img/titles/the-prestige.jpg",
-  "title": "The Prestige",
-  "year": 2006,
-  "director": "Christopher Nolan",
-  "cast": [
+  slug: "the-prestige",
+  image: "/img/titles/the-prestige.jpg",
+  title: "The Prestige",
+  year: 2006,
+  director: "Christopher Nolan",
+  cast: [
     "Hugh Jackman",
     "Christian Bale",
     "Michael Caine",
     "Scarlett Johansson"
   ],
-  "runtimeMinutes": 130,
-  "certificate": "PG-13",
-  "genres": [
+  runtimeMinutes: 130,
+  certificate: "PG-13",
+  genres: [
     "thriller",
     "drama",
     "sci-fi"
   ],
-  "logline": "Two rival Victorian magicians turn a teleportation illusion into a lifelong contest of secrecy, sabotage, and self-destruction.",
-  "synopsis": "Robert Angier and Alfred Borden begin as ambitious young magicians, but a fatal onstage accident turns professional competition into obsession. Christopher Nolan's adaptation of Christopher Priest's novel moves through diaries, disguises, sabotage, and nested revelations as each man becomes willing to destroy ordinary life in pursuit of the better trick.",
-  "whyWatch": "The Prestige rewards close attention because every apparently inconsistent gesture is part of a larger design. Its ending is memorable, but the deeper pleasure is seeing how the film uses stage magic to examine identity, class resentment, grief, and the cost of turning wonder into a competition.",
-  "editorialScore": 8.7,
-  "verdict": "A meticulous, unsettling puzzle drama whose twin revelations are less important than what they expose about obsession.",
-  "keywords": [
+  logline: "Two rival Victorian magicians turn a teleportation illusion into a lifelong contest of secrecy, sabotage, and self-destruction.",
+  synopsis: "Robert Angier and Alfred Borden begin as ambitious young magicians, but a fatal onstage accident turns professional competition into obsession. Christopher Nolan's adaptation of Christopher Priest's novel moves through diaries, disguises, sabotage, and nested revelations as each man becomes willing to destroy ordinary life in pursuit of the better trick.",
+  whyWatch: "The Prestige rewards close attention because every apparently inconsistent gesture is part of a larger design. Its ending is memorable, but the deeper pleasure is seeing how the film uses stage magic to examine identity, class resentment, grief, and the cost of turning wonder into a competition.",
+  editorialScore: 8.7,
+  verdict: "A meticulous, unsettling puzzle drama whose twin revelations are less important than what they expose about obsession.",
+  keywords: [
     "The Prestige",
     "The Prestige ending explained",
     "Christopher Nolan",
     "Hugh Jackman Christian Bale"
   ],
-  "palette": [
+  palette: [
     "#f59e0b",
     "#111827",
     "#67e8f9"
   ]
 },
 {
-  "slug": "mission-impossible-the-final-reckoning",
-  "image": "/img/titles/mission-impossible-the-final-reckoning.jpg",
-  "title": "Mission: Impossible — The Final Reckoning",
-  "year": 2025,
-  "director": "Christopher McQuarrie",
-  "cast": [
+  slug: "mission-impossible-the-final-reckoning",
+  image: "/img/titles/mission-impossible-the-final-reckoning.jpg",
+  title: "Mission: Impossible — The Final Reckoning",
+  year: 2025,
+  director: "Christopher McQuarrie",
+  cast: [
     "Tom Cruise",
     "Hayley Atwell",
     "Ving Rhames",
     "Simon Pegg"
   ],
-  "runtimeMinutes": 169,
-  "certificate": "PG-13",
-  "genres": [
+  runtimeMinutes: 169,
+  certificate: "PG-13",
+  genres: [
     "action",
     "thriller",
     "adventure"
   ],
-  "franchise": "Mission: Impossible",
-  "logline": "Ethan Hunt and the IMF race to stop the Entity before the rogue artificial intelligence pushes the world toward catastrophe.",
-  "synopsis": "Continuing directly from Dead Reckoning, the eighth Mission: Impossible film follows Ethan Hunt and his team as governments, Gabriel, and the rogue AI known as the Entity converge on the secrets inside a sunken Russian submarine. The story turns Ethan's long history of sacrifices and impossible choices into the emotional frame for a final large-scale mission.",
-  "whyWatch": "The film's best sequences deliver the franchise's signature practical-action tension on an enormous scale, while its direct connection to the earlier films makes it most rewarding for viewers who understand what Ethan's choices have cost.",
-  "editorialScore": 7.6,
-  "verdict": "A long, exposition-heavy but often spectacular culmination that works best when physical action speaks louder than franchise mythology.",
-  "keywords": [
+  franchise: "Mission: Impossible",
+  logline: "Ethan Hunt and the IMF race to stop the Entity before the rogue artificial intelligence pushes the world toward catastrophe.",
+  synopsis: "Continuing directly from Dead Reckoning, the eighth Mission: Impossible film follows Ethan Hunt and his team as governments, Gabriel, and the rogue AI known as the Entity converge on the secrets inside a sunken Russian submarine. The story turns Ethan's long history of sacrifices and impossible choices into the emotional frame for a final large-scale mission.",
+  whyWatch: "The film's best sequences deliver the franchise's signature practical-action tension on an enormous scale, while its direct connection to the earlier films makes it most rewarding for viewers who understand what Ethan's choices have cost.",
+  editorialScore: 7.6,
+  verdict: "A long, exposition-heavy but often spectacular culmination that works best when physical action speaks louder than franchise mythology.",
+  keywords: [
     "Mission Impossible The Final Reckoning",
     "Mission Impossible 8",
     "Tom Cruise",
     "Mission Impossible watch order"
   ],
-  "palette": [
+  palette: [
     "#dc2626",
     "#111827",
     "#38bdf8"
   ]
 },
   {
-    "slug": "jumanji-open-world",
-    "title": "Jumanji: Open World",
-    "year": 2026,
-    "director": "Jake Kasdan",
-    "cast": [
+    slug: "jumanji-open-world",
+    image: "/img/titles/jumanji-open-world.jpg",
+    title: "Jumanji: Open World",
+    year: 2026,
+    director: "Jake Kasdan",
+    cast: [
       "Dwayne Johnson",
       "Jack Black",
       "Kevin Hart",
       "Karen Gillan"
     ],
-    "runtimeMinutes": 126,
-    "certificate": "PG-13",
-    "genres": [
+    runtimeMinutes: 126,
+    certificate: "PG-13",
+    genres: [
       "adventure",
       "comedy",
       "fantasy",
       "action"
     ],
-    "franchise": "Jumanji",
-    "logline": "Jumanji breaks out of its console and into the real world, with the avatars loose in demo mode and the jungle's creatures loose in our streets.",
-    "synopsis": "The fifth and final Jumanji film picks up after The Next Level when a heater repair man accidentally triggers the console containing the Jumanji video game. This time the game doesn't pull anyone in — it breaks out. Bravestone, Oberon, Mouse and Ruby roam the real world stuck in demo mode, glitching into the wrong voices and abilities, while the jungle's animals spill into town.",
-    "whyWatch": "The final chapter of the trilogy inverts the premise: instead of players trapped in the game, the game is trapped in reality — and the Johnson-Black-Hart-Gillan comedy engine gets one last, biggest stage.",
-    "editorialScore": 7.2,
-    "verdict": "A big-hearted Christmas crowd-pleaser that closes the modern trilogy with its most chaotic premise — best experienced with a full theater.",
-    "keywords": [
+    franchise: "Jumanji",
+    logline: "Jumanji breaks out of its console and into the real world, with the avatars loose in demo mode and the jungle's creatures loose in our streets.",
+    synopsis: "The fifth and final Jumanji film picks up after The Next Level when a heater repair man accidentally triggers the console containing the Jumanji video game. This time the game doesn't pull anyone in — it breaks out. Bravestone, Oberon, Mouse and Ruby roam the real world stuck in demo mode, glitching into the wrong voices and abilities, while the jungle's animals spill into town.",
+    whyWatch: "The final chapter of the trilogy inverts the premise: instead of players trapped in the game, the game is trapped in reality — and the Johnson-Black-Hart-Gillan comedy engine gets one last, biggest stage.",
+    editorialScore: 7.2,
+    verdict: "A big-hearted Christmas crowd-pleaser that closes the modern trilogy with its most chaotic premise — best experienced with a full theater.",
+    keywords: [
       "Jumanji Open World",
       "Jumanji 2026",
       "final Jumanji movie",
       "Christmas 2026 movies"
     ],
-    "palette": [
+    palette: [
       "#166534",
       "#1c1917",
       "#fbbf24"
@@ -595,6 +596,7 @@ export const movies: Movie[] = [
   },
   {
     slug: "kpop-demon-hunters",
+    image: "/img/titles/kpop-demon-hunters.jpg",
     title: "KPop Demon Hunters",
     year: 2025,
     director: "Maggie Kang and Chris Appelhans",

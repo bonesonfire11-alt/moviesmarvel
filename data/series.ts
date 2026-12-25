@@ -351,6 +351,7 @@ export const series: Series[] = [
   },
   {
     slug: "wednesday",
+    image: "/img/titles/wednesday.jpg",
     title: "Wednesday",
     startYear: 2022,
     status: "ongoing",
@@ -370,6 +371,7 @@ export const series: Series[] = [
   },
   {
     slug: "squid-game",
+    image: "/img/titles/squid-game.jpg",
     title: "Squid Game",
     startYear: 2021,
     endYear: 2025,
@@ -390,6 +392,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-crown",
+    image: "/img/titles/the-crown.jpg",
     title: "The Crown",
     startYear: 2016,
     endYear: 2023,
@@ -410,6 +413,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-boys",
+    image: "/img/titles/the-boys.jpg",
     title: "The Boys",
     startYear: 2019,
     status: "ongoing",
@@ -429,6 +433,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-rings-of-power",
+    image: "/img/titles/the-rings-of-power.jpg",
     title: "The Lord of the Rings: The Rings of Power",
     startYear: 2022,
     status: "ongoing",
@@ -448,6 +453,7 @@ export const series: Series[] = [
   },
   {
     slug: "reacher",
+    image: "/img/titles/reacher.jpg",
     title: "Reacher",
     startYear: 2022,
     status: "ongoing",
@@ -467,6 +473,7 @@ export const series: Series[] = [
   },
   {
     slug: "fallout",
+    image: "/img/titles/fallout.jpg",
     title: "Fallout",
     startYear: 2024,
     status: "ongoing",
@@ -486,6 +493,7 @@ export const series: Series[] = [
   },
   {
     slug: "blade-runner-2099",
+    image: "/img/titles/blade-runner-2099.jpg",
     title: "Blade Runner 2099",
     startYear: 2026,
     status: "limited",
@@ -505,6 +513,7 @@ export const series: Series[] = [
   },
   {
     slug: "invincible",
+    image: "/img/titles/invincible.jpg",
     title: "Invincible",
     startYear: 2021,
     status: "ongoing",
@@ -524,6 +533,7 @@ export const series: Series[] = [
   },
   {
     slug: "tulsa-king",
+    image: "/img/titles/tulsa-king.jpg",
     title: "Tulsa King",
     startYear: 2022,
     status: "ongoing",
@@ -543,6 +553,7 @@ export const series: Series[] = [
   },
   {
     slug: "1923",
+    image: "/img/titles/1923.jpg",
     title: "1923",
     startYear: 2022,
     endYear: 2025,
@@ -563,6 +574,7 @@ export const series: Series[] = [
   },
   {
     slug: "landman",
+    image: "/img/titles/landman.jpg",
     title: "Landman",
     startYear: 2024,
     status: "ongoing",
@@ -582,6 +594,7 @@ export const series: Series[] = [
   },
   {
     slug: "star-trek-strange-new-worlds",
+    image: "/img/titles/star-trek-strange-new-worlds.jpg",
     title: "Star Trek: Strange New Worlds",
     startYear: 2022,
     status: "ongoing",
@@ -601,6 +614,7 @@ export const series: Series[] = [
   },
   {
     slug: "yellowjackets",
+    image: "/img/titles/yellowjackets.jpg",
     title: "Yellowjackets",
     startYear: 2021,
     status: "ongoing",
@@ -620,6 +634,7 @@ export const series: Series[] = [
   },
   {
     slug: "special-ops-lioness",
+    image: "/img/titles/special-ops-lioness.jpg",
     title: "Special Ops: Lioness",
     startYear: 2023,
     status: "ongoing",
@@ -639,6 +654,7 @@ export const series: Series[] = [
   },
   {
     slug: "severance",
+    image: "/img/titles/severance.jpg",
     title: "Severance",
     startYear: 2022,
     status: "ongoing",
@@ -658,6 +674,7 @@ export const series: Series[] = [
   },
   {
     slug: "ted-lasso",
+    image: "/img/titles/ted-lasso.jpg",
     title: "Ted Lasso",
     startYear: 2020,
     status: "ongoing",
@@ -677,6 +694,7 @@ export const series: Series[] = [
   },
   {
     slug: "slow-horses",
+    image: "/img/titles/slow-horses.jpg",
     title: "Slow Horses",
     startYear: 2022,
     status: "ongoing",
@@ -696,6 +714,7 @@ export const series: Series[] = [
   },
   {
     slug: "silo",
+    image: "/img/titles/silo.jpg",
     title: "Silo",
     startYear: 2023,
     status: "ongoing",
@@ -715,6 +734,7 @@ export const series: Series[] = [
   },
   {
     slug: "for-all-mankind",
+    image: "/img/titles/for-all-mankind.jpg",
     title: "For All Mankind",
     startYear: 2019,
     status: "ongoing",
@@ -734,6 +754,7 @@ export const series: Series[] = [
   },
   {
     slug: "shrinking",
+    image: "/img/titles/shrinking.jpg",
     title: "Shrinking",
     startYear: 2023,
     status: "ongoing",
@@ -753,6 +774,7 @@ export const series: Series[] = [
   },
   {
     slug: "andor",
+    image: "/img/titles/andor.jpg",
     title: "Andor",
     startYear: 2022,
     endYear: 2025,
@@ -773,6 +795,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-mandalorian",
+    image: "/img/titles/the-mandalorian.jpg",
     title: "The Mandalorian",
     startYear: 2019,
     status: "ongoing",
@@ -792,6 +815,7 @@ export const series: Series[] = [
   },
   {
     slug: "the-bear",
+    image: "/img/titles/the-bear.jpg",
     title: "The Bear",
     startYear: 2022,
     status: "ongoing",
@@ -811,6 +835,7 @@ export const series: Series[] = [
   },
   {
     slug: "shogun",
+    image: "/img/titles/shogun.jpg",
     title: "Shogun",
     startYear: 2024,
     status: "limited",
@@ -830,6 +855,7 @@ export const series: Series[] = [
   },
   {
     slug: "loki",
+    image: "/img/titles/loki.jpg",
     title: "Loki",
     startYear: 2021,
     endYear: 2023,
@@ -850,6 +876,7 @@ export const series: Series[] = [
   },
   {
     slug: "special-ops",
+    image: "/img/titles/special-ops.jpg",
     title: "Special Ops",
     startYear: 2020,
     status: "ongoing",
@@ -869,6 +896,7 @@ export const series: Series[] = [
   },
   {
     slug: "aarya",
+    image: "/img/titles/aarya.jpg",
     title: "Aarya",
     startYear: 2020,
     endYear: 2024,
@@ -889,6 +917,7 @@ export const series: Series[] = [
   },
   {
     slug: "criminal-justice",
+    image: "/img/titles/criminal-justice.jpg",
     title: "Criminal Justice",
     startYear: 2019,
     status: "ongoing",

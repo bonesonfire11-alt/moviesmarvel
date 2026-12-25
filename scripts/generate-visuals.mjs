@@ -105,6 +105,37 @@ const promptOverrides = {
   "widows-bay": "Misty coastal harbor at dusk, empty boats, dark water, weathered houses and distant lighthouse glow, small-town mystery atmosphere, no people",
   "the-shawshank-redemption": "Empty stone prison yard at dawn beyond a high wall, faint warm light breaking through cold mist, institutional architecture, hope implied through open sky, no prisoners or guards",
   fatherland: "Empty alternate-history government archive at night, rows of files and a large closed door, cold institutional light, conspiracy and authoritarian atmosphere, no readable documents",
+  "jumanji-open-world": "Dense mysterious jungle temple clearing, shafts of golden light through vines, ancient stone forms half-swallowed by roots, adventure atmosphere, dangerous scale, completely empty environment",
+  "kpop-demon-hunters": "Aerial view of a massive nighttime concert crowd rendered purely as abstract bokeh of magenta and cyan light, beams of colored light cutting atmospheric haze above, no stage, pure light and atmosphere",
+  wednesday: "Gothic academy courtyard in thick fog at dawn, wrought iron gates, twisted bare trees, distant stone spires, moody gothic atmosphere, completely empty, no people",
+  "squid-game": "Vast empty maze of painted concrete stairways in faded pastel tones, surreal geometric scale, dreamlike atmosphere, bare walls completely free of doors or markings, unsettling stillness",
+  "the-crown": "Empty grand palace corridor at dawn, gilded ceiling fading into shadow, long light across marble floor, quiet regal atmosphere weighted with duty, no people, no portraits, no crests",
+  "the-boys": "Single monolithic glass corporate tower at night under storm clouds, unbranded dark facade reflecting lightning, surrounded only by low dark rooftops, ominous scale, rain beginning to fall",
+  "the-rings-of-power": "Mythic elven valley at golden hour, ancient white architecture among waterfalls, completely uninhabited empty structures, forge-glow distant in the trees, high-fantasy scale and craft",
+  "reacher": "Empty small-town American crossroads at dusk seen from the middle of the road, vast plains sky dominating the frame, rain-washed pavement reflecting the sky, distant low rooftops as pure silhouettes, drifter atmosphere",
+  fallout: "Sun-scorched desert highway with rusted rounded retro-futuristic cars half-buried in sand, faded atomic-age optimism decaying under teal and amber sky, empty wasteland, no people, no signage",
+  "blade-runner-2099": "Extreme close view through rain-streaked glass at night, pure out-of-focus bokeh of cyan and amber city lights beyond the droplets, completely abstract composition, no structures, atmospheric noir abstraction",
+  invincible: "Vast dramatic dusk skyscape above a quiet suburb, converging contrails high in colored light, heroic scale implied entirely through sky and atmosphere, no people, no figures",
+  "tulsa-king": "Vast Oklahoma plains sky at golden hour above low distant art-deco rooftops seen from far away, western-modern atmosphere, emphasis on sky and light, empty streets below",
+  "1923": "Vast Montana ranch plain in hard winter light, lone fence line receding toward massive mountains, harsh frontier atmosphere, cold wind implied in the grass, no people, no animals",
+  landman: "West Texas oilfield at dusk, pumpjack silhouettes against a burning orange sky, industrial mesquite scrubland, boom-town tension, no people, no signage",
+  "star-trek-strange-new-worlds": "Alien planet wilderness under a pastel sky with two small moons, strange rock spires in colored mist, sense of wonder and first contact, completely unexplored, no people, no structures",
+  yellowjackets: "Dense snowbound pine forest in fading light, ominous stillness between the trees, distant mountain wall, survival atmosphere, deep cold, no people, no symbols",
+  "special-ops-lioness": "Arid borderland at dusk, distant compound lights beyond empty ground, tense covert atmosphere, dust in the fading light, no people, no signage",
+  severance: "Endless empty office corridor with green carpet and fluorescent light panels, unsettling corporate symmetry receding to a vanishing point, clinical sterile atmosphere, no people, no signage",
+  "ted-lasso": "Empty grass football pitch at dawn seen from low ground level, dew on the grass blades, goalpost silhouette against misty golden light, open sky, distant blurred stands",
+  "slow-horses": "Dingy London backstreet at dusk, rain-wet pavement reflecting one dim streetlamp, faded townhouse row with peeling paint, espionage-noir atmosphere, no people, no signage",
+  silo: "Massive underground concrete spiral stairwell descending into darkness, industrial pipes along curved walls, single practical lights receding downward, buried-world atmosphere, no people",
+  "for-all-mankind": "Stark lunar surface horizon with low sun glare, pristine untouched regolith plain stretching to black sky, completely empty landscape, profound isolation, nothing planted or built",
+  shrinking: "Empty sunlit therapist office with two armchairs facing each other across a worn rug, warm afternoon window light, plants in the corner, no people, no readable items, no papers",
+  andor: "Oppressive brutalist concrete interior, cold symmetrical geometry repeating into darkness, dystopian institutional scale, thin shafts of white light, no people, no signage",
+  "the-mandalorian": "Desert canyon frontier outpost at dusk, weathered stone and scrap-metal structures under amber sky, space-western atmosphere, dust in the light, no people, no creatures, no signage",
+  "the-bear": "Empty professional kitchen long after service, stainless steel surfaces under a single hanging light, steam still in the air, exhausted perfectionist atmosphere, no people, no readable labels or tickets",
+  shogun: "Feudal Japanese castle keep rising above a misty harbor at dawn, layered wooden watchtowers, atmosphere of patience and power, completely still water, no people, no banners",
+  loki: "Endless retro-futurist bureaucratic hall in amber light, mid-century institutional surrealism, endless filing shelves receding, time-worn grandeur, no people, no readable documents or signage",
+  "special-ops": "Dense old-Delhi rooftop maze at dusk, tangled wires across weathered walls, distant domes dissolving in orange haze, surveillance-thriller atmosphere, no people, no signage",
+  aarya: "Rajasthani haveli courtyard at dusk, ornate sandstone arches falling into shadow, family-dynasty tension under a burning desert sky, no people",
+  "criminal-justice": "Worn empty wooden benches in a dim old waiting hall, single beam of monsoon light slanting from a high window onto the floor, dust in the light, peeling paint texture in shadow, patient procedural atmosphere, close framing on the benches",
   "better-call-saul": "Empty desert strip-mall exterior at night with one small office glowing, distant neon color haze, moral tension and legal-noir atmosphere, absolutely no readable signage",
 };
 
@@ -146,8 +177,9 @@ function addImageField(dataPath, slug) {
   const objectEnd = text.indexOf(`${newline}  },`, objectStart);
   const objectText = text.slice(objectStart, objectEnd);
   if (objectText.includes("image:")) return false;
-  const marker = `slug: "${slug}",${newline}`;
-  text = text.replace(marker, `${marker}${imageLine}${newline}`);
+  const markerRe = new RegExp(`slug: \"${slug}\",?
+`);
+  text = text.replace(markerRe, (m) => `${m}    image: \"/img/titles/${slug}.jpg\",${newline}`);
   fs.writeFileSync(dataPath, text);
   return true;
 }
