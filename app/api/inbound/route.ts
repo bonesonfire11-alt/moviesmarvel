@@ -42,11 +42,12 @@ export async function POST(req: NextRequest) {
   const body = await req.text();
   let event: { type?: string; data?: { email_id?: string } };
   try {
-    event = new Webhook(secret).verify(body, {
+    new Webhook(secret).verify(body, {
       "svix-id": req.headers.get("svix-id") ?? "",
       "svix-timestamp": req.headers.get("svix-timestamp") ?? "",
       "svix-signature": req.headers.get("svix-signature") ?? "",
-    }) as unknown as typeof event;
+    });
+    event = JSON.parse(body) as typeof event;
   } catch {
     return NextResponse.json({ error: "invalid signature" }, { status: 401 });
   }
