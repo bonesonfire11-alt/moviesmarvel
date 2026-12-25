@@ -64,9 +64,9 @@ export const platforms: StreamingPlatform[] = [
         genre: "comedy",
         picks: [
           { title: "The Office (US)", year: 2005, genres: ["comedy"], note: "The comfort-watch champion — mockumentary warmth that survives infinite rewatches.", entitySlug: "the-office-us", entityType: "series" },
-          { title: "Sex Education", year: 2019, genres: ["comedy", "drama"], note: "British teen comedy with unusual emotional intelligence — frank, funny, genuinely kind." },
+          { title: "Sex Education", entitySlug: "sex-education", entityType: "series", year: 2019, genres: ["comedy", "drama"], note: "British teen comedy with unusual emotional intelligence — frank, funny, genuinely kind." },
           { title: "The Good Place", year: 2016, genres: ["comedy", "fantasy"], note: "Philosophy disguised as sitcom — gets smarter and more moving each season." , entitySlug: "the-good-place", entityType: "series" },
-          { title: "Never Have I Ever", year: 2020, genres: ["comedy", "drama"], note: "Mindy Kaling's coming-of-age comedy — sharp writing, breakthrough lead." },
+          { title: "Never Have I Ever", entitySlug: "never-have-i-ever", entityType: "series", year: 2020, genres: ["comedy", "drama"], note: "Mindy Kaling's coming-of-age comedy — sharp writing, breakthrough lead." },
         ],
       },
       {
@@ -81,10 +81,10 @@ export const platforms: StreamingPlatform[] = [
       {
         genre: "documentary",
         picks: [
-          { title: "Formula 1: Drive to Survive", year: 2019, genres: ["documentary", "sport"], note: "The series that turned F1 into a mainstream American obsession." },
-          { title: "The Tinder Swindler", year: 2022, genres: ["documentary", "crime"], note: "True-crime con-artist documentary that dominated conversation for weeks." },
-          { title: "Our Planet", year: 2019, genres: ["documentary", "nature"], note: "Attenborough nature filmmaking at cinema scale — the visual benchmark." },
-          { title: "Beckham", year: 2023, genres: ["documentary", "sport"], note: "Surprisingly candid portrait of fame, marriage, and football." },
+          { title: "Formula 1: Drive to Survive", entitySlug: "formula-1-drive-to-survive", entityType: "series", year: 2019, genres: ["documentary", "sport"], note: "The series that turned F1 into a mainstream American obsession." },
+          { title: "The Tinder Swindler", entitySlug: "the-tinder-swindler", entityType: "movie", year: 2022, genres: ["documentary", "crime"], note: "True-crime con-artist documentary that dominated conversation for weeks." },
+          { title: "Our Planet", entitySlug: "our-planet", entityType: "series", year: 2019, genres: ["documentary", "nature"], note: "Attenborough nature filmmaking at cinema scale — the visual benchmark." },
+          { title: "Beckham", entitySlug: "beckham", entityType: "series", year: 2023, genres: ["documentary", "sport"], note: "Surprisingly candid portrait of fame, marriage, and football." },
         ],
       },
     ],
@@ -110,16 +110,16 @@ export const platforms: StreamingPlatform[] = [
         genre: "action",
         picks: [
           { title: "Jack Ryan", year: 2018, genres: ["action", "thriller"], note: "John Krasinski's analyst-turned-operative — four seasons of dependable geopolitical action." , entitySlug: "jack-ryan", entityType: "series" },
-          { title: "The Terminal List", year: 2022, genres: ["action", "thriller"], note: "Chris Pratt's revenge procedural — grim, methodical, hard-edged." },
-          { title: "Mortal Kombat II", year: 2026, genres: ["action", "fantasy"], note: "The tournament sequel hits streaming December 28 — Karl Urban's Johnny Cage joins.", trending: true },
-          { title: "The Accountant 2", year: 2026, genres: ["action", "thriller"], note: "Ben Affleck returns — the sleeper-hit sequel as a streaming exclusive." },
+          { title: "The Terminal List", entitySlug: "the-terminal-list", entityType: "series", year: 2022, genres: ["action", "thriller"], note: "Chris Pratt's revenge procedural — grim, methodical, hard-edged." },
+          { title: "Mortal Kombat II", entitySlug: "mortal-kombat-2", entityType: "movie", year: 2026, genres: ["action", "fantasy"], note: "The tournament sequel hits streaming December 28 — Karl Urban's Johnny Cage joins.", trending: true },
+          { title: "The Accountant 2", entitySlug: "the-accountant-2", entityType: "movie", year: 2026, genres: ["action", "thriller"], note: "Ben Affleck returns — the sleeper-hit sequel as a streaming exclusive." },
         ],
       },
       {
         genre: "drama",
         picks: [
-          { title: "The Marvelous Mrs. Maisel", year: 2017, genres: ["drama", "comedy"], note: "Amy Sherman-Palladino's rapid-fire period comedy — the most decorated Prime original." },
-          { title: "The Underground Railroad", year: 2021, genres: ["drama", "history"], note: "Barry Jenkins adapting Colson Whitehead — devastating, essential television." },
+          { title: "The Marvelous Mrs. Maisel", entitySlug: "the-marvelous-mrs-maisel", entityType: "series", year: 2017, genres: ["drama", "comedy"], note: "Amy Sherman-Palladino's rapid-fire period comedy — the most decorated Prime original." },
+          { title: "The Underground Railroad", entitySlug: "the-underground-railroad", entityType: "series", year: 2021, genres: ["drama", "history"], note: "Barry Jenkins adapting Colson Whitehead — devastating, essential television." },
           { title: "The Pitt", year: 2025, genres: ["drama"], note: "Real-time ER drama that revived the procedural for streaming — a breakout hit.", entitySlug: "the-pitt", entityType: "series" },
           { title: "The Expanse", year: 2015, genres: ["drama", "sci-fi"], note: "Rescued by Amazon after cancellation — the hardest sci-fi televised, complete.", entitySlug: "the-expanse", entityType: "series" },
         ],
@@ -127,18 +127,18 @@ export const platforms: StreamingPlatform[] = [
       {
         genre: "fantasy",
         picks: [
-          { title: "The Wheel of Time", year: 2021, genres: ["fantasy", "adventure"], note: "Robert Jordan's sprawling epic — rewards investment across seasons." },
-          { title: "Good Omens", year: 2019, genres: ["fantasy", "comedy"], note: "Gaiman and Pratchett's angel-demon odd couple — whimsical and endlessly quotable." },
-          { title: "The Legend of Vox Machina", year: 2022, genres: ["fantasy", "animation"], note: "Critical Role's animated campaign — crude, heartfelt, genuinely epic." },
-          { title: "Carnival Row", year: 2019, genres: ["fantasy", "mystery"], note: "Victorian faerie-noir — uneven but atmospheric worldbuilding." },
+          { title: "The Wheel of Time", entitySlug: "the-wheel-of-time", entityType: "series", year: 2021, genres: ["fantasy", "adventure"], note: "Robert Jordan's sprawling epic — rewards investment across seasons." },
+          { title: "Good Omens", entitySlug: "good-omens", entityType: "series", year: 2019, genres: ["fantasy", "comedy"], note: "Gaiman and Pratchett's angel-demon odd couple — whimsical and endlessly quotable." },
+          { title: "The Legend of Vox Machina", entitySlug: "the-legend-of-vox-machina", entityType: "series", year: 2022, genres: ["fantasy", "animation"], note: "Critical Role's animated campaign — crude, heartfelt, genuinely epic." },
+          { title: "Carnival Row", entitySlug: "carnival-row", entityType: "series", year: 2019, genres: ["fantasy", "mystery"], note: "Victorian faerie-noir — uneven but atmospheric worldbuilding." },
         ],
       },
       {
         genre: "thriller",
         picks: [
-          { title: "Homecoming", year: 2018, genres: ["thriller", "drama", "mystery"], note: "Sam Esmail's paranoid puzzle — season one is controlled dread perfected." },
+          { title: "Homecoming", entitySlug: "homecoming", entityType: "series", year: 2018, genres: ["thriller", "drama", "mystery"], note: "Sam Esmail's paranoid puzzle — season one is controlled dread perfected." },
           { title: "Bosch", year: 2014, genres: ["thriller", "crime"], note: "The longest-running, most consistent crime drama in streaming." , entitySlug: "bosch", entityType: "series" },
-          { title: "Cross", year: 2024, genres: ["thriller", "crime"], note: "Aldis Hodge as Alex Cross — Patterson's detective finally done right." },
+          { title: "Cross", entitySlug: "cross", entityType: "series", year: 2024, genres: ["thriller", "crime"], note: "Aldis Hodge as Alex Cross — Patterson's detective finally done right." },
           { title: "The Night Manager", year: 2016, genres: ["thriller", "crime"], note: "Le Carré with Hiddleston and Laurie — prestige espionage that holds up.", entitySlug: "the-night-manager", entityType: "series" },
         ],
       },
@@ -166,8 +166,8 @@ export const platforms: StreamingPlatform[] = [
         picks: [
           { title: "WandaVision", year: 2021, genres: ["sci-fi", "mystery", "drama"], note: "Grief processed through sitcom history — the boldest experiment Marvel ever televised." , entitySlug: "wandavision", entityType: "series" },
           { title: "Daredevil: Born Again", year: 2025, genres: ["action", "crime", "drama"], note: "Matt Murdock returns in a darker, serialized continuation — street-level Marvel done right.", trending: true , entitySlug: "daredevil-born-again", entityType: "series" },
-          { title: "X-Men '97", year: 2024, genres: ["animation", "action", "sci-fi"], note: "The animated revival that outclassed most live-action superhero television." },
-          { title: "Moon Knight", year: 2022, genres: ["action", "fantasy", "mystery"], note: "Oscar Isaac's dissociative antihero — weird, Egyptian-mythology Marvel." },
+          { title: "X-Men '97", entitySlug: "x-men-97", entityType: "series", year: 2024, genres: ["animation", "action", "sci-fi"], note: "The animated revival that outclassed most live-action superhero television." },
+          { title: "Moon Knight", entitySlug: "moon-knight", entityType: "series", year: 2022, genres: ["action", "fantasy", "mystery"], note: "Oscar Isaac's dissociative antihero — weird, Egyptian-mythology Marvel." },
         ],
       },
       {
@@ -175,15 +175,15 @@ export const platforms: StreamingPlatform[] = [
         picks: [
           { title: "Ahsoka", year: 2023, genres: ["sci-fi", "fantasy", "adventure"], note: "Dave Filoni's live-action continuation of Rebels — essential for animation-era fans." , entitySlug: "ahsoka", entityType: "series" },
           { title: "Obi-Wan Kenobi", year: 2022, genres: ["sci-fi", "adventure"], note: "Ewan McGregor's return — uneven but emotionally satisfying where it counts." , entitySlug: "obi-wan-kenobi", entityType: "series" },
-          { title: "The Bad Batch", year: 2021, genres: ["sci-fi", "animation", "action"], note: "Clone Wars legacy animation — quietly one of the best modern Star Wars stories." },
-          { title: "Skeleton Crew", year: 2024, genres: ["sci-fi", "adventure", "family"], note: "Amblin-style kid adventure in the Star Wars galaxy — the franchise's most charming curveball." },
+          { title: "The Bad Batch", entitySlug: "the-bad-batch", entityType: "series", year: 2021, genres: ["sci-fi", "animation", "action"], note: "Clone Wars legacy animation — quietly one of the best modern Star Wars stories." },
+          { title: "Skeleton Crew", entitySlug: "skeleton-crew", entityType: "series", year: 2024, genres: ["sci-fi", "adventure", "family"], note: "Amblin-style kid adventure in the Star Wars galaxy — the franchise's most charming curveball." },
         ],
       },
       {
         genre: "family",
         picks: [
-          { title: "Bluey", year: 2018, genres: ["animation", "family", "comedy"], note: "The Australian heeler family phenomenon — genuinely the best children's television ever made." },
-          { title: "Percy Jackson", year: 2023, genres: ["fantasy", "adventure", "family"], note: "Riordan's demigod finally adapted faithfully — season two raises the scale.", trending: true },
+          { title: "Bluey", entitySlug: "bluey", entityType: "series", year: 2018, genres: ["animation", "family", "comedy"], note: "The Australian heeler family phenomenon — genuinely the best children's television ever made." },
+          { title: "Percy Jackson", entitySlug: "percy-jackson", entityType: "series", year: 2023, genres: ["fantasy", "adventure", "family"], note: "Riordan's demigod finally adapted faithfully — season two raises the scale.", trending: true },
           { title: "Encanto", year: 2021, genres: ["animation", "family", "fantasy"], note: "Mirabel's miracle — Lin-Manuel Miranda's best soundtrack in the modern Disney canon." , entitySlug: "encanto", entityType: "movie" },
           { title: "Inside Out 2", year: 2024, genres: ["animation", "family", "comedy"], note: "Anxiety enters headquarters — the billion-dollar sequel that earned it." , entitySlug: "inside-out-2", entityType: "movie" },
         ],
@@ -191,9 +191,9 @@ export const platforms: StreamingPlatform[] = [
       {
         genre: "drama",
         picks: [
-          { title: "Abbott Elementary", year: 2021, genres: ["comedy", "drama"], note: "The mockumentary successor to The Office — warm, sharp, network TV's best comedy." },
-          { title: "The Old Man", year: 2022, genres: ["drama", "thriller"], note: "Jeff Bridges as a retired CIA operative — patient, muscular prestige television." },
-          { title: "Grey's Anatomy", year: 2005, genres: ["drama", "romance"], note: "Twenty seasons of hospital soap — the streaming comfort-food champion." },
+          { title: "Abbott Elementary", entitySlug: "abbott-elementary", entityType: "series", year: 2021, genres: ["comedy", "drama"], note: "The mockumentary successor to The Office — warm, sharp, network TV's best comedy." },
+          { title: "The Old Man", entitySlug: "the-old-man", entityType: "series", year: 2022, genres: ["drama", "thriller"], note: "Jeff Bridges as a retired CIA operative — patient, muscular prestige television." },
+          { title: "Grey's Anatomy", entitySlug: "greys-anatomy", entityType: "series", year: 2005, genres: ["drama", "romance"], note: "Twenty seasons of hospital soap — the streaming comfort-food champion." },
           { title: "Only Murders in the Building", year: 2021, genres: ["comedy", "mystery", "drama"], note: "Martin, Short, and Gomez solve podcast-era crimes — cosy mystery perfected." , entitySlug: "only-murders-in-the-building", entityType: "series" },
         ],
       },
@@ -221,24 +221,24 @@ export const platforms: StreamingPlatform[] = [
         picks: [
           { title: "Mayor of Kingstown", year: 2021, genres: ["crime", "drama", "thriller"], note: "Jeremy Renner brokers peace in a prison town — Sheridan's darkest series." , entitySlug: "mayor-of-kingstown", entityType: "series" },
           { title: "Dexter", year: 2006, genres: ["crime", "thriller", "drama"], note: "Showtime's serial-killer classic plus its revival sequels — all in one place now.", entitySlug: "dexter", entityType: "series" },
-          { title: "Your Honor", year: 2020, genres: ["crime", "drama", "thriller"], note: "Bryan Cranston's judge compromises everything — Breaking Bad echoes done respectably." },
-          { title: "The Offer", year: 2022, genres: ["crime", "drama", "history"], note: "The making of The Godfather as prestige drama — chaotic, insider fun." },
+          { title: "Your Honor", entitySlug: "your-honor", entityType: "series", year: 2020, genres: ["crime", "drama", "thriller"], note: "Bryan Cranston's judge compromises everything — Breaking Bad echoes done respectably." },
+          { title: "The Offer", entitySlug: "the-offer", entityType: "series", year: 2022, genres: ["crime", "drama", "history"], note: "The making of The Godfather as prestige drama — chaotic, insider fun." },
         ],
       },
       {
         genre: "western",
         picks: [
           { title: "1883", year: 2021, genres: ["western", "drama"], note: "The Dutton origin journey — Sam Elliott in the most cinematic limited series Sheridan has made." , entitySlug: "eighteen-eighty-three", entityType: "series" },
-          { title: "Lawmen: Bass Reeves", year: 2023, genres: ["western", "drama", "history"], note: "The real-life legend finally dramatized — David Oyelowo in a landmark western." },
+          { title: "Lawmen: Bass Reeves", entitySlug: "lawmen-bass-reeves", entityType: "series", year: 2023, genres: ["western", "drama", "history"], note: "The real-life legend finally dramatized — David Oyelowo in a landmark western." },
           { title: "Deadwood", year: 2004, genres: ["western", "drama"], note: "The genre's Shakespeare — available in the catalog rotation." , entitySlug: "deadwood", entityType: "series" },
         ],
       },
       {
         genre: "sci-fi",
         picks: [
-          { title: "Star Trek: Discovery", year: 2017, genres: ["sci-fi", "adventure"], note: "The series that relaunched Trek television — uneven but ambitious across five seasons." },
-          { title: "Halo", year: 2022, genres: ["sci-fi", "action"], note: "The game adaptation that split fans — big-scale action regardless of canon debates." },
-          { title: "Star Trek: Picard", year: 2020, genres: ["sci-fi", "drama"], note: "Season three's Next Generation reunion alone justifies the watch." },
+          { title: "Star Trek: Discovery", entitySlug: "star-trek-discovery", entityType: "series", year: 2017, genres: ["sci-fi", "adventure"], note: "The series that relaunched Trek television — uneven but ambitious across five seasons." },
+          { title: "Halo", entitySlug: "halo", entityType: "series", year: 2022, genres: ["sci-fi", "action"], note: "The game adaptation that split fans — big-scale action regardless of canon debates." },
+          { title: "Star Trek: Picard", entitySlug: "star-trek-picard", entityType: "series", year: 2020, genres: ["sci-fi", "drama"], note: "Season three's Next Generation reunion alone justifies the watch." },
         ],
       },
     ],
@@ -264,9 +264,9 @@ export const platforms: StreamingPlatform[] = [
         genre: "sci-fi",
         picks: [
           { title: "Foundation", year: 2021, genres: ["sci-fi", "drama"], note: "Asimov's unfilmable epic filmed anyway — uneven but spectacular in scale." , entitySlug: "foundation", entityType: "series" },
-          { title: "Dark Matter", year: 2024, genres: ["sci-fi", "thriller"], note: "Multiverse thriller that actually understands its own rules." },
-          { title: "Monarch: Legacy of Monsters", year: 2023, genres: ["sci-fi", "action"], note: "The MonsterVerse on television — surprisingly character-driven kaiju drama." },
-          { title: "Invasion", year: 2021, genres: ["sci-fi", "drama"], note: "Slow-burn alien contact across global perspectives." },
+          { title: "Dark Matter", entitySlug: "dark-matter", entityType: "series", year: 2024, genres: ["sci-fi", "thriller"], note: "Multiverse thriller that actually understands its own rules." },
+          { title: "Monarch: Legacy of Monsters", entitySlug: "monarch-legacy-of-monsters", entityType: "series", year: 2023, genres: ["sci-fi", "action"], note: "The MonsterVerse on television — surprisingly character-driven kaiju drama." },
+          { title: "Invasion", entitySlug: "invasion", entityType: "series", year: 2021, genres: ["sci-fi", "drama"], note: "Slow-burn alien contact across global perspectives." },
         ],
       },
       {
@@ -274,24 +274,24 @@ export const platforms: StreamingPlatform[] = [
         picks: [
           { title: "The Morning Show", year: 2019, genres: ["drama"], note: "Aniston and Witherspoon in media-industry warfare — glossy, sharp, star-driven." , entitySlug: "the-morning-show", entityType: "series" },
           { title: "Masters of the Air", year: 2024, genres: ["drama", "war", "history"], note: "The Band of Brothers lineage continues in the bomber crews of WWII." , entitySlug: "masters-of-the-air", entityType: "series" },
-          { title: "Presumed Innocent", year: 2024, genres: ["drama", "thriller", "crime"], note: "Jake Gyllenhaal in the courtroom thriller revived — propulsive prestige pulp." },
+          { title: "Presumed Innocent", entitySlug: "presumed-innocent", entityType: "series", year: 2024, genres: ["drama", "thriller", "crime"], note: "Jake Gyllenhaal in the courtroom thriller revived — propulsive prestige pulp." },
           { title: "Pachinko", year: 2022, genres: ["drama", "history"], note: "Multigenerational Korean-Japanese epic — one of the most beautiful series ever made." , entitySlug: "pachinko", entityType: "series" },
         ],
       },
       {
         genre: "thriller",
         picks: [
-          { title: "Hijack", year: 2023, genres: ["thriller", "action"], note: "Idris Elba negotiates at 30,000 feet — real-time tension done lean." },
-          { title: "Defending Jacob", year: 2020, genres: ["thriller", "crime", "drama"], note: "Chris Evans in a parent's nightmare — controlled, devastating crime drama." },
-          { title: "Black Bird", year: 2022, genres: ["thriller", "crime"], note: "Taron Egerton versus a suspected serial killer — prison cat-and-mouse at its best." },
+          { title: "Hijack", entitySlug: "hijack", entityType: "series", year: 2023, genres: ["thriller", "action"], note: "Idris Elba negotiates at 30,000 feet — real-time tension done lean." },
+          { title: "Defending Jacob", entitySlug: "defending-jacob", entityType: "series", year: 2020, genres: ["thriller", "crime", "drama"], note: "Chris Evans in a parent's nightmare — controlled, devastating crime drama." },
+          { title: "Black Bird", entitySlug: "black-bird", entityType: "series", year: 2022, genres: ["thriller", "crime"], note: "Taron Egerton versus a suspected serial killer — prison cat-and-mouse at its best." },
         ],
       },
       {
         genre: "comedy",
         picks: [
-          { title: "Mythic Quest", year: 2020, genres: ["comedy"], note: "Rob McElhenney's game-studio workplace comedy — nerd-sharp with real heart." },
-          { title: "The Afterparty", year: 2022, genres: ["comedy", "mystery"], note: "Genre-hopping murder comedy — each episode a different film style." },
-          { title: "Platonic", year: 2023, genres: ["comedy"], note: "Seth Rogen and Rose Byrne as midlife friends — the service's most underrated comedy." },
+          { title: "Mythic Quest", entitySlug: "mythic-quest", entityType: "series", year: 2020, genres: ["comedy"], note: "Rob McElhenney's game-studio workplace comedy — nerd-sharp with real heart." },
+          { title: "The Afterparty", entitySlug: "the-afterparty", entityType: "series", year: 2022, genres: ["comedy", "mystery"], note: "Genre-hopping murder comedy — each episode a different film style." },
+          { title: "Platonic", entitySlug: "platonic", entityType: "series", year: 2023, genres: ["comedy"], note: "Seth Rogen and Rose Byrne as midlife friends — the service's most underrated comedy." },
         ],
       },
     ],
@@ -307,18 +307,18 @@ export const platforms: StreamingPlatform[] = [
     heroPicks: [
       { title: "Special Ops", year: 2020, genres: ["thriller", "action", "crime"], note: "Kay Kay Menon's R&AW manhunt — the gold standard of Indian espionage television.", trending: true, entitySlug: "special-ops", entityType: "series" },
       { title: "Aarya", year: 2020, genres: ["crime", "drama", "thriller"], note: "Sushmita Sen's cartel-inheritance drama — the defining Hotstar original.", entitySlug: "aarya", entityType: "series" },
-      { title: "The Night Manager (IN)", year: 2023, genres: ["thriller", "crime"], note: "The le Carré adaptation remade with Anil Kapoor and Aditya Roy Kapur — a rare worthy remake." },
+      { title: "The Night Manager (IN)", entitySlug: "the-night-manager-in", entityType: "series", year: 2023, genres: ["thriller", "crime"], note: "The le Carré adaptation remade with Anil Kapoor and Aditya Roy Kapur — a rare worthy remake." },
       { title: "Criminal Justice", year: 2019, genres: ["crime", "drama", "thriller"], note: "Pankaj Tripathi's everyman lawyer — the most beloved Indian legal drama.", entitySlug: "criminal-justice", entityType: "series" },
       { title: "House of the Dragon", year: 2022, genres: ["fantasy", "drama", "action"], note: "The Game of Thrones prequel streams exclusively here in India — Targaryen civil war at full scale.", entitySlug: "game-of-thrones", entityType: "series" },
-      { title: "Rudra", year: 2022, genres: ["thriller", "crime"], note: "Ajay Devgn's streaming debut — Luther adapted into a grim Mumbai procedural." },
+      { title: "Rudra", entitySlug: "rudra", entityType: "series", year: 2022, genres: ["thriller", "crime"], note: "Ajay Devgn's streaming debut — Luther adapted into a grim Mumbai procedural." },
     ],
     genreSections: [
       {
         genre: "thriller",
         picks: [
-          { title: "The Empire", year: 2021, genres: ["drama", "history", "thriller"], note: "Babur's rise as period epic — Indian television's most ambitious historical production." },
-          { title: "Grahan", year: 2021, genres: ["thriller", "drama", "crime"], note: "1984 riots as crime investigation — difficult, important storytelling." },
-          { title: "Escaype Live", year: 2022, genres: ["thriller", "drama"], note: "Social-media desperation thriller — uneven but prescient." },
+          { title: "The Empire", entitySlug: "the-empire", entityType: "series", year: 2021, genres: ["drama", "history", "thriller"], note: "Babur's rise as period epic — Indian television's most ambitious historical production." },
+          { title: "Grahan", entitySlug: "grahan", entityType: "series", year: 2021, genres: ["thriller", "drama", "crime"], note: "1984 riots as crime investigation — difficult, important storytelling." },
+          { title: "Escaype Live", entitySlug: "escaype-live", entityType: "series", year: 2022, genres: ["thriller", "drama"], note: "Social-media desperation thriller — uneven but prescient." },
         ],
       },
       {

@@ -49,23 +49,27 @@ export default async function PlatformPage({ params }: { params: Promise<{ platf
           <span className="text-xs font-bold uppercase tracking-wider text-zinc-500">editor-curated</span>
         </div>
         <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {p.heroPicks.map((pick) => (
+          {p.heroPicks.filter((pick) => pick.entitySlug).map((pick) => (
             <PlatformPickCard key={pick.title} pick={pick} accent={accent} palette={p.palette} />
           ))}
         </div>
       </Section>
-      {p.genreSections.map((section) => (
+      {p.genreSections.map((section) => {
+        const wiredPicks = section.picks.filter((pick) => pick.entitySlug);
+        if (wiredPicks.length === 0) return null;
+        return (
         <Container key={section.genre} className="pb-12">
           <h2 className="font-display text-2xl font-black capitalize text-white">
             Best {section.genre} on {p.name}
           </h2>
           <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {section.picks.map((pick) => (
+            {wiredPicks.map((pick) => (
               <PlatformPickCard key={pick.title} pick={pick} accent={accent} palette={p.palette} />
             ))}
           </div>
         </Container>
-      ))}
+        );
+      })}
       {articles.length > 0 && (
         <Container className="pb-12">
           <h2 className="font-display text-2xl font-black text-white">{p.name} coverage</h2>

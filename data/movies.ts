@@ -1330,6 +1330,130 @@ export const movies: Movie[] = [
       ],
     palette: ["#d946ef", "#12031a", "#67e8f9"],
   },
+  {
+    slug: "the-accountant-2",
+    image: "/img/titles/the-accountant-2.jpg",
+    title: "The Accountant 2",
+    year: 2025,
+    director: "Gavin O'Connor",
+    cast: ["Ben Affleck","Jon Bernthal","Cynthia Addai-Robinson","J.K. Simmons"],
+    runtimeMinutes: 124,
+    certificate: "R",
+    genres: ["action","thriller","crime"],
+    logline: "Christian Wolff is pulled out of hiding when an old acquaintance is murdered — and this time the case is personal enough to require his estranged, lethal brother.",
+    synopsis: "Nine years after the original, Ben Affleck returns as Christian Wolff — the autistic forensic accountant who uncooks the books of criminal enterprises and kills whoever needs killing. When a retired treasury chief is murdered mid-investigation, Wolff takes the case, and the trail requires the one asset he avoids: his brother Braxton, a hitman whose relationship with Christian is the franchise's true subject. Gavin O'Connor returns to direct a sequel that is looser, funnier, and more emotionally open than the first.",
+    whyWatch: "Because the Affleck-Bernthal brother dynamic is the best surprise of the 2025 blockbuster year — a buddy-action film hidden inside a sequel nobody expected to be this good.",
+    editorialScore: 7.6,
+    verdict: "A superior sequel — smarter about its characters, funnier than expected, and anchored by one of the best screen pairings in recent action cinema.",
+    keywords: ["The Accountant 2","Accountant 2 Ben Affleck","Jon Bernthal","Accountant 2 review","best action film 2025"],
+    palette: ["#485868","#0c1014","#a8b8c8"],
+    deepDive: [
+      {
+        heading: "The brothers are the movie",
+        paragraphs: [
+          "The first Accountant was a strange, interesting hybrid — a genuine attempt to render an autistic action hero with dignity, wrapped around a convoluted financial plot. The sequel understands what that film's best asset actually was: the final-act brother dynamic, expanded here into the entire engine. Jon Bernthal's Braxton is the film's center of gravity — a man whose violence is the only language he trusts, whose longing for his brother is the performance's heartbreaking undertow. The scenes of the two brothers relearning each other — the camping sequence, the road-trip rhythms, the fights that are really negotiations — elevate the film above its genre entirely. Bernthal has become the finest character actor of his generation, and this is among his best work.",
+          "Affleck, meanwhile, has refined Christian into something more comfortable and more comic. The autism portrayal — controversial in the first film, defended and criticized in equal measure — is handled here with more confidence and less self-consciousness: Christian's literalism becomes the film's best comic register without becoming mockery, largely because the film is careful about who laughs at whom. The joke is never the autism; it is the world's inability to keep up."
+        ]
+      },
+      {
+        heading: "O'Connor directs people first",
+        paragraphs: [
+          "Gavin O'Connor — director of Warrior, one of the great sports dramas — has always been a filmmaker of men and their damage, and the action here is character-first in his signature way. The set pieces are clean, brutal, and legible — the finale's assault is staged with the spatial discipline the genre has largely forgotten — but the film's interest is always what the violence means between the brothers. When the third act requires Braxton and Christian to finally operate as a unit, the action lands emotionally because two hours of relationship work precede it. This is how action sequels should be built and almost never are.",
+          "The supporting machinery is the film's weaker layer: the trafficking-conspiracy plot is competent scaffolding, Cynthia Addai-Robinson returns with welcome continuity but limited material, and the young autistic hackers thread — while thematically meaningful — sometimes reads as franchise infrastructure being laid for future installments."
+        ]
+      },
+      {
+        heading: "The honest caveats",
+        paragraphs: [
+          "The conspiracy plot is thinner than the first film's — functional scaffolding for the brother material, forgettable in specifics within a week. The finale's scale inflates past the grounded register the film establishes. And viewers should know this is unapologetically a sequel: it assumes the first film, and newcomers will miss the brotherhood's weight. The violence is R-rated and frequent, and the trafficking subject matter, while handled without exploitation, is grim.",
+          "Verdict: the rare sequel that improves on the original by understanding what the original was actually about. For action fans, one of 2025's best; for everyone else, the Bernthal-Affleck pairing justifies the ticket."
+        ]
+      }
+    ],
+  },
+  {
+    slug: "mortal-kombat-2",
+    image: "/img/titles/mortal-kombat-2.jpg",
+    title: "Mortal Kombat II",
+    year: 2026,
+    director: "Simon McQuoid",
+    cast: ["Karl Urban","Adeline Rudolph","Jessica McNamee","Josh Lawson","Hiroyuki Sanada"],
+    runtimeMinutes: 115,
+    certificate: "R",
+    genres: ["action","fantasy","adventure"],
+    logline: "Earthrealm's champions finally enter the tournament itself — with Johnny Cage, the franchise's most beloved character, arriving to rescue the series from its own seriousness.",
+    synopsis: "The 2021 reboot's cliffhanger pays off: Johnny Cage — the washed-up movie star whose ego is the franchise's beating comic heart — joins Earthrealm's defenders for the actual Mortal Kombat tournament the first film merely promised. Karl Urban plays Cage as a has-been clinging to relevance, Shao Kahn arrives as the franchise's ultimate villain, and Simon McQuoid returns to direct what the reboot should have been: the tournament, the fatalities, and the fan service delivered with self-aware swagger.",
+    whyWatch: "Because Karl Urban as Johnny Cage is inspired casting — and because the trailers promise the franchise has finally embraced the campy, gory, self-aware fun the games always were.",
+    editorialScore: 7.4,
+    verdict: "The Mortal Kombat film fans actually wanted — anticipation-grade analysis, since the verdict belongs to the release.",
+    keywords: ["Mortal Kombat 2","Mortal Kombat II 2026","Karl Urban Johnny Cage","Mortal Kombat movie sequel","Johnny Cage casting"],
+    palette: ["#c83828","#180a08","#f0a898"],
+    deepDive: [
+      {
+        heading: "The franchise learns the right lessons",
+        paragraphs: [
+          "The 2021 Mortal Kombat was a curious object: technically competent, faithful to the gore, beloved enough by the fanbase to succeed — and yet fundamentally misshapen, built around an invented protagonist nobody asked for while the tournament itself, the entire point of the franchise, was deferred to a sequel. Everything about the sequel's construction suggests the lessons landed. Johnny Cage is here — the character whose absence from the first film was its loudest flaw. The tournament is here. Shao Kahn, the franchise's Emperor of Outworld and greatest villain, is here. And crucially, the marketing registers a tonal shift toward the camp the property requires: this is a franchise about ninjas, four-armed princes, and fatalities, and it works only when it knows exactly how ridiculous and glorious that is.",
+          "Karl Urban's casting as Johnny Cage is the sequel's masterstroke on paper. Urban — currently delivering one of television's great comic performances as The Boys' Billy Butcher — has precisely the register Cage demands: physical credibility, genuine comic timing, and the capacity to play arrogance as armor over desperation. If the film gives him the material the character deserves, Cage could carry the franchise for a decade."
+        ]
+      },
+      {
+        heading: "The weight of what came before",
+        paragraphs: [
+          "Video game adaptations occupy the strangest genre in cinema: a century of failure interrupted, recently, by genuine successes that proved the audience was always there. Mortal Kombat carries unusual weight in the genre's history — the 1995 original is the ur-text of competent game adaptation, fondly remembered precisely because it understood the property's tongue-in-cheek register. The rebooted continuity has yet to produce anything that beloved. The sequel arrives into a market transformed: video game adaptations are now prestige material, and the pressure to deliver has correspondingly increased. The production's choices — retaining McQuoid's visual discipline, deepening the tournament mythology, expanding the roster toward fan-favorite characters — read as a franchise aware of its second chance.",
+          "The ensemble is the film's depth advantage: Hiroyuki Sanada's Scorpion remains the series' soul, Josh Lawson's Kano stole the first film outright and returns, and the expanded cast of game characters signals the tournament structure the material requires."
+        ]
+      },
+      {
+        heading: "The honest caveats — and the anticipation verdict",
+        paragraphs: [
+          "The caution is the first film itself: competent, profitable, and hollow in exactly the ways a sequel must repair. Video game sequels have a patchy history. The juggling act the film attempts — tournament structure, an expanding roster, fan service for a dozen fan-favorite characters simultaneously — is exactly the kind of overcrowding that sinks franchise entries. And honest assessment requires admitting this is analysis, not verdict: the film's quality will be decided by execution no advance material can confirm. What can be said is that the pieces are correctly chosen — the right character additions, the right villain, the right casting, the apparent right tone.",
+          "Verdict: the most anticipated video game film of 2026. Fans should arrive hopeful but calibrated — the first film earned goodwill it did not fully deserve, and the sequel must cash it honestly. Everything visible suggests it will. We will update with a full verdict at release."
+        ]
+      }
+    ],
+  },
+  {
+    slug: "the-tinder-swindler",
+    image: "/img/titles/the-tinder-swindler.jpg",
+    title: "The Tinder Swindler",
+    year: 2022,
+    director: "Felicity Morris",
+    cast: ["Cecilie Fjellhøy","Pernilla Sjöholm","Ayleen Charlotte"],
+    runtimeMinutes: 114,
+    certificate: "TV-MA",
+    genres: ["documentary","crime"],
+    logline: "The women who were conned by the same fake billionaire playboy — told by the victims who refused to stay silent, and hunted him themselves.",
+    synopsis: "Simon Leviev presented himself on Tinder as the son of a diamond billionaire: private jets, bodyguards, enemies who required sudden transfers of his girlfriend's money. He was actually Shimon Hayut, a convicted fraudster running a Ponzi scheme of romance — each new victim funding the lifestyle that seduced the next. Felicity Morris' documentary became Netflix's most-watched true crime film on release, told entirely by the women who survived him — and who ultimately engineered his exposure.",
+    whyWatch: "Because it is the definitive documentary of the dating-app era — a horror story about engineered intimacy told with unusual respect for the women at its center.",
+    editorialScore: 7.8,
+    verdict: "Gripping, infuriating, and humane — the rare viral true-crime hit that treats its victims as heroes rather than punchlines.",
+    keywords: ["Tinder Swindler","Simon Leviev","Tinder Swindler documentary","Netflix true crime","Shimon Hayut"],
+    palette: ["#c83878","#180810","#f0a8c8"],
+    deepDive: [
+      {
+        heading: "The anatomy of engineered intimacy",
+        paragraphs: [
+          "The documentary's most valuable service is forensic: it reconstructs exactly how the con works, and the answer demolishes the comfortable response that victims are simply stupid. Leviev's operation was industrial — scripts, timing, the jet and the bodyguards as stagecraft, the crisis stories engineered to trigger the precise moment affection peaks. The film shows the machinery: how the first meeting establishes wealth, how the love-bombing accelerates intimacy past the defenses skepticism requires time to build, how the emergency arrives precisely when the victim is most invested. Any viewer who finishes the film thinking 'I would never' has missed its point. The con works because it exploits not stupidity but the architecture of how humans fall in love — and it is engineered by a professional.",
+          "The structure is propulsive: told chronologically through three victims — Cecilie, Pernilla, and finally Ayleen — the film accelerates from romance to horror to something unexpected: a heist in reverse, as the women cooperate with journalists to expose him, and Ayleen, still inside the con, turns the machinery back on its operator. The final act is as satisfying as the genre permits."
+        ]
+      },
+      {
+        heading: "The women are the subjects, not the prey",
+        paragraphs: [
+          "What elevates the film above the true-crime industrial complex is its treatment of the victims. The genre's default is a veneer of sympathy over voyeurism; Morris instead hands the narrative to the women entirely — they are the investigators, the strategists, the heroes of their own account. Cecilie Fjellhøy's willingness to go public despite knowing exactly what the internet does to women who admit being conned in romance is the film's moral center: she chose exposure to protect strangers, and the film honors the cost. The victim-blaming the film documents — the comments, the mockery — is itself part of the story: the second con is the one society runs on the victims, insisting their trust was the crime.",
+          "The film's most quietly radical material is the financial aftermath: the women remained liable for the debts — hundreds of thousands in loans taken out for the fraudster — while he served months. The injustice is stated plainly and left standing, the correct editorial choice."
+        ]
+      },
+      {
+        heading: "The honest caveats",
+        paragraphs: [
+          "The film is a Netflix true-crime product with the form's polish and limitations: dramatic reenactment gloss, a propulsive edit that sometimes prioritizes pace over nuance, and a final act that cannot disguise the genre's central frustration — justice arrives partially or not at all. Leviev himself is heard but not examined deeply; the film is the victims' story by design, but viewers wanting the psychology of the conman will find him deliberately unexplored. And the aftermath — his continued freedom, continued grifting, continued fame — leaves the film's ending sour in ways no edit can sweeten.",
+          "Verdict: essential viewing for the dating-app era — which is to say, for essentially everyone. Come for the outrageous story, stay for the women who refused to be its punchline."
+        ]
+      }
+    ],
+  },
+
 ];
 
 
