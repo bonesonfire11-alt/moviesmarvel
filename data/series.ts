@@ -51,6 +51,29 @@ export const series: Series[] = [
     editorialScore: 7.4,
     verdict: "An uneven but useful expansion of Dune mythology, strongest when focused on the Sisterhood's long game rather than franchise exposition.",
     keywords: ["Dune Prophecy", "Dune prequel series", "Bene Gesserit origins", "Dune watch order"],
+    deepDive: [
+            {
+                  "heading": "The Sisterhood gets its due",
+                  "paragraphs": [
+                        "Set ten thousand years before Paul Atreides, Dune: Prophecy dramatizes the founding era of the Bene Gesserit — the Sisterhood whose millennia-long breeding program and political infiltration shape everything the films inherit. The premise is the franchise's richest unexplored territory: an order of women accumulating power in a patriarchal imperium through patience measured in centuries, and the series is at its best when it trusts that material — the whispered counsel, the marriages as chess moves, the Voice emerging as weapon.",
+                        "Emily Watson and Olivia Williams anchor the series as the Harkonnen sisters at the order's violent founding, and their scenes — institutional loyalty against family wound — carry the show's best writing."
+                  ]
+            },
+            {
+                  "heading": "Ambition with visible seams",
+                  "paragraphs": [
+                        "The honest assessment is unevenness: the production is lavish — the imperial court and the Sisterhood's world rendered at scale — but the writing oscillates between genuinely sharp political intrigue and conventional plotting the material is better than. The timeline gymnastics and a crowded ensemble dilute the focus the premise deserves.",
+                        "What works consistently is the texture of power: the show understands that the Bene Gesserit's real drama is internal — doctrine versus survival, order versus individual — and whenever it returns to that register it justifies its existence."
+                  ]
+            },
+            {
+                  "heading": "Who should watch",
+                  "paragraphs": [
+                        "For Dune readers: essential despite the flaws — this is canon territory never before dramatized. For viewers arriving from the films: expect a slower, talkier, more politically dense creature than Villeneuve's epics. Knowledge of the films helps considerably.",
+                        "Watch it as a companion piece rather than a continuation, and the frustrations shrink against the fascination."
+                  ]
+            }
+      ],
     palette: ["#a16207", "#111827", "#c4b5fd"],
   },
   {
@@ -73,6 +96,29 @@ export const series: Series[] = [
     editorialScore: 9.6,
     verdict: "One of the essential television dramas — a crime story that understands evil as a process of self-justification.",
     keywords: ["Breaking Bad", "best web series of all time", "popular TV shows", "crime drama series"],
+    deepDive: [
+            {
+                  "heading": "The transformation that redefined television",
+                  "paragraphs": [
+                        "Vince Gilligan pitched it in one sentence — turn Mr. Chips into Scarface — and then executed the most controlled long-form character study the medium has produced. Walter White's descent is engineered with mathematical patience: every compromise small enough to justify, the sum of them monstrous. The show's genius is making the audience complicit — you understand every decision right up until you can't anymore, and locating exactly where you got off the train is the viewer's own moral measurement. Bryan Cranston's performance remains the standard against which television acting is judged: five distinct men inside one body, each transition earned.",
+                        "The craft compounds relentlessly. The desert light, the time-lapse skies, the point-of-view shots from inside objects — Breaking Bad invented a visual grammar that prestige television still speaks. And the writing room's discipline — plant in season one, harvest in season five, nothing wasted — produced the rare series whose ending is universally acknowledged as correct."
+                  ]
+            },
+            {
+                  "heading": "The ensemble that held the weight",
+                  "paragraphs": [
+                        "Aaron Paul's Jesse is the series' conscience and its victim — the moral cost of Walt's empire written on one face across five seasons. Anna Gunn's Skyler endures the most unfair audience reception in television history precisely because her performance is true: she is what it looks like when a real person is married to a monster in denial. And the villains — Gus Fring's courteous terror, above all — set the standard for antagonists as systems rather than obstacles.",
+                        "The middle-run episodes — 'Fly', the bottle episodes the budget forced — prove the show's depth: even constrained to two men in a lab, it found hour-long drama about guilt, control, and contamination. 'Ozymandias' remains the consensus finest hour of dramatic television ever aired."
+                  ]
+            },
+            {
+                  "heading": "How to watch it now",
+                  "paragraphs": [
+                        "The first season is short and slightly embryonic — the tone locks in during season two, so judgment should wait. Violence is severe and the drug-trade subject matter unflinching, including material involving children that the show treats with appropriate gravity.",
+                        "Sixty-two episodes, complete, no filler seasons, an ending that satisfies. This is the safest total recommendation in television history: nobody has ever finished Breaking Bad and regretted the time."
+                  ]
+            }
+      ],
     palette: ["#16a34a", "#052e16", "#facc15"],
   },
   {
@@ -95,6 +141,29 @@ export const series: Series[] = [
     editorialScore: 9.5,
     verdict: "A foundational television masterpiece that made psychological ambiguity central to the crime drama.",
     keywords: ["The Sopranos", "best TV shows ever", "HBO crime drama", "popular series of all time"],
+    deepDive: [
+            {
+                  "heading": "The show that invented everything after it",
+                  "paragraphs": [
+                        "Every serious television drama of the twenty-first century descends from The Sopranos, and returning to it now, the shock is how completely it still outclasses its descendants. David Chase's premise — a mob boss in therapy — sounds like a gimmick and functions as a skeleton key: the sessions with Dr. Melfi open Tony Soprano to the audience while leaving him opaque to himself, the exact inversion of how television had always worked. James Gandolfini's performance is the medium's foundational text — a man who can be terrifying, pathetic, funny, and heartbreaking inside a single scene, sometimes inside a single look.",
+                        "The show's subject was never really the mob. It is about the things the mob made visible: masculinity in decay, inheritance and family as curse, the American appetite dressed in a tracksuit. Tony is the first great antihero because Chase understood the audience's complicity was the material — the show keeps making you love him and then making you watch what that love costs everyone around him."
+                  ]
+            },
+            {
+                  "heading": "Comedy, tragedy, and the dream logic",
+                  "paragraphs": [
+                        "What the retrospectives undersell is how funny The Sopranos is — Paulie Walnuts alone is a comic achievement for the ages — and how strange. The dream sequences, the coma odyssey, the Russian in the woods: the show trusted ambiguity decades before it was fashionable, because Chase's real subject was consciousness itself, the stories people tell themselves to stay legible. The ending remains the most argued-about cut in television history and the correct one — the point was never what happened but the sudden removal of the watching itself.",
+                        "The ensemble depth is unmatched: Edie Falco's Carmela, complicity examined with a jeweler's precision; Michael Imperioli's Christopher, the inheritor who can't inherit; and a bench of supporting players who became the genre's permanent vocabulary."
+                  ]
+            },
+            {
+                  "heading": "For the first-time viewer",
+                  "paragraphs": [
+                        "The pacing belongs to a pre-binge era — episodes breathe, and season one is scene-setting of the highest quality but not yet the show at full power. The violence is mob-real, the psychology unflinching, and the therapy premise means the show interrogates rather than glamorizes.",
+                        "Eighty-six episodes. The argument about the greatest television series ever made has exactly two serious candidates, and this is the older one. Start tonight; the rest of your viewing life will reorganize around it."
+                  ]
+            }
+      ],
     palette: ["#7f1d1d", "#111827", "#d6d3d1"],
   },
   {
@@ -117,6 +186,29 @@ export const series: Series[] = [
     editorialScore: 9.4,
     verdict: "A demanding but essential institutional drama whose scope still feels singular.",
     keywords: ["The Wire", "best crime series", "HBO classics", "popular shows of all time"],
+    deepDive: [
+            {
+                  "heading": "The novel television was waiting for",
+                  "paragraphs": [
+                        "The Wire is not a cop show; it is a city rendered in five seasons, each one examining an institution — the street, the docks, city hall, the schools, the press — and demonstrating how they collectively produce the outcomes everyone deplores and nobody chooses. David Simon's insight, earned in a decade of crime reporting, is that the game is the protagonist: individuals are brilliant, venal, funny, doomed, but the structures are the author of it all. It is the most sociologically ambitious artwork American television has produced, and the passage of time has only improved its claim to be the best series ever made.",
+                        "The audience it asks for is unusual: nothing is explained, names arrive unattached, and the first four episodes are deliberately disorienting immersion. What it returns is unmatched: by the time the chess scene explains itself, you are fluent in a world — and fluency is the show's great gift and argument."
+                  ]
+            },
+            {
+                  "heading": "Characters the culture absorbed",
+                  "paragraphs": [
+                        "Omar Little, the stick-up man with a code, whistling down the street as doors close ahead of him — one of the most original creations in American fiction, full stop. Stringer Bell's business-school ambition, McNulty's self-destructive brilliance, Bubbles' long crawl through addiction toward one of the most earned redemptions ever written. And the fourth season's schoolboys — the four children the system processes in parallel — constitute the single most devastating season of television ever broadcast, because the show makes you understand exactly why each outcome was written before the children ever chose.",
+                        "The language itself is an achievement: the profanity-laden eloquence, the scene built entirely from one repeated obscenity that somehow plays as forensic investigation. Nothing on television has trusted its audience more."
+                  ]
+            },
+            {
+                  "heading": "The honest cost of admission",
+                  "paragraphs": [
+                        "The pace is glacial by design; the visual grammar is deliberately unglamorous; and the second season's pivot to the docks loses many first-time viewers — persist, because the canvas is the point. Season five's serial-killer subplot is the show's one widely conceded misstep, minor against the whole.",
+                        "Sixty episodes. It is homework in the way the great novels are homework — the thing you owe yourself — and unlike most works with that reputation, it is also, once it has you, impossible to stop watching."
+                  ]
+            }
+      ],
     palette: ["#475569", "#0f172a", "#38bdf8"],
   },
   {
@@ -139,6 +231,29 @@ export const series: Series[] = [
     editorialScore: 8.5,
     verdict: "A landmark fantasy epic whose peaks are extraordinary even though the ending compresses too much.",
     keywords: ["Game of Thrones", "popular web series", "fantasy TV shows", "HBO series"],
+    deepDive: [
+            {
+                  "heading": "The peak was real, and so was the fall",
+                  "paragraphs": [
+                        "No honest account of Game of Thrones can dodge either truth. At its height — roughly the first four seasons — it was the most ambitious thing ever attempted on television: a dozen point-of-view threads, real location shooting across continents, political intrigue written at the level of the best historical fiction, and a willingness to kill its protagonists that retrained an entire generation's narrative expectations. Ned Stark's execution and the Red Wedding are not plot twists; they are the moments television grew up in public, and the audience reaction to them — genuine shock, genuine grief — is unrepeatable now because the show itself taught everyone the trick.",
+                        "The craft at peak remains stunning: 'Blackwater' and 'Hardhome' set battle standards television still chases, Ramin Djawadi's score is embedded in the culture, and the performances — Dinklage's Tyrion above all — built characters of Shakespearean density inside a fantasy framework."
+                  ]
+            },
+            {
+                  "heading": "Where it went, and why it matters",
+                  "paragraphs": [
+                        "The final seasons' failure is a case study in what the peak was made of. Once the series outran George R.R. Martin's published novels, the writing shifted from consequence-driven intrigue to destination plotting — characters moved because the ending required them somewhere. The finale's choices are defensible in outline and rushed in execution, and the audience fury was proportionate to the investment: people were that angry because the peak had been that good.",
+                        "What remains underrated: the middle seasons five and six contain some of the series' finest hours, and the whole is now complete enough to evaluate as an object — a flawed epic whose best forty episodes outweigh almost everything else the genre has produced."
+                  ]
+            },
+            {
+                  "heading": "Should you start it now?",
+                  "paragraphs": [
+                        "Yes, with eyes open. The content warnings are real and severe — violence, sexual violence, incest as theme — and the ending will not fully satisfy. But the journey through seasons one through six is a cornerstone of modern television literacy, and the cultural vocabulary it built is permanent.",
+                        "Alternatively, start with House of the Dragon and decide after. Both answers are defensible; skipping the world entirely is the one clearly wrong choice."
+                  ]
+            }
+      ],
     palette: ["#94a3b8", "#0f172a", "#fbbf24"],
   },
   {
@@ -161,6 +276,29 @@ export const series: Series[] = [
     editorialScore: 9.3,
     verdict: "A rare prequel that deepens the original while standing as a major tragedy in its own right.",
     keywords: ["Better Call Saul", "best crime series", "Bob Odenkirk", "popular shows of all time"],
+    deepDive: [
+            {
+                  "heading": "The prequel that arguably surpassed the original",
+                  "paragraphs": [
+                        "The sentence sounds like heresy and is defended seriously by many critics: Better Call Saul took Breaking Bad's comic-relief lawyer and built a tragedy of equal or greater craft around him. The transformation of Jimmy McGill into Saul Goodman is slow-motion heartbreak — a man trying desperately to be good, sabotaged by the world's refusal to let him and by the part of himself that agrees with the world. Bob Odenkirk's performance is a revelation nobody predicted: the comic actor carrying one of the heaviest dramatic arcs ever written, scene by scene, without ever losing the live-wire energy that made the character.",
+                        "Rhea Seehorn's Kim Wexler is the show's secret weapon and eventual co-protagonist — the most original female character in the prestige-drama era, whose own unraveling is the series' darkest thread. Her fate is the question the entire endgame is built around, and the writers' refusal to sentimentalize it is the show's final proof of seriousness."
+                  ]
+            },
+            {
+                  "heading": "Craft at the absolute ceiling",
+                  "paragraphs": [
+                        "The direction — much of it by Breaking Bad veterans reaching career peaks — produced images television had never seen: the desert epics, the black-and-white Gene timeline, montages that turn document forgery into poetry. The patience is total: a five-minute cold open of a man hiding in a basement, or Mike Ehrmantraut dismantling a car searching for a tracker, plays as riveting because the show has trained you to watch properly.",
+                        "The dual structure — legal tragedy in the present, cartel machinery underneath, post-Breaking Bad exile in monochrome — interlocks in the final season into an ending that lands, astonishingly, as more emotionally complete than its parent series. The finale is one of the great closing statements in the medium."
+                  ]
+            },
+            {
+                  "heading": "How to approach it",
+                  "paragraphs": [
+                        "Breaking Bad first is the correct order — the prequel's deepest pleasures are resonance, and the cartel thread assumes knowledge. The pacing is the slowest of the prestige canon by deliberate choice; early seasons reward patience with compounding interest.",
+                        "Sixty-three episodes, complete, ending as well as television ends. If Breaking Bad is the safest recommendation, this is the connoisseur's answer."
+                  ]
+            }
+      ],
     palette: ["#f59e0b", "#78350f", "#67e8f9"],
   },
   {
@@ -183,6 +321,29 @@ export const series: Series[] = [
     editorialScore: 9.4,
     verdict: "One of the strongest limited series ever made — precise, humane, and quietly terrifying.",
     keywords: ["Chernobyl HBO", "best limited series", "popular web series", "historical drama"],
+    deepDive: [
+            {
+                  "heading": "The best limited series ever made",
+                  "paragraphs": [
+                        "Chernobyl is five episodes and complete, and within its form it is as close to perfect as television gets. Craig Mazin's script takes the 1986 disaster and builds it as three braided horrors: the physical catastrophe rendered with terrifying procedural precision, the human sacrifice it demanded, and — the show's true subject — the cost of lies. 'What is the cost of lies?' the series asks in its opening minutes, and everything that follows is the arithmetic: a state whose official reality diverged from physics, corrected by physics at the expense of everyone within reach.",
+                        "The disaster sequences are the most dread-soaked ever filmed — not spectacle but wrongness: the graphite on the roof, the blue glow, the dosimeters maxing out at numbers that meant the instruments themselves were lies. The sound design and Hildur Gudnadottir's score, built from actual power-plant recordings, do half the work of terror before a single image lands."
+                  ]
+            },
+            {
+                  "heading": "Performance in the service of truth",
+                  "paragraphs": [
+                        "Jared Harris's Legasov is the moral center — a scientist serving a system that punishes truth, played with exhausted dignity. Stellan Skarsgard's Scherbina arcs from apparatus man to unwilling truth-teller, and Emily Watson's composite scientist Khomyuk embodies the investigators the state erased. The finale's courtroom testimony — technically impossible as history, true as drama — is the thesis spoken aloud: every lie incurs a debt to the truth, and sooner or later the debt is paid.",
+                        "The supporting texture is flawless: the miners, the liquidators, the three volunteers in the flooded basement who believed they were walking to their deaths. The show honors them by looking directly — sentimentality would have been another lie."
+                  ]
+            },
+            {
+                  "heading": "Viewing notes",
+                  "paragraphs": [
+                        "The radiation sickness is depicted with medical accuracy that some viewers will find genuinely unbearable — episode four especially. The series is not horror exploitation but it does not look away, and the distinction matters without softening the warning.",
+                        "Five hours total. There is no easier total recommendation in the medium: this is essential, complete, and rewatchable in a single weekend, and it will stay with you for years."
+                  ]
+            }
+      ],
     palette: ["#84cc16", "#1c1917", "#f97316"],
   },
   {
@@ -205,6 +366,29 @@ export const series: Series[] = [
     editorialScore: 8.6,
     verdict: "An enduring workplace comedy whose best episodes combine embarrassment, warmth, and precise ensemble timing.",
     keywords: ["The Office US", "popular comedy series", "best sitcoms", "workplace comedy"],
+    deepDive: [
+            {
+                  "heading": "The comedy that rewired the genre",
+                  "paragraphs": [
+                        "The Office's influence is so total it is now invisible: the mockumentary grammar, the cringe pause, the glance at camera — an entire generation of comedy descends from the Scranton branch. Returning to it, what survives past the innovation is the heart. Michael Scott is the great comic creation of American television's modern era — a man whose desperate need to be loved is the engine of every cringe and, eventually, the engine of genuine pathos. Steve Carell's achievement was making obnoxiousness legible as loneliness without ever announcing the trick.",
+                        "Jim and Pam remain television's most carefully built romance — years of small glances accumulating into something the audience experienced as earned intimacy — and the ensemble depth (Dwight, Creed, Kevin, Stanley) is the genre's deepest bench of running character comedy."
+                  ]
+            },
+            {
+                  "heading": "The honest shape of nine seasons",
+                  "paragraphs": [
+                        "Season one is a rough draft still translating the British original; seasons two through five are the consensus peak, as close to flawless as network comedy gets. The post-Carell seasons are diminished but not worthless — the finale lands the emotional architecture properly. The correct frame is one of the great five-season peaks in comedy history followed by a long, gentle deceleration.",
+                        "Individual episodes — 'Dinner Party', 'Stress Relief', the injury ones — are permanent entries in the genre's canon, and the rewatch value is effectively infinite: this is among the most rewatched series in streaming history for structural reasons, not nostalgia alone."
+                  ]
+            },
+            {
+                  "heading": "Who it's for",
+                  "paragraphs": [
+                        "Everyone, eventually — this is a cornerstone of comedy literacy. The cringe register is the one barrier: viewers who find secondhand embarrassment physically uncomfortable should start with the warmer second season rather than the colder first.",
+                        "Two hundred episodes of diminishing but never vanishing returns. The peak alone justifies the catalog."
+                  ]
+            }
+      ],
     palette: ["#38bdf8", "#0f172a", "#fde047"],
   },
   {
@@ -227,6 +411,29 @@ export const series: Series[] = [
     editorialScore: 8.9,
     verdict: "A rigorous, atmospheric sci-fi puzzle that treats time travel as tragedy rather than novelty.",
     keywords: ["Dark Netflix", "best sci-fi series", "time travel web series", "German Netflix show"],
+    deepDive: [
+            {
+                  "heading": "The most intricate puzzle television has built",
+                  "paragraphs": [
+                        "Dark is the rare mystery series whose architecture survives scrutiny: a three-generation time-travel tragedy in the German town of Winden, engineered with such precision that its final season recontextualizes its first without cheating. The premise — children vanishing across decades, four intertwined families, a cave system connecting 33-year cycles — is delivered in a tone of absolute seriousness: rain, concrete, grief, and the slow revelation that everyone is trapped in a loop that uses their love as its fuel.",
+                        "The show's subject is determinism itself: characters armed with knowledge of the future discover that knowledge is part of the mechanism — every attempt to break the cycle is the cycle. It is the most philosophically rigorous treatment of time travel in the medium, and it never sacrifices emotional truth for cleverness: at bottom it is about parents and children, and what loss makes people capable of."
+                  ]
+            },
+            {
+                  "heading": "Craft beyond its budget",
+                  "paragraphs": [
+                        "The production is a marvel of control: casting across three time periods is uncanny — faces genuinely legible as the same person at different ages — and the visual grammar of rain, yellow plastic, and underground tunnels builds dread through texture. Ben Frost's score is the genre's most distinctive. And the writing room's discipline is total: the endgame was planned, the mythology holds, and the finale delivers the rarest thing in puzzle television — an answer that justifies the question.",
+                        "The third season's expansion of scope is the divisive element, but even skeptics concede the closing movement is emotionally complete. Jonas and Martha's final understanding is earned over twenty-six episodes of entanglement."
+                  ]
+            },
+            {
+                  "heading": "Before you enter the cave",
+                  "paragraphs": [
+                        "German-language with subtitles — non-negotiable, and worth it. The density is real: character names across timelines demand attention, and this is genuinely a show that benefits from a family-tree reference. The tone is unrelentingly somber; there is no comic relief in Winden.",
+                        "Three seasons, complete, ending correctly. For viewers who want a puzzle they can trust: this is the gold standard."
+                  ]
+            }
+      ],
     palette: ["#0ea5e9", "#020617", "#facc15"],
   },
   {
@@ -337,6 +544,29 @@ export const series: Series[] = [
     editorialScore: 9.0,
     verdict: "The standout new series of 2026 — funny, eerie, emotionally precise, and confident in its own strange rhythm.",
     keywords: ["Widow's Bay", "best web series 2026", "Apple TV series", "horror comedy show"],
+    deepDive: [
+            {
+                  "heading": "Small-town mystery with teeth",
+                  "paragraphs": [
+                        "Widow's Bay builds on the reliable architecture of the isolated-community mystery — a town with secrets, an outsider or investigator pulling threads, the water and weather as permanent witnesses — and earns its place through execution rather than reinvention. The atmosphere is the asset: the kind of production that understands dread accumulates through detail, and the ensemble of locals is drawn with enough specificity that the suspicion game stays honest.",
+                        "The central mystery plays fairer than most of its genre peers — clues are planted visibly, and the resolution re-reads earlier scenes without cheating. For a genre increasingly addicted to the twist-for-twist's-sake final episode, that discipline is itself a recommendation."
+                  ]
+            },
+            {
+                  "heading": "What elevates it",
+                  "paragraphs": [
+                        "The grief texture is real: this is a show about what loss does to small places, where everyone mourns in public and privacy is impossible. The investigator's own damage mirrors the town's, giving the procedural machinery emotional ballast beyond puzzle-solving.",
+                        "Episode pacing is steady rather than propulsive — atmosphere over twists — which is either the recommendation or the warning depending on taste."
+                  ]
+            },
+            {
+                  "heading": "Guidance",
+                  "paragraphs": [
+                        "For viewers who loved the register of Broadchurch or Mare of Easttown: this is the lane, smaller in scale but honest in execution. Content is mature — violence, grief, small-town cruelty — within genre norms.",
+                        "A solid binge for mystery completists, with the virtue of an ending that respects the setup."
+                  ]
+            }
+      ],
     palette: ["#14b8a6", "#082f2f", "#facc15"],
   },
   {
@@ -358,6 +588,29 @@ export const series: Series[] = [
     editorialScore: 9.1,
     verdict: "One of the strongest contemporary workplace dramas — urgent, humane, and formally disciplined.",
     keywords: ["The Pitt season 2", "best web series 2026", "HBO Max medical drama", "Noah Wyle"],
+    deepDive: [
+            {
+                  "heading": "The medical drama reinvented by subtraction",
+                  "paragraphs": [
+                        "The Pitt's format is a single fifteen-hour shift in a Pittsburgh emergency department, one hour of television per hour of shift, and the constraint produces the most authentic medical drama ever broadcast. There is no musical score telling you what to feel, no week-ending resolution — just the continuous pressure of understaffed emergency medicine, rendered with the rhythm of the actual work: long corridors, overlapping crises, small victories measured in millimeters. Noah Wyle's return to the genre he helped define is perfect casting as thesis: Dr. Robby is what a career in emergency medicine actually does to a good doctor over decades.",
+                        "The realism is not decoration but argument. Every case is plausible, every procedure accurate, and the systemic material — boarding, burnout, the aftermath of mass casualty — is the state of American emergency medicine dramatized without exaggeration because none is needed."
+                  ]
+            },
+            {
+                  "heading": "Ensemble built in real time",
+                  "paragraphs": [
+                        "Because the season never leaves the shift, character emerges through work rather than exposition — you learn who these people are by watching how they treat patients, absorb losses, and cover for each other. The device generates unusual intimacy: by hour ten, the audience has spent a working day with these people, and the emotional effects are disproportionate to the quietness of their causes. The mass-casualty episodes late in the season are the genre's most harrowing sustained sequence.",
+                        "The pandemic-shadow material — Robby's trauma surfacing mid-shift — is handled with a restraint that makes it more affecting: no speeches, just a man working through something while the work refuses to pause."
+                  ]
+            },
+            {
+                  "heading": "Worth knowing",
+                  "paragraphs": [
+                        "Medical reality is graphic — procedures, blood, death including pediatric death — all accurate and all present. The emotional intensity compounds because the format never releases pressure. Some viewers will find it too close to the bone; everyone else will find the best drama of its year.",
+                        "Fifteen episodes, one shift. One of the easiest total recommendations on this list."
+                  ]
+            }
+      ],
     palette: ["#38bdf8", "#0f172a", "#f8fafc"],
   },
   {
@@ -379,6 +632,29 @@ export const series: Series[] = [
     editorialScore: 8.9,
     verdict: "A ferociously controlled finance drama whose fourth season converts momentum into a broader critique of money, power, and mythmaking.",
     keywords: ["Industry season 4", "best HBO series 2026", "finance drama", "best web series"],
+    deepDive: [
+            {
+                  "heading": "The finance drama that outran its pitch",
+                  "paragraphs": [
+                        "Industry began as glossy provocation — young graduates cannibalizing each other at a London investment bank, sex and drugs and deal-speak — and matured, season by season, into one of the most sophisticated dramas on television: a study of class, ambition, and the specific damage done by workplaces that monetize intensity. The dialogue is the signature: rapid, jargon-dense, contemptuous of hand-holding, demanding fluency it then rewards. The show trusts viewers completely, and the trust is repaid with some of the most densely layered scene-writing anywhere in the medium.",
+                        "Myha'la's Harper Stern is the era's great amoral protagonist — compelling, self-destructive, brilliant, and never once sanded down for likability. The show's nerve is that it refuses to either punish or redeem her on schedule; the consequences arrive, but on finance's timeline, not television's."
+                  ]
+            },
+            {
+                  "heading": "Season three is the coronation",
+                  "paragraphs": [
+                        "The third season's expansion — green-energy IPOs, media barons, the full food chain of British power — elevated Industry from excellent workplace drama to state-of-the-nation territory. Kit Harington's against-type performance as a wrecked green-tech aristocrat is the season's revelation, and the episode devoted to a single catastrophic desk day is as formally accomplished as anything the medium produced that year.",
+                        "The show's real subject finally surfaces clearly: money is never the point — power over one's own story is, and every character in the series is bankrupt in exactly that currency."
+                  ]
+            },
+            {
+                  "heading": "Entry guidance",
+                  "paragraphs": [
+                        "The first episodes are deliberately alienating — dense jargon, abrasive characters, no warm entry point. Push through four episodes; the architecture reveals itself and then accelerates. Content is explicit throughout — sex, drugs, and workplace cruelty — integral rather than decorative, but real.",
+                        "For viewers who loved Succession's ferocity and want its heir: this is it, younger and meaner and still ascending."
+                  ]
+            }
+      ],
     palette: ["#22c55e", "#052e16", "#e5e7eb"],
   },
   {
@@ -400,6 +676,29 @@ export const series: Series[] = [
     editorialScore: 8.6,
     verdict: "A lavish, addictive soap with enough craft and emotional bite to justify the excess.",
     keywords: ["Rivals season 2", "best web series 2026", "Hulu drama", "popular streaming series"],
+    deepDive: [
+            {
+                  "heading": "The most fun anyone had in television this decade",
+                  "paragraphs": [
+                        "Rivals adapts Jilly Cooper's blockbuster novel of 1980s independent television — the sex, the champagne, the feud between grandee Rupert Campbell-Black and arriviste Tony Baddingham — with total commitment to the source's ethos: shameless pleasure executed at high craft. It is the rare drama that knows exactly what it is: a romp, but a romp with a spine, because underneath the hedonism the show is about class war in Thatcher's England and the women paying the bill for the men's games.",
+                        "The ensemble is glorious: David Tennant's Baddingham is a reptile of perfect polish, Alex Hassell's Rupert is charismatic ruin on horseback, and Aidan Turner's Declan anchors the romantic machinery. Bella Maclean's Taggie and the women around her quietly become the show's moral center as the season progresses."
+                  ]
+            },
+            {
+                  "heading": "Eighties excess as craft",
+                  "paragraphs": [
+                        "The production revels in the period — the cars, the shoulder pads, the soundtrack deploying eighties pop with surgical pleasure — without ever treating it as parody. The tonal achievement is real: the show is consistently hilarious and sexy while keeping genuine stakes alive underneath. When darkness arrives — and it does — it lands harder for the fizz surrounding it.",
+                        "Critics reached for the word 'camp' and missed: this is melodrama played straight by people who understand melodrama, a much rarer and harder thing."
+                  ]
+            },
+            {
+                  "heading": "Who it's for",
+                  "paragraphs": [
+                        "Content is explicit — sex and nudity throughout, integral to the source's spirit. Beyond that filter: anyone who found prestige television too solemn. This is champagne entertainment that secretly cares about its people.",
+                        "Season one ends on a cliffhanger with season two confirmed — commit accordingly, and enjoy the ride."
+                  ]
+            }
+      ],
     palette: ["#f43f5e", "#111827", "#fbbf24"],
   },
   {
@@ -508,6 +807,29 @@ export const series: Series[] = [
     editorialScore: 8.8,
     verdict: "The definitive streaming prestige drama of the monarchy era, uneven only when history itself outpaces it.",
     keywords: ["The Crown Netflix", "best drama series", "royal family series", "prestige television"],
+    deepDive: [
+            {
+                  "heading": "The institution versus the people inside it",
+                  "paragraphs": [
+                        "Peter Morgan's central insight sustained across six seasons: the monarchy is a machine that consumes the humans who operate it. Every season re-stages the same tragedy in different costume — a person (Elizabeth, Margaret, Diana, Charles) discovers that the crown's needs and their own are irreconcilable, and the crown wins because the crown always wins. The show's signature move is sympathy distributed evenly and then withdrawn: no one is the villain, everyone is the casualty.",
+                        "The rotating cast — Claire Foy to Olivia Colman to Imelda Staunton — turned out to be the format's genius rather than its risk. Watching the Queen age through three actresses makes the cost visible in a way no single performance could: the young woman who once danced in Malta slowly calcifies into the institution itself."
+                  ]
+            },
+            {
+                  "heading": "Craft at a level television rarely attempts",
+                  "paragraphs": [
+                        "The production values are genuinely cinematic — costumes, locations, and ceremony rendered at a cost that shows in every frame — but the writing is the real luxury. The best episodes are chamber pieces: two people in a room negotiating power through politeness. 'Aberfan' and the Fagan bedroom episode are the proof that the show's deepest subject was never royalty but the country watching it.",
+                        "The performances accumulated into a canon of their own. Foy's clipped restraint, Colman's weary irony, Staunton's granite loneliness; Josh O'Connor's tortured Charles; and Emma Corrin and Elizabeth Debicki both finding different truths in Diana — the first her wounded naivety, the second her tragic self-awareness."
+                  ]
+            },
+            {
+                  "heading": "Honest viewing guidance",
+                  "paragraphs": [
+                        "The final seasons divide audiences: as the timeline approaches the present, the show loses the protective distance of history and occasionally feels like dramatized tabloid memory. Seasons one through four are close to unimpeachable; five and six are very good with visible strain. The pacing is deliberate throughout — this is television for viewers who consider a well-written conversation an action sequence.",
+                        "Watch it as a complete work now that it is finished: sixty episodes that amount to the definitive screen meditation on duty, family, and what institutions do to the people who serve them."
+                  ]
+            }
+      ],
     palette: ["#b45309", "#120c03", "#fcd34d"],
   },
   {
@@ -571,6 +893,29 @@ export const series: Series[] = [
     editorialScore: 7.9,
     verdict: "The most expensive series ever made plays like it — flawed in pacing, unmatched in scale.",
     keywords: ["Rings of Power Prime Video", "Lord of the Rings series", "best fantasy series", "Sauron explained"],
+    deepDive: [
+            {
+                  "heading": "The most expensive show ever made learns what it's for",
+                  "paragraphs": [
+                        "The first season of The Rings of Power is the most expensive uneven television ever produced — visually staggering, dramatically uncertain. The second season is the correction and the revelation: once the show commits fully to its best material — the forging of the rings and Sauron's corruption of Celebrimbor — it becomes genuinely gripping. The Halbrand revelation retroactively improved season one, and season two's Eregion arc, a masterpiece of slow-motion manipulation, proved this production could be as smart as it is large.",
+                        "Charles Edwards' Celebrimbor is the show's tragic center: a craftsman seduced not by power but by the promise of perfection, watching too late as his own genius is weaponized. It is the most Tolkien-faithful arc in the series precisely because it understands the books' deepest theme — evil enters through the desire to preserve and improve."
+                  ]
+            },
+            {
+                  "heading": "Scale as genuine argument",
+                  "paragraphs": [
+                        "The craft argument for the series is real: Numenor's marble avenues, Khazad-dum's living stone, and the eruption of Orodruin are fantasy production design at a level previously reserved for theatrical features. The practical commitment — real ships, real forges, real water — gives the world a weight that pure digital spectacle never achieves. Bear McCreary's score is the element nobody disputes: one of the finest television soundtracks ever composed.",
+                        "The show is at its best when it trusts stillness — the dwarf material, the elf-smith's workshop, two people negotiating across a table. It is at its weakest when it compresses geography and time to feed plot, a habit inherited from the compressed Second Age timeline that compresses centuries into years."
+                  ]
+            },
+            {
+                  "heading": "Before you invest fifty hours",
+                  "paragraphs": [
+                        "Expect a slow start: the premiere episodes carry enormous exposition weight. Season two is markedly stronger — viewers who sample and abandon after episode two of season one never reach the material that justifies the enterprise. Tolkien purists should know the timeline compression is real and deliberate; the show is adaptation, not transcription, and it rewards being met on its own terms.",
+                        "For fantasy viewers deciding where to invest: this is the genre's most visually ambitious production, ascending. The trajectory matters — few shows improve this much, this fast, with resources this vast behind the correction."
+                  ]
+            }
+      ],
     palette: ["#d97706", "#120a02", "#93c5fd"],
   },
   {
@@ -591,6 +936,29 @@ export const series: Series[] = [
     editorialScore: 8.0,
     verdict: "The most reliable action procedural in streaming — simple, brutal, and impossible to stop watching.",
     keywords: ["Reacher Prime Video", "Reacher season 3", "Alan Ritchson", "best action series"],
+    deepDive: [
+            {
+                  "heading": "The adaptation that understood the assignment",
+                  "paragraphs": [
+                        "Reacher solved the one problem every Lee Child adaptation had failed: the casting is the premise. Alan Ritchson is the first screen Reacher who looks like the books' description — a wall of a man whose physical presence rearranges every room he enters — and the series builds everything else around that correctness. The fight choreography is close-quarters brutality shot cleanly, the deductions play fair, and the pacing honors the books' rhythm: quiet pressure, sudden violence, coffee and pie in between.",
+                        "One book per season is the discipline that makes it work. Killing Floor, then Bad Luck and Trouble, then Persuader — each season a complete engine with its own town, its own rot, its own small army of people who underestimated the drifter. The show never outstays its welcome because the source architecture won't let it."
+                  ]
+            },
+            {
+                  "heading": "More underneath than the punching",
+                  "paragraphs": [
+                        "What elevates Reacher above competent pulp is its attention to the loneliness inside the competence. Ritchson plays Reacher's stillness as genuine oddity — a man who chose rootlessness as a philosophy and pays for it in every moment of connection he can't keep. The season-two ensemble material, reuniting the old military unit, is the emotional peak the series has hit so far precisely because it shows what Reacher gave up.",
+                        "The bench strength matters too: the rotating supporting casts are consistently well-drawn, and the show has a real gift for small-town texture — diners, motels, and municipal corruption rendered with affection rather than condescension."
+                  ]
+            },
+            {
+                  "heading": "Who this is for",
+                  "paragraphs": [
+                        "This is comfort television of a very specific kind: competence porn, morally clean violence, zero ambiguity about who deserves what. The violence is heavy — bones break audibly — and the worldview is Old Testament in places. Viewers wanting moral complexity should look elsewhere; viewers wanting the genre executed at its ceiling should start tonight.",
+                        "Episodes are tight, seasons are short, and the rewatch value is real. Prime Video's most reliable pleasure machine, full stop."
+                  ]
+            }
+      ],
     palette: ["#78716c", "#0f0c0a", "#fcd34d"],
   },
   {
@@ -697,6 +1065,29 @@ export const series: Series[] = [
     editorialScore: 8.8,
     verdict: "The best superhero series running, full stop — animated brutality with a beating heart.",
     keywords: ["Invincible Prime Video", "Invincible season 5", "Omni-Man", "best animated series"],
+    deepDive: [
+            {
+                  "heading": "The superhero story that means it",
+                  "paragraphs": [
+                        "Invincible opens as a pleasant, slightly retro superhero cartoon and then, at the end of its first episode, detonates the assumption in one of the most shocking sequences in the genre's history. The twist is well known by now, but what matters is what the show does with it: Omni-Man's betrayal is not a hook but a thesis — what does absolute power do to a person, and what does it cost the people who loved the person they thought he was? The season-one finale, a father beating his son nearly to death across a landscape of collateral damage, is the genre's darkest hour of television and its most honest.",
+                        "Mark Grayson's arc is the counterweight: invulnerable physically, perpetually broken emotionally, trying to be a hero in a world where heroism keeps proving to be a sales pitch for something worse. Steven Yeun's performance in the quieter scenes is what separates the show from the comic's brisker surface."
+                  ]
+            },
+            {
+                  "heading": "Animation as advantage",
+                  "paragraphs": [
+                        "The medium is the message: animation lets Invincible stage violence at a scale and brutality that live-action would render unwatchable, and the show uses that license with disturbing intelligence. Blood has consequence here — injuries persist, trauma accumulates, and the collateral dead are counted rather than erased. It is the anti-Marvel in the most literal sense: a universe where the physics of superhuman combat are applied honestly to human bodies and cities.",
+                        "The ensemble deepens relentlessly — Atom Eve's special is among the best hours the show has produced — and Robert Kirkman's direct involvement keeps the adaptation faithful in spirit while smarter in execution, correcting pacing the comic rushed."
+                  ]
+            },
+            {
+                  "heading": "Caveats worth knowing",
+                  "paragraphs": [
+                        "The violence is genuinely extreme — animated or not, some sequences are hard to watch — and Amazon's split-season release strategy has been the show's one self-inflicted wound, breaking momentum mid-arc. The animation budget occasionally shows strain in action-light episodes.",
+                        "None of it changes the verdict: this is the best superhero drama running, in any medium, for viewers who want the genre's power fantasy interrogated rather than merely indulged."
+                  ]
+            }
+      ],
     palette: ["#2563eb", "#050a14", "#fbbf24"],
   },
   {
@@ -761,6 +1152,29 @@ export const series: Series[] = [
     editorialScore: 8.3,
     verdict: "Prestige western at full scale — the strongest of the Yellowstone prequels.",
     keywords: ["1923 Paramount Plus", "Yellowstone prequel", "Harrison Ford western", "Taylor Sheridan shows"],
+    deepDive: [
+            {
+                  "heading": "The western as survival ledger",
+                  "paragraphs": [
+                        "Taylor Sheridan's second Yellowstone prequel is the franchise at its most brutal and most beautiful. The premise is arithmetic: the drought, the Depression arriving early in the mountains, and the Duttons holding the ranch against a world — bankers, miners, nature itself — that has decided their way of life is over. Harrison Ford's Jacob Dutton is patriarch as endangered species, and Helen Mirren's Cara is the show's true center: a woman whose letters to her nephew constitute some of the finest voiceover writing in television, grief and resolve in equal measure.",
+                        "The series' ambition is wider than the ranch. Spencer Dutton's odyssey — Africa, the Atlantic, the long impossible journey home — is a self-contained romantic epic threaded through the western, and the Indigenous school storyline is the franchise's most direct confrontation with the actual history of the land the Duttons hold. It is harrowing, deliberate, and necessary."
+                  ]
+            },
+            {
+                  "heading": "Craft that justifies the cast",
+                  "paragraphs": [
+                        "Sheridan productions are built on location truth, and 1923 is the pinnacle: Montana winters that you can feel through the screen, African savannah and ocean crossings shot with genuine scale. The violence is sudden and consequential — this is a show where injury means something and death comes for characters the audience loves without warning or apology.",
+                        "Ford and Mirren, both in their eighth decade, do the kind of work only actors with nothing left to prove can do — unglamorous, weather-beaten, totally committed. Their scenes together, two aging people holding a world up by force of will, are the emotional core that elevates the enterprise above franchise extension."
+                  ]
+            },
+            {
+                  "heading": "Entry notes",
+                  "paragraphs": [
+                        "No Yellowstone knowledge is required — this is a prequel that stands entirely alone, arguably stronger than its parent. The content warnings are real: violence against children in the school storyline, sexual violence as theme, and a body count among beloved characters that the show has earned but not softened.",
+                        "Two seasons, complete story — the second season concludes the arc. This is one of the rare prequels that justifies its existence absolutely."
+                  ]
+            }
+      ],
     palette: ["#92400e", "#120b02", "#d6d3d1"],
   },
   {
@@ -781,6 +1195,29 @@ export const series: Series[] = [
     editorialScore: 8.1,
     verdict: "The oilfield answer to Yellowstone — and lately the better show.",
     keywords: ["Landman Paramount Plus", "Landman season 2", "Billy Bob Thornton series", "Taylor Sheridan shows"],
+    deepDive: [
+            {
+                  "heading": "Sheridan's most underrated machine",
+                  "paragraphs": [
+                        "Landman is Taylor Sheridan doing what he does better than anyone working: taking an industry the audience doesn't understand — here, the West Texas oil patch — and revealing it as a complete world with its own physics, ethics, and casualties. Billy Bob Thornton's Tommy Norris is the title role, the fixer who holds the machinery together: part negotiator, part undertaker, a man whose job is absorbing catastrophe so the extraction never stops. Thornton, in his seventies, delivers the loosest and most commanding performance of the Sheridan ensemble era.",
+                        "The first season's thesis arrives in its opening minutes: a catastrophic accident rendered without glamour, establishing that this is a show about the cost of the energy everyone consumes and nobody watches being made. The money is enormous, the danger is routine, and the men and women absorbing both are invisible by design — except here."
+                  ]
+            },
+            {
+                  "heading": "The ensemble deepens the argument",
+                  "paragraphs": [
+                        "What separates Landman from competent industry drama is the family machinery around the work. Tommy's chaotic household — his ex-wife Angela, his daughter Ainsley, his son Cooper working the rigs — gives the show its comedy and its ache. The generational material is the soul: Cooper learning the patch from the bottom is the future choosing the same beautiful ruin, and his storyline is the show's most surprising emotional investment.",
+                        "The cartel pressure of the later episodes tightens the thriller machinery without abandoning the texture. Sheridan's writing remains unapologetically itself — speeches, positions, a worldview — and viewers' mileage on that will vary, but the craft of the workplace material is beyond argument."
+                  ]
+            },
+            {
+                  "heading": "Who should watch",
+                  "paragraphs": [
+                        "For Yellowstone or Tulsa King viewers: this is the strongest of the Sheridan stable's current output, full stop. For newcomers: no franchise knowledge needed. The content is adult — industrial death rendered honestly, language throughout — but never gratuitous in intent.",
+                        "Watch it for Thornton, stay for the realization that the oil business is the last genuinely operatic American industry and nobody had filmed it properly until now."
+                  ]
+            }
+      ],
     palette: ["#78350f", "#100903", "#fdba74"],
   },
   {
@@ -801,6 +1238,29 @@ export const series: Series[] = [
     editorialScore: 8.6,
     verdict: "Episodic television done with total confidence — the franchise's best since the 90s.",
     keywords: ["Strange New Worlds", "best Star Trek series", "Paramount Plus sci-fi", "Captain Pike"],
+    deepDive: [
+            {
+                  "heading": "The corrective modern Trek needed",
+                  "paragraphs": [
+                        "Strange New Worlds was built on a simple act of listening: the audience missed the original mission — a ship, a crew, a new planet every week, wonder and moral argument in equal measure. Anson Mount's Captain Pike leads the most harmonious ensemble in modern Trek, and the series restored episodic structure without abandoning serialization's emotional continuity. The result is the consensus-best Star Trek since the nineties: adventures that conclude, characters who accumulate, and a tone that remembers the franchise is supposed to be fun.",
+                        "Pike's arc is the show's tragic engine and its masterstroke — a captain who has seen his own terrible future and leads anyway, every episode quietly weighted by the knowledge he carries. Mount plays it with a warmth that makes the fate unbearable, which is exactly right."
+                  ]
+            },
+            {
+                  "heading": "Range as a statement of intent",
+                  "paragraphs": [
+                        "The series' confidence shows in its swings: a full musical episode, a crossover with the animated Lower Decks that should not work and absolutely does, horror episodes, courtroom episodes, submarine-in-space Gorn warfare. Genre-hopping this aggressive fails constantly elsewhere; here it works because the characters are load-bearing — you follow them into any register because you trust the people, not the premise.",
+                        "The craft is peak-era television: the Enterprise has never looked better, the bridge is a triumph of retro-futurist production design, and the weekly alien-planet problem-solving is engineered with genuine writers'-room care."
+                  ]
+            },
+            {
+                  "heading": "The honest picture",
+                  "paragraphs": [
+                        "The Gorn serialized threat is the weakest thread — competently executed but conventional beneath the show's best. Individual episodes vary in a way serialized viewers may find unfamiliar; that variance is the price of the episodic gift, and it is worth paying.",
+                        "No prior Trek knowledge is required — it is a prequel that introduces everything it uses. For anyone who has ever bounced off the franchise's modern era: this is the way back in. For everyone else: simply one of the most purely enjoyable shows in science fiction."
+                  ]
+            }
+      ],
     palette: ["#38bdf8", "#020d14", "#fbbf24"],
   },
   {
@@ -821,6 +1281,29 @@ export const series: Series[] = [
     editorialScore: 8.2,
     verdict: "Survival horror as character study — uneven in its middle stretches, singular at its best.",
     keywords: ["Yellowjackets Paramount Plus", "Yellowjackets explained", "best thriller series", "Showtime series"],
+    deepDive: [
+            {
+                  "heading": "Two timelines, one wound",
+                  "paragraphs": [
+                        "Yellowjackets' structural gamble remains its engine: a girls' soccer team crashes in the wilderness in 1996 and does what it must to survive, while the adult survivors in the present carry the unspoken weight of what exactly that was. The show cuts between the timelines not for mystery mechanics but for meaning — every ritual the teenagers invent in the forest is visible, decades later, as scar tissue in the adults' marriages, addictions, and silences. It is Lord of the Flies taken seriously as trauma rather than allegory, and the dual casting — teenage and adult versions played by different actors uncannily matched — makes the continuity of damage physically legible.",
+                        "The adult ensemble is the show's treasure: Melanie Lynskey's Shauna, all suburban menace barely contained; Christina Ricci's Misty, the franchise's most original creation, adorable and monstrous in the same gesture; Juliette Lewis and Tawny Cypress completing a study in the different ways survival ruins you."
+                  ]
+            },
+            {
+                  "heading": "The mystery-box question, answered honestly",
+                  "paragraphs": [
+                        "The show's tension is its relationship with its own mythology. The wilderness material — the symbols, the darkness that may be supernatural or may be mass psychology — is deliberately unresolvable, and the show has committed to ambiguity as meaning rather than evasion. Whether that satisfies or frustrates depends on what you need from mystery television. What is not ambiguous is the quality of the survival narrative itself: the winters, the hunger, and the slow institutionalization of horror are written with unflinching precision.",
+                        "The genre blend is singular — survival epic, psychological horror, black comedy about middle-aged women — and the black comedy matters. Yellowjackets is frequently very funny in ways that make the horror worse, because laughter is how the survivors survive."
+                  ]
+            },
+            {
+                  "heading": "Before you commit",
+                  "paragraphs": [
+                        "Content warnings are earned: cannibalism is premise, not spoiler, and the wilderness violence includes material involving the young that some viewers should genuinely avoid. Season two is the consensus peak; the mystery sprawl tests patience in places.",
+                        "For viewers who want a drama with genuine nerve — one that treats its characters' worst acts as both comprehensible and unforgivable — this is essential."
+                  ]
+            }
+      ],
     palette: ["#facc15", "#121003", "#4d7c0f"],
   },
   {
@@ -841,6 +1324,29 @@ export const series: Series[] = [
     editorialScore: 7.8,
     verdict: "Glossy, relentless espionage — Sheridan's tension mechanics applied to the CIA machine.",
     keywords: ["Lioness Paramount Plus", "Special Ops Lioness season 2", "Zoe Saldana series", "CIA thriller series"],
+    deepDive: [
+            {
+                  "heading": "Sheridan's hardest edge",
+                  "paragraphs": [
+                        "Lioness is Taylor Sheridan's most morally uncomfortable series, by design. The premise is real-world adjacent: the CIA's Lioness program embeds female operatives close to the wives and daughters of high-value targets — relationships built to be betrayed, intimacy as weaponry. Zoe Saldana's Joe runs the program and absorbs its cost; the operatives she deploys are young women asked to love people marked for death. The show does not pretend this is clean, and its best material is the queasy arithmetic of security traded against souls.",
+                        "The second season elevated everything: the Mexico material tightened the thriller mechanics while deepening the program's institutional rot, and the addition of genuine A-list gravity — Nicole Kidman, Morgan Freeman — signals the scale of the enterprise's ambition."
+                  ]
+            },
+            {
+                  "heading": "Performance-driven espionage",
+                  "paragraphs": [
+                        "Saldana is the reason the show works — Joe's competence is total and her erosion is visible, a woman translating atrocity into procedure one decision at a time. The operative roles have attracted remarkable performances of their own: the training and infiltration sequences are built on physical and emotional exposure that lesser productions would sanitize.",
+                        "The tradecraft texture is Sheridan's trademark research-as-drama: surveillance, cover identity construction, and the bureaucratic warfare between agencies rendered with the same attention his westerns give to horses. Even when the plotting strains, the procedural fascination holds."
+                  ]
+            },
+            {
+                  "heading": "Straight guidance",
+                  "paragraphs": [
+                        "This is the least comforting show in the Sheridan stable — violence against women as theme, torture, and moral compromise without absolution. It is also often brilliant for exactly that reason. Viewers wanting the clean heroics of network procedurals should stay away; viewers who found Homeland's moral arithmetic compelling will find this its harsher successor.",
+                        "Start with season one knowing it is the rougher draft; season two is where the show becomes what it was reaching for."
+                  ]
+            }
+      ],
     palette: ["#0f766e", "#021210", "#a7f3d0"],
   },
   {
@@ -904,6 +1410,29 @@ export const series: Series[] = [
     editorialScore: 8.4,
     verdict: "The kindness comedy that earned its phenomenon status — uneven in its third season, essential at its peak.",
     keywords: ["Ted Lasso Apple TV", "Ted Lasso season 4", "best comedy series", "feel good series"],
+    deepDive: [
+            {
+                  "heading": "Kindness as radical experiment",
+                  "paragraphs": [
+                        "Ted Lasso arrived in 2020 as a show that should not have worked — a character from a string of commercials, expanded into a series — and became a cultural phenomenon by making a genuinely unfashionable bet: that decency, played straight, could carry drama. Jason Sudeikis' Ted is not naive; the show's crucial insight is that his kindness is a discipline, chosen daily against the evidence, by a man privately disintegrating. The scene where the kindness finally cracks — the panic attacks, the confession — lands as hard as it does because the show earned it across seasons of apparently effortless warmth.",
+                        "The ensemble is the real architecture: Roy Kent's growling vulnerability, Keeley's self-invention, Rebecca's thaw, and Nate's fall — the show's darkest and most debated thread, a study in how untreated insecurity curdles into cruelty. Even when the writing strained under its own sprawl, the characters never stopped being people the audience was rooting for."
+                  ]
+            },
+            {
+                  "heading": "The divisive third season, honestly assessed",
+                  "paragraphs": [
+                        "The final season is genuinely uneven — episodes ballooned past an hour, subplots multiplied, and the show's discipline visibly loosened. It is also, in its best moments, the payoff everything was built toward: the characters completing arcs the first season planted, and a finale that understands Ted's real victory was never trophies but transformation. The correct frame is a great first season, a great second season, and an imperfect third that nonetheless sticks the emotional landing.",
+                        "The football is choreographed with real affection for the sport, the pop culture metabolism is furious, and the show's optimism never required stupidity — a harder trick than cynicism, whatever the backlash eventually claimed."
+                  ]
+            },
+            {
+                  "heading": "Who it's for",
+                  "paragraphs": [
+                        "This is comfort television of the highest craft — the show people rewatch when the world is hostile, and it holds up to rewatches because the jokes are dense and the warmth is structural. A fourth season is coming; the complete three-season arc stands alone as one of the defining comedies of its era.",
+                        "Watch it when you need it. That is not a diminishing thing to say about a television show; for most people, it is the highest praise there is."
+                  ]
+            }
+      ],
     palette: ["#2563eb", "#050b14", "#fca5a5"],
   },
   {
@@ -924,6 +1453,29 @@ export const series: Series[] = [
     editorialScore: 9.0,
     verdict: "Spycraft as the highest form of workplace comedy — consistently excellent across every season.",
     keywords: ["Slow Horses Apple TV", "Slow Horses season 5", "Gary Oldman series", "best spy series"],
+    deepDive: [
+            {
+                  "heading": "The spy show for people tired of spy shows",
+                  "paragraphs": [
+                        "Slow Horses inverts every glamour the genre trades in. Slough House is where MI5 sends its failures — the agents who screwed up too publicly to fire — and Jackson Lamb, their leader, is the anti-Bond perfected: flatulent, abusive, apparently washed up, and quietly the most dangerous intelligence mind in the building. Gary Oldman's performance is a masterclass in weaponized repulsiveness that never stops hinting at the grief and loyalty underneath. It may be the best sustained character work of his career, which is not a sentence written lightly.",
+                        "Mick Herron's novels give the show its spine — each season adapts one book, and the discipline shows: tight six-episode engines, fair-play plotting, consequences that persist. People die in Slow Horses who would survive any other spy show, and the show has trained its audience to be genuinely afraid for everyone."
+                  ]
+            },
+            {
+                  "heading": "The comedy makes the tragedy worse",
+                  "paragraphs": [
+                        "The tonal balance is the show's signature achievement: it is frequently hilarious — Lamb's insults are a genre of their own — and the comedy is load-bearing, because the world being laughed at is genuinely lethal. When violence arrives it is abrupt and ugly, and the cut back to office banter afterward is the point: this is a workplace comedy where the workplace kills people. Kristin Scott Thomas's Diana Taverner is the perfect counterweight — ice-cold institutional ambition played with the precision of a surgeon.",
+                        "The tradecraft is the genre's most credible: surveillance is boring and then suddenly not, mistakes cascade realistically, and victories are usually partial and always expensive."
+                  ]
+            },
+            {
+                  "heading": "How to approach it",
+                  "paragraphs": [
+                        "Six episodes per season, released with unusual reliability — this is one of the easiest prestige commitments in streaming. Start at season one; the show rewards order. There is no filler: the British pace is brisk, and season arcs resolve rather than tease.",
+                        "For anyone who loved Le Carre and despaired of the modern thriller: this is the heir, funnier and bleaker and written at the same level."
+                  ]
+            }
+      ],
     palette: ["#57534e", "#0f0e0c", "#fcd34d"],
   },
   {
@@ -944,6 +1496,29 @@ export const series: Series[] = [
     editorialScore: 8.3,
     verdict: "Dystopian worldbuilding of the highest order — deliberate, atmospheric, and steadily escalating.",
     keywords: ["Silo Apple TV", "Silo season 2", "Hugh Howey adaptation", "best sci-fi mystery series"],
+    deepDive: [
+            {
+                  "heading": "The best sci-fi mystery you might have missed",
+                  "paragraphs": [
+                        "Silo adapts Hugh Howey's Wool trilogy with the patience the material requires. Ten thousand people live in an underground silo; outside is toxic ruin; the rules that govern them are absolute and ancient; and the one unforgivable crime is wanting to know why. The premise is a pressure cooker for drama about truth itself — who controls information, who benefits from the lie, what happens when an engineer starts pulling threads. Rebecca Ferguson's Juliette is the engine: a mechanic from the deep levels, promoted upward as a pawn, who becomes the silo's most dangerous citizen simply by refusing to stop asking questions.",
+                        "The production design is the silent achievement: one hundred and forty-four levels of a civilization built downward, each floor's class and function legible in its wear. The silo feels lived-in the way great fictional worlds do — every bolt suggesting history."
+                  ]
+            },
+            {
+                  "heading": "Mystery done correctly",
+                  "paragraphs": [
+                        "Where lesser mystery shows tease and stall, Silo pays out. Each season answers its largest questions and opens larger ones, a rhythm inherited from novels that were structured as revelations. Season two's expansion of scope — handled here only in the vaguest terms because the discovery is the pleasure — recontextualizes everything while deepening rather than inflating the mythology.",
+                        "Ferguson carries the series on presence alone, but the ensemble rewards attention: Tim Robbins' Bernard is the genre's most quietly terrifying administrator, a man whose kindness and monstrousness are the same quality. The show understands that control maintained gently is still control."
+                  ]
+            },
+            {
+                  "heading": "Entry guidance",
+                  "paragraphs": [
+                        "The pilot is deliberately slow-burn world-building; the series detonates at the end of episode two and does not stop. Pacing overall is methodical rather than fast — this is a show for viewers who enjoy watching smart people work problems. No book knowledge required; arguably better without it.",
+                        "For science-fiction viewers starved of ideas-driven television: this is the real thing, building toward an endgame the source material has already proven satisfying."
+                  ]
+            }
+      ],
     palette: ["#78716c", "#0c0a09", "#67e8f9"],
   },
   {
@@ -964,6 +1539,29 @@ export const series: Series[] = [
     editorialScore: 8.7,
     verdict: "One of the best dramas of the decade hiding in plain sight — patient, rigorous, and genuinely moving.",
     keywords: ["For All Mankind Apple TV", "alternate history series", "best space series", "For All Mankind season 5"],
+    deepDive: [
+            {
+                  "heading": "The alternate history that outgrew its premise",
+                  "paragraphs": [
+                        "For All Mankind begins with a single inversion — the Soviets land on the moon first — and follows the divergence forward across decades: a space race that never ended, accelerating through lunar bases, Mars, and beyond. What makes the series extraordinary is its patience with time. Characters age in real-time across generational leaps; children of the first astronauts become the Mars generation; and the show accumulates a weight no other science fiction series has — the sense of watching an entire alternative twentieth century lived at human scale.",
+                        "The spaceflight sequences are the most technically faithful ever dramatized — danger rendered through procedure, physics, and silence rather than spectacle. When disaster comes, it comes the way it does in the real programs: through small failures compounding, in machines built by the lowest bidder, operated by the bravest people alive."
+                  ]
+            },
+            {
+                  "heading": "The drama underneath the hardware",
+                  "paragraphs": [
+                        "The show's secret is that it is a family saga wearing a space program's clothing. Ed Baldwin — Joel Kinnaman's career-defining role — ages from hotshot astronaut to the program's living relic, carrying every loss the decades inflicted. The relationships are written with unusual honesty about cost: marriages the program consumes, children raised by absence, and ambition examined without either celebration or condemnation.",
+                        "The alternate-history texture is quietly rigorous — political divergences ripple plausibly, and the show has real things to say about what the space race was actually for. The later seasons' labor material aboard the colonies is the most grounded working-class science fiction since The Expanse."
+                  ]
+            },
+            {
+                  "heading": "Worth knowing",
+                  "paragraphs": [
+                        "The first season is the slowest — foundation-laying across ten episodes before the show learns to run. Viewers should commit to season two before judging, because the compounding is the design. The large ensemble means some threads per season are stronger than others.",
+                        "For viewers who loved The Expanse or Chernobyl's procedure-as-thriller register: this is essential, and criminally under-watched for its quality. It is the best hard science fiction on television."
+                  ]
+            }
+      ],
     palette: ["#dc2626", "#0f0404", "#93c5fd"],
   },
   {
@@ -984,6 +1582,29 @@ export const series: Series[] = [
     editorialScore: 8.2,
     verdict: "Warm without being soft — a grief comedy that earns every feeling it asks for.",
     keywords: ["Shrinking Apple TV", "Harrison Ford series", "best comedy series", "Shrinking season 3"],
+    deepDive: [
+            {
+                  "heading": "Grief, honestly, with jokes",
+                  "paragraphs": [
+                        "Shrinking is built on a premise that should collapse under tonal whiplash: a therapist drowning in grief over his wife's death starts telling his patients what he actually thinks — and it works, sort of, sometimes catastrophically. What saves the show is that it never lets the device become a gimmick: Jimmy's boundary-breaking is clearly pathology, the show knows it, and the comedy and the damage arrive in the same package. Jason Segel plays the decay with total sincerity — this is a sitcom where the protagonist's pain is never decorative.",
+                        "Harrison Ford's Paul is the show's treasure and one of the great late-career performances: a senior therapist facing Parkinson's with a grumpiness that barely conceals bottomless tenderness. His scenes have the weight of a man saying things he has learned the cost of. Ford doing television comedy this openhearted is the kind of gift audiences don't get often."
+                  ]
+            },
+            {
+                  "heading": "The ensemble as therapy ecosystem",
+                  "paragraphs": [
+                        "The show's structure mirrors its subject: an interlocking web of people who are each other's patients, colleagues, neighbors, and family, all leaking into each other's lives in ways the profession formally forbids and humanity requires. The writing is sharp about therapy itself — the show loves the practice and distrusts its orthodoxies simultaneously, a more honest position than either reverence or satire.",
+                        "It is also genuinely funny in the rapid-fire Bill Lawrence tradition — the same DNA as Ted Lasso, literally sharing creative blood — and the jokes land harder because the stakes underneath are real death, real illness, real parenting failure."
+                  ]
+            },
+            {
+                  "heading": "The right expectations",
+                  "paragraphs": [
+                        "This is a warm show about cold subjects; viewers in fresh grief should approach with care because the material is close to the bone and unflinching. The comedy density is high, sometimes high enough to crowd the drama — a matter of taste rather than flaw.",
+                        "For anyone who loved Ted Lasso's sincerity but wanted more edge: this is the companion piece, shorter episodes, tighter writing, and Ford doing the best work of his seventies."
+                  ]
+            }
+      ],
     palette: ["#16a34a", "#04120a", "#fbbf24"],
   },
   {
@@ -1048,6 +1669,29 @@ export const series: Series[] = [
     editorialScore: 8.5,
     verdict: "Space-western craft at franchise scale — the series that made Disney+ matter.",
     keywords: ["The Mandalorian Disney Plus", "Mandalorian and Grogu", "best Star Wars series", "Pedro Pascal series"],
+    deepDive: [
+            {
+                  "heading": "The show that saved Star Wars by shrinking it",
+                  "paragraphs": [
+                        "After the sequel trilogy's turbulence, The Mandalorian rebuilt the franchise's credibility with a shockingly simple recipe: a western, in space, small. A lone gunfighter, a foundling worth protecting, one job per episode, silence valued over exposition. Pedro Pascal's Din Djarin — performed largely through helmet and body language — proved that restraint could carry a franchise, and Grogu became the most effective piece of pure character design in modern merchandising history while somehow remaining a genuine dramatic instrument rather than a mascot.",
+                        "The first two seasons are close to flawless episodic adventure: practical creatures, real locations, a score by Ludwig Goransson that sounds like nothing else on television. The finale of season two — the hallway, the reveal, the tears behind the helmet — is the franchise's most emotionally complete hour in decades, and it works entirely because of the accumulated smallness: the moment is enormous because everything before it was intimate."
+                  ]
+            },
+            {
+                  "heading": "The third season problem, honestly",
+                  "paragraphs": [
+                        "Season three diffuses what made the show great — the narrative widens into Mandalorian politics, Din's arc stalls, and the tight duo dynamic loosens. It remains well-crafted adventure television, but the magic of the first two seasons depended on simplicity the franchise machinery could not leave alone. The honest recommendation: seasons one and two are essential; season three is for the invested.",
+                        "The feature film continuation is the reset the story needs — the smuggler-and-apprentice engine restored at theatrical scale. The foundation remains sound because the central relationship never stopped working, even when the plotting around it wobbled."
+                  ]
+            },
+            {
+                  "heading": "Who should watch",
+                  "paragraphs": [
+                        "Zero Star Wars knowledge required — possibly the franchise's best entry point for total newcomers. The episodic structure makes it ideal for viewers who dislike serialization commitments. Violence is adventure-grade, family-safe for most households with older kids.",
+                        "This is the way in, literally and figuratively."
+                  ]
+            }
+      ],
     palette: ["#a16207", "#110c02", "#67e8f9"],
   },
   {
@@ -1155,6 +1799,29 @@ export const series: Series[] = [
     editorialScore: 8.4,
     verdict: "The MCU's best Disney+ series — time-travel theology with a genuinely earned ending.",
     keywords: ["Loki Disney Plus", "Loki season 2 ending", "best Marvel series", "TVA explained"],
+    deepDive: [
+            {
+                  "heading": "The MCU's most complete character arc",
+                  "paragraphs": [
+                        "Loki took the franchise's most charismatic villain and did the one thing nobody expected: finished his story. The Time Variance Authority premise — a bureaucracy that prunes divergent timelines — is the MCU's most original science fiction, a retro-brutalist office nightmare where infinity stones are paperweights and free will is a filing error. Tom Hiddleston's performance across two seasons is the definitive version of the character: the god of mischief stripped of every defense and rebuilt as something he never got to be in the films — a person.",
+                        "The series' visual identity is the MCU's strongest: the TVA's mid-century institutional aesthetic, the apocalypse lavender of Lamentis, the void at the end of time. Every frame has authored intent in a way franchise content rarely manages."
+                  ]
+            },
+            {
+                  "heading": "Season two is the payoff",
+                  "paragraphs": [
+                        "The finale of season two is the rare blockbuster climax built entirely on sacrifice and meaning rather than scale: Loki's 'glorious purpose' finally defined as holding all of time together alone, forever, so others can be free. It retroactively ennobles a decade of the character's villainy — the liar who finally told the truth with his life. It is among the finest endings the franchise has produced, and it makes the entire series essential rather than optional.",
+                        "Owen Wilson's Mobius is the perfect foil — warmth without naivety — and Sophia Di Martino's Sylvie carries the show's hardest thematic material: the self you become when the system decides you shouldn't exist."
+                  ]
+            },
+            {
+                  "heading": "Viewing notes",
+                  "paragraphs": [
+                        "The middle of season one sags slightly and the exposition is dense — time mechanics demand patience. Knowledge of the films deepens but isn't required; the series is self-sufficient.",
+                        "For MCU completists this is top-tier; for skeptics, it is the counter-argument — proof the machine can produce authored, emotionally complete television when it lets strange ideas win."
+                  ]
+            }
+      ],
     palette: ["#16a34a", "#03120a", "#fcd34d"],
   },
   {
@@ -1175,6 +1842,29 @@ export const series: Series[] = [
     editorialScore: 8.4,
     verdict: "The series that proved Indian streaming television could match international espionage drama on craft.",
     keywords: ["Special Ops Hotstar", "Kay Kay Menon series", "best Indian web series", "Indian spy thriller"],
+    deepDive: [
+            {
+                  "heading": "Indian streaming's definitive espionage thriller",
+                  "paragraphs": [
+                        "Neeraj Pandey's Special Ops is the series that proved Indian streaming could do patient, intelligent spy craft. Kay Kay Menon's Himmat Singh — a RAW officer pursuing a single ghost terrorist across nineteen years — is one of the finest performances in Indian television: stillness as method, a man whose superpower is out-thinking everyone in the room while appearing to do nothing. The framing device, Himmat narrating the operation to internal auditors, turns interrogation into structure — the audience audits him alongside the government.",
+                        "The tradecraft is the pleasure: asset recruitment, shell networks, and long-game patience rendered with the texture of real intelligence work rather than action choreography. The 2001 parliament attack grounding gives the fiction a weight Indian audiences feel in the bone."
+                  ]
+            },
+            {
+                  "heading": "The franchise matures",
+                  "paragraphs": [
+                        "Season 1.5 — The Himmat Story — is the rare prequel that justifies itself, tracing the making of the officer across decades, and season two modernizes the threat landscape into cyber-warfare without abandoning the patient methodology. The consistency across the run is remarkable: same lead, same intelligence-first ethos, escalating scale.",
+                        "Kay Kay Menon remains the irreplaceable center — an actor given the rare long-form canvas his caliber has always deserved, filling it completely."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "For viewers who found Western spy thrillers increasingly hollow: this is the genre done with patience and brains, in Hindi with subtitles worth the small effort. Violence is restrained by the genre's standards; tension is the product.",
+                        "Start with season one, nineteen episodes across the franchise, all worth the investment. This is the series that built JioHotstar's thriller reputation."
+                  ]
+            }
+      ],
     palette: ["#16a34a", "#02120a", "#fdba74"],
   },
   {
@@ -1196,6 +1886,29 @@ export const series: Series[] = [
     editorialScore: 7.9,
     verdict: "The defining Hotstar original — a crime-family drama carried by a towering central performance.",
     keywords: ["Aarya Hotstar", "Sushmita Sen series", "best Indian web series", "Indian crime drama"],
+    deepDive: [
+            {
+                  "heading": "The reluctant kingpin, perfectly cast",
+                  "paragraphs": [
+                        "Aarya is built on one of crime drama's most durable premises — the outsider forced into the family business — executed with a specificity that makes it new. Sushmita Sen's Aarya Sareen is a mother of three who wanted nothing to do with her family's opium trade until her husband's murder leaves her no exit. Sen's performance is the series: a woman discovering capabilities she never wanted, her dignity intact even as her hands dirty, the maternal ferocity never separable from the growing ruthlessness. It is a career-defining role, recognized as such across the industry.",
+                        "The Rajasthan texture is the differentiator: the drug trade here is not cartel abstraction but family business with lineage, codes, and palaces — the criminal enterprise woven through ceremony and obligation. The adaptation of the Dutch Penoza is total transformation rather than translation."
+                  ]
+            },
+            {
+                  "heading": "Family as both shield and trap",
+                  "paragraphs": [
+                        "What separates Aarya from competent crime television is its insistence that the family is not backdrop but battleground: the threats to her children come from inside the bloodline, and every season tightens the question of what protection costs. Season three's completion of the arc — the full transformation the premise promised — is divisive but committed: the show never flinched from where Aarya was heading.",
+                        "The ensemble around Sen is strong throughout — the brothers, the rivals, the loyal lieutenants — and the violence, when it comes, is personal rather than operatic."
+                  ]
+            },
+            {
+                  "heading": "Guidance",
+                  "paragraphs": [
+                        "Three seasons, complete arc. The pacing is deliberate in the streaming-Indian tradition — episodes breathe — and the content is mature: drug trade violence, threats to children as recurring stakes.",
+                        "For viewers who want crime drama anchored in performance and place rather than plotting pyrotechnics: Sen's work alone justifies the time."
+                  ]
+            }
+      ],
     palette: ["#b91c1c", "#130303", "#fca5a5"],
   },
   {
@@ -1216,6 +1929,29 @@ export const series: Series[] = [
     editorialScore: 8.1,
     verdict: "The most beloved Indian legal drama — procedurally honest and anchored by a legendary everyman.",
     keywords: ["Criminal Justice Hotstar", "Pankaj Tripathi series", "Madhav Mishra", "best Indian legal drama"],
+    deepDive: [
+            {
+                  "heading": "The courtroom drama India perfected",
+                  "paragraphs": [
+                        "The Indian adaptation of the BBC's Criminal Justice surpasses its source through one transformative decision: the lawyer. Pankaj Tripathi's Madhav Mishra — small-time, wheezing, perpetually underestimated — is one of the great characters of Indian streaming: a man whose apparent mediocrity is camouflage for a ferocious, compassionate intelligence. Tripathi plays him with comic timing that never undercuts the dignity, and the audience's relationship with Madhav is the reason the franchise endures across seasons of rotating cases.",
+                        "Each season rebuilds around a new accused and a new machinery of injustice: the first season's cab driver caught in a murder charge remains the purest — a study in how the system processes the powerless, arrest to undertrial to the slow grinding of procedure."
+                  ]
+            },
+            {
+                  "heading": "The system is the antagonist",
+                  "paragraphs": [
+                        "What the franchise understands better than any of its peers is that the true drama is institutional: overcrowded jails, lazy investigation, media conviction before trial. The courtroom sequences are the payoff but the procedural texture is the substance — the remand hearings, the evidence planting, the small corruptions that compound into ruined lives. It is the closest Indian streaming has come to The Wire's systemic eye, at smaller scale.",
+                        "The later seasons expand Madhav's world — family, chambers, a growing mythology around the character — without losing the case-of-the-season engine. Hotstar's most reliable franchise, and the reason is written all over Tripathi's face in every episode."
+                  ]
+            },
+            {
+                  "heading": "Who should watch",
+                  "paragraphs": [
+                        "For legal drama fans anywhere: this transcends language. Subtitled Hindi, mature themes around crime and incarceration, violence mostly implied rather than displayed.",
+                        "Start at season one, and know that Madhav Mishra will be a character you remember longer than most protagonists."
+                  ]
+            }
+      ],
     palette: ["#57534e", "#0e0d0b", "#fbbf24"],
   },
 ];

@@ -44,6 +44,29 @@ export const movies: Movie[] = [
     editorialScore: 8.2,
     verdict: "A patient, imposing first chapter that prioritizes atmosphere and political foundation over immediate payoff.",
     keywords: ["Dune 2021", "Dune watch order", "Denis Villeneuve Dune", "science fiction epic"],
+    deepDive: [
+            {
+                  "heading": "The adaptation that was supposed to be impossible",
+                  "paragraphs": [
+                        "Villeneuve's Dune solved the problem that defeated Lynch and killed Jodorowsky by making the correct foundational choice: treat the novel as tragedy rather than adventure. Paul Atreides is not a hero's journey but a slow-motion catastrophe — a young man walking open-eyed into a prophecy he knows is a trap, on a planet whose liberation mythology is a colonial implant. The film maintains that ambivalence with unusual nerve: the spectacle is intoxicating and the film knows it is intoxicating in exactly the way empires are. You are supposed to be seduced and then implicated.",
+                        "The craft is overwhelming in the correct sense: the ornithopters are the finest piece of sci-fi engineering design in decades, the sound design — the Voice, the shield hum, the desert's silence — is half the storytelling, and Greig Fraser's photography makes the desert a theological space rather than a location. Hans Zimmer's score is its own civilization."
+                  ]
+            },
+            {
+                  "heading": "Patience as method",
+                  "paragraphs": [
+                        "The film's pace is the divisive element and the correct choice: Dune is a world that must be inhabited before it can be understood, and Villeneuve spends the running time on texture — the rituals, the stillsuit logic, the Fremen's water discipline — knowing the dividends pay in Part Two. The ensemble is used with precision: Rebecca Ferguson's Jessica carries the Bene Gesserit ambivalence that is the story's engine, and the Harkonnens are rendered as genuine horror rather than camp.",
+                        "It ends mid-story by design, and the decision reads better every year now that the continuation exists and vindicates it."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "No novel knowledge needed — the film teaches its world patiently. The scale demands the largest screen available; the home experience is still substantial.",
+                        "Essential for any science-fiction viewer: the most serious treatment of the genre's greatest novel anyone will produce in our lifetimes."
+                  ]
+            }
+      ],
     palette: ["#b45309", "#1c1917", "#fde68a"],
   },
   {
@@ -63,6 +86,29 @@ export const movies: Movie[] = [
     editorialScore: 8.6,
     verdict: "A monumental science-fiction epic that is visually overwhelming and morally uneasy in the best way.",
     keywords: ["Dune Part Two review", "Dune ending explained", "Denis Villeneuve movies", "science fiction epic"],
+    deepDive: [
+            {
+                  "heading": "The payoff and the warning",
+                  "paragraphs": [
+                        "Part Two converts the first film's patience into momentum: the Fremen years compressed into an accelerating tragedy of liberation becoming fanaticism. Villeneuve's central achievement is tonal — the film delivers the greatest spectacle the genre has produced this century (the sandworm ride, the Harkonnen arena in infrared black-and-white, the final battle) while never letting the audience off the hook: every triumph is a step toward the jihad Paul foresees and cannot prevent. The cheers the film engineers are meant to curdle. They do.",
+                        "Timothee Chalamet completes the transformation the first film promised — boy to messiah to something colder — and Zendaya's Chani is the adaptation's masterstroke: where the novel's Chani acquiesces, the film's watches and judges, becoming the audience's surrogate and the story's conscience. Her final look is the correct ending and the more devastating one."
+                  ]
+            },
+            {
+                  "heading": "Craft beyond argument",
+                  "paragraphs": [
+                        "The arena sequence alone — shot in infrared, alien geometry rendered in monochrome — is the most audacious formal experiment ever smuggled into a blockbuster. Austin Butler's Feyd-Rautha is a horror performance of total commitment, and the sound design and Zimmer score escalate the first film's achievement into something approaching liturgy.",
+                        "The pacing compresses the novel's years into urgency — the one legitimate criticism is speed at the expense of the political texture Herbert savored. It is the correct adaptation choice for cinema and worth naming honestly."
+                  ]
+            },
+            {
+                  "heading": "Verdict",
+                  "paragraphs": [
+                        "Essential — watch Part One first, in close succession. The theatrical case is the strongest of any film in decades; nothing about the sandworm ride survives reduction to a television.",
+                        "The finest science-fiction epic since the genre's golden era, and Part Three's tragedy is now the most anticipated conclusion in the form."
+                  ]
+            }
+      ],
     palette: ["#d97706", "#292524", "#facc15"],
   },
   {
@@ -81,6 +127,29 @@ export const movies: Movie[] = [
     editorialScore: 8.8,
     verdict: "A dense, gripping historical drama that turns scientific triumph into a haunted political tragedy.",
     keywords: ["Oppenheimer review", "Oppenheimer ending explained", "Christopher Nolan", "historical drama"],
+    deepDive: [
+            {
+                  "heading": "The blockbuster as moral horror",
+                  "paragraphs": [
+                        "Oppenheimer is Nolan's most complete film: a three-hour biographical epic structured as a thriller about the worst decision humanity ever made, told through the man who made it and then spent his life in the blast radius. The film's structure — fission and fusion, color and black-and-white, Oppenheimer's subjectivity against Strauss's grievance — is not decoration but argument: history looks different depending on who is counting the cost. Cillian Murphy's performance is the film's atom core: a man brilliant enough to build the thing and nowhere near strong enough to survive having built it, rendered entirely in the eyes.",
+                        "The Trinity sequence is the film's justification: twenty minutes of escalating dread that understands the explosion was never the point — the silence before it and the screaming joy after it are the horror. The sound design and Ludwig Goransson's score carry the film's nervous system, and the final scene, the revelation of what Oppenheimer and Einstein actually said, recontextualizes everything into the bleakest possible joke: the men who ended the world, drowning in a conversation about medals."
+                  ]
+            },
+            {
+                  "heading": "The ensemble as history",
+                  "paragraphs": [
+                        "Robert Downey Jr.'s Strauss is the performance that completed his redemption arc — smallness rendered operatic, the most dangerous kind of enemy: the kind with a legitimate grievance and unlimited patience. Matt Damon, Emily Blunt, Florence Pugh, and a bench of character actors playing the greatest concentration of scientific minds ever assembled give the film the density of actual history.",
+                        "The film's cultural position is earned: the rare adult blockbuster that dominated both the box office and the awards without compromise in either direction. Whatever the Nolan debates produce, this is the film they will use to settle them."
+                  ]
+            },
+            {
+                  "heading": "Viewing notes",
+                  "paragraphs": [
+                        "Three hours, dense with names and hearings — the film trusts attention and repays it completely. The intimacy scenes are brief but explicit in places.",
+                        "Essential. The rare film that is both the popular phenomenon and the critics' consensus correct answer."
+                  ]
+            }
+      ],
     palette: ["#f97316", "#1c1917", "#fde68a"],
   },
   {
@@ -100,6 +169,29 @@ export const movies: Movie[] = [
     editorialScore: 8.0,
     verdict: "Overlong but atmospheric, serious, and craft-driven — a superhero film built like a crime noir.",
     keywords: ["The Batman review", "Batman noir", "Matt Reeves", "Robert Pattinson Batman"],
+    deepDive: [
+            {
+                  "heading": "Gotham as noir rather than mythology",
+                  "paragraphs": [
+                        "Matt Reeves' The Batman is the first screen version to take the 'world's greatest detective' half of the character seriously: three hours of actual investigation, a serial killer structuring the plot, and a Gotham rendered as genuinely diseased — rain, neon, and institutional rot down to the charity's foundations. Robert Pattinson's Batman is the film's argument: not a hero but a compulsion, a man who has not yet understood what the symbol should mean, learning it across the film's running time. The final act's pivot — vengeance becoming hope — is the thesis the entire noir machinery was built to deliver.",
+                        "The craft is total: Greig Fraser's photography is the darkest mainstream film ever shot and uses the darkness as meaning; Michael Giacchino's score is the best the character has had, a funeral march learning to walk upright. The car chase — shot from the pavement, in the rain, engine sound as score — is the decade's best blockbuster setpiece."
+                  ]
+            },
+            {
+                  "heading": "The honest edges",
+                  "paragraphs": [
+                        "The length is real and occasionally felt — the final act, while thematically necessary, is the film's most conventional stretch. Paul Dano's Riddler divided audiences precisely where the film intended: his incel-adjacent menace is meant to disturb rather than impress, and the interrogation scene — two men recognizing each other across the glass — is the film at its best.",
+                        "Zoe Kravitz's Selina is the definitive screen Catwoman not because of the costume but because the film lets her carry its moral clarity about Gotham's corruption. Colin Farrell's Penguin, unrecognizable and joyous, earned its spinoff on merit."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "No prior Batman knowledge needed; tonal kinship is Se7en rather than the superhero genre. Violence is grounded and the mood is genuinely oppressive in stretches.",
+                        "Essential for the genre-curious and the noir faithful alike — the strongest argument that comic-book cinema can be authored."
+                  ]
+            }
+      ],
     palette: ["#dc2626", "#111827", "#f59e0b"],
   },
   {
@@ -118,6 +210,29 @@ export const movies: Movie[] = [
     editorialScore: 8.7,
     verdict: "A dazzling multiverse film whose wildest invention serves a deeply human family story.",
     keywords: ["Everything Everywhere review", "multiverse movie", "Michelle Yeoh", "best sci-fi movies"],
+    deepDive: [
+            {
+                  "heading": "The multiverse film that was actually about something",
+                  "paragraphs": [
+                        "Everything Everywhere won everything because underneath the googly eyes and the hot-dog fingers is the most emotionally precise film of its decade: a story about a mother's disappointment in her own life weaponized across infinite realities. Evelyn Wang's laundromat existence — the taxes, the failing marriage, the daughter slipping away — is the real multiverse, and the film's genius is that every absurd universe is a displaced version of a real emotional question. The rocks are funny; the rocks are also devastating; the film never makes you choose.",
+                        "Michelle Yeoh's performance is the career-crown: physical comedy, martial arts, and quiet devastation sometimes in the same shot. Ke Huy Quan's return as Waymond is the film's soul — kindness as a fighting style, the film's thesis made flesh — and Jamie Lee Curtis and Stephanie Hsu complete an ensemble where every performer understood the assignment exactly."
+                  ]
+            },
+            {
+                  "heading": "Craft as controlled chaos",
+                  "paragraphs": [
+                        "The Daniels directed the film like a lifetime of internet compressed into cinema — maximal editing, aspect-ratio shifts, action choreography of genuine invention (the fanny-pack fight is a classic) — but the chaos is disciplined: every absurdity is in service of the film's argument, and when the film finally stills itself for the parking-lot scenes, the quiet lands with the force of everything that preceded it.",
+                        "The film's answer to nihilism — Jobu Tupaki's everything-bagel despair — is not optimism but attention: choosing to be kind in a universe that doesn't require it. The culture needed exactly that film at exactly that moment, which is part of why it swept."
+                  ]
+            },
+            {
+                  "heading": "Entry notes",
+                  "paragraphs": [
+                        "The density is extreme — viewers who need linear clarity may struggle, though the emotional through-line always holds. Content includes crude humor integral to the film's design and some violence.",
+                        "Essential: the defining independent-scale triumph of the decade so far, endlessly rewatchable because every layer rewards attention."
+                  ]
+            }
+      ],
     palette: ["#8b5cf6", "#111827", "#67e8f9"],
   },
   {
@@ -137,6 +252,29 @@ export const movies: Movie[] = [
     editorialScore: 8.2,
     verdict: "A highly controlled legacy sequel that understands spectacle is strongest when the stakes and geography stay legible.",
     keywords: ["Top Gun Maverick review", "best action movies", "Tom Cruise", "practical stunts"],
+    deepDive: [
+            {
+                  "heading": "The legacy sequel that understood the assignment",
+                  "paragraphs": [
+                        "Maverick succeeded where a decade of legacy sequels failed because it understood what the format is actually for: not fan service but inheritance. The film is about Maverick confronting what his life cost and what he owes the next generation — the Ghost guilt, the Iceman farewell, the son he cannot forgive himself around — and the aerial spectacle is built as expression of that material rather than distraction from it. Tom Cruise's insistence on real jets and real G-forces was not vanity: the photography of actual human faces actually straining inside actual physics is the film's argument. You can feel the difference in every frame, because there is one.",
+                        "The training sequences are perfectly engineered classical cinema — the football game is the most purely pleasurable scene in recent blockbuster memory — and Val Kilmer's scene with Cruise is the emotional center the entire enterprise pivots on: two aging icons addressing time itself, earning every tear the audience spent."
+                  ]
+            },
+            {
+                  "heading": "The third act is the defense",
+                  "paragraphs": [
+                        "Critics who noted the anonymous enemy and the videogame-clean finale missed what the film was doing: the final mission is deliberately abstract — an homage-structure exercise in pure craft — and its shamelessness (the trench run is openly Star Wars) is confidence, not laziness. The real climax already happened in a hangar with two old men. The flying afterward is celebration.",
+                        "The film rescued theatrical cinema's confidence at the exact moment the industry needed proof that audiences would still show up for scale and sincerity. Whatever its politics-by-omission, as craft it is the modern blockbuster's high-water mark."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "Everyone who has ever loved movies as spectacle — no franchise homework needed, the 1986 original is summarized by the film itself. Nothing objectionable beyond standard action violence.",
+                        "Largest screen, loudest sound. This is what the format is for."
+                  ]
+            }
+      ],
     palette: ["#0ea5e9", "#0f172a", "#fbbf24"],
   },
   {
@@ -156,6 +294,29 @@ export const movies: Movie[] = [
     editorialScore: 8.6,
     verdict: "A thrillingly inventive animated superhero film, even though its cliffhanger structure leaves it deliberately unresolved.",
     keywords: ["Across the Spider-Verse review", "best animated movies", "Miles Morales", "superhero animation"],
+    deepDive: [
+            {
+                  "heading": "Animation's boldest mainstream statement",
+                  "paragraphs": [
+                        "Across the Spider-Verse is the rare sequel that makes the first film look like a rehearsal. Every frame is an authored painting — Gwen's watercolor world literally bleeding emotion into its palette, Miles' Brooklyn rendered in comic-print texture, each universe a different visual language — and the film deploys the technique as meaning: style is identity, and the collision of styles is the collision of lives. It is the most visually ambitious mainstream animated film ever released, full stop.",
+                        "The narrative ambition matches: the canon-events premise — Spider-people across the multiverse bound to repeating tragedies — is a meta-argument about the character's fifty-year publishing history disguised as a plot. Miles Morales refusing his canon is the film's thesis: the story you've been handed is not the story you have to accept. It is the best idea anyone has had about Spider-Man since the original."
+                  ]
+            },
+            {
+                  "heading": "The honest trade-offs",
+                  "paragraphs": [
+                        "The film is half of a story — it ends mid-crisis, and the delay of the concluding chapter has priced that incompleteness higher than anyone planned. The density is also genuinely demanding: plot machinery involving the Spider-Society occasionally crowds the intimate material, which is where the film's heart lives — the sequences between Miles and his parents are the finest writing in the series.",
+                        "Daniel Pemberton's score is a character of its own — Gwen's theme played backwards as her leitmotif is the kind of detail the film is built from — and the vocal performances, particularly Shameik Moore and Hailee Steinfeld, carry the emotion past the spectacle."
+                  ]
+            },
+            {
+                  "heading": "Verdict",
+                  "paragraphs": [
+                        "Essential viewing with one caveat: you are committing to an unfinished saga. The visual achievement alone justifies the time — nothing else in mainstream animation is operating at this level.",
+                        "Watch Into first, obviously; then this, loud and large."
+                  ]
+            }
+      ],
     palette: ["#ec4899", "#111827", "#22d3ee"],
   },
   {
@@ -175,6 +336,29 @@ export const movies: Movie[] = [
     editorialScore: 8.8,
     verdict: "One of the essential modern action films — relentless, economical, visually bold, and surprisingly humane.",
     keywords: ["Mad Max Fury Road review", "best action movies", "George Miller", "Furiosa"],
+    deepDive: [
+            {
+                  "heading": "Action cinema, perfected",
+                  "paragraphs": [
+                        "Fury Road is the rare film about which there is no serious disagreement among people who care about the craft: it is the action genre's ceiling. George Miller, seventy years old at release, made a two-hour chase that functions as pure visual narrative — almost no exposition, story told entirely through motion, geography, and physical causality. Every sequence obeys real physics because most of it is real: practical vehicles, practical stunts, a War Rig that exists. The editing — Margaret Sixel's Oscar-winning work — keeps the viewer oriented inside chaos, a skill the rest of the genre has mostly abandoned.",
+                        "The film's structural secret is that Max is not the protagonist: Furiosa is. Charlize Theron's performance — one arm, shaved head, desperation disciplined into will — drives the film's actual story, a liberation narrative disguised as a chase. The wives' escape from Immortan Joe is the meaning; the explosions are the delivery system."
+                  ]
+            },
+            {
+                  "heading": "Worldbuilding without a single lecture",
+                  "paragraphs": [
+                        "The film contains one of the densest fictional worlds ever built — the Citadel's water politics, the War Boys' death cult, the chrome and the Valhalla liturgy — and never explains any of it. Everything is legible through behavior and design, trusting the audience completely. Doof Warriors and blood bags and the green place: the details imply a depth that franchise films usually purchase with dialogue.",
+                        "Tom Hardy's Max is deliberately minimal — a performance of grunts and glances that correctly reads as damage — and the film's emotional climax is a single look between him and Furiosa, two people who cannot afford connection, acknowledging it anyway."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "Essential for anyone who cares about action cinema — this is the text. Violence is intense but stylized; the imagery of the War Boys' cult is disturbing by design.",
+                        "Watch it loud, on the largest screen available. It is what the form is for."
+                  ]
+            }
+      ],
     palette: ["#f97316", "#450a0a", "#facc15"],
   },
   {
@@ -193,6 +377,29 @@ export const movies: Movie[] = [
     editorialScore: 8.4,
     verdict: "Occasionally heavy-handed, but still a sweeping and emotionally durable space epic.",
     keywords: ["Interstellar review", "movies like Interstellar", "Christopher Nolan", "space movies"],
+    deepDive: [
+            {
+                  "heading": "Nolan's most loved contradiction",
+                  "paragraphs": [
+                        "Interstellar is the film where Nolan's cold rationalism and hidden sentimentality collide most completely — a hard-science epic whose thesis is that love is a physical force, and the collision produces both its flaws and its unmatched emotional power. The first act is the secret masterpiece: a dustbowl Earth dying in slow motion, a pilot grounded into farming, and a father-daughter relationship built with such patience that everything in space afterward is merely the price of it. McConaughey's reaction to twenty-three years of accumulated messages is the single finest scene of his career and the film's emotional event horizon.",
+                        "The setpieces are the genre's modern canon: the docking sequence scored like a cathedral organ mass, the water planet where hours cost decades — time dilation deployed not as physics trivia but as cruelty. Hans Zimmer's organ score is the sound the century's science fiction is measured against."
+                  ]
+            },
+            {
+                  "heading": "The honest argument",
+                  "paragraphs": [
+                        "The finale's bookshelf dimension divides audiences exactly where the film demands a choice: accept love as physics or read the ending as transcendent metaphor — either way, the film earns the right to ask because the emotional mathematics were paid for in the first act. The dialogue occasionally states what the images already prove, and the Earth's-solution epilogue is tidier than the film's own logic requires. These are real flaws in a film whose strengths are load-bearing.",
+                        "The science consultation is genuine — the black hole rendering contributed to actual astrophysics — and the film's optimistic core (humanity's future worth the price) distinguishes it in an era of dystopian defaults."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "Essential viewing, theatrical scale preferred on every re-release — the IMAX photography is integral. Emotional warning: parents will be destroyed by the message scene in ways they will not anticipate.",
+                        "Flawed and essential — the combination describes most things worth loving."
+                  ]
+            }
+      ],
     palette: ["#38bdf8", "#020617", "#e0f2fe"],
   },
   {
@@ -211,6 +418,29 @@ export const movies: Movie[] = [
     editorialScore: 9.0,
     verdict: "A strange, gripping documentary that turns the act of watching into part of the story.",
     keywords: ["You Can See Everything review", "best movies of 2026", "Elizabeth Holmes documentary", "Nathan Fielder film"],
+    deepDive: [
+            {
+                  "heading": "The Holmes story meets its ideal filmmakers",
+                  "paragraphs": [
+                        "The combination announced here is one of those rare matches of subject and sensibility that generates anticipation by itself: Nathan Fielder and Lance Oppenheim — the two filmmakers most associated with the cringe-uncanny register of American self-presentation — receiving unusual access to Elizabeth Holmes in the weeks surrounding the start of her prison sentence. Holmes is perhaps the most documented fraudster of the century and somehow still an enigma: the voice, the stare, the performance of certainty that convinced the powerful for a decade. What exactly access-documentaries reveal about someone whose entire existence is performance is the question the film itself is built on.",
+                        "Oppenheim's previous work (Spermworld, Some Kind of Heaven) specializes in Americans constructing realities inside institutions; Fielder's entire career is an investigation of performance, rehearsal, and the gap between the presented self and the real one. Holmes is either their perfect subject or their most inscrutable one — possibly both at once."
+                  ]
+            },
+            {
+                  "heading": "The questions it raises",
+                  "paragraphs": [
+                        "Access documentaries carry an inherent tension: the subject's cooperation is the price of the footage, and the negotiation between revelation and manipulation is the genre's real content when done honestly. With a subject whose defining skill is manipulating perception, that tension is maximized — and with these filmmakers, the negotiation itself will likely be visible in the film, which is exactly where it belongs.",
+                        "The Theranos saga has been told exhaustively in prestige formats; what has never been captured is Holmes herself in unscripted proximity. Whatever the film turns out to be, that footage will be historically significant."
+                  ]
+            },
+            {
+                  "heading": "What to know",
+                  "paragraphs": [
+                        "Documentary, mature subject matter by theme rather than content. The Dropout and the Bad Blood book are ideal context, not prerequisites.",
+                        "We will update with full coverage as the film's release is confirmed — one of the most fascinating documentary propositions in years."
+                  ]
+            }
+      ],
     palette: ["#e2e8f0", "#020617", "#f59e0b"],
   },
   {
@@ -229,6 +459,29 @@ export const movies: Movie[] = [
     editorialScore: 8.8,
     verdict: "A compact, intelligent historical drama whose restraint makes its political and family wounds sharper.",
     keywords: ["Fatherland 2026 review", "Pawel Pawlikowski", "Sandra Hüller", "best international films 2026"],
+    deepDive: [
+            {
+                  "heading": "A compact historical drama with heavyweight material",
+                  "paragraphs": [
+                        "Fatherland dramatizes one of the strangest true passages in twentieth-century cultural history: Thomas Mann — Nobel laureate, exile, the literary voice of anti-Nazi Germany — returning in 1949 to a country divided in two, neither half of which was sure it wanted him back. The premise is inherently dramatic: the most famous German in the world confronting what Germany became, accompanied by his daughter Erika, herself a figure of ferocious intelligence and complication.",
+                        "The material's richness is the relationship as much as the history: the Mann family was one of the most extraordinary and troubled dynasties in literature, and the father-daughter journey compresses exile, guilt, memory, and the impossible question of what a writer owes his country — and what his country owes him."
+                  ]
+            },
+            {
+                  "heading": "Why it's worth attention",
+                  "paragraphs": [
+                        "Compact historical dramas live and die on performance and writing precision, and the premise here offers both actors and audience unusually rich ground: Mann was a man of monumental contradictions — conservative revolutionary, ironic patriot, a mind too large for the categories his era demanded. Post-war reckoning cinema has a distinguished tradition, and a chamber piece focused on one historically singular journey is the kind of film that festival audiences reward disproportionately to its scale.",
+                        "The subject matter is also unexpectedly current: the questions it poses — how a nation confronts its worst chapter, what role artists play in that reckoning — have not aged at all."
+                  ]
+            },
+            {
+                  "heading": "What to know",
+                  "paragraphs": [
+                        "This is a prestige-scale drama rather than a spectacle — attention and patience are the admission price, and the rewards are in performance and historical texture. No preparation required, though familiarity with Mann's basic biography deepens the experience.",
+                        "We will update this page with coverage as the film reaches wider release."
+                  ]
+            }
+      ],
     palette: ["#d6d3d1", "#1c1917", "#78716c"],
   },
   {
@@ -247,6 +500,29 @@ export const movies: Movie[] = [
     editorialScore: 8.5,
     verdict: "A grand and technically imposing mythic epic, strongest when scale and human exhaustion meet.",
     keywords: ["The Odyssey 2026 review", "Christopher Nolan Odyssey", "best movies of 2026", "mythology epic"],
+    deepDive: [
+            {
+                  "heading": "Why this adaptation matters",
+                  "paragraphs": [
+                        "Christopher Nolan adapting Homer is the rare blockbuster announcement that reorders the entire release calendar around it. The source is the foundational text of Western storytelling — the voyage home as the measure of a man, monsters as tests of character, fidelity and cunning as survival — and it has never received a screen treatment with resources and seriousness at this scale. The source material's shape is inherently cinematic: episodic perils, a homecoming threaded with disguise and revenge, and a structure that intercuts Odysseus's trials with Penelope and Telemachus holding Ithaca against the suitors.",
+                        "The questions the production raises are the interesting part. Nolan's filmmaking is built on practical scale and temporal structure — both of which the Odyssey rewards: the non-linear opening of the poem, with Odysseus narrating his own journey in flashback, is the most Nolan-shaped storytelling device in classical literature. How he handles the gods — literal presence or atmospheric ambiguity — will define the film's entire register."
+                  ]
+            },
+            {
+                  "heading": "What we know and what to watch for",
+                  "paragraphs": [
+                        "The production has mounted large-scale Mediterranean location work with the practical-first philosophy Nolan has refined across a decade — real ships, real water, IMAX photography. The casting announcements have generated the expected gravitational pull, and the source gives every major role genuine substance: this is a text where even the minor figures (Eurycleia, Argos the dog) carry centuries of emotional weight.",
+                        "The honest caution is the genre's history: mythic epics live or die on tone, and the line between awe and camp is thin when gods walk the frame. Nolan's career argues he knows exactly where that line is — but this is territory even he has not entered before, which is precisely what makes it the most anticipated production in the world."
+                  ]
+            },
+            {
+                  "heading": "How to prepare",
+                  "paragraphs": [
+                        "Reading or re-reading the poem (the Wilson translation is the modern recommendation) will pay unusual dividends: the adaptation choices will be visible and debatable in a way they rarely are with invented properties. The 1954 Ulysses with Kirk Douglas is the closest classic reference and worth viewing for contrast.",
+                        "We will be updating this page through the release window — check back as footage and details land."
+                  ]
+            }
+      ],
     palette: ["#0ea5e9", "#082f49", "#fbbf24"],
   },
   {
@@ -265,6 +541,29 @@ export const movies: Movie[] = [
     editorialScore: 9.3,
     verdict: "A deeply humane prison drama whose emotional payoff remains powerful because it is earned so patiently.",
     keywords: ["The Shawshank Redemption", "popular movies of all time", "best drama movies", "classic films"],
+    deepDive: [
+            {
+                  "heading": "The most loved film ever made, honestly examined",
+                  "paragraphs": [
+                        "Shawshank's position at the top of every audience poll invites skepticism, and the skepticism does not survive a rewatch. The film's power is structural patience: twenty years of imprisonment compressed into a rhythm of small degradations and small kindnesses, so that hope — the film's subject and argument — is never declared but accumulated. Andy Dufresne does not endure Shawshank; he quietly transforms it, one library book and one chess piece at a time, and the film's genius is that his escape reads not as a twist but as the only possible bloom of everything planted.",
+                        "Tim Robbins plays Andy at a remove that frustrated some early critics and is exactly right: Andy is a man whose inner life is the one thing the prison cannot inventory. Morgan Freeman's Red — and his narration, perhaps the most trusted voice in American cinema — is the film's heart and its argument: hope examined by a man who has rightly learned to fear it."
+                  ]
+            },
+            {
+                  "heading": "Craft that time keeps validating",
+                  "paragraphs": [
+                        "Roger Deakins' cinematography finds beauty in the prison without romanticizing it — gray stone rendered with dignity — and Thomas Newman's score is among the most quietly perfect ever written. Frank Darabont's direction is invisible in the correct way: every choice serves the story's long arc, nothing calls attention to itself, and the film's final movement lands with a catharsis that decades of imitation have not diluted.",
+                        "The Brooks Hatlen sequence remains the film's darkest and most necessary truth: institutionalization as a death sentence carried in the soul rather than the cell. It is what elevates Shawshank from excellent entertainment to enduring art — the film understands freedom as an internal skill, not a legal status."
+                  ]
+            },
+            {
+                  "heading": "For the uninitiated",
+                  "paragraphs": [
+                        "If somehow you have never seen it: no preparation needed, content within mainstream limits though prison violence and an assault are present and unsoftened. Two hours twenty-two minutes that move like ninety.",
+                        "If you have: it rewards every return, because its real subject — how to remain human inside systems designed to prevent it — does not expire."
+                  ]
+            }
+      ],
     palette: ["#64748b", "#111827", "#fbbf24"],
   },
   {
@@ -283,6 +582,29 @@ export const movies: Movie[] = [
     editorialScore: 9.5,
     verdict: "A foundational American crime epic whose power comes from family tragedy as much as violence.",
     keywords: ["The Godfather", "best movies of all time", "crime classic", "Francis Ford Coppola"],
+    deepDive: [
+            {
+                  "heading": "The film against which everything is measured",
+                  "paragraphs": [
+                        "The Godfather's stature can obscure how strange and controlled the achievement actually is. Coppola, barely thirty and fighting the studio at every step, made a gangster film that is really about America: the Corleones are an immigrant family corporation, and the film's tragic engine is Michael — the war hero son who was supposed to be the legitimate one — discovering that the family's power and his own nature are the same inheritance. The closing shot of the door closing on Kay is the entire thesis in one image: the empire survives, the man is gone.",
+                        "Marlon Brando's Vito is the performance that reset screen acting: power as quietness, menace as reasonableness. But the film belongs to Pacino's Michael, whose transformation across the running time — watch the face at the restaurant, in the hospital corridor, at the baptism — is the most precise arc ever recorded in close-up."
+                  ]
+            },
+            {
+                  "heading": "Every department at its peak",
+                  "paragraphs": [
+                        "Gordon Willis shot it in amber and shadow against studio panic — the darkness was the meaning — and Nino Rota's score is embedded in the culture's bones. The editing structure is a masterclass: the baptism crosscut, violence sanctified by liturgy, remains the most imitated sequence in American film and has never been matched because its power is moral, not technical.",
+                        "The family texture is what separates it from every crime film since: the wedding that opens the film is twenty minutes of pure world-building, and the price of admission is repaid in the understanding that everything sacred to these people is what makes the horror possible."
+                  ]
+            },
+            {
+                  "heading": "Approaching it today",
+                  "paragraphs": [
+                        "The pace is deliberate and the running time three hours — this is cinema that assumes attention and repays it permanently. Violence is period-graphic but purposeful, never decorative.",
+                        "It is not the best film ever made because of consensus; the consensus exists because of the film. Essential, full stop."
+                  ]
+            }
+      ],
     palette: ["#78350f", "#111827", "#f59e0b"],
   },
   {
@@ -302,6 +624,29 @@ export const movies: Movie[] = [
     editorialScore: 9.0,
     verdict: "A landmark superhero crime film whose influence is still visible across blockbuster storytelling.",
     keywords: ["The Dark Knight", "best superhero movies", "popular movies of all time", "Heath Ledger Joker"],
+    deepDive: [
+            {
+                  "heading": "The comic-book film that outgrew its genre",
+                  "paragraphs": [
+                        "The Dark Knight's influence is so total it is difficult to recover how radical it was: a superhero film shot like a crime epic, structured like a procedural, and anchored by a villain whose philosophy — chaos as a moral argument — the film takes seriously enough to let win entire acts. Christopher Nolan's key decision was treating the material as Michael Mann rather than as comics: Gotham is Chicago, the action is practical, and the stakes are civic rather than cosmic.",
+                        "Heath Ledger's Joker remains the definitive screen performance of the century so far — not despite the posthumous mythology but measurably: every choice is surprising and inevitable at once, menace built from texture rather than exposition. The film around him rises to meet it: Aaron Eckhart's Harvey Dent is the tragic center the marketing hid, and the film's real subject is not heroism but the cost of the lies a city tells itself to survive."
+                  ]
+            },
+            {
+                  "heading": "Structure as argument",
+                  "paragraphs": [
+                        "The screenplay is a machine: the ferry dilemma, the sonar ethics, the ending's deliberate sacrifice of the hero's meaning — every element interrogates what the audience wants from a hero story and refuses the easy version. The IMAX sequences — the opening heist, the Hong Kong extraction, the truck flip — are practical-effects landmarks that look better than anything digital the genre has produced since.",
+                        "The film's cultural aftermath is its own evidence: every superhero film since has either imitated its seriousness or defined itself against it."
+                  ]
+            },
+            {
+                  "heading": "Viewing notes",
+                  "paragraphs": [
+                        "Stands alone without Batman Begins, though the first film deepens it. Violence is intense but within mainstream limits; the tone is genuinely dark in ways younger viewers feel.",
+                        "Essential — the genre's ceiling and one of the defining American films of its decade regardless of genre."
+                  ]
+            }
+      ],
     palette: ["#334155", "#020617", "#38bdf8"],
   },
   {
@@ -320,6 +665,29 @@ export const movies: Movie[] = [
     editorialScore: 8.9,
     verdict: "A defining 1990s crime film: verbose, violent, funny, structurally playful, and culturally unavoidable.",
     keywords: ["Pulp Fiction", "Quentin Tarantino", "popular movies of all time", "best crime movies"],
+    deepDive: [
+            {
+                  "heading": "The film that reprogrammed American cinema",
+                  "paragraphs": [
+                        "Pulp Fiction's radicalism is easy to forget because its innovations — the shattered chronology, the dialogue about nothing that reveals everything, violence beside banality — became the grammar of everything after. Returning to it, the shock is the control: Tarantino's structure is not cleverness but meaning. The film ends at its emotional center rather than its chronological one, and Butch's gold watch story, Vincent's diner epiphany refused, Jules' miracle accepted — the reordering is the argument. This is a film about redemption disguised as a crime anthology, and the disguise is load-bearing.",
+                        "The dialogue changed what movie talk was allowed to be: foot massages and hamburgers discussed with the gravity of theology, because in Tarantino's world the small talk IS the theology — character exists in what people notice, not what they do."
+                  ]
+            },
+            {
+                  "heading": "Performances as resurrection",
+                  "paragraphs": [
+                        "The casting was itself an argument: John Travolta written off, resurrected; Samuel L. Jackson elevated into a persona the culture has never released; Bruce Willis, Uma Thurman, Harvey Keitel, Christopher Walken's single-scene immortality. Every performance is pitched at the film's strange register — deadly serious inside absurdity — and none of them misses.",
+                        "The craft is total: the surf-guitar soundtrack, the long takes in the diner, the immaculate production design of a Los Angeles that exists only in pulp memory. It is one of the most rewatchable films ever made because its pleasures are in rhythm and voice rather than plot suspense."
+                  ]
+            },
+            {
+                  "heading": "The honest picture",
+                  "paragraphs": [
+                        "Content is severe: violence, drugs, sexual violence implied, language throughout — the film's cruelty is part of its pulp DNA and some viewers' line. The middle section's structure means the film's energy deliberately dips before the finale rebuilds it.",
+                        "For anyone serious about film: mandatory. It is one of the dozen films that changed what the medium does."
+                  ]
+            }
+      ],
     palette: ["#dc2626", "#18181b", "#facc15"],
   },
   {
@@ -338,6 +706,29 @@ export const movies: Movie[] = [
     editorialScore: 8.7,
     verdict: "Old-fashioned romantic melodrama executed at a scale few disaster films have matched.",
     keywords: ["Titanic", "popular movies of all time", "James Cameron", "romantic disaster film"],
+    deepDive: [
+            {
+                  "heading": "The blockbuster as total achievement",
+                  "paragraphs": [
+                        "Titanic's reputation oscillates with fashion, but the film itself does not move: it is the most successful fusion of intimate melodrama and industrial spectacle ever attempted, and both halves work because Cameron understood they are the same story. The ship is the class system made steel — the gates, the decks, the order of dying — and Jack and Rose's romance is the argument against it, two hours of crossing boundaries that the iceberg then prices. The film's length is not indulgence but arithmetic: the audience must live in the world before losing it.",
+                        "Leonardo DiCaprio and Kate Winslet are perfection in the precise register required — open-hearted, physically alive, neither one performing prestige — and the ensemble of historical figures (Victor Garber's Andrews, Kathy Bates' Molly Brown) grounds the melodrama in genuine tragedy."
+                  ]
+            },
+            {
+                  "heading": "The second half is the achievement",
+                  "paragraphs": [
+                        "The sinking is the greatest disaster sequence ever filmed — ninety minutes of escalating physical catastrophe staged with practical water, real tilted sets, and an unbroken grip on human scale. Cameron intercuts the spectacle with the small true things: the band, the old couple in the bed, the mother reading to her children. The sentiment is maximal and completely earned because the film never forgets that fifteen hundred real people died in the positions it dramatizes.",
+                        "James Horner's score and the film's sound design carry enormous weight; the frame-narrative with elderly Rose is the divisive element that nonetheless delivers the final shot's genuine emotional logic."
+                  ]
+            },
+            {
+                  "heading": "Viewing today",
+                  "paragraphs": [
+                        "Three hours fifteen minutes and worth every one; theatrical scale preferred if a re-release coincides. The nudity is brief and the disaster deaths are harrowing in places.",
+                        "Yes, it is as good as the box office suggested. Some films are phenomena because they are big; this one is big because it is great."
+                  ]
+            }
+      ],
     palette: ["#0ea5e9", "#0f172a", "#fda4af"],
   },
   {
@@ -357,6 +748,29 @@ export const movies: Movie[] = [
     editorialScore: 8.1,
     verdict: "A technologically transformative spectacle powered more by immersion and clarity than narrative originality.",
     keywords: ["Avatar", "James Cameron", "highest grossing movies", "popular movies of all time"],
+    deepDive: [
+            {
+                  "heading": "The phenomenon the discourse keeps mismeasuring",
+                  "paragraphs": [
+                        "Avatar's cultural position is permanently strange: the highest-grossing film ever made, allegedly forgotten — except that the sequel grossed nearly as much and the theatrical experience remains unreplicable at home. The truth is that Avatar is not a film that lives in quotation and meme but in sensation: Pandora is the most completely realized alien ecosystem ever put on screen, bioluminescent biology designed with evolutionary logic, and Cameron's 3D photography remains the format's only unassailable argument. The film must be judged on what it actually is — an experience built for theaters — rather than what easy criticism demands.",
+                        "The story's simplicity is a choice, not a failure: Cameron built a myth-structure deliberate enough to carry the spectacle, and the film's emotional beats — the bond, the betrayal, the flight — are executed with the sincerity that cynical readings bounce off. Jake Sully's arc, a broken man literally given new legs in a world that values what Earth discarded, is the film's underrated spine."
+                  ]
+            },
+            {
+                  "heading": "The achievement underneath",
+                  "paragraphs": [
+                        "The technical accomplishment remains staggering over a decade later: performance capture that survives in the eyes — Zoe Saldana's Neytiri is a fully realized performance, not a digital puppet — and action geography of absolute clarity, culminating in a final battle that remains a masterclass in coherent large-scale staging.",
+                        "The film's politics — anti-colonial, ecological — are broad but sincere, and the sincerity is the point: Cameron makes films for the millions, not the discourse, and the millions have voted with more money than any film in history twice."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "Essential as a theatrical experience if any re-release or sequel prompts one; diminished but still substantial at home. Violence is fantasy-scale, family-accessible for most.",
+                        "Judge it in the format it was built for or withhold judgment entirely — that rule applies to almost nothing else ever made, which is itself the proof."
+                  ]
+            }
+      ],
     palette: ["#22d3ee", "#052e16", "#a3e635"],
   },
   {
@@ -376,6 +790,29 @@ export const movies: Movie[] = [
     editorialScore: 8.4,
     verdict: "An unwieldy but undeniably significant franchise culmination with genuine emotional stakes for invested viewers.",
     keywords: ["Avengers Endgame", "popular movies of all time", "MCU movies", "superhero blockbuster"],
+    deepDive: [
+            {
+                  "heading": "The payoff that defined an era",
+                  "paragraphs": [
+                        "Endgame is cinema's largest-ever act of collective closure: eleven years and twenty-two films resolving into a single three-hour machine built almost entirely from earned resonance. The opening act — the snapped world, five years of grief normalized — is the franchise's most daring passage, a blockbuster beginning in mourning. The time-heist middle is engineered nostalgia executed with genuine wit, and the final hour — the portals, the assembling, the sacrifice — delivered the defining communal theatrical moment of the century: audiences standing, cheering, weeping, in a way no streaming service will ever replicate.",
+                        "Robert Downey Jr.'s Tony Stark completes the defining arc of the franchise era — from selfishness to the ultimate selfishness-defeating act — and the 'I am Iron Man' inversion is the most perfectly engineered payoff in blockbuster history. Chris Evans' quieter ending is the earned one: a man who spent a century serving finally permitted a life."
+                  ]
+            },
+            {
+                  "heading": "The honest audit",
+                  "paragraphs": [
+                        "The film's weaknesses are structural and real: the time-travel mechanics are deliberately loose, the middle act is fan service of varying subtlety, and the final battle's logic dissolves under scrutiny. None of it matters in the auditorium, and honest criticism has to admit that is itself a form of craft — the film is engineered for the emotional event, and the event delivered.",
+                        "The quieter material is where the film actually lives: Thor's grief and his mother's hallway wisdom, Clint's opening loss, Scott Lang's five-hours-in-the-van. The spectacle was the packaging; the melancholy was the content."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "Requires the franchise — this is the one MCU film that genuinely cannot stand alone, and was never meant to. For viewers who made the journey: essential, the full stop the entire project was pointed at.",
+                        "For newcomers: start at Iron Man and understand you are signing up for the era's defining serialized achievement."
+                  ]
+            }
+      ],
     palette: ["#7c3aed", "#111827", "#fbbf24"],
   },
   {
@@ -395,6 +832,29 @@ export const movies: Movie[] = [
     editorialScore: 8.9,
     verdict: "A nearly perfect high-concept adventure film whose wonder makes the danger more convincing.",
     keywords: ["Jurassic Park", "popular movies of all time", "Steven Spielberg", "dinosaur movie"],
+    deepDive: [
+            {
+                  "heading": "The film that invented the modern blockbuster",
+                  "paragraphs": [
+                        "Jurassic Park is the dividing line in commercial cinema — the moment digital effects became indistinguishable from reality — and its enduring superiority to everything it spawned is the proof that the technology was never the point. Spielberg's mastery is restraint: the dinosaurs are withheld for the first hour, revealed in a brachiosaur sequence built entirely around human faces, and the T-Rex attack that follows remains the most perfectly constructed suspense setpiece in the blockbuster canon. Rain, ripples in water, a flashlight beam: the terror is made of details.",
+                        "The film's intelligence is underrated: Malcolm's chaos-theory warnings, the theme-park critique embedded in the subject itself — a movie monetizing wonder about the danger of monetizing wonder — gives the spectacle an argument to chew on, and the science is wrong in all the right ways while feeling rigorous."
+                  ]
+            },
+            {
+                  "heading": "Craft that refuses to age",
+                  "paragraphs": [
+                        "The practical-digital hybrid is why it survives: Stan Winston's animatronic dinosaurs have physical weight no purely digital creature has matched since, and the digital work was deployed only where it excelled — motion and distance. John Williams' score is among his finest, the theme embodying the film's essential emotion: awe, not terror, as the primary register.",
+                        "The ensemble is perfectly tuned — Sam Neill's flinty Grant, Laura Dern's essential Ellie, Richard Attenborough's tragic dreamer Hammond, and Jeff Goldblum's Malcolm as the film's prophet and id."
+                  ]
+            },
+            {
+                  "heading": "For new viewers",
+                  "paragraphs": [
+                        "Family-suitable with genuine scares — children old enough for the T-Rex sequence vary by child. The two hours fly.",
+                        "Essential: the rare blockbuster that is both historical landmark and still the best in its franchise by an untouchable margin."
+                  ]
+            }
+      ],
     palette: ["#16a34a", "#052e16", "#fbbf24"],
   },
   {
@@ -456,6 +916,29 @@ export const movies: Movie[] = [
     editorialScore: 8.7,
     verdict: "A somber, imposing conclusion that understands empire as a trap built from prophecy, violence, and compromised love.",
     keywords: ["Dune Part Three", "December 2026 movies", "Denis Villeneuve", "latest sci-fi movies"],
+    deepDive: [
+            {
+                  "heading": "The tragedy the first two films were built for",
+                  "paragraphs": [
+                        "Everything in Villeneuve's first two Dune films points here: Dune Messiah, the novel Herbert wrote specifically to dismantle the hero-worship readers attached to Paul Atreides. The third film adapts the aftermath of ascension — Paul as emperor of a jihad he foresaw and cannot stop, presiding over the deaths of billions in his name, his prescience become a cage. It is one of the most subversive sequels in fiction: the triumphant hero revealed as the catastrophe, the mythology curdled into tyranny, and the film's central question is whether anything inside the machine can still be saved.",
+                        "The ending of Part Two — Chani's judgment, the holy war unleashed — was calibrated to set exactly this trap for the audience: the spectators who cheered Paul's rise are the film's subject now. Villeneuve has spoken about Messiah as his reason for making the trilogy, and the structural evidence supports it."
+                  ]
+            },
+            {
+                  "heading": "What to expect",
+                  "paragraphs": [
+                        "The novel is shorter, stranger, and more interior than its predecessors — court intrigue over desert warfare, conspiracies in close rooms, and a climax built on blindness and sacrifice rather than battles. How Villeneuve translates interiority into spectacle is the production's defining creative challenge, and the answer will determine whether the trilogy lands as a masterpiece or merely a triumph.",
+                        "The returning ensemble faces the novel's hardest material; the new elements — the Tleilaxu, the ghola question — are the story's most philosophically disturbing territory: identity, resurrection, and the ethics of what the empire does to the dead."
+                  ]
+            },
+            {
+                  "heading": "Before release",
+                  "paragraphs": [
+                        "Rewatching Part Two with Messiah in mind transforms it — the seeds are all visible. Reading the second novel is short (barely two hundred pages) and will make the adaptation debate richer rather than spoil the film.",
+                        "This page will update as production news and footage land. The concluding chapter of the definitive screen epic of its era is the safest anticipation bet in cinema."
+                  ]
+            }
+      ],
     palette: ["#d97706", "#292524", "#facc15"],
   },
   {
@@ -475,6 +958,29 @@ export const movies: Movie[] = [
     editorialScore: 8.0,
     verdict: "A propulsive superhero reset whose strongest material comes from Peter's loneliness rather than multiversal spectacle.",
     keywords: ["Spider-Man Brand New Day", "popular movies 2026", "Tom Holland Spider-Man", "superhero movies"],
+    deepDive: [
+            {
+                  "heading": "The reset the character needed",
+                  "paragraphs": [
+                        "No Way Home's ending was the boldest thing the MCU has done with Spider-Man: Peter Parker erased from every memory, utterly alone, finally the classical character — no Stark tech, no safety net, a kid in a small apartment sewing his own suit. Brand New Day inherits that reset, and the title is the promise: the comic run of the same name similarly rebuilt Peter after his life collapsed, returning him to street-level struggle. For the first time in the MCU era, the character can be what he was designed to be — the working-class hero whose powers cost more than they give.",
+                        "The creative questions are substantial. The MCU's Spider-Man has been defined by mentors (Stark, then the multiverse) — a film with no mentor structure is a genuine test of what this iteration of Peter actually is. And the street-level promise opens the door to the version of the character the audience has been requesting for a decade: New York crime, real consequences, small stakes that matter because they are small."
+                  ]
+            },
+            {
+                  "heading": "What the production signals",
+                  "paragraphs": [
+                        "The direction of the marketing and production reporting suggests exactly the street-level register — a correct reading of where the franchise's goodwill lives. The continuity questions are the interesting puzzle: how isolated Peter remains, how the erased relationships surface, and whether the film trusts loneliness as a subject rather than a problem to be solved by the finale.",
+                        "Spider-Man carries more audience investment than any character in the franchise era, and the reset gives the filmmakers the rarest asset in blockbuster cinema: genuine uncertainty about what happens next."
+                  ]
+            },
+            {
+                  "heading": "How to prepare",
+                  "paragraphs": [
+                        "No Way Home is essential viewing — the entire premise depends on its ending. The Brand New Day comic era is optional enrichment, not homework.",
+                        "We will update this page as the release approaches. The most important Spider-Man film since the character's MCU debut."
+                  ]
+            }
+      ],
     palette: ["#dc2626", "#111827", "#38bdf8"],
   },
 {
@@ -507,6 +1013,29 @@ export const movies: Movie[] = [
     "Christopher Nolan",
     "dream heist movie"
   ],
+    deepDive: [
+            {
+                  "heading": "The heist film as architecture of grief",
+                  "paragraphs": [
+                        "Inception endures because its puzzle-box surface conceals a simple emotional engine: a man who cannot let go of his dead wife, literally haunted by his own projection of her. The dream mechanics — the layers, the kicks, the time dilation — are the most elegant piece of exposition-driven worldbuilding in modern blockbuster history, but the film's real subject is in the safe at the center: the idea that the most resilient parasite is an idea, and the idea Cobb implanted in Mal is the one he cannot remove from himself. The ending's spinning top is the genre's most argued ambiguity and the correct one: the point is not whether it falls but that Cobb no longer looks.",
+                        "The craft peaks are permanent culture: the rotating hallway fight, achieved with centrifugal practical rigging; the Paris café explosion frozen into dreamtime; the zero-gravity corridor knotting the heist into geometry. Zimmer's 'Time' is the defining film cue of its decade."
+                  ]
+            },
+            {
+                  "heading": "The ensemble machine",
+                  "paragraphs": [
+                        "The heist structure gives each ensemble member a function with personality — Gordon-Levitt's Arthur, Hardy's Eames, Page's Ariadne as the audience's architect-guide — and Marion Cotillard's Mal is the film's dark miracle: a projection who is the most alive presence in it, tragic precisely because she is only what Cobb kept.",
+                        "The honest criticism is the dialogue's exposition density — characters frequently explain the rules mid-crisis — but the film's answer is built into its structure: the explanations ARE the tension, because understanding the rules is what makes the nested countdowns legible."
+                  ]
+            },
+            {
+                  "heading": "Verdict",
+                  "paragraphs": [
+                        "Essential, no preparation needed, rewards every rewatch with structural detail invisible the first time. Violence is bloodless dream-logic throughout.",
+                        "The film that proved original blockbusters could dominate the culture — a lesson the industry keeps needing to relearn."
+                  ]
+            }
+      ],
   palette: [
     "#38bdf8",
     "#020617",
@@ -543,6 +1072,29 @@ export const movies: Movie[] = [
     "Christopher Nolan",
     "Hugh Jackman Christian Bale"
   ],
+    deepDive: [
+            {
+                  "heading": "Nolan's cruellest and most perfect mechanism",
+                  "paragraphs": [
+                        "The Prestige is the film where Nolan's structural obsessions found their ideal subject: stage magic, an art form built entirely on the architecture of misdirection, used as the engine for a story about obsession consuming two lives. The film is itself a magic trick — it tells you its method in the opening minutes (the pledge, the turn, the prestige) and then performs it on you for two hours, hiding its revelations in plain sight with a fair-play rigor that makes rewatching a different film entirely. The ending is one of the great final shots: the answer to a question the audience forgot it asked.",
+                        "Christian Bale and Hugh Jackman are perfectly matched — Borden's craft-purity against Angier's showman hunger — and the film's tragedy is that both men are right about the other and neither can stop. Scarlett Johansson, Michael Caine, and David Bowie's Tesla — casting as cinematic thunderclap — complete the machine."
+                  ]
+            },
+            {
+                  "heading": "Themes under the trapdoor",
+                  "paragraphs": [
+                        "The film's subject is the price of total commitment: what the tricks actually cost — the fingers, the double life, the sacrifices neither magician can speak of — is the film's dark arithmetic, and the Tesla material elevates it into genuine thematic depth: the difference between illusion and the terrible real thing, between the transported man and what the machine actually does.",
+                        "It is the most tightly constructed of all Nolan's films — no wasted scene, every plant harvested — and arguably his most rewatchable, because the rewatch is the point: you watch the trick again knowing the method, and the craftsmanship only deepens."
+                  ]
+            },
+            {
+                  "heading": "For whom",
+                  "paragraphs": [
+                        "Essential for Nolan completists and mystery lovers alike; some violence and genuinely dark implications beneath period elegance.",
+                        "The consensus pick for Nolan's most underrated film — a verdict that ages toward consensus best."
+                  ]
+            }
+      ],
   palette: [
     "#f59e0b",
     "#111827",
@@ -580,6 +1132,29 @@ export const movies: Movie[] = [
     "Tom Cruise",
     "Mission Impossible watch order"
   ],
+    deepDive: [
+            {
+                  "heading": "The finale the franchise earned",
+                  "paragraphs": [
+                        "The Final Reckoning closes thirty years of the most consistent franchise in action cinema by pushing its founding logic to the limit: if every film must out-practical the last, eventually the star hangs off a biplane over Africa at age sixty-two. The stunt work remains beyond criticism — the Sevastopol submarine sequence and the biplane finale are cinema-of-attractions in the purest sense, real photography of real risk — and the film deploys them in service of a surprisingly mournful register: Ethan Hunt facing the cost of the life, the team aged into mythology.",
+                        "The Entity storyline concludes the franchise's most ambitious serialized experiment — an AI antagonist as the faceless modern anxiety — and the resolution wisely makes the threat human-sized at the decisive moment: Gabriel's personal menace, and Ethan's choice, is what the finale is actually built on."
+                  ]
+            },
+            {
+                  "heading": "The honest shape",
+                  "paragraphs": [
+                        "The film is overstuffed — thirty years of continuity acknowledged in callbacks of varying necessity, and a first act heavy with exposition as the machinery positions itself. The exposition density is the price of finale-itis across blockbuster cinema, and Mission handles it better than most but not invisibly.",
+                        "What holds everything together is Cruise himself: the most committed screen performer of the era, whose willingness to actually do the things is the franchise's entire value proposition and, in this final installment, its genuine emotional content — you are watching a man spend himself for your attention, and the film knows it."
+                  ]
+            },
+            {
+                  "heading": "Verdict",
+                  "paragraphs": [
+                        "Franchise knowledge required — Dead Reckoning essential, the wider series rewarding. For fans: the finale delivers the scale and sincerity owed. For newcomers: start with Fallout instead and work outward.",
+                        "The end of an era of practical-action filmmaking that may not have a successor."
+                  ]
+            }
+      ],
   palette: [
     "#dc2626",
     "#111827",
@@ -617,7 +1192,29 @@ export const movies: Movie[] = [
       "Jumanji 2026",
       "final Jumanji movie",
       "Christmas 2026 movies"
-    ],
+    ],    deepDive: [
+            {
+                  "heading": "The final level",
+                  "paragraphs": [
+                        "The fifth Jumanji film positions itself as the conclusion of the franchise's unexpected second life — the 2017 reinvention that turned the board game into a video game and made the body-swap comedy the actual content. The premise escalation this time: the game bleeding into the real world, reversing the structure of the previous films. The 'open world' of the title signals the ambition — no longer a contained jungle level but the mechanics of Jumanji loosed on reality.",
+                        "The franchise's durability rests on a genuinely charming formula: avatars allowing the ensemble to play against type, video-game logic mined for comedy with real invention, and a warmth underneath the chaos that the original Robin Williams film established and the reboot correctly identified as the series' soul."
+                  ]
+            },
+            {
+                  "heading": "What the series has to prove",
+                  "paragraphs": [
+                        "The honest question facing any fifth installment is diminishing returns: the avatar comedy depends on novelty, and each sequel has spent more of it. The real-world inversion is the correct instinct — it refreshes the premise structurally rather than just escalating scale — and the emotional architecture (the game as a force that heals its players) has one more story in it if the film earns the sentiment rather than assuming it.",
+                        "The ensemble chemistry remains the franchise's irreplaceable asset. Whatever the film's ceiling, the floor is high: this is reliable family blockbuster machinery operated by people who understand it."
+                  ]
+            },
+            {
+                  "heading": "Viewing context",
+                  "paragraphs": [
+                        "The Next Level and Welcome to the Jungle are the relevant homework; the 1995 original is its own separate pleasure. Family-suitable throughout, with action in the adventure register.",
+                        "We will update this page as the film approaches release — the definitive verdict on whether the game had one more good level in it."
+                  ]
+            }
+      ],
     palette: [
       "#166534",
       "#1c1917",
