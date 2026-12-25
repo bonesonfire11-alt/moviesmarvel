@@ -63,3 +63,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Long-form editorial (deepDive)
+
+- Movie/series entities support optional `deepDive: [{heading, paragraphs[]}]` — rendered as proper prose sections on entity pages. Validator requires 250+ words per entry.
+- Quality bar (non-negotiable): specific craft analysis, emotional core, honest caveats, decision-useful viewing guidance. Never padded generic copy. Structure used in the flagship batch: (1) craft/what the work is doing formally, (2) emotional core/why it connects, (3) honest weaknesses + who it's for.
+- Flagship batch completed: severance, the-boys, andor, the-bear, squid-game, wednesday, fallout, tulsa-king, shogun, blade-runner-2099, stranger-things, the-last-of-us (series) + kpop-demon-hunters, avengers-doomsday (movies).
+- Expansion lane: every remaining catalog entity should gain a deepDive over time; every NEW entity added to the catalog must ship with one from day one.
