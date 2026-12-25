@@ -74,6 +74,7 @@ export function CommentsSection({ type, slug, discussionPrompt }: { type: "artic
       <form onSubmit={post} className="mt-5 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
         <input
           type="text"
+          aria-label="Nickname"
           value={nickname}
           onChange={(e) => setNickname(e.target.value)}
           placeholder="Nickname"
@@ -84,6 +85,7 @@ export function CommentsSection({ type, slug, discussionPrompt }: { type: "artic
         <textarea
           value={body}
           onChange={(e) => setBody(e.target.value)}
+          aria-label="Your comment"
           placeholder="What did you think?"
           rows={3}
           maxLength={1200}

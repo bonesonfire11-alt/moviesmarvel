@@ -140,7 +140,7 @@ export const articles: Article[] = [
 {
     slug: "interstellar-ending-explained",
     type: "explainer",
-    title: "Interstellar Ending Explained: The Tesseract, Murph, and the Final Flight",
+    title: "Interstellar Ending Explained: The Tesseract and the Final Flight",
     excerpt: "The bookshelf, the watch, the fifth dimension, and why Cooper steals a ship at the end: a full walkthrough of Interstellar's finale and the feeling underneath the physics.",
     keywords: ["Interstellar ending explained", "Interstellar tesseract meaning", "Interstellar Cooper Murph ending", "what happens at the end of Interstellar"],
     primaryGenre: "sci-fi",

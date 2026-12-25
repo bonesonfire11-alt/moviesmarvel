@@ -549,6 +549,7 @@ export const series: Series[] = [
                   "heading": "Small-town mystery with teeth",
                   "paragraphs": [
                         "Widow's Bay builds on the reliable architecture of the isolated-community mystery — a town with secrets, an outsider or investigator pulling threads, the water and weather as permanent witnesses — and earns its place through execution rather than reinvention. The atmosphere is the asset: the kind of production that understands dread accumulates through detail, and the ensemble of locals is drawn with enough specificity that the suspicion game stays honest.",
+                  "The decision to pace the investigation as a slow tightening rather than a twist machine is the correct one — each episode closes a door the audience assumed was open, and the red herrings are planted with enough care that revisiting early episodes after the finale is genuinely rewarding rather than a cheat exposed.",
                         "The central mystery plays fairer than most of its genre peers — clues are planted visibly, and the resolution re-reads earlier scenes without cheating. For a genre increasingly addicted to the twist-for-twist's-sake final episode, that discipline is itself a recommendation."
                   ]
             },
@@ -556,6 +557,7 @@ export const series: Series[] = [
                   "heading": "What elevates it",
                   "paragraphs": [
                         "The grief texture is real: this is a show about what loss does to small places, where everyone mourns in public and privacy is impossible. The investigator's own damage mirrors the town's, giving the procedural machinery emotional ballast beyond puzzle-solving.",
+                  "The ending deserves specific praise for restraint: the resolution answers the central question completely while declining the franchise-bait epilogue that the genre now treats as mandatory. In a market drowning in mysteries designed never to end, a story that actually finishes is its own form of ambition.",
                         "Episode pacing is steady rather than propulsive — atmosphere over twists — which is either the recommendation or the warning depending on taste."
                   ]
             },

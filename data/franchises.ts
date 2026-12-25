@@ -903,6 +903,13 @@ export const franchises: Franchise[] = [
     ],
     sections: [
       {
+        heading: "The television question, answered honestly",
+        paragraphs: [
+          "The Disney+ era left the MCU's television output in a complicated place: a dozen series of wildly varying necessity, several of which the films have since quietly ignored. The guidance that matters is short. Loki is essential — genuinely one of the best things the franchise has produced, and the multiverse mythology the current saga is built on. WandaVision is recommended for its ambition and its direct sequel connections. Everything else is optional unless a specific character matters to you: the franchise's own architects have narrowed which threads feed the films, and the audience is free to follow that curation rather than the release calendar.",
+          "The practical rule going forward: treat MCU television as enrichment rather than requirement. Doomsday's narrative depends on film-side threads plus Loki, and nothing in the current release plan contradicts that. If the strategy changes, we will update this page — it is one of the questions readers ask most. The shorter answer for the impatient: Loki, then decide the rest by affection.",
+        ],
+      },
+      {
         heading: "What you can honestly skip",
         paragraphs: [
           "Every franchise guide dodges this; we will not. The Incredible Hulk is skippable entirely. Thor: The Dark World matters only for one mid-credits stone. Most of the Disney+ middle tier — the shows the franchise itself has quietly stopped referencing — is optional even for dedicated fans, because the saga's current architects have chosen which threads count, and the audience is free to follow their lead. Eternals is beautifully shot and almost entirely disconnected from everything. Quantumania's villain thread was abandoned so publicly that skipping it is now continuity-neutral.",
@@ -955,7 +962,7 @@ export const franchises: Franchise[] = [
     palette: ["#fbbf24", "#020617", "#38bdf8"],
     image: "/img/titles/andor.jpg",
     movieSlugs: [],
-    seriesSlugs: ["andor", "the-mandalorian", "loki"],
+    seriesSlugs: ["andor", "the-mandalorian"],
     articleSlugs: [],
     watchOrder: [
       {
@@ -1027,6 +1034,13 @@ export const franchises: Franchise[] = [
     ],
     sections: [
       {
+        heading: "The animated dimension",
+        paragraphs: [
+          "No honest Star Wars guide can ignore the animated series, because for a generation of fans they are not supplementary but central: The Clone Wars and Rebels contain some of the franchise's most beloved storytelling, and their characters have migrated into live-action with increasing weight. The caveat is scale — the animated catalog is enormous, and treating it as required homework is the fastest way to never start. The practical entry: if you fall for the films and want more, The Clone Wars' later seasons are the consensus peak, and they reframe the prequel era so effectively that they retroactively improve the movies.",
+          "For the first pass through the franchise, though, the animated series are genuinely optional. The live-action path above stands complete without them, and they will still be there — enormous, rewarding, and patient — whenever the appetite arrives. And if the appetite never arrives, nothing in the live-action path will leave you stranded — the two tracks complement rather than require each other, which is exactly how a healthy franchise should work.",
+        ],
+      },
+      {
         heading: "The sequel trilogy question",
         paragraphs: [
           "No Star Wars guide is complete without an honest position on episodes seven through nine. The Force Awakens is a warmly executed reset that plays better every year. The Last Jedi is the franchise's most divisive film — genuinely ambitious, genuinely flawed, and the only sequel entry that tried to say something new about what Star Wars means. The Rise of Skywalker is the weakest mainline film, a retreat executed at speed. Our guidance: watch the first two, form your own position on the middle film (the arguments are half the fun), and treat the third as optional closure.",
@@ -1037,7 +1051,7 @@ export const franchises: Franchise[] = [
         heading: "For families versus for adults",
         paragraphs: [
           "Star Wars spans a wider content range than its reputation suggests. For family viewing, the original trilogy and The Mandalorian are the reliable core — adventure-grade violence, clear moral structure, endless rewatch value. The prequel trilogy is similarly family-accessible. For adults, Andor is the essential text — it is deliberately patient, politically dense, and emotionally devastating in a register the films never attempt. Rogue One sits between the two registers: family-accessible in content, adult in its ending's weight.",
-          "The one sizing note: Andor's deliberate pace loses younger viewers, and the sequel trilogy's intensity varies by entry. The franchise is large enough that every household can assemble its own correct shelf — the watch order above is designed to be customized rather than obeyed.",
+          "The one sizing note: Andor's deliberate pace loses younger viewers, and the sequel trilogy's intensity varies by entry. The franchise is large enough that every household can assemble its own correct shelf — the watch order above is designed to be customized rather than obeyed. Whatever the configuration, the starting advice never changes: begin with the 1977 original and let the rest of the galaxy assemble itself around that foundation, because every path through the franchise — family marathon, prestige completist, casual sampler — is downstream of the same first film, always.",
         ],
       },
       {

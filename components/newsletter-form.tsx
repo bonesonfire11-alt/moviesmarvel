@@ -50,6 +50,7 @@ export function NewsletterForm({ compact = false }: { compact?: boolean }) {
       <div className="mt-3 flex gap-2">
         <input
           type="email"
+          aria-label="Email address for the Sunday Watchlist newsletter"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@example.com"
@@ -66,7 +67,7 @@ export function NewsletterForm({ compact = false }: { compact?: boolean }) {
         </button>
       </div>
       {state === "error" && <p className="mt-2 text-xs text-red-400">{errorMsg}</p>}
-      {!compact && <p className="mt-2 text-[11px] leading-4 text-zinc-600">Free. Unsubscribe anytime. We never share your address.</p>}
+      {!compact && <p className="mt-2 text-[11px] leading-4 text-zinc-400">Free. Unsubscribe anytime. We never share your address.</p>}
     </form>
   );
 }
