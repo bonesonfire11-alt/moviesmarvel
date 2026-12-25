@@ -7,6 +7,7 @@ import { ArticleCard } from "@/components/cards/article-card";
 import { EditorialArt } from "@/components/cards/editorial-art";
 import { FranchiseGuideCard } from "@/components/cards/franchise-guide-card";
 import { MovieCard } from "@/components/cards/movie-card";
+import { SeriesCard } from "@/components/cards/series-card";
 import { ViewingGuidancePanel } from "@/components/cards/viewing-guidance";
 import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
@@ -16,7 +17,8 @@ import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import { getGenre } from "@/data/genres";
 import { getMovie, movies } from "@/data/movies";
 import { getMovieGuidance, getMovieWatchOrderComplexity, watchOrderComplexityLabels } from "@/data/viewing-guidance";
-import { formatRuntime, getArticlesForMovie, getFranchisesForMovie, getMovies } from "@/lib/content";
+import { getVersusForEntity } from "@/data/versus";
+import { formatRuntime, getArticlesForMovie, getFranchisesForMovie, getMovies, getSeries } from "@/lib/content";
 import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
 
@@ -61,6 +63,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
 
   const coverage = getArticlesForMovie(movie.slug);
   const franchiseGuides = getFranchisesForMovie(movie.slug);
+  const versusPairsForEntity = getVersusForEntity("movie", movie.slug);
   const guidance = getMovieGuidance(movie.slug);
   const watchOrder = getMovieWatchOrderComplexity(movie.slug);
   const curatedSimilar = (guidance?.similarSlugs ?? [])
@@ -69,6 +72,7 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
   const similar = curatedSimilar.length
     ? curatedSimilar.slice(0, 4)
     : getMovies().filter((candidate) => candidate.slug !== movie.slug && candidate.genres.some((genre) => movie.genres.includes(genre))).slice(0, 4);
+  const crossTypeSeries = getSeries().filter((candidate) => candidate.genres.some((genre) => movie.genres.includes(genre))).sort((a, b) => b.editorialScore - a.editorialScore).slice(0, 4);
   const movieJsonLd = {
     "@context": "https://schema.org",
     "@type": "Movie",
@@ -199,6 +203,20 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
               <p className="mt-3 text-sm leading-6 text-zinc-400">{watchOrder.note}</p>
             </div>
             {franchiseGuides.map((franchise) => <FranchiseGuideCard key={franchise.slug} franchise={franchise} compact />)}
+            {versusPairsForEntity.length ? (
+              <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
+                <h2 className="font-display text-xl font-black text-white">Head-to-head verdicts</h2>
+                <ul className="mt-3 space-y-2">
+                  {versusPairsForEntity.map((pair) => (
+                    <li key={pair.slug}>
+                      <Link href={`/versus/${pair.slug}`} className="text-sm font-bold text-amber-300 underline decoration-amber-300/30 underline-offset-4 hover:text-amber-200">
+                        {pair.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
               <h2 className="font-display text-xl font-black text-white">Editorial note</h2>
               <p className="mt-3 text-sm leading-6 text-zinc-400">
@@ -208,9 +226,9 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
           </aside>
         </div>
         <div className="mt-14 grid gap-6 lg:grid-cols-[minmax(0,300px)_1fr]">
-          <StarRating type="movie" slug={movie.slug} />
+          <StarRating type="movie" slug={movie.slug} editorialScore={movie.editorialScore} />
           <div className="min-w-0">
-            <CommentsSection type="movie" slug={movie.slug} />
+            <CommentsSection type="movie" slug={movie.slug} discussionPrompt={`MoviesMarvel scored ${movie.title} ${movie.editorialScore}/10 — too generous, too harsh, or exactly right?`} />
           </div>
         </div>
 
@@ -219,6 +237,15 @@ export default async function MoviePage({ params }: { params: Promise<{ slug: st
             <h2 className="font-display text-3xl font-black text-white">More like this</h2>
             <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {similar.map((item) => <MovieCard key={item.slug} movie={item} />)}
+            </div>
+          </section>
+        ) : null}
+        {crossTypeSeries.length ? (
+          <section className="mt-14 border-t border-white/10 pt-10">
+            <p className="font-mono text-[11px] font-black uppercase tracking-[0.22em] text-amber-300/90">Across the aisle</p>
+            <h2 className="mt-2 font-display text-3xl font-black text-white">Series companions</h2>
+            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {crossTypeSeries.map((candidate) => <SeriesCard key={candidate.slug} item={candidate} />)}
             </div>
           </section>
         ) : null}

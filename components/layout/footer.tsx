@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Mail, Rss } from "lucide-react";
 import { Container } from "@/components/ui/container";
+import { NewsletterForm } from "@/components/newsletter-form";
 import { siteConfig } from "@/lib/site";
 import { BrandLockup } from "./logo";
 
@@ -71,6 +72,9 @@ export function Footer() {
             <p className="mt-4 max-w-md text-sm leading-6 text-zinc-400">
               Independent criticism, original explainers, practical viewing guides, and curated discovery — written for readers who want context before they commit two hours or ten episodes.
             </p>
+            <div className="mt-5">
+              <NewsletterForm />
+            </div>
             <div className="mt-5 rounded-xl border border-white/10 bg-white/[0.035] p-4">
               <p className="text-[11px] font-black uppercase tracking-[0.18em] text-amber-300">Editorial office</p>
               <a href={`mailto:${siteConfig.email}`} className="mt-2 inline-flex items-center gap-2 text-sm font-bold text-zinc-200 transition hover:text-amber-200">

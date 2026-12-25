@@ -7,6 +7,7 @@ import { ArticleCard } from "@/components/cards/article-card";
 import { EditorialArt } from "@/components/cards/editorial-art";
 import { FranchiseGuideCard } from "@/components/cards/franchise-guide-card";
 import { SeriesCard } from "@/components/cards/series-card";
+import { MovieCard } from "@/components/cards/movie-card";
 import { ViewingGuidancePanel } from "@/components/cards/viewing-guidance";
 import { Container } from "@/components/ui/container";
 import { ScoreBadge } from "@/components/ui/score-badge";
@@ -16,7 +17,8 @@ import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import { getGenre } from "@/data/genres";
 import { getSeries as findSeries, series } from "@/data/series";
 import { getSeriesCommitment, getSeriesGuidance } from "@/data/viewing-guidance";
-import { getArticlesForSeries, getFranchisesForSeries, getSeries } from "@/lib/content";
+import { getVersusForEntity } from "@/data/versus";
+import { getArticlesForSeries, getFranchisesForSeries, getSeries, getMovies } from "@/lib/content";
 import { jsonLdPayload, openGraphImages } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
 
@@ -62,6 +64,7 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
   const years = item.endYear ? `${item.startYear}–${item.endYear}` : `${item.startYear}–present`;
   const coverage = getArticlesForSeries(item.slug);
   const franchiseGuides = getFranchisesForSeries(item.slug);
+  const versusPairsForEntity = getVersusForEntity("series", item.slug);
   const guidance = getSeriesGuidance(item.slug);
   const commitment = getSeriesCommitment(item.slug);
   const curatedSimilar = (guidance?.similarSlugs ?? [])
@@ -70,6 +73,10 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
   const similar = curatedSimilar.length
     ? curatedSimilar.slice(0, 4)
     : getSeries().filter((candidate) => candidate.slug !== item.slug && candidate.genres.some((genre) => item.genres.includes(genre))).slice(0, 4);
+  const crossTypeMovies = getMovies()
+    .filter((candidate) => candidate.genres.some((genre) => item.genres.includes(genre)))
+    .sort((a, b) => b.editorialScore - a.editorialScore)
+    .slice(0, 4);
   const seriesJsonLd = {
     "@context": "https://schema.org",
     "@type": "TVSeries",
@@ -197,6 +204,20 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
               </div>
             </div>
             {franchiseGuides.map((franchise) => <FranchiseGuideCard key={franchise.slug} franchise={franchise} compact />)}
+            {versusPairsForEntity.length ? (
+              <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
+                <h2 className="font-display text-xl font-black text-white">Head-to-head verdicts</h2>
+                <ul className="mt-3 space-y-2">
+                  {versusPairsForEntity.map((pair) => (
+                    <li key={pair.slug}>
+                      <Link href={`/versus/${pair.slug}`} className="text-sm font-bold text-amber-300 underline decoration-amber-300/30 underline-offset-4 hover:text-amber-200">
+                        {pair.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
               <h2 className="inline-flex items-center gap-2 font-display text-xl font-black text-white"><MonitorPlay className="size-5 text-amber-300" aria-hidden /> Availability note</h2>
               <p className="mt-3 text-sm leading-6 text-zinc-400">
@@ -206,9 +227,9 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
           </aside>
         </div>
         <div className="mt-14 grid gap-6 lg:grid-cols-[minmax(0,300px)_1fr]">
-          <StarRating type="series" slug={item.slug} />
+          <StarRating type="series" slug={item.slug} editorialScore={item.editorialScore} />
           <div className="min-w-0">
-            <CommentsSection type="series" slug={item.slug} />
+            <CommentsSection type="series" slug={item.slug} discussionPrompt={`MoviesMarvel scored ${item.title} ${item.editorialScore}/10 — too generous, too harsh, or exactly right?`} />
           </div>
         </div>
 
@@ -217,6 +238,16 @@ export default async function SeriesDetailPage({ params }: { params: Promise<{ s
             <h2 className="font-display text-3xl font-black text-white">More series like this</h2>
             <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {similar.map((candidate) => <SeriesCard key={candidate.slug} item={candidate} />)}
+            </div>
+          </section>
+        ) : null}
+
+        {crossTypeMovies.length ? (
+          <section className="mt-14 border-t border-white/10 pt-10">
+            <p className="font-mono text-[11px] font-black uppercase tracking-[0.22em] text-amber-300/90">Across the aisle</p>
+            <h2 className="mt-2 font-display text-3xl font-black text-white">Film companions</h2>
+            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {crossTypeMovies.map((movie) => <MovieCard key={movie.slug} movie={movie} />)}
             </div>
           </section>
         ) : null}

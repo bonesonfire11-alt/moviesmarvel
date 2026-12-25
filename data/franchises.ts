@@ -805,8 +805,268 @@ export const franchises: Franchise[] = [
     ],
   },
 
+  {
+    slug: "marvel-cinematic-universe",
+    name: "Marvel Cinematic Universe",
+    eyebrow: "Franchise guide",
+    description: "A spoiler-conscious viewing guide to the MCU: what to watch, what to skip, how the phases fit together, and where Avengers: Doomsday is taking the saga next.",
+    updatedAt: "2026-01-10T14:00:00.000Z",
+    palette: ["#dc2626", "#111827", "#fbbf24"],
+    image: "/img/titles/avengers-doomsday.jpg",
+    movieSlugs: ["avengers-endgame", "avengers-doomsday"],
+    seriesSlugs: ["loki"],
+    articleSlugs: ["avengers-doomsday-ending-explained"],
+    watchOrder: [
+      {
+        order: 1,
+        title: "Iron Man",
+        format: "film",
+        year: "2008",
+        importance: "essential",
+        note: "Start where the universe starts. Tony Stark's arc is the spine of the entire saga, and the film remains remarkably fresh.",
+      },
+      {
+        order: 2,
+        title: "The Avengers",
+        format: "film",
+        year: "2012",
+        importance: "essential",
+        note: "The first team-up establishes the ensemble dynamics everything later depends on. Skipping the individual origin sequels costs little.",
+      },
+      {
+        order: 3,
+        title: "Captain America: The Winter Soldier",
+        format: "film",
+        year: "2014",
+        importance: "essential",
+        note: "The MCU's best standalone thriller and the film that proved the franchise could do genre. Steve Rogers' central arc begins here.",
+      },
+      {
+        order: 4,
+        title: "Avengers: Infinity War",
+        format: "film",
+        year: "2018",
+        importance: "essential",
+        note: "The first half of the saga's climax. Thanos is the MCU's most fully realized antagonist, and the ending only works if you experience it unspoiled.",
+      },
+      {
+        order: 5,
+        title: "Avengers: Endgame",
+        format: "film",
+        year: "2019",
+        href: "/movies/avengers-endgame",
+        importance: "essential",
+        note: "The payoff for everything. Read our full analysis after watching — it is the defining communal blockbuster of the era.",
+      },
+      {
+        order: 6,
+        title: "Loki",
+        format: "series",
+        year: "2021-2023",
+        href: "/series/loki",
+        importance: "essential",
+        note: "The most important post-Endgame story: the multiverse mythology that Doomsday is built on starts here, and the finale is the MCU's best series ending.",
+      },
+      {
+        order: 7,
+        title: "Spider-Man: No Way Home",
+        format: "film",
+        year: "2021",
+        importance: "recommended",
+        note: "Multiverse-essential for the current saga and the setup for Brand New Day. Works best with some Spider-Man history but not required.",
+      },
+      {
+        order: 8,
+        title: "The Fantastic Four: First Steps",
+        format: "film",
+        year: "2025",
+        importance: "recommended",
+        note: "Introduces the team central to Doomsday. The retro-future setting makes it a surprisingly easy standalone entry.",
+      },
+      {
+        order: 9,
+        title: "Thunderbolts*",
+        format: "film",
+        year: "2025",
+        importance: "recommended",
+        note: "The New Avengers thread that feeds directly into Doomsday's ensemble. More emotionally ambitious than its marketing suggested.",
+      },
+      {
+        order: 10,
+        title: "Avengers: Doomsday",
+        format: "film",
+        year: "2026",
+        href: "/movies/avengers-doomsday",
+        importance: "essential",
+        note: "The current culmination: Doctor Doom, Battleworld, and the incursion crisis. Our ending-explained breakdown covers what it means for Secret Wars.",
+      },
+    ],
+    sections: [
+      {
+        heading: "What you can honestly skip",
+        paragraphs: [
+          "Every franchise guide dodges this; we will not. The Incredible Hulk is skippable entirely. Thor: The Dark World matters only for one mid-credits stone. Most of the Disney+ middle tier — the shows the franchise itself has quietly stopped referencing — is optional even for dedicated fans, because the saga's current architects have chosen which threads count, and the audience is free to follow their lead. Eternals is beautifully shot and almost entirely disconnected from everything. Quantumania's villain thread was abandoned so publicly that skipping it is now continuity-neutral.",
+          "The point is not disrespect — several skipped entries are charming. It is permission: the MCU is too large for completeness to be a sane goal, and the franchise is most enjoyable when treated as a canon to be curated rather than a homework assignment.",
+        ],
+      },
+      {
+        heading: "The Doom factor: why the next phase is different",
+        paragraphs: [
+          "Doctor Doom is not the next Thanos — he is a fundamentally different kind of antagonist, and the choice signals where the franchise is heading. Thanos was a force of nature with a philosophy; Doom is a man with a wound, a genius who genuinely believes the multiverse can only be saved by his rule. The casting inversion makes the tension personal for the audience as well as the heroes: the face the franchise taught you to trust is now the face of its endpoint. It is the first time since the Infinity Saga that the MCU's central conflict carries real emotional ambiguity.",
+          "Combined with the Fantastic Four's arrival as the saga's new emotional center and the X-Men waiting in the wings post-Secret Wars, the franchise's next era is positioned as a genuine reinvention rather than a continuation. The watch order above is the map to that moment.",
+        ],
+      },
+      {
+        heading: "How much do you actually need to watch?",
+        paragraphs: [
+          "The honest answer, thirty-plus films in: far less than the completists insist. The MCU is designed so that the climaxes carry the continuity weight — Infinity War, Endgame, and Doomsday are the load-bearing structures — and everything else is enrichment. The curated order above covers the full narrative spine in ten entries. The completist path is rewarding but optional, and the franchise's own best entries (Winter Soldier, Loki) are the ones that work as standalone stories first.",
+          "What you should not do is watch in strict release order on a first pass — the middle phases contain long stretches of homework-grade material that the saga itself treats as optional. Chronological order is a rewatch pleasure, not a first-viewing strategy.",
+        ],
+      },
+      {
+        heading: "Where the saga stands now",
+        paragraphs: [
+          "The Multiverse Saga had a famously uneven middle — the post-Endgame expansion produced more content at lower average quality, and the franchise's audience contracted accordingly. Doomsday is the correction: the Russo brothers' return, the consolidation around fewer threads, and the boldest casting inversion in blockbuster history. The early verdict, covered in our full analysis: the MCU is genuinely back, and the runway to Secret Wars is the clearest the franchise has been since 2019.",
+          "For lapsed viewers, this is the correct re-entry moment — the curated list above is specifically designed as the catch-up path for someone who drifted away after Endgame.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Do I need to watch every MCU movie before Avengers: Doomsday?",
+        a: "No. Doomsday assumes familiarity with the Fantastic Four and Thunderbolts threads plus the broad multiverse arc from Loki. The ten-entry curated path on this page covers everything the film requires.",
+      },
+      {
+        q: "What is the correct MCU watch order for beginners?",
+        a: "Release order for the core entries, curated ruthlessly: Iron Man, The Avengers, Winter Soldier, Infinity War, Endgame, then Loki and the multiverse-era essentials. Skip nothing on that list; feel free to skip almost everything off it.",
+      },
+      {
+        q: "Is the MCU worth starting in 2026?",
+        a: "Yes — Doomsday has restored the franchise's momentum, the curated path is only ten entries, and the saga's peak (Infinity War through Endgame) remains the defining achievement of blockbuster serialization.",
+      },
+    ],
+  },
+  {
+    slug: "star-wars",
+    name: "Star Wars",
+    eyebrow: "Franchise guide",
+    description: "A practical viewing guide to Star Wars in the Disney era: the film order that actually works, which series are essential, and why Andor changed what the franchise can be.",
+    updatedAt: "2026-01-10T14:00:00.000Z",
+    palette: ["#fbbf24", "#020617", "#38bdf8"],
+    image: "/img/titles/andor.jpg",
+    movieSlugs: [],
+    seriesSlugs: ["andor", "the-mandalorian", "loki"],
+    articleSlugs: [],
+    watchOrder: [
+      {
+        order: 1,
+        title: "A New Hope",
+        format: "film",
+        year: "1977",
+        importance: "essential",
+        note: "Start with the original, always. The franchise's mythology, tone, and visual grammar all descend from this film, and it remains genuinely entertaining rather than merely historic.",
+      },
+      {
+        order: 2,
+        title: "The Empire Strikes Back",
+        format: "film",
+        year: "1980",
+        importance: "essential",
+        note: "The consensus-best Star Wars film and the proof the universe could sustain real drama. The saga's central revelation lands here.",
+      },
+      {
+        order: 3,
+        title: "Return of the Jedi",
+        format: "film",
+        year: "1983",
+        importance: "essential",
+        note: "Completes the original trilogy and the core Skywalker arc. Everything else in the franchise is an expansion of what these three films built.",
+      },
+      {
+        order: 4,
+        title: "Andor",
+        format: "series",
+        year: "2022-2025",
+        href: "/series/andor",
+        importance: "essential",
+        note: "The finest Star Wars ever made for television — a complete two-season story about rebellion that requires no franchise knowledge and recontextualizes the original films. Read our full analysis.",
+      },
+      {
+        order: 5,
+        title: "Rogue One",
+        format: "film",
+        year: "2016",
+        importance: "essential",
+        note: "Watch after Andor, not before — the series ends exactly where the film begins, and the pairing is the most emotionally complete storytelling the franchise has produced.",
+      },
+      {
+        order: 6,
+        title: "The Mandalorian",
+        format: "series",
+        year: "2019-2023",
+        href: "/series/the-mandalorian",
+        importance: "recommended",
+        note: "The franchise's crowd-pleasing western serial. Seasons one and two are essential entertainment; season three is for the invested. The feature film continuation is on the way.",
+      },
+      {
+        order: 7,
+        title: "The Force Awakens",
+        format: "film",
+        year: "2015",
+        importance: "recommended",
+        note: "The sequel era's best entry — derivative by design but executed with real warmth. Where the trilogy goes afterward is the franchise's most debated question.",
+      },
+      {
+        order: 8,
+        title: "The prequel trilogy",
+        format: "film",
+        year: "1999-2005",
+        importance: "optional",
+        note: "Revenge of the Sith is the legitimate entry; the first two are for completists. The prequels matter more to the animated series ecosystem than to the films' own arc.",
+      },
+    ],
+    sections: [
+      {
+        heading: "The sequel trilogy question",
+        paragraphs: [
+          "No Star Wars guide is complete without an honest position on episodes seven through nine. The Force Awakens is a warmly executed reset that plays better every year. The Last Jedi is the franchise's most divisive film — genuinely ambitious, genuinely flawed, and the only sequel entry that tried to say something new about what Star Wars means. The Rise of Skywalker is the weakest mainline film, a retreat executed at speed. Our guidance: watch the first two, form your own position on the middle film (the arguments are half the fun), and treat the third as optional closure.",
+          "What the trilogy's turbulence produced, indirectly, is the franchise's current golden age of television — the lessons learned in the films' reception shaped everything Andor and The Mandalorian chose to do differently.",
+        ],
+      },
+      {
+        heading: "For families versus for adults",
+        paragraphs: [
+          "Star Wars spans a wider content range than its reputation suggests. For family viewing, the original trilogy and The Mandalorian are the reliable core — adventure-grade violence, clear moral structure, endless rewatch value. The prequel trilogy is similarly family-accessible. For adults, Andor is the essential text — it is deliberately patient, politically dense, and emotionally devastating in a register the films never attempt. Rogue One sits between the two registers: family-accessible in content, adult in its ending's weight.",
+          "The one sizing note: Andor's deliberate pace loses younger viewers, and the sequel trilogy's intensity varies by entry. The franchise is large enough that every household can assemble its own correct shelf — the watch order above is designed to be customized rather than obeyed.",
+        ],
+      },
+      {
+        heading: "The order question, settled honestly",
+        paragraphs: [
+          "The eternal debate — release order versus chronological versus machete order — has a simple answer for new viewers in the Disney era: release order for the original trilogy first, always, because the franchise's central revelation must land as it did for every generation before. After the originals, the path above prioritizes quality over completeness: the Disney-era live-action series are where the franchise's best modern storytelling lives, and Andor in particular has no dependence on the films it precedes.",
+          "What you can safely skip on a first pass: most of the animated series (superb but enormous), the sequel trilogy's final two entries unless curiosity compels, and the standalone anthology experiments beyond Rogue One.",
+        ],
+      },
+      {
+        heading: "Where the franchise stands",
+        paragraphs: [
+          "Star Wars is in its most interesting position in years. The film slate went quiet after the sequel trilogy's divisive conclusion, and in the silence the television division produced the franchise's most acclaimed work since 1980: Andor's complete two-season tragedy, and before it The Mandalorian's crowd-unifying first run. The theatrical return — the Mandalorian film first, the Rey-era continuation beyond — arrives into a franchise whose center of gravity has permanently shifted: the audience now knows Star Wars can be prestige drama, and the films will be measured against it.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is the correct Star Wars watch order for a first-time viewer?",
+        a: "Original trilogy first (A New Hope, Empire Strikes Back, Return of the Jedi), then Andor and Rogue One as a pair, then The Mandalorian. Everything else is optional expansion. Never start with the prequels — the saga's central revelation depends on release order.",
+      },
+      {
+        q: "Is Andor really that good, even for non-fans?",
+        a: "Yes — it is the rare franchise series that is arguably better without franchise attachment. It plays as a self-contained political drama about rebellion and ends exactly where Rogue One begins. Two complete seasons, no cliffhanger debt.",
+      },
+      {
+        q: "Do I need to watch anything before The Mandalorian movie?",
+        a: "The first two seasons of the series are the meaningful preparation; the film is expected to continue the smuggler-and-apprentice engine directly. Season three and the adjacent series are enrichment, not requirements.",
+      },
+    ],
+  },
 ];
-
-export function getFranchise(slug: string) {
-  return franchises.find((franchise) => franchise.slug === slug);
-}

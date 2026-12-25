@@ -11,7 +11,7 @@ function timeAgo(iso: string): string {
   return `${Math.floor(s / 86400)}d ago`;
 }
 
-export function CommentsSection({ type, slug }: { type: "article" | "movie" | "series"; slug: string }) {
+export function CommentsSection({ type, slug, discussionPrompt }: { type: "article" | "movie" | "series"; slug: string; discussionPrompt?: string }) {
   const [comments, setComments] = useState<Comment[] | null>(null);
   const [nickname, setNickname] = useState("");
   const [body, setBody] = useState("");
@@ -65,6 +65,11 @@ export function CommentsSection({ type, slug }: { type: "article" | "movie" | "s
         Discussion {comments && comments.length > 0 && <span className="text-zinc-500">({comments.length})</span>}
       </h2>
       <p className="mt-1 text-sm text-zinc-500">Share your take — no account needed. Be kind, no spoilers without warning.</p>
+      {discussionPrompt && (
+        <p className="mt-3 rounded-xl border border-amber-300/20 bg-amber-300/[0.06] px-4 py-3 text-sm font-medium leading-6 text-amber-100/90">
+          {discussionPrompt}
+        </p>
+      )}
 
       <form onSubmit={post} className="mt-5 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
         <input

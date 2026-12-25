@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 
 type State = { count: number; average: number; mine: number | null };
 
-export function StarRating({ type, slug }: { type: "movie" | "series"; slug: string }) {
+export function StarRating({ type, slug, editorialScore }: { type: "movie" | "series"; slug: string; editorialScore?: number }) {
   const [state, setState] = useState<State | null>(null);
   const [hover, setHover] = useState(0);
   const [error, setError] = useState(false);
@@ -40,6 +40,8 @@ export function StarRating({ type, slug }: { type: "movie" | "series"; slug: str
 
   if (error) return null;
   const display = hover || state?.mine || 0;
+  const oursFive = editorialScore ? editorialScore / 2 : null;
+  const divergence = oursFive != null && state && state.count > 0 ? state.average - oursFive : 0;
 
   return (
     <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
@@ -51,6 +53,15 @@ export function StarRating({ type, slug }: { type: "movie" | "series"; slug: str
           </span>
         )}
       </div>
+      {oursFive != null && (
+        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border border-white/10 bg-black/30 px-3 py-2 text-xs">
+          <span className="font-bold text-zinc-300">MoviesMarvel <span className="text-amber-300">★ {oursFive.toFixed(1)}</span></span>
+          <span className="font-bold text-zinc-300">Readers {state && state.count > 0 ? <span className="text-cyan-300">★ {state.average.toFixed(1)}</span> : <span className="text-zinc-500">— be first</span>}</span>
+          {Math.abs(divergence) >= 0.75 && (
+            <span className="text-zinc-500">{divergence > 0 ? "Readers kinder than us — disagree below" : "Readers harsher than us — defend it below"}</span>
+          )}
+        </div>
+      )}
       <div className="mt-3 flex items-center gap-1" role="radiogroup" aria-label="Your rating">
         {[1, 2, 3, 4, 5].map((n) => (
           <button

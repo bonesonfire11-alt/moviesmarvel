@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { authors } from "@/data/authors";
 import { franchises } from "@/data/franchises";
+import { versusPairs } from "@/data/versus";
 import { genres } from "@/data/genres";
 import { platforms } from "@/data/platforms";
 import { movies } from "@/data/movies";
@@ -51,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...platforms.map((platform) => ({ url: absoluteUrl(`/streaming/${platform.slug}`), priority: 0.85, changeFrequency: "weekly" as const })),
     ...movies.map((movie) => ({ url: absoluteUrl(`/movies/${movie.slug}`), priority: 0.8, changeFrequency: "monthly" as const })),
     ...series.map((item) => ({ url: absoluteUrl(`/series/${item.slug}`), priority: 0.8, changeFrequency: "monthly" as const })),
+    ...versusPairs.map((pair) => ({ url: absoluteUrl(`/versus/${pair.slug}`), lastModified: new Date(pair.updatedAt), priority: 0.85, changeFrequency: "monthly" as const })),
     ...getArticles().map((article) => ({
       url: absoluteUrl(articlePath(article)),
       lastModified: new Date(article.updatedAt ?? article.publishedAt),

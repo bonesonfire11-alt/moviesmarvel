@@ -70,3 +70,15 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - Quality bar (non-negotiable): specific craft analysis, emotional core, honest caveats, decision-useful viewing guidance. Never padded generic copy. Structure used in the flagship batch: (1) craft/what the work is doing formally, (2) emotional core/why it connects, (3) honest weaknesses + who it's for.
 - Flagship batch completed: severance, the-boys, andor, the-bear, squid-game, wednesday, fallout, tulsa-king, shogun, blade-runner-2099, stranger-things, the-last-of-us (series) + kpop-demon-hunters, avengers-doomsday (movies).
 - COVERAGE COMPLETE 2026-01: all 72 catalog entities carry deepDive. Maintenance lane: every NEW entity must ship with one from day one; refresh existing entries when new seasons/films materially change the picture; upcoming-release entries (anticipation-framed) must be converted to full verdicts within days of legitimate availability — never before.
+
+## Engagement & growth systems (2026-01)
+
+- **Polls**: rows in the `polls` table (Neon project `moviesmarvel-engage`, id noisy-firefly-19287525). Rotation = flip `active` flags; add new polls as SQL inserts. Keep at least one poll tied to the current release calendar; refresh every 1-2 weeks.
+- **Ratings**: entity pages show MoviesMarvel score vs reader aggregate side by side (StarRating editorialScore prop). Divergence copy drives comments — do not remove.
+- **Comments**: pass `discussionPrompt` — verdict-anchored prompts measurably drive volume.
+- **Newsletter**: "The Sunday Watchlist" — capture form in footer (`components/newsletter-form.tsx` → `/api/newsletter` → Resend audience). Sending is manual/curated via Resend broadcasts; weekly cadence is the promise, do not over-send.
+- **Versus pages**: `/versus/[slug]` programmatic head-to-heads in `data/versus.ts`. Every pair needs genuine verdict copy (never template filler). Cross-links appear automatically in entity sidebars. Add pairs when both entities exist and the debate is real search demand.
+
+## AdSense readiness
+
+Infra is pre-built: `NEXT_PUBLIC_ADSENSE_CLIENT` activates the script, `ADSENSE_PUBLISHER_ID` activates ads.txt. Set both in Vercel env only after AdSense approval arrives — never before.
