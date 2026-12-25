@@ -35,11 +35,11 @@ export const platforms: StreamingPlatform[] = [
     audience: "us-global",
     heroPicks: [
       { title: "Stranger Things", year: 2016, genres: ["sci-fi", "horror", "drama"], note: "The defining Netflix original — monster horror and 80s nostalgia with an ensemble that grew up on screen.", entitySlug: "stranger-things", entityType: "series", trending: true },
-      { title: "Wednesday", year: 2022, genres: ["comedy", "fantasy", "mystery"], note: "Tim Burton's Addams spinoff became Netflix's biggest English-language hit — deadpan comedy with gothic craft.", trending: true },
-      { title: "KPop Demon Hunters", year: 2025, genres: ["animation", "fantasy", "music"], note: "2026's most-watched Netflix film — a Korean animated musical that outperformed every live-action original.", trending: true },
-      { title: "Squid Game", year: 2021, genres: ["thriller", "drama", "action"], note: "The Korean phenomenon that proved non-English content could dominate globally — brutal and impossible to pause." },
+      { title: "Wednesday", year: 2022, genres: ["comedy", "fantasy", "mystery"], note: "Tim Burton's Addams spinoff became Netflix's biggest English-language hit — deadpan comedy with gothic craft.", trending: true, entitySlug: "wednesday", entityType: "series" },
+      { title: "KPop Demon Hunters", year: 2025, genres: ["animation", "fantasy", "music"], note: "2026's most-watched Netflix film — a Korean animated musical that outperformed every live-action original.", trending: true, entitySlug: "kpop-demon-hunters", entityType: "movie" },
+      { title: "Squid Game", year: 2021, genres: ["thriller", "drama", "action"], note: "The Korean phenomenon that proved non-English content could dominate globally — brutal and impossible to pause.", entitySlug: "squid-game", entityType: "series" },
       { title: "Dark", year: 2017, genres: ["sci-fi", "mystery", "drama"], note: "German time-travel labyrinth — the most meticulously plotted sci-fi series Netflix has produced.", entitySlug: "dark", entityType: "series" },
-      { title: "The Crown", year: 2016, genres: ["drama", "history"], note: "Prestige television at its most polished — six decades of monarchy as intimate psychological drama." },
+      { title: "The Crown", year: 2016, genres: ["drama", "history"], note: "Prestige television at its most polished — six decades of monarchy as intimate psychological drama.", entitySlug: "the-crown", entityType: "series" },
     ],
     genreSections: [
       {
@@ -98,12 +98,12 @@ export const platforms: StreamingPlatform[] = [
     palette: ["#0891b2", "#0a0a0a", "#67e8f9"],
     audience: "us-global",
     heroPicks: [
-      { title: "The Boys", year: 2019, genres: ["action", "comedy", "sci-fi"], note: "Superhero deconstruction at its most savage — the genre's sharpest satire in its final-season era.", trending: true },
-      { title: "The Rings of Power", year: 2022, genres: ["fantasy", "adventure", "drama"], note: "The most expensive series ever made — Second Age Tolkien at genuine cinema scale.", trending: true },
-      { title: "Reacher", year: 2022, genres: ["action", "crime", "thriller"], note: "Alan Ritchson IS Lee Child's giant drifter — bone-simple, bone-crunching comfort action.", trending: true },
-      { title: "Fallout", year: 2024, genres: ["sci-fi", "action", "drama"], note: "The video-game adaptation that broke the curse — retro-future wasteland with wit and heart." },
-      { title: "Blade Runner 2099", year: 2026, genres: ["sci-fi", "thriller", "mystery"], note: "The franchise's first series continues the Villeneuve lineage — the year's biggest sci-fi TV event.", trending: true },
-      { title: "Invincible", year: 2021, genres: ["animation", "action", "sci-fi"], note: "Kirkman's superhero epic — animated brutality with real consequences. Season 5 lands early 2027." },
+      { title: "The Boys", year: 2019, genres: ["action", "comedy", "sci-fi"], note: "Superhero deconstruction at its most savage — the genre's sharpest satire in its final-season era.", trending: true, entitySlug: "the-boys", entityType: "series" },
+      { title: "The Rings of Power", year: 2022, genres: ["fantasy", "adventure", "drama"], note: "The most expensive series ever made — Second Age Tolkien at genuine cinema scale.", trending: true, entitySlug: "the-rings-of-power", entityType: "series" },
+      { title: "Reacher", year: 2022, genres: ["action", "crime", "thriller"], note: "Alan Ritchson IS Lee Child's giant drifter — bone-simple, bone-crunching comfort action.", trending: true, entitySlug: "reacher", entityType: "series" },
+      { title: "Fallout", year: 2024, genres: ["sci-fi", "action", "drama"], note: "The video-game adaptation that broke the curse — retro-future wasteland with wit and heart.", entitySlug: "fallout", entityType: "series" },
+      { title: "Blade Runner 2099", year: 2026, genres: ["sci-fi", "thriller", "mystery"], note: "The franchise's first series continues the Villeneuve lineage — the year's biggest sci-fi TV event.", trending: true, entitySlug: "blade-runner-2099", entityType: "series" },
+      { title: "Invincible", year: 2021, genres: ["animation", "action", "sci-fi"], note: "Kirkman's superhero epic — animated brutality with real consequences. Season 5 lands early 2027.", entitySlug: "invincible", entityType: "series" },
     ],
     genreSections: [
       {
@@ -154,11 +154,11 @@ export const platforms: StreamingPlatform[] = [
     audience: "us-global",
     heroPicks: [
       { title: "Avengers: Doomsday", year: 2026, genres: ["action", "sci-fi", "adventure"], note: "The MCU's biggest swing — God Emperor Doom, Battleworld, and the direct road to Secret Wars.", entitySlug: "avengers-doomsday", entityType: "movie", trending: true },
-      { title: "Andor", year: 2022, genres: ["sci-fi", "drama", "thriller"], note: "Tony Gilroy's rebellion origin story — the best Star Wars storytelling since the original trilogy." },
-      { title: "The Mandalorian", year: 2019, genres: ["sci-fi", "adventure", "western"], note: "The series that launched the service — space-western episodic craft with Grogu chaos." },
-      { title: "The Bear", year: 2022, genres: ["drama", "comedy"], note: "FX's kitchen pressure-cooker — the most awarded drama in the Disney bundle." },
-      { title: "Shogun", year: 2024, genres: ["drama", "history"], note: "FX's feudal-Japan epic — a landmark adaptation that swept the awards season." },
-      { title: "Loki", year: 2021, genres: ["sci-fi", "fantasy", "adventure"], note: "The MCU's best Disney+ series — time-travel theology with a perfect ending." },
+      { title: "Andor", year: 2022, genres: ["sci-fi", "drama", "thriller"], note: "Tony Gilroy's rebellion origin story — the best Star Wars storytelling since the original trilogy.", entitySlug: "andor", entityType: "series" },
+      { title: "The Mandalorian", year: 2019, genres: ["sci-fi", "adventure", "western"], note: "The series that launched the service — space-western episodic craft with Grogu chaos.", entitySlug: "the-mandalorian", entityType: "series" },
+      { title: "The Bear", year: 2022, genres: ["drama", "comedy"], note: "FX's kitchen pressure-cooker — the most awarded drama in the Disney bundle.", entitySlug: "the-bear", entityType: "series" },
+      { title: "Shogun", year: 2024, genres: ["drama", "history"], note: "FX's feudal-Japan epic — a landmark adaptation that swept the awards season.", entitySlug: "shogun", entityType: "series" },
+      { title: "Loki", year: 2021, genres: ["sci-fi", "fantasy", "adventure"], note: "The MCU's best Disney+ series — time-travel theology with a perfect ending.", entitySlug: "loki", entityType: "series" },
     ],
     genreSections: [
       {
@@ -208,12 +208,12 @@ export const platforms: StreamingPlatform[] = [
     palette: ["#7c3aed", "#0a0a0a", "#c4b5fd"],
     audience: "us-global",
     heroPicks: [
-      { title: "Tulsa King", year: 2022, genres: ["crime", "drama", "comedy"], note: "Sylvester Stallone as a New York capo exiled to Oklahoma — Sheridan's funniest, most watchable crime series.", trending: true },
-      { title: "1923", year: 2022, genres: ["western", "drama"], note: "Harrison Ford and Helen Mirren anchor the Dutton prequel — prestige western at feature-film scale." },
-      { title: "Landman", year: 2024, genres: ["drama", "crime"], note: "Billy Bob Thornton in the West Texas oilfields — Sheridan's most addictive recent machine.", trending: true },
-      { title: "Star Trek: Strange New Worlds", year: 2022, genres: ["sci-fi", "adventure"], note: "The franchise's best series in decades — episodic Trek done with modern craft." },
-      { title: "Yellowjackets", year: 2021, genres: ["thriller", "drama", "horror"], note: "Showtime's survival mystery — stranded soccer team, dual timelines, genuine darkness." },
-      { title: "Special Ops: Lioness", year: 2023, genres: ["action", "thriller", "drama"], note: "Zoe Saldaña and Nicole Kidman in Sheridan's CIA drama — glossy, relentless tension." },
+      { title: "Tulsa King", year: 2022, genres: ["crime", "drama", "comedy"], note: "Sylvester Stallone as a New York capo exiled to Oklahoma — Sheridan's funniest, most watchable crime series.", trending: true, entitySlug: "tulsa-king", entityType: "series" },
+      { title: "1923", year: 2022, genres: ["western", "drama"], note: "Harrison Ford and Helen Mirren anchor the Dutton prequel — prestige western at feature-film scale.", entitySlug: "1923", entityType: "series" },
+      { title: "Landman", year: 2024, genres: ["drama", "crime"], note: "Billy Bob Thornton in the West Texas oilfields — Sheridan's most addictive recent machine.", trending: true, entitySlug: "landman", entityType: "series" },
+      { title: "Star Trek: Strange New Worlds", year: 2022, genres: ["sci-fi", "adventure"], note: "The franchise's best series in decades — episodic Trek done with modern craft.", entitySlug: "star-trek-strange-new-worlds", entityType: "series" },
+      { title: "Yellowjackets", year: 2021, genres: ["thriller", "drama", "horror"], note: "Showtime's survival mystery — stranded soccer team, dual timelines, genuine darkness.", entitySlug: "yellowjackets", entityType: "series" },
+      { title: "Special Ops: Lioness", year: 2023, genres: ["action", "thriller", "drama"], note: "Zoe Saldaña and Nicole Kidman in Sheridan's CIA drama — glossy, relentless tension.", entitySlug: "special-ops-lioness", entityType: "series" },
     ],
     genreSections: [
       {
@@ -252,12 +252,12 @@ export const platforms: StreamingPlatform[] = [
     palette: ["#475569", "#0a0a0a", "#cbd5e1"],
     audience: "us-global",
     heroPicks: [
-      { title: "Severance", year: 2022, genres: ["sci-fi", "thriller", "mystery"], note: "The defining series of the decade so far — work-life separation as existential horror.", trending: true },
-      { title: "Ted Lasso", year: 2020, genres: ["comedy", "drama", "sport"], note: "The kindness comedy that became a cultural phenomenon — a fourth season is on the way.", trending: true },
-      { title: "Slow Horses", year: 2022, genres: ["thriller", "drama", "comedy"], note: "Gary Oldman leads MI5's reject bin — the smartest spy series on television." },
-      { title: "Silo", year: 2023, genres: ["sci-fi", "mystery", "drama"], note: "Hugh Howey's underground dystopia adapted with patience and scale." },
-      { title: "For All Mankind", year: 2019, genres: ["sci-fi", "drama", "history"], note: "Alt-history space race — quietly one of the best dramas of the decade." },
-      { title: "Shrinking", year: 2023, genres: ["comedy", "drama"], note: "Jason Segel and Harrison Ford in therapy comedy — warm without being soft." },
+      { title: "Severance", year: 2022, genres: ["sci-fi", "thriller", "mystery"], note: "The defining series of the decade so far — work-life separation as existential horror.", trending: true, entitySlug: "severance", entityType: "series" },
+      { title: "Ted Lasso", year: 2020, genres: ["comedy", "drama", "sport"], note: "The kindness comedy that became a cultural phenomenon — a fourth season is on the way.", trending: true, entitySlug: "ted-lasso", entityType: "series" },
+      { title: "Slow Horses", year: 2022, genres: ["thriller", "drama", "comedy"], note: "Gary Oldman leads MI5's reject bin — the smartest spy series on television.", entitySlug: "slow-horses", entityType: "series" },
+      { title: "Silo", year: 2023, genres: ["sci-fi", "mystery", "drama"], note: "Hugh Howey's underground dystopia adapted with patience and scale.", entitySlug: "silo", entityType: "series" },
+      { title: "For All Mankind", year: 2019, genres: ["sci-fi", "drama", "history"], note: "Alt-history space race — quietly one of the best dramas of the decade.", entitySlug: "for-all-mankind", entityType: "series" },
+      { title: "Shrinking", year: 2023, genres: ["comedy", "drama"], note: "Jason Segel and Harrison Ford in therapy comedy — warm without being soft.", entitySlug: "shrinking", entityType: "series" },
     ],
     genreSections: [
       {
@@ -305,10 +305,10 @@ export const platforms: StreamingPlatform[] = [
     palette: ["#ea580c", "#0a0a0a", "#fdba74"],
     audience: "india",
     heroPicks: [
-      { title: "Special Ops", year: 2020, genres: ["thriller", "action", "crime"], note: "Kay Kay Menon's R&AW manhunt — the gold standard of Indian espionage television.", trending: true },
-      { title: "Aarya", year: 2020, genres: ["crime", "drama", "thriller"], note: "Sushmita Sen's cartel-inheritance drama — the defining Hotstar original." },
+      { title: "Special Ops", year: 2020, genres: ["thriller", "action", "crime"], note: "Kay Kay Menon's R&AW manhunt — the gold standard of Indian espionage television.", trending: true, entitySlug: "special-ops", entityType: "series" },
+      { title: "Aarya", year: 2020, genres: ["crime", "drama", "thriller"], note: "Sushmita Sen's cartel-inheritance drama — the defining Hotstar original.", entitySlug: "aarya", entityType: "series" },
       { title: "The Night Manager (IN)", year: 2023, genres: ["thriller", "crime"], note: "The le Carré adaptation remade with Anil Kapoor and Aditya Roy Kapur — a rare worthy remake." },
-      { title: "Criminal Justice", year: 2019, genres: ["crime", "drama", "thriller"], note: "Pankaj Tripathi's everyman lawyer — the most beloved Indian legal drama." },
+      { title: "Criminal Justice", year: 2019, genres: ["crime", "drama", "thriller"], note: "Pankaj Tripathi's everyman lawyer — the most beloved Indian legal drama.", entitySlug: "criminal-justice", entityType: "series" },
       { title: "House of the Dragon", year: 2022, genres: ["fantasy", "drama", "action"], note: "The Game of Thrones prequel streams exclusively here in India — Targaryen civil war at full scale.", entitySlug: "game-of-thrones", entityType: "series" },
       { title: "Rudra", year: 2022, genres: ["thriller", "crime"], note: "Ajay Devgn's streaming debut — Luther adapted into a grim Mumbai procedural." },
     ],

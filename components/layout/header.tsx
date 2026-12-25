@@ -12,6 +12,9 @@ const navItems = [
   { href: "/latest", label: "Latest" },
   { href: "/tonight", label: "Tonight" },
   { href: "/choose", label: "Choose" },
+];
+
+const coverageLinks = [
   { href: "/reviews", label: "Reviews" },
   { href: "/best", label: "Best Of" },
   { href: "/compare", label: "Compare" },
@@ -69,6 +72,20 @@ export function Header() {
                   <Link href="/streaming" className="block border-t border-white/10 px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-amber-300 transition hover:bg-white/[0.06]">
                     All streaming hubs →
                   </Link>
+                </div>
+              </div>
+            </div>
+            <div className="group relative shrink-0">
+              <span className="inline-block cursor-default whitespace-nowrap rounded-full px-2 py-2 text-[13px] font-bold text-zinc-300 transition hover:bg-white/[0.06] hover:text-amber-200 xl:px-2.5 xl:text-sm">
+                Coverage ▾
+              </span>
+              <div className="invisible absolute left-1/2 top-full z-50 w-44 -translate-x-1/2 pt-2 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <div className="overflow-hidden rounded-xl border border-white/10 bg-zinc-950/98 shadow-2xl backdrop-blur-xl">
+                  {coverageLinks.map((item) => (
+                    <Link key={item.href} href={item.href} className="block px-4 py-2.5 text-sm font-bold text-zinc-300 transition hover:bg-white/[0.06] hover:text-amber-200">
+                      {item.label}
+                    </Link>
+                  ))}
                 </div>
               </div>
             </div>

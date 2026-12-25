@@ -50,7 +50,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ platf
         </div>
         <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {p.heroPicks.map((pick) => (
-            <PlatformPickCard key={pick.title} pick={pick} accent={accent} />
+            <PlatformPickCard key={pick.title} pick={pick} accent={accent} palette={p.palette} />
           ))}
         </div>
       </Section>
@@ -61,7 +61,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ platf
           </h2>
           <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {section.picks.map((pick) => (
-              <PlatformPickCard key={pick.title} pick={pick} accent={accent} />
+              <PlatformPickCard key={pick.title} pick={pick} accent={accent} palette={p.palette} />
             ))}
           </div>
         </Container>

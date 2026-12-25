@@ -593,7 +593,26 @@ export const movies: Movie[] = [
       "#fbbf24"
     ]
   },
+  {
+    slug: "kpop-demon-hunters",
+    title: "KPop Demon Hunters",
+    year: 2025,
+    director: "Maggie Kang and Chris Appelhans",
+    cast: ["Arden Cho", "May Hong", "Ji-young Yoo", "Ahn Hyo-seop"],
+    runtimeMinutes: 95,
+    certificate: "PG",
+    genres: ["animation", "fantasy", "comedy"],
+    logline: "A global K-pop girl group moonlights as demon hunters, defending their fans from a rival boy band with a supernatural secret.",
+    synopsis: "KPop Demon Hunters follows HUNTR/X — Rumi, Mira, and Zoey — whose stadium tours conceal an inherited duty to seal the demon realm. When the rival Saja Boys turn out to be demons harvesting fan devotion, the conflict becomes musical, mythological, and personal, especially as Rumi's own secret threatens the group.",
+    whyWatch: "It became Netflix's most-watched animated film because the craft is real: kinetic musical sequences, genuine emotional stakes about identity and shame, and a soundtrack engineered to chart. The cultural specificity is the selling point, not a garnish.",
+    editorialScore: 8.2,
+    verdict: "A genuine animated phenomenon — the rare streaming original that built a franchise-sized audience overnight.",
+    keywords: ["KPop Demon Hunters", "Netflix most watched movie", "KPop Demon Hunters songs", "best animated movies 2025"],
+    palette: ["#d946ef", "#12031a", "#67e8f9"],
+  },
 ];
+
+
 
 export function getMovie(slug: string) {
   return movies.find((movie) => movie.slug === slug);

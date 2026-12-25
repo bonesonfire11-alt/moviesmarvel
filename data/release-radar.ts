@@ -264,7 +264,7 @@ export const releaseRadar: ReleaseRadarItem[] = [
     type: "movie",
     dateLabel: "December 25, 2026",
     sortDate: "2026-12-25",
-    status: "coming-soon",
+    status: "out-now",
     format: "Theaters",
     note: "The next Jumanji adventure targets Christmas Day family audiences.",
     verification: {
