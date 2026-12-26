@@ -132,7 +132,7 @@ export default function HomePage() {
     const guidance = pick.kind === "movie" ? getMovieGuidance(pick.slug) : getSeriesGuidance(pick.slug);
     return entity ? { ...pick, entity, guidance } : undefined;
   }).filter((pick): pick is NonNullable<typeof pick> => Boolean(pick));
-  const featuredMovie = featured ? getMoviesForArticle(featured)[0] : undefined;
+  const featuredMovie = featured ? getMoviesForArticle(featured)[0] ?? getSeriesForArticle(featured)[0] : undefined;
   const featuredAuthor = featured ? getAuthor(featured.author) : undefined;
   const featuredFranchise = franchises[0];
   const usedAsideImages = new Set<string>();
