@@ -94,7 +94,7 @@ function TonightCard({ href, title, eyebrow, image, palette, recommendation, rea
 
 export default function HomePage() {
   const articles = getArticles();
-  const featured = articles.find((article) => article.featured) ?? articles[0];
+  const featured = articles[0];
   const secondary = articles.filter((article) => article.slug !== featured?.slug).slice(0, 4);
   const reviews = getArticlesByType("review").slice(0, 3);
   const editorial = articles.filter((article) => article.type === "explainer" || article.type === "guide").slice(0, 4);
