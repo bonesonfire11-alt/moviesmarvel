@@ -120,7 +120,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     author: authorEntity,
-    publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url, logo: absoluteUrl("/icon.svg") },
+    publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url, logo: absoluteUrl("/apple-icon.png") },
     mainEntityOfPage: url,
     articleSection: genre?.name ?? article.primaryGenre,
     inLanguage: "en-US",

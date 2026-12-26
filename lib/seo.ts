@@ -15,7 +15,7 @@ export function organizationJsonLd() {
     "@type": "Organization",
     name: siteConfig.name,
     url: absoluteUrl("/"),
-    logo: absoluteUrl("/icon.svg"),
+    logo: absoluteUrl("/apple-icon.png"),
     email: siteConfig.email,
     publishingPrinciples: absoluteUrl("/how-we-review"),
     ethicsPolicy: absoluteUrl("/editorial-policy"),

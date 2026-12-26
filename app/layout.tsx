@@ -46,7 +46,9 @@ export const metadata: Metadata = {
     other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
   },
   alternates: {
-    types: { "application/rss+xml": "/feed.xml" },
+    types: {
+      "application/rss+xml": [{ url: `${siteConfig.url}/feed.xml`, title: "MoviesMarvel RSS feed" }],
+    },
   },
 };
 
@@ -59,6 +61,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${roboto.variable} ${condensed.variable}`}>
       <body>
+        {/* React hoists this into <head>; Next 16 does not emit alternates.types RSS links from metadata */}
+        <link rel="alternate" type="application/rss+xml" href={`${siteConfig.url}/feed.xml`} title="MoviesMarvel RSS feed" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: globalJsonLd }} />
         <Header />
         <main id="main">{children}</main>
