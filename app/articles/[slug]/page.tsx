@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = getArticle(slug);
   if (!article) return {};
   const leadVisual = getMoviesForArticle(article)[0] ?? getSeriesForArticle(article)[0];
-  const images = openGraphImages(leadVisual?.image, `${article.title} — MoviesMarvel`);
+  const images = openGraphImages(article.image ?? leadVisual?.image, `${article.title} — MoviesMarvel`);
   return {
     title: article.title,
     description: article.excerpt,
@@ -116,7 +116,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     "@type": "Article",
     headline: article.title,
     description: article.excerpt,
-    image: leadVisual?.image ? absoluteUrl(leadVisual.image) : absoluteUrl("/opengraph-image"),
+    image: article.image ? absoluteUrl(article.image) : leadVisual?.image ? absoluteUrl(leadVisual.image) : absoluteUrl("/opengraph-image"),
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     author: authorEntity,
@@ -208,7 +208,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             </div>
             <div className="overflow-hidden rounded-2xl border border-white/10 shadow-2xl shadow-black/30">
               <div className="aspect-[16/9]">
-                <EditorialArt title={leadVisual?.title ?? article.title} eyebrow={articleTypeLabels[article.type]} palette={leadVisual?.palette} image={leadVisual?.image} priority sizes="(max-width: 1024px) 100vw, 620px" />
+                <EditorialArt title={leadVisual?.title ?? article.title} eyebrow={articleTypeLabels[article.type]} palette={leadVisual?.palette} image={article.image ?? leadVisual?.image} priority sizes="(max-width: 1024px) 100vw, 620px" />
               </div>
             </div>
           </div>
