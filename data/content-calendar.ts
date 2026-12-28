@@ -127,7 +127,7 @@ export const releaseCoveragePlans: ReleaseCoveragePlan[] = [
     tasks: [
       { stage: "pre-release", status: "not-needed", workingTitle: "Dune: Part Three homework check", notes: "The ideal pre-release window has passed; existing franchise coverage remains the correct evergreen asset." },
       { stage: "release-day", status: "planned", workingTitle: "Skip or Stream: Dune: Part Three", notes: "Prioritize large-format value, prior-film dependence, and whether casual viewers should wait." },
-      { stage: "spoiler-window", status: "planned", workingTitle: "Dune: Part Three Ending Explained", notes: "Interpret the conclusion through the trilogy rather than summarizing every scene." },
+      { stage: "spoiler-window", status: "published", workingTitle: "Dune: Part Three Ending Explained", articleSlug: "dune-part-three-ending-explained", notes: "Published 2026-12-28 after cross-checking the theatrical-ending reporting from IGN, GamesRadar, and Esquire." },
       { stage: "follow-up", status: "planned", workingTitle: "What to Watch After Dune: Part Three", notes: "Bridge science-fiction scale, political tragedy, and cerebral spectacle." },
       { stage: "evergreen-update", status: "planned", workingTitle: "Dune watch order and beginner guide update", notes: "Update the existing Dune franchise hub only with substantive post-release information." },
     ],

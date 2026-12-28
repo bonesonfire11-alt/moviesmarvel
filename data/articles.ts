@@ -43,6 +43,110 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "dune-part-three-ending-explained",
+    type: "explainer",
+    title: "Dune: Part Three Ending Explained — Paul, Chani, and the Final Choice",
+    excerpt: "What Paul really sees after the stone burner, why Chani's death changes everything, and what that final walk into the desert means for Arrakis.",
+    keywords: ["Dune Part Three ending explained", "Dune 3 ending explained", "what happens to Paul Atreides", "does Chani die in Dune Part Three", "Dune Part Three post credits scene", "Dune Messiah movie changes"],
+    primaryGenre: "sci-fi",
+    publishedAt: "2026-12-28T02:30:00.000Z",
+    author: "film-desk",
+    readMin: 10,
+    movieSlugs: ["dune-part-three", "dune-part-two", "dune"],
+    seriesSlugs: ["dune-prophecy"],
+    image: "/img/articles/dune-part-three-ending-explained.jpg",
+    sections: [
+      {
+        heading: "Dune: Part Three ending explained — the short version",
+        paragraphs: [
+          "The credits finish, the lights come up, and nobody reaches for their coat. Across the aisle, one viewer insists Paul Atreides saved Arrakis; another says he only found the least destructive way to lose it. That is exactly the right argument to have. If you came looking for a Dune Part Three ending explained breakdown because the last forty minutes feel simultaneously decisive and deeply ambiguous, here is the clean version first. This piece is based on the theatrical release now in cinemas and cross-checks the ending against multiple post-release reports.",
+          "Paul survives the stone-burner attack but loses his physical sight. He uses his sharpened prescience to stop the conspiracy from removing a sandworm from Arrakis, then accepts that his continued rule will keep feeding the violence he once claimed he could control. Chani is murdered by Scytale while the Face Dancer is wearing Paul's face. Paul refuses the offer to resurrect her as a ghola, kills Scytale, abdicates, frees the Fremen from the imperial machinery built around him, and walks blind into the desert in the traditional exile of his adopted people.",
+          "The film never shows a corpse. It shows Paul wrapping Chani's blue cloth around his ruined eyes and walking into open desert without the careful rhythm that hides travelers from worms. Irulan's history calls him dead. Whether literal or symbolic, the meaning is clear: Paul ends as a man, not a god."
+        ]
+      },
+      {
+        heading: "Paul's empire was broken before the ending began",
+        paragraphs: [
+          "The most important thing to understand is that the conspiracy does not create Paul's crisis. It exposes it. By the time Part Three opens, the boy who once feared a holy war has become the center of one. Billions have died under banners carrying his name. The Fremen who helped him win Arrakis are no longer simply a people fighting occupation; they have become the shock troops and priesthood of an interstellar regime.",
+          "Paul can see possible futures, but that power has become a trap. Every path seems to demand more blood, more myth, more control. His tragedy is not intelligence failing him; it is every correct tactical move preserving a rotten strategic position.",
+          "That is why the film refuses to make the plotters simple villains. Irulan, the Bene Gesserit, the Spacing Guild, and Scytale all have selfish reasons for moving against him, but their central accusation is true: Paul's reign is killing the Imperium it claims to save. Villeneuve's adaptation keeps pushing us into the uncomfortable space where the coup is both treacherous and morally comprehensible."
+        ]
+      },
+      {
+        heading: "Why the sandworm capture matters so much",
+        paragraphs: [
+          "The conspiracy's practical plan is elegant in a very Dune way: do not attack Paul's armies first; attack the resource that makes his throne possible. Spice melange comes from Arrakis because sandworms come from Arrakis. Control the worms and you control the spice. Control the spice and you control navigation, commerce, prophecy, addiction, and the balance of power across the known universe.",
+          "Chani's rebel faction becomes part of the operation because she has her own reason to help. She wants Paul's tyrannical machine broken, even if that means working beside people she neither trusts nor likes. The Guild Navigator shields the plan from Paul's visions, while outlawed worm-trapping technology gives the conspirators a chance to lift a living sandworm off-world. If they succeed, spice production can begin elsewhere and the Arrakis monopoly dies.",
+          "This is more than a heist with enormous creatures. It is an independence struggle colliding with a coup. Chani wants freedom for the Fremen. The Guild wants leverage. Scytale wants control. Irulan and the Sisterhood want a governable empire. They can share an operation without sharing a future, which is why the finale feels unstable even before the knives come out."
+        ]
+      },
+      {
+        heading: "The stone burner does more than blind Paul",
+        paragraphs: [
+          "Scytale's trap uses a stone burner, an atomically powered device whose blast leaves Paul physically blind. It is a brutal inversion of the series' visual language. The man who saw too much can now see nothing — except, crucially, the future. His ordinary eyes are gone, but the prophetic sense that tormented him becomes more focused.",
+          "That sounds like a superhero upgrade. It isn't. The film treats blindness as the moment Paul is finally forced to stop mistaking endless calculation for wisdom. Before the blast, he keeps looking for a way to remain emperor and still escape the consequences of empire. After it, he can perceive a narrower, harder truth: the Fremen cannot be free while they are chained to the myth of Muad'Dib, and the Imperium cannot heal while his throne depends on perpetual holy war."
+        ]
+      },
+      {
+        heading: "What happens in the sandworm battle",
+        paragraphs: [
+          "The climax turns that political struggle into motion. Chani's group attempts to capture the worm while Paul rides to stop the extraction. His children, Leto and Ghanima, are caught inside the collision without knowing he is their father. Paul sees them in danger and uses the emergency releases in their stillsuits to throw them clear. It is a small action with a huge admission inside it: whatever he has become as emperor, he will not sacrifice them to preserve the imperial story.",
+          "Alia and Hayt — the ghola carrying Duncan Idaho's resurrected identity — bring their own forces into the fight. Paul disables the shield protecting the Guild ship, allowing it to be brought down. Alia then kills the Navigator, cutting away the psychic cover that let the conspiracy operate outside Paul's sight.",
+          "Then comes the conversation the entire trilogy has been moving toward. Chani accuses Paul of turning everything, even love, into an instrument of power. Paul finally answers without asking her to forgive him. He explains that he has found a path in which the Fremen can govern themselves, keep the leverage spice gives them, and escape the endless expansion of his cult. He pulls her release too, sending her away from the worst of the battle. For a moment, it almost looks like the film will grant them one clean goodbye."
+        ]
+      },
+      {
+        heading: "Why Chani's death is the ending's real point of no return",
+        paragraphs: [
+          "It doesn't. Scytale reaches Chani first, disguised as Paul, and fatally stabs her. The cruelty is precise. Chani dies believing, at least for an instant, that the man she loved has become her executioner. Scytale then grants her one last mercy by taking the forms of Leto and Ghanima so she can see her children before she dies. It is tenderness performed by a monster, which makes it worse rather than better.",
+          "This is a major change from Dune Messiah, where Chani dies in childbirth. I understand why some readers will hate the alteration. But dramatically, it does two necessary things. First, it keeps Chani active inside the political struggle instead of reducing her final purpose to biology. Second, it makes her death an indictment of Paul's world rather than an accident of it. She is killed because competing powers have turned every intimate bond into leverage.",
+          "When the real Paul confronts Scytale, the Face Dancer offers the ultimate temptation: Chani can return as a ghola, apparently free of the pain he caused her. The price is that Paul must retake the throne and eventually hand power to Scytale's faction. In other words, he can have a copy of love if he agrees to become the tyrant the conspirators always said he was.",
+          "Paul refuses. Then he kills Scytale while Scytale is wearing Chani's face, fulfilling the awful vision in which Paul himself is responsible for her death. The scene works because the refusal matters as much as the knife. Paul finally accepts that resurrection is not restoration. Duncan-shaped Hayt may carry memories, but he is not proof that death can be undone without moral cost. Choosing a counterfeit Chani would be the final act of imperial arrogance: even grief would have to obey him."
+        ]
+      },
+      {
+        heading: "What Paul's final desert walk really means",
+        paragraphs: [
+          "After Scytale dies, Paul dismantles the future he once fought to seize. He steps away from the throne, instructs Alia to free his children from the role of imperial objects, and returns Arrakis to the Fremen. The exact machinery of succession is intentionally less important than the moral fact: Paul stops using prophecy as permission.",
+          "The children survive. Alia presents Leto and Ghanima with the Atreides signet ring, publicly acknowledging who they are without turning that revelation into a coronation pageant. Hayt remains beside Alia. Stilgar learns that Paul's line continues and that he has been entrusted with watching over the twins. Irulan's voiceover then writes the official version of history: Muad'Dib is dead, the faithful searched for him, and the man vanished into myth.",
+          "Paul's own final act is older than empire. Under Fremen custom, the blind are cast into the desert. He accepts that law rather than placing himself above it. The blue cloth becomes his blindfold, transforming a token of love into a burial shroud he chooses for himself. And then he walks normally — heavily, honestly, without the broken rhythm that keeps a traveler hidden from sandworms.",
+          "Is he committing suicide? The film is too controlled to say it outright, but the visual evidence points that way. More importantly, he is surrendering the last thing he controlled: the story. Paul Atreides does not die on a throne, in a temple, or in a battle staged for worshippers. He goes alone into the one place that never needed his legend."
+        ]
+      },
+      {
+        heading: "No post-credits scene — but the door is not completely closed",
+        paragraphs: [
+          "There is no Dune: Part Three post-credits scene. Once the desert walk ends, Villeneuve does not undercut it with a tease. That restraint is correct. The trilogy's power depends on letting consequence feel heavy rather than converting Paul's exit into a trailer for the next product cycle.",
+          "A continuation is still easy to imagine. Frank Herbert's Children of Dune centers on Leto and Ghanima, and the film deliberately leaves them alive, recognized, and carrying the impossible inheritance of both Atreides power and Fremen identity. Warner Bros. and Legendary could absolutely build another chapter there. Denis Villeneuve, however, has framed this as the end of his own Dune work, and no official fourth film has been announced.",
+          "For my money, the ending is not triumphant, and it isn't meant to be. The first two films asked whether Paul could win. Part Three asks whether winning made him impossible to forgive. Its answer is the bleakest one the trilogy could give — yes, he can still do one good thing, but only by ceasing to be the thing the world worshipped."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Does Paul Atreides die at the end of Dune: Part Three?",
+        a: "The film does not show Paul's body, but it strongly implies that he expects to die. Irulan's voiceover declares him dead, Fremen law sends the blind into the desert, and Paul walks without the rhythmic step that would hide him from sandworms. His exact final moment remains off-screen."
+      },
+      {
+        q: "Does Chani die in Dune: Part Three?",
+        a: "Yes. Scytale fatally stabs Chani while disguised as Paul. Before she dies, the Face Dancer briefly takes the forms of her children, Leto and Ghanima, allowing her to see them one last time."
+      },
+      {
+        q: "Why does Paul reject the ghola version of Chani?",
+        a: "Paul understands that a ghola copy would not truly restore Chani, and Scytale's offer requires him to retake the throne before surrendering power to the conspirators. Accepting would mean choosing control over grief and repeating the same imperial sin that destroyed their lives."
+      },
+      {
+        q: "What happens to Leto and Ghanima?",
+        a: "Paul and Chani's twins survive the final battle. Alia publicly recognizes their Atreides lineage by presenting them with the family signet ring, while Stilgar is entrusted with watching over them. Their survival leaves the clearest path toward a possible Children of Dune adaptation."
+      },
+      {
+        q: "Is there a post-credits scene in Dune: Part Three?",
+        a: "No. There is no mid-credits or post-credits scene. The film ends with Paul's desert walk and does not add a separate sequel tease after the credits."
+      }
+    ],
+    bottomLine: "Dune: Part Three ends with Paul blinded but finally clear-eyed: he stops the spice conspiracy, refuses a counterfeit resurrection of Chani, abdicates the power that made him a god, and accepts exile in the desert. The ending is not victory. It is the last act of responsibility available to a man whose victory became a catastrophe."
+  },
+  {
     slug: "how-marvel-casting-works",
     type: "explainer",
     title: "How Marvel Casting Actually Works — and How to Spot the Scams",
