@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { Roboto, Roboto_Condensed } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/layout/header";
@@ -10,6 +9,16 @@ import "./globals.css";
 
 const roboto = Roboto({ subsets: ["latin"], variable: "--font-roboto", display: "swap", weight: ["400", "500", "700", "900"] });
 const condensed = Roboto_Condensed({ subsets: ["latin"], variable: "--font-condensed", display: "swap", weight: ["600", "700", "800", "900"] });
+
+const additionalVerification: Record<string, string> = {};
+
+if (process.env.NEXT_PUBLIC_ADSENSE_CLIENT) {
+  additionalVerification["google-adsense-account"] = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
+}
+
+if (process.env.BING_SITE_VERIFICATION) {
+  additionalVerification["msvalidate.01"] = process.env.BING_SITE_VERIFICATION;
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -43,7 +52,7 @@ export const metadata: Metadata = {
   },
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
-    other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
+    other: Object.keys(additionalVerification).length ? additionalVerification : undefined,
   },
   alternates: {
     types: {
@@ -68,11 +77,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         {process.env.NEXT_PUBLIC_ADSENSE_CLIENT ? (
-          <Script
-            id="adsense-loader"
+          <script
+            async
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT}`}
             crossOrigin="anonymous"
-            strategy="afterInteractive"
           />
         ) : null}
         {vercelAnalyticsEnabled ? <Analytics /> : null}

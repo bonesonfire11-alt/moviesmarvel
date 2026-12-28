@@ -42,9 +42,9 @@ For deeper QA, start `npm run dev`, then run `npm run audit:site`, `npm run audi
 
 ## AdSense
 
-- Ad script activates only when `NEXT_PUBLIC_ADSENSE_CLIENT` exists.
+- Ad verification loader and `google-adsense-account` meta tag activate only when `NEXT_PUBLIC_ADSENSE_CLIENT` exists.
 - `ads.txt` activates only when `ADSENSE_PUBLISHER_ID` exists.
-- Do not enable ad placeholders or scripts before AdSense approval.
+- Do not enable ad placeholders, ad units, or Auto Ads before approval. During Google's site review, the verification loader/ads.txt must be active with the real publisher ID.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
@@ -81,7 +81,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## AdSense readiness
 
-Infra is pre-built: `NEXT_PUBLIC_ADSENSE_CLIENT` activates the script, `ADSENSE_PUBLISHER_ID` activates ads.txt. Set both in Vercel env only after AdSense approval arrives — never before.
+Infra is pre-built: `NEXT_PUBLIC_ADSENSE_CLIENT` activates the verification loader/meta tag and `ADSENSE_PUBLISHER_ID` activates ads.txt. Use only the real publisher ID supplied through the owner's AdSense application. Verification infrastructure must be live during review; ad units, placeholders, and Auto Ads wait until approval.
 
 ## Growth-system lanes (added during the engagement build-out)
 

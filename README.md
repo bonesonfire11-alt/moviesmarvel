@@ -60,20 +60,22 @@ The site can use Vercel Web Analytics for aggregate pageview and interaction mea
 
 ## AdSense setup
 
-Do not enable ads before approval.
+Do not enable ad placeholders, ad units, or Auto Ads before approval. The ownership-verification loader and `ads.txt` are different: Google requires a verification method during the site review.
 
 1. Deploy the site publicly on `moviesmarvel.com`.
 2. Configure a working contact email and keep bylines accurate: either transparent editorial desks or verified real people, never invented staff biographies.
 3. Add enough original articles that the site does not look thin or automatically generated.
-4. Apply for AdSense.
-5. After approval, add these environment variables in Vercel:
+4. Apply for AdSense and copy the publisher ID Google provides for the site.
+5. Add these environment variables in the correct `bones13/moviesmarvel` Vercel project, then redeploy:
 
 ```bash
 NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-yourid
 ADSENSE_PUBLISHER_ID=pub-yourid
 ```
 
-6. Redeploy. The ad script will load automatically and `/ads.txt` will become available.
+The first variable emits the AdSense loader and the `google-adsense-account` verification meta tag; the second emits `ads.txt`. After Google verifies ownership and approves the site, configure ad serving inside the AdSense dashboard.
+
+6. In AdSense, confirm verification and request the site review. Do not enable ad units or Auto Ads until approval.
 
 A consent-management platform may be required for visitors in regions covered by GDPR/UK GDPR or similar laws. The current privacy policy is a practical starting point, not legal advice.
 
