@@ -4763,5 +4763,121 @@ export const articles: Article[] = [
       }
     ],
     "bottomLine": "Jumanji: Open World ends with the game completed, Princess Jewell restored, Ambrose Slyke defeated, and Brantford saved. The console's transformation into the original board game closes the modern trilogy while leaving Jumanji itself alive as a piece of franchise mythology — no post-credits scene required."
+  },
+  {
+    "slug": "what-to-watch-after-avengers-doomsday",
+    "type": "roundup",
+    "title": "What to Watch After Avengers: Doomsday — 10 Smart Follow-Ups",
+    "excerpt": "The best movies and shows to watch after Avengers: Doomsday, organized by whether you want direct continuity, better multiverse storytelling, bigger craft, or a total reset.",
+    "keywords": [
+      "what to watch after Avengers Doomsday",
+      "movies like Avengers Doomsday",
+      "shows like Avengers Doomsday",
+      "Avengers Doomsday follow up movies",
+      "multiverse movies",
+      "Avengers Secret Wars preparation"
+    ],
+    "primaryGenre": "superhero",
+    "publishedAt": "2026-12-29T02:45:00.000Z",
+    "author": "film-desk",
+    "readMin": 10,
+    "movieSlugs": [
+      "avengers-doomsday",
+      "avengers-endgame",
+      "everything-everywhere-all-at-once",
+      "spider-man-across-the-spider-verse",
+      "the-dark-knight",
+      "dune-part-two",
+      "mad-max-fury-road",
+      "the-batman"
+    ],
+    "seriesSlugs": [
+      "loki",
+      "x-men-97",
+      "wandavision"
+    ],
+    "image": "/img/articles/what-to-watch-after-avengers-doomsday.jpg",
+    "takeaways": [
+      "Start with Avengers: Endgame, Loki, and X-Men '97 if you want the most useful context for where the franchise is heading.",
+      "Everything Everywhere All at Once and Spider-Man: Across the Spider-Verse are the strongest picks when the multiverse itself was the attraction.",
+      "If Doomsday left you exhausted rather than thrilled, Mad Max: Fury Road or The Batman may be the smarter reset than more homework."
+    ],
+    "sections": [
+      {
+        "heading": "What to watch after Avengers: Doomsday depends on the itch it left",
+        "paragraphs": [
+          "At 10:40 on the Saturday before Christmas, I watched a family outside my local theater perform the new post-blockbuster ritual. The teenager wanted every Secret Wars theory immediately. Her father wanted something shorter. Her younger brother just wanted to know whether the X-Men cartoon was about the same mutants he had just seen on screen. That is exactly why a useful guide to what to watch after Avengers: Doomsday cannot be one flat list of ten superhero movies.",
+          "Doomsday is a strange kind of crowd-pleaser. Marvel's official materials sell it as a collision between heroes from three distinct universes, with the Russo brothers directing a 150-minute PG-13 event released on December 18, 2026. It absolutely delivers scale. It also leaves people with very different cravings. Some viewers want continuity homework before Avengers: Secret Wars. Some want another huge ensemble. Some want proof that multiverse storytelling can be intimate instead of noisy. And some — I say this affectionately — want to sit inside a movie where action has clean geography and nobody explains a glowing object for eleven minutes.",
+          "So this is organized by need, not by lazy similarity. I am keeping finale details light, but the recommendations assume you have either seen Doomsday or do not mind broad references to Doom's victory and the patchwork world it creates. For the full breakdown, read our Avengers: Doomsday ending explained coverage first; for the next movie night, start here."
+        ]
+      },
+      {
+        "heading": "If you want the direct continuity lane: Endgame, Loki, and X-Men '97",
+        "paragraphs": [
+          "Begin with Avengers: Endgame if it has been a few years. Yes, that sounds obvious. It is still the correct first move. The 2019 film is three hours long, and the first hour is deliberately quieter than memory often allows. That patience is precisely why its ending lands. Endgame treats sacrifice as a cost carried by particular people, not as a cosmic reset button, and watching it after Doomsday makes the newer film's weaknesses easier to name. The Russo brothers once knew how to let silence, guilt, and small reunions hold the frame. If you loved Doomsday uncritically, Endgame is a victory lap. If you felt let down, it is a control group.",
+          "Then choose Loki. This is the most direct multiverse primer on the list, but I would recommend it even without the homework angle. Across two seasons, the series turns an arrogant villain into a person forced to look at every version of himself and decide whether any identity is fixed. The Time Variance Authority material also gives shape to ideas Doomsday only gestures toward: branching realities, incursions, control systems, and the cost of treating time like machinery. Owen Wilson and Ke Huy Quan bring warmth to what could have been pure exposition. Tom Hiddleston does something harder — he makes self-knowledge look painful.",
+          "X-Men '97 is the third essential stop, especially because Doomsday finally puts legacy mutants inside the same frame as the Avengers. Do not let the animation fool you into thinking this is lightweight. The series understands what made the nineties X-Men durable: mutant politics are not decorative world-building, they are the emotional engine. Xavier's absence, Magneto's uneasy authority, and the terror of public hatred all matter. It is also only one season, so the commitment is manageable. Watch it now rather than cramming twenty years of uneven mutant movies unless you are specifically in a nostalgia mood."
+        ]
+      },
+      {
+        "heading": "If the multiverse was the hook: Everything Everywhere and Across the Spider-Verse",
+        "paragraphs": [
+          "The best answer is not another Marvel title. It is Everything Everywhere All at Once. Daniels' 2022 film runs 139 minutes and uses alternate realities to ask a brutally ordinary question: what happens when a person becomes convinced that every other version of her life was more successful? Michelle Yeoh's Evelyn is not saving reality because reality is inherently sacred. She is trying to keep her family from collapsing under disappointment. That emotional anchor is the difference between a multiverse and a multiverse plot.",
+          "I won't pretend the film is tidy. It is loud, rude, frantic, and occasionally drunk on its own invention. But every absurd universe feeds the central wound. Doomsday treats alternate realities as strategic pieces on a board; Everything Everywhere treats them as regret made visible. If the newer film's cosmic machinery intrigued you but its people got lost, this is the corrective. It won Best Picture for a reason, and the reason is not just novelty.",
+          "Spider-Man: Across the Spider-Verse is the other essential multiverse follow-up. The 2023 animated film does what live-action superhero cinema keeps promising and rarely manages: it gives each reality a different visual grammar. Gwen's watercolor instability does not look like Miles' Brooklyn because their inner lives are not the same. That is the point. Miles fighting against a supposedly necessary story also mirrors the franchise question hanging over Doomsday — who decides which sacrifices are canon? The cliffhanger is frustrating, and the middle act explains more than it needs to. Even so, it is the rare comic-book film where style, theme, and character are pulling in the same direction."
+        ]
+      },
+      {
+        "heading": "If Doom was the hook: The Dark Knight and WandaVision",
+        "paragraphs": [
+          "A great villain is not just someone with a frightening plan. The villain has to alter the hero's moral shape. That is why The Dark Knight still matters after all these years. Christopher Nolan's 2008 film is 152 minutes, but its length feels engineered rather than indulgent. Heath Ledger's Joker does not merely attack Gotham; he forces every institution and every self-image in the city to fail a stress test. Watching it after Doomsday clarifies what Doctor Doom could have been at his best: a tyrant whose logic is seductive enough to make order sound humane.",
+          "The comparison is not entirely fair — almost nothing in the genre survives direct comparison with Ledger — but fairness is not the point. The Dark Knight shows how much tension can come from one ideological duel when the action stays legible. No portal has to open every six minutes. No universe has to collapse for the stakes to feel enormous.",
+          "WandaVision is a less obvious pick, and I think it is the most interesting one. At nine episodes, it looks small next to a 150-minute event film. Emotionally, it is huge. Wanda creates a reality organized around grief and then forces an entire town to live inside her denial. That is not Doom's imperial conquest, but it rhymes with the idea of one powerful person deciding that remaking the world is preferable to accepting loss. The early sitcom episodes require patience. Stick with them. Their artificiality is the wound, not a gimmick pasted over it."
+        ]
+      },
+      {
+        "heading": "If the scale thrilled you: Dune: Part Two and Mad Max: Fury Road",
+        "paragraphs": [
+          "For viewers who simply wanted the screen to feel too small for the movie, Dune: Part Two is the first recommendation. Denis Villeneuve's 2024 epic runs 166 minutes, so it is not shorter than Doomsday. The difference is control. Every sandworm charge, desert silhouette, and arena confrontation is staged with a sense of mass. You understand where bodies are. You understand what the machine of empire is doing. Florence Pugh's presence is also a neat crossover point, though the real reason to watch is Austin Butler's Feyd-Rautha — proof that theatrical villainy can be flamboyant without becoming weightless.",
+          "Be warned: this is not a comfort watch. Paul's rise is not a simple heroic ascent, and the film is more interested in the horror of prophecy than in giving you uncomplicated triumph. That is exactly why it works. Doomsday asks whether power can ever be innocent. Dune: Part Two answers before you finish the question.",
+          "Mad Max: Fury Road offers a different kind of immensity. George Miller's 2015 film is only 120 minutes, and it uses almost every one of them as motion. A warlord's captive wives escape across the desert, Furiosa becomes their protector, and the story builds itself inside the chase rather than pausing for speeches about the chase. If Doomsday's murky finale left you squinting, Fury Road is almost shockingly clean. The action is enormous, but the cause is simple enough to understand in one sentence. That simplicity is not a lack of ambition. It is discipline."
+        ]
+      },
+      {
+        "heading": "If you want comic-book cinema with fewer portals: The Batman",
+        "paragraphs": [
+          "The Batman is my reset recommendation. Matt Reeves' 2022 film is long — 176 minutes — but it is grounded in procedure, obsession, and atmosphere rather than universe maintenance. Robert Pattinson's Bruce Wayne is not a charming franchise mascot. He is a damaged man who has confused suffering with purpose, and Paul Dano's Riddler turns murder into a grotesque civic audit. The film's first two-thirds are closer to a rain-soaked serial-killer procedural than to a theme-park superhero movie.",
+          "Does the finale become bigger and more conventional? Yes. Do I still recommend it after Doomsday? Absolutely. The point is contrast. Gotham feels like a place with rot in its foundations, not a staging ground for the next crossover. Batman's mistakes have consequences because the film is willing to sit inside one city, one investigation, and one psychology. If multiversal collapse left you numb, specificity is the cure.",
+          "This is also the best pick for a mixed group. You do not need to remember who ruled which reality in 2021, which actor played a variant in which timeline, or whether a mid-credits scene belongs to a premium-screening variant. You press play. The movie explains itself. Revolutionary concept, I know."
+        ]
+      },
+      {
+        "heading": "The easiest three-night path — and what I would skip",
+        "paragraphs": [
+          "If you want the shortest useful route, use this order: Endgame on night one, X-Men '97 over the next two evenings, then Everything Everywhere All at Once when you are ready for something emotionally heavier. That combination gives you the franchise benchmark, mutant context, and a multiverse story with a real human center. Add Loki if Secret Wars mythology is the part you care about most; add Fury Road if what you actually miss is confident large-scale filmmaking.",
+          "What would I skip for now? A blind rewatch of every Marvel project adjacent to Doomsday. That sounds thorough, but it is mostly punishment disguised as preparation. The Fantastic Four: First Steps and Thunderbolts* are useful if you need immediate character context. The older X-Men films are valuable if Patrick Stewart and Ian McKellen's return hit you personally. Otherwise, completeness is a trap. You do not need to inhale fifteen mid-tier assignments to enjoy the next chapter.",
+          "That is the deeper lesson of a good follow-up list. Doomsday is built to make franchise knowledge feel compulsory. Your next movie night does not have to obey. Pick the feeling you want — awe, clarity, villainy, emotional chaos, or clean action — and let the homework wait until it is actually useful."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What should I watch first after Avengers: Doomsday?",
+        "a": "Avengers: Endgame is the best first rewatch because it is the clearest benchmark for the Russo brothers' ensemble storytelling. If you want forward-looking context instead, start with Loki and X-Men '97."
+      },
+      {
+        "q": "Do I need to watch everything before Avengers: Secret Wars?",
+        "a": "No. The most useful preparation is Endgame, Loki, X-Men '97, and the recent Fantastic Four and Thunderbolts context. A complete Marvel rewatch is unnecessary unless you genuinely want that marathon."
+      },
+      {
+        "q": "What movie is most like Avengers: Doomsday?",
+        "a": "Spider-Man: Across the Spider-Verse is closest for multiverse spectacle, while Dune: Part Two matches the scale and apocalyptic seriousness. Everything Everywhere All at Once is the strongest choice if you want multiverse storytelling with a more personal emotional core."
+      },
+      {
+        "q": "What should I watch if Avengers: Doomsday felt too crowded?",
+        "a": "Choose Mad Max: Fury Road for clean, propulsive action or The Batman for a self-contained comic-book story. Both deliver scale without requiring continuity homework or constant multiverse exposition."
+      }
+    ],
+    "bottomLine": "The best thing to watch after Avengers: Doomsday depends on your reaction: Endgame for the franchise benchmark, Loki and X-Men '97 for context, Everything Everywhere or Across the Spider-Verse for superior multiverse storytelling, and Fury Road, Dune: Part Two, The Dark Knight, WandaVision, or The Batman when you want craft over homework."
   }
 ];

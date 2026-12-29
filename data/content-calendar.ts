@@ -116,7 +116,7 @@ export const releaseCoveragePlans: ReleaseCoveragePlan[] = [
       { stage: "pre-release", status: "not-needed", workingTitle: "What to Know Before Avengers: Doomsday", notes: "The ideal pre-release window has passed; do not backdate a guide." },
       { stage: "release-day", status: "planned", workingTitle: "Skip or Stream: Avengers: Doomsday", notes: "Publish only after verified viewing. Otherwise use a clearly labeled who-should-see-it-first decision guide." },
       { stage: "spoiler-window", status: "published", workingTitle: "Avengers: Doomsday Ending Explained", articleSlug: "avengers-doomsday-ending-explained", notes: "Published 2026-12-24." },
-      { stage: "follow-up", status: "planned", workingTitle: "What to Watch After Avengers: Doomsday", notes: "Connect superhero scale with practical-craft and ensemble alternatives rather than only comic-book titles." },
+      { stage: "follow-up", status: "published", workingTitle: "What to Watch After Avengers: Doomsday", articleSlug: "what-to-watch-after-avengers-doomsday", notes: "Published 2026-12-29 after checking Marvel's official release listing, post-release ending coverage, and critical reaction." },
       { stage: "evergreen-update", status: "planned", workingTitle: "Superhero and franchise-entry guide refresh", notes: "Create or update a hub only if there is enough substantial Marvel-adjacent coverage; do not force a thin franchise page." },
     ],
   },
