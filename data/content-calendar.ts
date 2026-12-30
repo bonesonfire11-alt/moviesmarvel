@@ -188,7 +188,7 @@ export const releaseCoveragePlans: ReleaseCoveragePlan[] = [
       { stage: "pre-release", status: "not-needed", workingTitle: "What to know before The Further Mis-Adventures of Cliff Booth", notes: "The compressed calendar makes a pre-release asset impractical now; do not backdate it." },
       { stage: "release-day", status: "planned", workingTitle: "Skip or Stream: The Further Mis-Adventures of Cliff Booth", notes: "Publish a verdict only after verified Netflix availability and viewing." },
       { stage: "spoiler-window", status: "planned", workingTitle: "The Further Mis-Adventures of Cliff Booth Ending Explained", notes: "Strong candidate because legacy-character implications will drive post-viewing queries." },
-      { stage: "follow-up", status: "planned", workingTitle: "What to Watch After The Further Mis-Adventures of Cliff Booth", notes: "Link crime cinema, Hollywood elegies, and morally compromised character studies where appropriate." },
+      { stage: "follow-up", status: "published", workingTitle: "What to Watch After The Further Mis-Adventures of Cliff Booth", articleSlug: "what-to-watch-after-the-further-mis-adventures-of-cliff-booth", notes: "Published 2026-12-30 after checking Netflix's official listing, media-center synopsis, cast guide, and primary studio references for the recommendations." },
       { stage: "evergreen-update", status: "planned", workingTitle: "Crime-cinema guide update", notes: "Fold into evergreen crime and character-study coverage if the film proves relevant." },
     ],
   },

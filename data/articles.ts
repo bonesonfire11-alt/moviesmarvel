@@ -4881,6 +4881,99 @@ export const articles: Article[] = [
     "bottomLine": "The best thing to watch after Avengers: Doomsday depends on your reaction: Endgame for the franchise benchmark, Loki and X-Men '97 for context, Everything Everywhere or Across the Spider-Verse for superior multiverse storytelling, and Fury Road, Dune: Part Two, The Dark Knight, WandaVision, or The Batman when you want craft over homework."
   },
   {
+    slug: "what-to-watch-after-the-further-mis-adventures-of-cliff-booth",
+    type: "roundup",
+    title: "What to Watch After The Further Mis-Adventures of Cliff Booth",
+    excerpt: "Finished Cliff Booth and don't know which mood to chase next? The best follow-ups for Tarantino crime talk, Fincher procedure, 1970s LA noir, and Hollywood self-mythology.",
+    keywords: ["what to watch after The Further Mis-Adventures of Cliff Booth", "movies like Cliff Booth", "what to watch after Cliff Booth Netflix", "David Fincher movies like Cliff Booth", "Tarantino crime movies", "1970s Hollywood noir movies"],
+    primaryGenre: "crime",
+    publishedAt: "2026-12-30T00:30:00.000Z",
+    author: "film-desk",
+    readMin: 9,
+    movieSlugs: ["the-further-mis-adventures-of-cliff-booth", "pulp-fiction", "the-godfather", "i-play-rocky"],
+    seriesSlugs: ["mindhunter", "the-offer", "ripley"],
+    image: "/img/articles/what-to-watch-after-the-further-mis-adventures-of-cliff-booth.jpg",
+    takeaways: [
+      "Start with Once Upon a Time... in Hollywood if you have any gap in the Cliff Booth story; the continuation depends on that history.",
+      "Jackie Brown is the closest tonal follow-up, while Zodiac and Mindhunter are correct when Fincher's procedure mattered most.",
+      "The Long Goodbye and Night Moves are the strongest deep cuts for 1970s Los Angeles corruption."
+    ],
+    sections: [
+      {
+        heading: "What to watch after The Further Mis-Adventures of Cliff Booth — first, name the itch",
+        paragraphs: [
+          "A little after midnight on December 27, a friend sent me the text that always follows a Netflix event movie: 'Okay, I get why everybody watched it. Now what?' She didn't want another algorithmic row of posters. She wanted to know what to watch after The Further Mis-Adventures of Cliff Booth without breaking its strange mood — part crime story, part Hollywood elegy, part hangout film with violence waiting in the corner.",
+          "That mood is the real subject. Netflix confirms the film is set in 1977, eight years after Once Upon a Time... in Hollywood, with Brad Pitt's Cliff working as a projectionist, bartender, and occasional fixer. David Fincher directs Quentin Tarantino's script, the runtime is about two hours and twenty-six minutes, and the film hit number one in Netflix's weekly Top 10 after its December 23 streaming premiere.",
+          "So this guide is organized by itch, not lazy similarity. Tarantino dialogue sends you one way; Fincher's controlled menace sends you another. If the hook was 1970s Los Angeles — sour sunlight, compromised professionals, favors nobody writes down — the best answers are older and stranger than the algorithm's first row. This is a recommendation guide, not a phony review diary; the facts are checked against studio and Netflix materials."
+        ]
+      },
+      {
+        heading: "Start with the first chapter: Once Upon a Time... in Hollywood",
+        paragraphs: [
+          "This sounds obvious, but it's the most important recommendation because the new film is not fully freestanding. Tarantino's 2019 film runs 161 minutes and introduces Cliff in 1969 as stunt double, driver, handyman, war veteran, and the calm half of a decaying partnership with Rick Dalton. Leonardo DiCaprio gets the louder breakdowns. Pitt gets the harder trick: making emotional almost nothing look like a complete philosophy.",
+          "If you've only seen the Netflix film, go back. The original explains why Cliff's competence never feels like superhero fantasy. He is dangerous, yes, but also discarded — a man built for a version of Hollywood already closing behind him. The 1969 setting makes the new film's 1977 landscape sharper: the counterculture dream hasn't just ended; it has been absorbed, commodified, and paved over.",
+          "The honest caveat: Once Upon a Time... in Hollywood is not a tight crime procedural. It's a long, wandering industry memory piece that suddenly becomes vicious near the end. If you want momentum above all, don't start here. But if Cliff himself is the appeal, skipping the first film is like joining a friendship after the important decade."
+        ]
+      },
+      {
+        heading: "If you want Tarantino's crime talk: Jackie Brown before Pulp Fiction",
+        paragraphs: [
+          "Most lists will send you straight to Pulp Fiction. I think that's the second-best answer. Start with Jackie Brown, Tarantino's 1997 adaptation of Elmore Leonard's Rum Punch. It runs about 154 minutes, and it is older, sadder, and more patient than its casual reputation. Pam Grier plays Jackie, a flight attendant moving cash for gunrunner Ordell Robbie, as a woman who knows exactly how little room the world intends to give her. Robert Forster's Max Cherry brings the bruised tenderness.",
+          "Why does it fit Cliff Booth? Both stories understand aging professionals as people with systems. Jackie survives because she can read leverage. Cliff survives because he can read rooms. Neither mistakes noise for power. The dialogue has snap, but the real pleasure is behavioral: adults measuring risk while pretending they're only having a pleasant conversation.",
+          "Then yes, watch Pulp Fiction. The 1994 landmark also runs 154 minutes, and its intersecting Los Angeles crime stories remain alive because small talk becomes character revelation. But be honest about the difference. Pulp Fiction is younger, louder, structurally bolder, and more impressed with its own transgressions. If Cliff's weathered calm was the appeal, Jackie Brown is closer. If you want maximum voltage, Pulp Fiction is the jolt."
+        ]
+      },
+      {
+        heading: "If Fincher was the hook: Zodiac first, then Mindhunter",
+        paragraphs: [
+          "The new film's strangest pleasure is chemical: Tarantino's loose pulp energy passing through Fincher's controlled frame. If that control is what stayed with you, Zodiac is essential. Paramount lists the 2007 film at 158 minutes, and every minute serves the subject. This is not a serial-killer thriller in the cheap modern sense. It's about evidence, obsession, institutional exhaustion, and the human need to convert uncertainty into narrative.",
+          "Zodiac can feel almost anti-dramatic if you expect constant escalation. Give it room. Its power accumulates in dead ends, missed timings, bad coffee, aging faces, and the sickening possibility that the most convincing answer may never become legally usable. Jake Gyllenhaal, Robert Downey Jr., and Mark Ruffalo are all excellent, but the real protagonist is time.",
+          "After that, choose Mindhunter. Netflix's two-season series begins in 1977 — exactly Cliff's new year — as FBI agents Holden Ford and Bill Tench help turn interviews with murderers into early criminal profiling. Fincher is an executive producer and directed key episodes, though not the whole series. The texture is fluorescent rooms, cautious language, and men intellectualizing horror until it rearranges them. Warning: it ends without full closure. Watch it because the work is extraordinary, not because it slams a final door."
+        ]
+      },
+      {
+        heading: "If 1970s Los Angeles rot is the mood: The Long Goodbye and Night Moves",
+        paragraphs: [
+          "For the truest period companion, go backward. Robert Altman's The Long Goodbye is a 1973 Raymond Chandler adaptation running 112 minutes, with Elliott Gould as private eye Philip Marlowe. Altman drops a man with an old moral code into a Los Angeles of drifting hippies, beach money, casual betrayal, and people too self-absorbed to notice they are corrupt. Gould plays Marlowe as a stubborn anachronism muttering through a city that stopped believing in his rules.",
+          "That is very close to Cliff's position in 1977. Both men look relaxed because they've stopped expecting institutions to be honest. Both are underestimated by people who confuse stillness with weakness. And both stories understand that Los Angeles crime isn't always fedora-and-rain noir. Sometimes it's bright, shabby, sunlit, and morally sticky.",
+          "Arthur Penn's Night Moves is the darker companion. Released in 1975 and running 100 minutes, it stars Gene Hackman as private investigator Harry Moseby, whose search for a missing young woman pulls him from Hollywood-adjacent damage toward the Florida Keys. The mystery is deliberately slippery. Viewers who need puzzle-box satisfaction may hate it. Viewers who respond to post-Watergate paranoia, compromised masculinity, and investigations that turn inward will find one of the decade's essential noirs."
+        ]
+      },
+      {
+        heading: "If the fixer morality interested you: The Godfather or Ripley",
+        paragraphs: [
+          "The Godfather is not the superficial match. There are no stuntmen, television cowboys, or Marina del Rey odd jobs. But Francis Ford Coppola's 1972 epic — 175 minutes, according to Paramount — remains the foundational American film about violent systems disguised as family duty. Cliff's code is personal and half-buried; the Corleone code is institutional and endlessly spoken aloud. Both understand that professionalism doesn't make violence clean. It only organizes the people committing it.",
+          "Choose The Godfather when you want the grand version of moral compromise. Michael Corleone's tragedy is not that he becomes incapable. It's that he becomes extremely capable in service of the wrong inheritance. The film is long, formal, and patient. It is also one of the rare classics whose reputation undersells how watchable it is.",
+          "For the smaller, colder version, Netflix's Ripley is the better contemporary pick. Steven Zaillian's 2024 limited series runs eight episodes and stars Andrew Scott as a grifter whose talent for reinvention turns murderous in 1960s Italy. The black-and-white images are controlled to the point of cruelty. Cliff does ugly work inside a code; Ripley treats other people as props. Put them side by side and competence becomes fascinating: it can serve loyalty, appetite, or pure emptiness."
+        ]
+      },
+      {
+        heading: "If the Hollywood machinery was the fun part: I Play Rocky and The Offer",
+        paragraphs: [
+          "Sometimes the real aftertaste isn't crime at all. It's the movie-business machinery — favors, insecure stars, and working crew members keeping illusions upright. I Play Rocky is the warmer option. It dramatizes Sylvester Stallone's refusal to sell the Rocky screenplay unless he could play the role himself. The film can be reverent, and viewers allergic to Hollywood self-mythology should know that. But the central gamble is stirring: unknown actor, valuable script, studios offering money while trying to erase the person who created it.",
+          "The Offer is sharper and messier. The Paramount+ limited series dramatizes producer Albert S. Ruddy's fight to get The Godfather made while studio pressure, mob objections, casting battles, and budget panic converge. Matthew Goode's Robert Evans is the flamboyant center of gravity. Coppola's memory differs from parts of the dramatization, so treat it as a lively production fable rather than courtroom history.",
+          "Why pair these with Cliff Booth? Because Cliff exists below the myth. He isn't the man whose name sells the poster; he is the man whose labor makes the illusion possible. I Play Rocky celebrates the outsider who forces the system to notice him. The Offer shows the system nearly destroying a masterpiece before becoming proud of it. Cliff sits in the middle — indispensable, underpaid, and invisible until someone has a problem polite society can't solve."
+        ]
+      },
+      {
+        heading: "The easiest three-night path — and what I would skip",
+        paragraphs: [
+          "For the shortest useful route, do this: night one, Once Upon a Time... in Hollywood if you need the foundation or Jackie Brown if you already know Cliff's 1969 story. Night two, The Long Goodbye for sunlit Los Angeles decay. Night three, Zodiac if you're ready for a long procedural or Mindhunter if a series fits the week better. That covers the character history, period mood, and Fincher half of the new film's personality without turning your watchlist into homework.",
+          "My one-film answer is Jackie Brown. My one-series answer is Mindhunter, with the unfinished-ending warning attached. My deep-cut answer is Night Moves, because it refuses to flatter the viewer and trusts dread more than plot neatness.",
+          "What would I skip? Random 'gritty' cable crime movies, cheap Tarantino imitations that think profanity plus a nonlinear timeline equals style, and lists treating every Los Angeles crime story as interchangeable. Cliff's appeal isn't just violence or nostalgia. It's a capable man, a changing industry, and a city that monetizes illusion. Choose the follow-up that protects that collision. And if you want one carefully chosen screen decision delivered weekly instead of another infinite scroll, The Sunday Watchlist signup is waiting in the site footer."
+        ]
+      }
+    ],
+    faq: [
+      { q: "What is the closest movie to The Further Mis-Adventures of Cliff Booth?", a: "Jackie Brown is the closest tonal companion because it combines crime, aging professionals, romantic tension, and behavior-driven dialogue. The Long Goodbye is closest for 1970s Los Angeles atmosphere." },
+      { q: "Should I watch Once Upon a Time... in Hollywood before the new Cliff Booth film?", a: "Yes if possible. The new film is set eight years later and assumes you understand Cliff's history, his bond with Rick Dalton, and what Hollywood took from him." },
+      { q: "What should I watch if I liked David Fincher more than Quentin Tarantino?", a: "Start with Zodiac for obsessive procedural filmmaking, then move to Mindhunter for two seasons of late-1970s criminal psychology. Mindhunter does not receive a complete final resolution." },
+      { q: "Is Pulp Fiction a good movie to watch after Cliff Booth?", a: "Yes, especially for sharper crime dialogue and interconnected Los Angeles violence. Jackie Brown is the closer emotional match; Pulp Fiction is the louder, structurally bolder classic." },
+      { q: "What should I watch if the Hollywood-insider material was my favorite part?", a: "Choose I Play Rocky for the inspirational production-underdog angle or The Offer for a messier dramatization of how The Godfather survived the studio system." }
+    ],
+    bottomLine: "After The Further Mis-Adventures of Cliff Booth, start with Jackie Brown for crime talk with weathered adults, Once Upon a Time... in Hollywood for essential context, The Long Goodbye or Night Moves for 1970s LA rot, Zodiac and Mindhunter for Fincher's precision, and I Play Rocky or The Offer when the Hollywood machine itself is the attraction."
+  },
+  {
     "slug": "what-to-watch-after-jumanji-open-world",
     "type": "roundup",
     "title": "What to Watch After Jumanji: Open World — 10 Smart Follow-Ups",
