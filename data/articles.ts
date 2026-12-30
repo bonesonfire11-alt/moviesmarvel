@@ -4879,5 +4879,144 @@ export const articles: Article[] = [
       }
     ],
     "bottomLine": "The best thing to watch after Avengers: Doomsday depends on your reaction: Endgame for the franchise benchmark, Loki and X-Men '97 for context, Everything Everywhere or Across the Spider-Verse for superior multiverse storytelling, and Fury Road, Dune: Part Two, The Dark Knight, WandaVision, or The Batman when you want craft over homework."
+  },
+  {
+    "slug": "what-to-watch-after-jumanji-open-world",
+    "type": "roundup",
+    "title": "What to Watch After Jumanji: Open World — 10 Smart Follow-Ups",
+    "excerpt": "The best movies and shows to watch after Jumanji: Open World, organized by whether you want family adventure, game logic, creature chaos, or bigger feelings.",
+    "keywords": [
+      "what to watch after Jumanji Open World",
+      "movies like Jumanji Open World",
+      "shows like Jumanji",
+      "Jumanji Open World follow up movies",
+      "family adventure movies",
+      "game world fantasy movies"
+    ],
+    "primaryGenre": "adventure",
+    "publishedAt": "2026-12-30T16:00:00.000Z",
+    "author": "film-desk",
+    "readMin": 11,
+    "movieSlugs": [
+      "jumanji-open-world",
+      "kpop-demon-hunters",
+      "encanto",
+      "jurassic-park",
+      "everything-everywhere-all-at-once",
+      "spider-man-across-the-spider-verse",
+      "inside-out-2",
+      "the-angry-birds-movie-3",
+      "ray-gunn"
+    ],
+    "seriesSlugs": [
+      "the-legend-of-vox-machina",
+      "percy-jackson"
+    ],
+    "image": "/img/articles/what-to-watch-after-jumanji-open-world.jpg",
+    "takeaways": [
+      "Start with KPop Demon Hunters or Encanto when you want the same broad, warm crowd-pleasing energy without another franchise homework assignment.",
+      "Jurassic Park is the essential pick if Open World's animals-in-the-real-world chaos was the main attraction.",
+      "The Legend of Vox Machina and Percy Jackson are the best series lanes for game-party chemistry and family-friendly fantasy rules."
+    ],
+    "sections": [
+      {
+        "heading": "What to watch after Jumanji: Open World depends on who controls the remote",
+        "paragraphs": [
+          "On the afternoon after Christmas, I watched three generations of one family negotiate outside a theater still smelling faintly of popcorn butter. The youngest wanted 'the hippo movie again.' Her teenage brother wanted something less earnest. Their grandfather asked the dangerous question: 'Is there anything else like it?' That is the real search behind what to watch after Jumanji: Open World, and it is trickier than recommending ten films with jungle locations.",
+          "Open World is a very specific holiday machine. Sony confirms the reunion of Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan in Jake Kasdan's final modern-trilogy chapter, with Jumanji breaking out of its console instead of swallowing new players. The film runs 126 minutes, carries a PG-13 certificate, and has no post-credits scene. Once the console hits the water and becomes the old board game, the story is done teasing itself.",
+          "It is not flawless. The plot is crowded, the emotional beats sometimes arrive with the subtlety of a falling counterweight, and several critics have fairly called it overplotted. But the appeal is real: big avatars, loose creatures, game rules, family reconciliation, and jokes broad enough for a group that does not agree on anything. So this list is organized by the exact pleasure you want more of — not by random jungle imagery."
+        ]
+      },
+      {
+        "heading": "First, finish the actual Jumanji lane — but don't turn it into homework",
+        "paragraphs": [
+          "The obvious answer is still worth saying: if someone has not seen Jumanji: Welcome to the Jungle and Jumanji: The Next Level, those are the first follow-ups. Open World assumes you already care about Spencer, Martha, Fridge, Bethany, and the four avatars. The 2017 film is the cleanest version of the body-swap joke; the 2019 sequel is messier but important because Eddie and the repairman tease feed directly into the new film's opening. Two movie nights, done.",
+          "Then make a separate decision about the 1995 original. Robin Williams' Jumanji is not just an older version of the same product. It is stranger, darker, and more interested in childhood fear than video-game mechanics. Alan Parrish's decades inside the game give the comedy a bruised center, and the practical chaos still has weight. If Open World's board-game ending made you curious, the original is essential. If your group only wants loud quips and cartoon physics, it may feel slower than expected.",
+          "My warning: do not force the whole franchise on a casual viewer in one weekend. Marathon all of it and you'll start noticing how often the series solves emotional problems by moving characters into another noisy set piece. Pick the version of the premise that fits the room."
+        ]
+      },
+      {
+        "heading": "If you want the same family-adventure chemistry: KPop Demon Hunters and Encanto",
+        "paragraphs": [
+          "KPop Demon Hunters is the easiest first recommendation for households that liked Open World's balance of color, speed, teamwork, and sincerity. Maggie Kang and Chris Appelhans' 2025 animated film runs only 95 minutes. Rumi, Mira, and Zoey are global pop idols who secretly protect their fans from demons, and the film treats performance itself as both armor and magic. It is brighter and more musical than Jumanji, but the group dynamic scratches the same itch: distinct personalities, comic friction, and a threat big enough to make friendship legible.",
+          "It also has one advantage Open World lacks: novelty. There is no accumulated franchise machinery demanding farewell beats. The action is clean, the music is sticky, and the central metaphor about hiding imperfect parts of yourself lands quickly. Younger children may need help with the demon imagery, but the PG certificate is appropriate. This is the pick when you want maximum shared-audience energy with minimum setup.",
+          "Encanto is the warmer, quieter alternative. Jared Bush and Byron Howard's 102-minute Disney film is not adventure in the hippo-stampede sense, so do not sell it that way. What it shares with Open World is the idea that a magical system can expose family pressure. Mirabel Madrigal is the one person in her gifted household without an obvious power, which makes her the only one watching the whole structure crack. Choose it when your group wants color, comedy, and a genuine emotional payoff rather than more bodies flying through trees."
+        ]
+      },
+      {
+        "heading": "If the animals loose in reality were the hook: Jurassic Park",
+        "paragraphs": [
+          "There is only one correct centerpiece here. Jurassic Park remains the standard for creature chaos because Steven Spielberg understands that scale means nothing without suspense grammar. A dinosaur appearing is not automatically exciting. A cup of water vibrating before the dinosaur appears is exciting. The 1993 classic gives you both the awe and the bill for the awe — a theme park built on the fantasy that nature can be controlled, then broken open by the intelligence and appetite of the animals inside it.",
+          "Open World's street-level hippos are toy-box chaos. Jurassic Park is systemic chaos. The raptors test fences. The power failure spreads through human weakness as much as technology. Even the T. rex rescue works because the film has spent two hours teaching us the park's food chain. If the best parts of the new Jumanji were the moments when game logic invaded ordinary space, Spielberg's film is the richer version of that collision.",
+          "A practical note: PG-13 means PG-13. The kitchen sequence is still intense, and younger viewers who laughed at cartoonish Jumanji animals may not enjoy being stalked by raptors. For everyone else, this is not nostalgia homework. It is the rare classic that still looks mechanically superior to most descendants it inspired."
+        ]
+      },
+      {
+        "heading": "If the game logic was the fun: The Legend of Vox Machina and Percy Jackson",
+        "paragraphs": [
+          "For the person who kept noticing lives, abilities, party roles, and mission structure, The Legend of Vox Machina is the best series pick — with one major warning. This Prime Video fantasy adventure is adult animation, not a family substitute for Jumanji. It is violent, profane, and frequently delighted by its own bad behavior. If that sounds wrong for your room, skip ahead. If it sounds right, the appeal is exact: a dysfunctional adventuring party whose strengths, flaws, banter, and terrible decisions feel like a role-playing game that somehow gained emotional consequences.",
+          "Vox Machina works because the characters are not simply classes with voices. Scanlan's cowardice, Keyleth's brittle idealism, and Vex's defensive pride turn game mechanics into personality. Victories cost things. It has the tabletop feeling Jumanji borrows — improvised teamwork under absurd rules — while pushing it into darker territory. Some episodes confuse volume for stakes, but the best of it understands why party fantasy works: nobody is complete enough to win alone.",
+          "Percy Jackson and the Olympians is the correct family lane. The Disney+ series sends twelve-year-old Percy across America with Annabeth and Grover on a quest with explicit objectives, mythological rules, and escalating tests. That structure makes it a natural fit after Open World: rules create puzzles, and young heroes have to interpret them while adults fail in creatively unhelpful ways.",
+          "Percy is slower and more sincere than Jumanji; Vox is louder, bloodier, and strictly adult. Choose accordingly — and do not swap those assignments."
+        ]
+      },
+      {
+        "heading": "If you want bigger reality-breaking chaos: Everything Everywhere and Across the Spider-Verse",
+        "paragraphs": [
+          "Everything Everywhere All at Once is the pivot recommendation for viewers who liked Open World's reality spill but wished the film trusted its emotional core more. Daniel Kwan and Daniel Scheinert's 2022 film uses multiverse chaos to examine regret inside one family. Evelyn Wang is not trying to save reality because the universe is abstractly precious. She is trying to survive the suspicion that every choice she made was the wrong one. The comedy is wild, but every absurd branch returns to the wound between mother and daughter.",
+          "That makes it a very different flavor from Jumanji. It is ruder, denser, and much less comfortable as casual background viewing. It is also the better film by a wide margin. If Open World's game leaking into reality made you want a story where reality itself becomes emotionally unstable, this is the one. Just don't put it on for the youngest member of the holiday group and then act surprised by the questions you receive.",
+          "Spider-Man: Across the Spider-Verse offers a more direct crowd-pleasing bridge. Its worlds do not merely look different; they move, tear, and behave according to different visual rules. Miles Morales fighting the idea that his story has to follow a fixed canon is a perfect post-Jumanji theme: characters trapped inside systems written by someone else, refusing the assigned script. The cliffhanger is honestly annoying, and the middle section over-explains its mythology. But the visual invention is so confident that even the exposition has velocity."
+        ]
+      },
+      {
+        "heading": "If the growing-up emotion mattered: Inside Out 2",
+        "paragraphs": [
+          "Inside Out 2 is the best follow-up for viewers who cared less about the villain plot and more about Spencer, Martha, Fridge, and Bethany realizing they have outgrown the versions of themselves the game first met. Pixar's 2024 sequel puts Riley inside adolescence and lets Anxiety seize the control room from Joy. It sounds small after escaped hippos. It isn't. The stakes are a thirteen-year-old's sense of self, and the film renders panic with physical accuracy.",
+          "The connection to Jumanji is structural. Both stories externalize interior pressure through game-like systems. In Open World, abilities and lives make insecurity visible. In Inside Out 2, memories, belief systems, and competing emotions do the same work. The sequel is not as seamless as the first film — Envy is thin, and the final act compresses a lot of repair — but Maya Hawke's Anxiety is one of Pixar's sharpest modern creations because she is never simply evil. She is protection mutated into control.",
+          "This is the pick for a thoughtful family night rather than a noisy one. It gives younger viewers language for feelings they may not know how to describe, and it gives adults the slightly embarrassing experience of recognizing their own coping machinery in a cartoon console operator. I mean that as praise."
+        ]
+      },
+      {
+        "heading": "If you need another current crowd-pleaser: Angry Birds 3 or Ray Gunn",
+        "paragraphs": [
+          "Sometimes the correct follow-up is not a classic. It is something current that matches the room. The Angry Birds Movie 3 is the younger-audience option. John Rice's 94-minute PG sequel knows its lane: fast jokes, bright colors, simple stakes, and Jason Sudeikis, Josh Gad, and Danny McBride doing enough improvisational damage to keep adults awake. It is not elegant cinema. It is holiday childcare logistics with a pulse, and pretending otherwise would be dishonest.",
+          "Choose it when the children are restless and nobody has patience for mythology. Do not choose it expecting the warmth or ensemble precision of the Johnson-Black-Hart-Gillan machine. Angry Birds 3 is broader, thinner, and more episodic. That is also why it works: no homework, no grief, no emotional ambush, out in ninety-four minutes.",
+          "Ray Gunn is the more interesting wild card. Brad Bird's 2026 animated science-fiction noir runs 108 minutes and arrives with the visual confidence you would expect from the director of The Iron Giant and The Incredibles. It is moodier than Jumanji, less dependent on verbal comedy, and built around a retro-futurist detective atmosphere rather than jungle spectacle. The PG certificate makes it accessible, but the appeal is strongest for viewers who like animation with design ambition.",
+          "This is not the pick if you specifically want more avatar banter. It is the pick if Open World reminded you that theatrical animation and adventure can still feel tactile, energetic, and authored. I would take its rough edges over another committee-built legacy sequel almost every time."
+        ]
+      },
+      {
+        "heading": "The fastest three-night path — and what I would skip",
+        "paragraphs": [
+          "If you want the simplest route, use this order. Night one: KPop Demon Hunters, because it preserves the shared crowd energy without demanding preparation. Night two: Jurassic Park, because it upgrades the creatures-in-our-world pleasure into pure craft. Night three: choose by mood — Encanto for warmth, Inside Out 2 for emotional precision, or Everything Everywhere All at Once when everyone is old enough and ready for something stranger. That path covers comedy, creatures, and meaning without turning the week into franchise admin.",
+          "For series viewers, start Percy Jackson if the household includes younger fantasy fans and The Legend of Vox Machina if it emphatically does not. Across the Spider-Verse belongs in the rotation whenever visual invention is the priority. Ray Gunn is the current-release curiosity; Angry Birds Movie 3 is the youngest-viewer pressure valve.",
+          "What would I skip? A dutiful march through every jungle adventure ever released. Most copy the surface of Jumanji — animals, ruins, treasure, shouting — while missing the actual engine: performers allowed to be silly inside rules the movie takes seriously. I would also avoid pretending Open World requires a post-credits replacement. It doesn't. Digital Spy and other post-release coverage confirm there is no extra scene, and Sony is explicit that this is the final installment of the modern trilogy. Let the ending be an ending.",
+          "The healthiest way to continue after a finale is to identify which part mattered — family chaos, rules, or shared laughter — and pick that feeling first."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What should I watch first after Jumanji: Open World?",
+        "a": "KPop Demon Hunters is the best first pick for most families because it matches the colorful ensemble energy in a tight 95-minute animated adventure. If creature chaos was the main attraction, start with Jurassic Park instead."
+      },
+      {
+        "q": "Is there a sequel or post-credits scene after Jumanji: Open World?",
+        "a": "No. Jumanji: Open World does not have a post-credits scene, and Sony presents it as the final installment of the modern trilogy. Its closing board-game image leaves Jumanji alive as mythology without setting up a confirmed next film."
+      },
+      {
+        "q": "What is the most family-friendly show like Jumanji?",
+        "a": "Percy Jackson and the Olympians is the strongest family series recommendation because its quest structure, mythological rules, and young ensemble echo the game-like adventure appeal without adult-oriented violence or profanity."
+      },
+      {
+        "q": "What should adults watch if they liked the game mechanics?",
+        "a": "The Legend of Vox Machina is the best adult-oriented choice. Its party chemistry, improvised problem-solving, fantasy abilities, and consequences capture the role-playing energy behind Jumanji in a much rougher animated series."
+      },
+      {
+        "q": "What movie is most similar to Jumanji: Open World?",
+        "a": "No recommendation is exact, but Jurassic Park is closest for creatures loose in the real world, while Spider-Man: Across the Spider-Verse is closest for rules-breaking visual chaos. Encanto is closest when the family-emotion side is what you valued most."
+      }
+    ],
+    "bottomLine": "The best thing to watch after Jumanji: Open World depends on which part worked for you: KPop Demon Hunters or Encanto for warm ensemble adventure, Jurassic Park for creature chaos, Vox Machina or Percy Jackson for quest rules, Everything Everywhere or Across the Spider-Verse for reality-breaking spectacle, and Inside Out 2 for the growing-up emotion underneath the noise."
   }
 ];

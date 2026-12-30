@@ -224,7 +224,7 @@ export const releaseCoveragePlans: ReleaseCoveragePlan[] = [
       { stage: "pre-release", status: "not-needed", workingTitle: "Jumanji: Open World homework check", notes: "The ideal pre-release window has passed; avoid backward-looking filler." },
       { stage: "release-day", status: "published", workingTitle: "Is Jumanji: Open World Worth a Christmas Cinema Trip?", articleSlug: "jumanji-open-world-what-to-know", notes: "Published 2026-12-24 as pre-release decision guide ahead of Christmas Day opening." },
       { stage: "spoiler-window", status: "published", workingTitle: "Jumanji: Open World Ending Explained", articleSlug: "jumanji-open-world-ending-explained", notes: "Published 2026-12-27 after cross-checking Sony's official listing, post-release recaps, and confirmed no-post-credits reporting." },
-      { stage: "follow-up", status: "planned", workingTitle: "What to Watch After Jumanji: Open World", notes: "Use family adventure, game-world premises, and crowd-pleasing spectacle connections." },
+      { stage: "follow-up", status: "published", workingTitle: "What to Watch After Jumanji: Open World", articleSlug: "what-to-watch-after-jumanji-open-world", notes: "Published 2026-12-30 after checking Sony's official listing, post-credits reporting, and post-release ending coverage." },
       { stage: "evergreen-update", status: "planned", workingTitle: "Jumanji and family-adventure guide update", notes: "Do not create a franchise hub unless there is enough substantial coverage." },
     ],
   },
