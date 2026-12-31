@@ -212,7 +212,7 @@ export const releaseCoveragePlans: ReleaseCoveragePlan[] = [
       { stage: "pre-release", status: "not-needed", workingTitle: "Emily in Paris final-season refresher", notes: "The window is too compressed; focus on release-week decision content." },
       { stage: "release-day", status: "planned", workingTitle: "Skip or Stream: Emily in Paris Season 6", notes: "Separate returning-fan binge value from whether new viewers should start the series." },
       { stage: "spoiler-window", status: "published", workingTitle: "Emily in Paris Season 6 Ending Explained", articleSlug: "emily-in-paris-season-6-ending-explained", notes: "Published 2026-12-26 after cross-checking Netflix's finale recap and creator interviews." },
-      { stage: "follow-up", status: "planned", workingTitle: "What to Watch After Emily in Paris", notes: "Connect glossy escapism, romantic comedy, fashion-forward television, and low-stakes binge viewing." },
+      { stage: "follow-up", status: "published", workingTitle: "What to Watch After Emily in Paris", articleSlug: "what-to-watch-after-emily-in-paris", notes: "Published 2026-12-31 after checking Netflix's final-season recap plus official platform pages for the recommended series." },
       { stage: "evergreen-update", status: "planned", workingTitle: "Comfort television guide update", notes: "Use only if the final season materially changes the recommendation." },
     ],
   },

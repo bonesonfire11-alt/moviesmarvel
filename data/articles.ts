@@ -5111,5 +5111,130 @@ export const articles: Article[] = [
       }
     ],
     "bottomLine": "The best thing to watch after Jumanji: Open World depends on which part worked for you: KPop Demon Hunters or Encanto for warm ensemble adventure, Jurassic Park for creature chaos, Vox Machina or Percy Jackson for quest rules, Everything Everywhere or Across the Spider-Verse for reality-breaking spectacle, and Inside Out 2 for the growing-up emotion underneath the noise."
+  },
+  {
+    "slug": "what-to-watch-after-emily-in-paris",
+    "type": "roundup",
+    "title": "What to Watch After Emily in Paris — 10 Smart Follow-Ups",
+    "excerpt": "The best shows to watch after Emily in Paris, organized by whether you want more fashion, romance, glossy chaos, cozy friendship, or kitchen stress.",
+    "keywords": [
+      "what to watch after Emily in Paris",
+      "shows like Emily in Paris",
+      "Emily in Paris similar shows",
+      "what to watch after Emily in Paris season 6",
+      "romantic comedy shows Netflix",
+      "fashion TV shows"
+    ],
+    "primaryGenre": "comedy",
+    "publishedAt": "2026-12-31T02:00:00.000Z",
+    "author": "television-desk",
+    "readMin": 11,
+    "movieSlugs": [],
+    "seriesSlugs": [
+      "emily-in-paris",
+      "the-marvelous-mrs-maisel",
+      "the-morning-show",
+      "rivals",
+      "bridgerton",
+      "never-have-i-ever",
+      "sex-education",
+      "only-murders-in-the-building",
+      "ted-lasso",
+      "shrinking",
+      "the-bear"
+    ],
+    "image": "/img/articles/what-to-watch-after-emily-in-paris.jpg",
+    "takeaways": [
+      "Start with The Marvelous Mrs. Maisel if you want the strongest mix of fashion, ambition, romantic fallout, and rapid-fire comedy.",
+      "Choose Rivals or Bridgerton when the glossy romantic spectacle mattered more than Emily's marketing plots.",
+      "Pick Ted Lasso or Shrinking for warmth, but choose The Bear only if kitchen pressure was the part you actually enjoyed."
+    ],
+    "sections": [
+      {
+        "heading": "What to watch after Emily in Paris depends on what you'll miss",
+        "paragraphs": [
+          "What to watch after Emily in Paris sounds like an easy question until you're staring at the menu at midnight. A friend texted me after the finale with exactly twelve words: 'I don't even think it's good, so why am I sad?' That's the whole problem. Netflix's sixth and final season arrived December 24 with ten episodes, closed Emily and Gabriel's long romantic loop, and then left a very specific hole behind: glossy clothes, romantic indecision, beautiful cities, workplace nonsense, and friends who feel like family.",
+          "The mistake is treating every similar-looking comedy as interchangeable. Some people want more fashion and female ambition. Some want the romantic mess without the marketing meetings. Some want Darren Star's particular brand of polished absurdity. Some, bravely, are here because they liked Gabriel's chef storyline and want more restaurant stress. Those are not the same viewing needs.",
+          "So this list is organized by appetite, not by a lazy 'people also watched' carousel. I've cross-checked the finale details against Netflix's own recap and used official platform pages for the recommendations. Minor finale references follow, but this is not a spoiler-heavy piece; if you want the ending untangled first, read our Emily in Paris season 6 ending explained coverage and come back."
+        ]
+      },
+      {
+        "heading": "First, the obvious Darren Star comparison — and why I wouldn't start there",
+        "paragraphs": [
+          "Yes, Sex and the City is the obvious ancestral answer. Darren Star created it, HBO's own listing still credits him, and the series ran for six seasons and 94 episodes after its 1998 debut. Carrie Bradshaw's column turned dating, friendship, work, clothing, and New York into one glossy personal mythology. Without that show, Emily in Paris simply does not exist in this form.",
+          "But I wouldn't automatically make it your first follow-up. Sex and the City is sharper and more culturally important, but the dating politics, money logic, and some jokes have aged unevenly. If you want the historical root system, start there. If you want a modern streaming binge, begin with the ten shows below and treat Carrie as the optional prerequisite. Sometimes you want craft with sparkle; sometimes you want romance with actual consequences; sometimes you want a beautiful coat doing more dramatic work than the dialogue."
+        ]
+      },
+      {
+        "heading": "The Marvelous Mrs. Maisel is the best overall follow-up",
+        "paragraphs": [
+          "If you only pick one show from this list, make it The Marvelous Mrs. Maisel. Amy Sherman-Palladino's Prime Video series begins in 1958 New York with Midge Maisel, played by Rachel Brosnahan, watching her immaculate upper-middle-class life crack open. Instead of rebuilding the same life with nicer china, she discovers a talent for stand-up comedy and starts pushing toward a career nobody around her knows how to categorize.",
+          "The surface similarities are easy: meticulous costumes, romantic mistakes, family interference, wealthy rooms, and a heroine whose confidence can be both exhilarating and exasperating. The deeper similarity is better. Both shows understand that self-invention is partly performance. Emily builds herself through branding; Midge builds herself through language, timing, and nerve. The difference is that Maisel gives its heroine a much harsher professional arena, so the victories feel earned rather than conveniently arranged.",
+          "It ran for five seasons, with the final season arriving in 2023. That's long enough to become a proper binge but not so long that you feel as if you've signed a lease. The honest warning: the dialogue is fast and densely patterned, almost theatrical. If Emily's lighter, simpler scenes were part of the appeal, Maisel can feel overcaffeinated for the first two episodes. Stay with it. Once Susie and Midge click, the show has an emotional core the sparkle never hides."
+        ]
+      },
+      {
+        "heading": "For glossy careers and power games: The Morning Show and Rivals",
+        "paragraphs": [
+          "The Morning Show is the pick when Sylvie was your favorite part of Emily in Paris. Jennifer Aniston and Reese Witherspoon anchor a high-gloss media drama about breakfast television, corporate leverage, public image, and women expected to remain bankable while absorbing everyone else's crisis. It is much heavier than Emily, sometimes punishingly so, but the clothes-office-power triangle is intact.",
+          "I like it most when it stops trying to comment on every media scandal at once and simply watches ambitious people make morally convenient decisions. Billy Crudup's Cory Ellison brings a chaotic spark that keeps the corporate machinery from turning sleepy. Apple has announced a fifth and final season for March 31, 2027, so starting now gives you four seasons to move through without hitting a dead franchise wall.",
+          "Rivals is the better choice if you want sex, betrayal, social cruelty, and people behaving appallingly in very expensive knitwear. Based on Jilly Cooper's Rutshire Chronicles, the Hulu series throws David Tennant's Tony Baddingham, Alex Hassell's Rupert Campbell-Black, and Aidan Turner's Declan O'Hara into a 1980s television war. Hulu's second-season synopsis promises exposed corruption and a turbulent Christmas — exactly the correct amount of soap.",
+          "It is broader and hornier than Emily, but it also has real bite. The boardroom maneuvering is not decorative; it reshapes marriages and bank accounts. My caveat is that the show needs a taste for excess. If Emily's absurdity already tested your patience, Rivals may feel like someone pressed the decadence button and broke it off. For everyone else, it's tremendous weekend binge material."
+        ]
+      },
+      {
+        "heading": "For romance-first viewers: Bridgerton, Never Have I Ever, and Sex Education",
+        "paragraphs": [
+          "Bridgerton is the maximalist option. Netflix's adaptation of Julia Quinn's novels turns courtship into spectacle: orchestral pop covers, enormous gowns, longing glances across ballrooms, and romantic obstacles engineered with industrial precision. Season 4 centers Benedict Bridgerton and Sophie Baek, while Netflix has already lined up Francesca and Michaela for season 5 in May. In other words, this lane is not ending next week.",
+          "Choose it when the exact thing you'll miss is romantic fantasy with expensive production design. Don't choose it if Emily's contemporary setting was essential. Bridgerton is heightened, sometimes syrupy, and uninterested in economically recognizable Britain. That's not a flaw; it's the operating system.",
+          "Never Have I Ever is smaller, funnier, and more emotionally honest. Mindy Kaling and Lang Fisher's Netflix comedy follows Devi Vishwakumar through grief, family friction, academic panic, and spectacularly bad romantic judgment. It sounds younger than Emily because it is — this is high school — but Devi's talent for turning a manageable situation into a five-alarm personal emergency will feel very familiar.",
+          "Sex Education, meanwhile, is the warmest pick for viewers who liked how Emily kept insisting that messy people deserve another chance. Laurie Nunn's British series is frank about sex, yes, but its real subject is embarrassment: the distance between what people want, what they say, and what they're terrified to admit. It has four seasons and a definitive ending. Start with Never Have I Ever for pure rom-com energy; start with Sex Education if you want more tenderness underneath the jokes."
+        ]
+      },
+      {
+        "heading": "For cozy ensemble comfort: Only Murders, Ted Lasso, and Shrinking",
+        "paragraphs": [
+          "Only Murders in the Building is the easiest transition because it combines polished city living with a group of people who keep rescuing one another from loneliness. Steve Martin, Martin Short, and Selena Gomez play true-crime obsessives whose apartment-building investigations become a strange form of friendship. It is clever without demanding homework, and the seasonal mysteries reset often enough to keep the pace clean.",
+          "Ashley Park has appeared in the show, though this is absolutely the trio's series rather than a Mindy spin-off. Don't expect fashion-forward plotting. Expect coats, murder boards, theatrical narcissism, and jokes that trust silence. Hulu lists six seasons, with season 6 taking the trio to London, so there's plenty of runway.",
+          "Ted Lasso is the closest match for Emily's sincere optimism. Jason Sudeikis plays an American imported into a British workplace where everyone assumes he will fail. Sound familiar? The difference is that Ted's optimism is not naïve; it's a discipline he practices while privately falling apart. Apple's fourth season sent him back to Richmond to coach a second-division women's football team, and the show remains best when kindness is treated as a choice rather than a personality accessory.",
+          "Shrinking is the more adult version of the same emotional shelter. Jason Segel plays a grieving therapist who starts telling clients what he actually thinks, while Harrison Ford gives the ensemble its dry, flinty center. It can be contrived — the therapy premise requires generous forgiveness — but the neighborly rhythm is addictive. Watch these two when you want people to care about each other without the show becoming embarrassingly soft."
+        ]
+      },
+      {
+        "heading": "The Bear is only for the Gabriel-and-restaurant crowd",
+        "paragraphs": [
+          "The Bear looks like an obvious recommendation because Gabriel is a chef. I need to put a warning label on that logic. Yes, Christopher Storer's FX series is about restaurants, kitchens, ambition, and the fantasy of building something beautiful out of chaos. No, it is not relaxing. If Emily in Paris is champagne, The Bear is a ticket printer screaming while a saucepan catches fire.",
+          "That's exactly why the right viewer will love it. Carmy, Sydney, Richie, and the crew turn a family sandwich shop into a restaurant while trying to become functional people at the same time. The food is not a lifestyle accessory. It is labor, inheritance, addiction, craft, and sometimes self-punishment. FX's final-season materials describe the team fighting for one last service and a Michelin star after Carmy walks away from the industry, which tells you how far the story travels.",
+          "Choose it if Gabriel's professional struggle interested you more than his romantic timing. Skip it if you're already tense, because the early seasons use panic as a rhythm. Personally, I think the show is excellent and completely incompatible with the mood many Emily fans actually want. That's not a contradiction. It's why recommendation lists need honest pressure warnings."
+        ]
+      },
+      {
+        "heading": "The order I'd actually watch them in",
+        "paragraphs": [
+          "If you want the cleanest emotional replacement, go The Marvelous Mrs. Maisel first, then Rivals, then Ted Lasso. That sequence gives you style, scandal, and warmth without trapping you in three consecutive variations of the same fantasy. If romance is the priority, start with Bridgerton, move to Never Have I Ever, and use Sex Education when you're ready for something more vulnerable.",
+          "If you're watching with another person, Only Murders in the Building is the safest shared pick. The mystery gives reluctant viewers a plot engine while the comedy keeps the tone light. The Morning Show is better solo or with someone who enjoys arguing about power dynamics. Shrinking works when you want a half-hour series that can be sincerely funny about grief without becoming precious.",
+          "And here's the advice streaming carousels never give: don't immediately rewatch Emily in Paris unless you want to study why it worked on you. A fast rewatch exposes the thin plotting and weakens the glow. Let the finale settle. Pick one successor based on mood, not reputation. The best follow-up isn't the most acclaimed show; it's the one that answers the exact ache the ending left behind."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the closest show to Emily in Paris?",
+        "a": "The Marvelous Mrs. Maisel is the closest strong overall match because it combines fashion, female ambition, romantic fallout, rapid dialogue, and a heroine reinventing herself in public. For a warmer contemporary ensemble, Ted Lasso is the better pick."
+      },
+      {
+        "q": "What should I watch after Emily in Paris if I liked Gabriel?",
+        "a": "Choose The Bear if the restaurant ambition and kitchen pressure interested you. Do not choose it simply because Gabriel is a chef; The Bear is much more intense, stressful, and emotionally raw than Emily in Paris."
+      },
+      {
+        "q": "Which Emily in Paris follow-up is best for a weekend binge?",
+        "a": "Rivals and Only Murders in the Building are the easiest weekend choices. Rivals delivers scandal and romantic chaos at speed, while Only Murders offers cleaner seasonal mysteries with a very watchable central trio."
+      },
+      {
+        "q": "Will there be more Emily in Paris after season 6?",
+        "a": "Season 6 is the final season, so there is no season 7 currently to wait for. Darren Star has left the door open in interviews to revisiting the world someday, but no continuation has been officially announced."
+      }
+    ],
+    "bottomLine": "Start with The Marvelous Mrs. Maisel for the full fashion-and-ambition replacement, Rivals for glossy scandal, Bridgerton for pure romance, and Ted Lasso for warmth. The Bear is excellent but only when restaurant stress — not escapism — is what you're actually craving."
   }
 ];
