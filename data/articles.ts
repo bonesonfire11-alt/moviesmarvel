@@ -5236,5 +5236,131 @@ export const articles: Article[] = [
       }
     ],
     "bottomLine": "Start with The Marvelous Mrs. Maisel for the full fashion-and-ambition replacement, Rivals for glossy scandal, Bridgerton for pure romance, and Ted Lasso for warmth. The Bear is excellent but only when restaurant stress — not escapism — is what you're actually craving."
+  },
+  {
+    "slug": "what-to-watch-after-dune-part-three",
+    "type": "roundup",
+    "title": "What to Watch After Dune: Part Three — 10 Smart Follow-Ups",
+    "excerpt": "The best movies and shows to watch after Dune: Part Three, organized by whether you want direct Dune lore, imperial politics, cerebral sci-fi, or pure scale.",
+    "keywords": [
+      "what to watch after Dune Part Three",
+      "movies like Dune Part Three",
+      "shows like Dune",
+      "Dune Part Three follow up movies",
+      "best political sci-fi series",
+      "what to watch after Dune 3"
+    ],
+    "primaryGenre": "sci-fi",
+    "publishedAt": "2027-01-01T01:30:00.000Z",
+    "author": "film-desk",
+    "readMin": 11,
+    "movieSlugs": [
+      "dune-part-three",
+      "dune-part-two",
+      "dune",
+      "interstellar",
+      "the-odyssey",
+      "mad-max-fury-road"
+    ],
+    "seriesSlugs": [
+      "dune-prophecy",
+      "foundation",
+      "the-expanse",
+      "andor",
+      "3-body-problem",
+      "blade-runner-2099",
+      "dark"
+    ],
+    "image": "/img/articles/what-to-watch-after-dune-part-three.jpg",
+    "takeaways": [
+      "Start with Dune and Dune: Part Two if anyone in the room has gaps; Part Three is built on consequences, not standalone spectacle.",
+      "Foundation, Andor, and The Expanse are the strongest series picks when imperial politics and rebellion mattered more than sandworms.",
+      "Choose Interstellar or 3 Body Problem for big ideas with emotional cost; choose The Odyssey or Mad Max: Fury Road when scale and momentum are the point."
+    ],
+    "sections": [
+      {
+        "heading": "What to watch after Dune: Part Three depends on what stayed with you",
+        "paragraphs": [
+          "A few nights after Christmas, I stood near the cinema exit while a stranger in a stillsuit-blue scarf tried to explain the ending to her brother. She wasn't confused about the plot. She was stuck on the feeling: victory that looked like moral failure, love that arrived too late, and Paul walking away from the myth he spent three films building. That's the correct response. If you're searching for what to watch after Dune: Part Three, the first question isn't what has deserts in it. It's which bruise you want pressed next.",
+          "Warner Bros' official listing frames Denis Villeneuve's final chapter as the consequences of Paul's reign arriving all at once. Ending coverage from Time, Esquire, People, and Polygon agrees on the essentials: Chani's death, Paul's rejection of a counterfeit resurrection, his abdication, and that blind walk into the desert. The film is 150 minutes of spectacle, but the aftertaste is political and intimate. So this list is organized by appetite — direct Dune lore, imperial collapse, rebellion, big ideas, mythic scale, or a future that feels spiritually exhausted.",
+          "I'll keep spoilers light here, though the recommendations assume you know Part Three is an ending rather than a sequel hook. If you want the full plot untangled first, our Dune: Part Three ending explained piece is the right companion. If you're ready to choose the next movie night or weekend series, start with the need below that sounds most like you."
+        ]
+      },
+      {
+        "heading": "First, repair the Dune foundation — literally",
+        "paragraphs": [
+          "The least glamorous recommendation is also the most useful: go back to Dune and Dune: Part Two before chasing anything new. Not because homework is virtuous. Because Part Three changes the meaning of scenes you probably remember as triumph. Paul's acceptance of Fremen worship, the water-of-life ordeal, the southern fundamentalists, Chani's horrified expression when he chooses imperial marriage — all of it lands differently once you've watched where the machinery leads.",
+          "The 2021 Dune runs 155 minutes and Part Two runs 166, so this is not a casual double bill unless your group has unusual stamina. Split them across two nights. Watch the first for how carefully Villeneuve seduces us with scale and destiny. Watch the second for the exact moment spectacle stops feeling heroic and starts feeling like propaganda with better costumes. The trilogy becomes sharper when you stop asking whether Paul is a hero and start asking who benefits when millions of people need him to be one.",
+          "Then — only then — consider Dune: Prophecy. HBO's prequel series is set thousands of years before Paul and follows the early Bene Gesserit machinery rather than the Atreides story. Season one has six episodes. Warner Bros. Discovery says the eight-episode second season is in production, but HBO hasn't announced a date as of January 1, so don't start it expecting an immediate continuation. It's worth watching for the sisterhood's long game; it's much less satisfying if you expect more Paul-shaped closure."
+        ]
+      },
+      {
+        "heading": "If empire, prophecy, and collapse hooked you: Foundation",
+        "paragraphs": [
+          "Foundation is the cleanest big-series follow-up when the imperial machinery fascinated you. Apple's adaptation of Isaac Asimov begins with mathematician Hari Seldon predicting the fall of a galactic empire and trying to shorten the dark age that follows. That premise is almost comically close to Dune's central fear: powerful people can see the shape of history and still fail to control what their intervention creates.",
+          "The difference is temperament. Dune is tragic, tactile, and suspicious of saviors. Foundation is more ornate, sometimes more interested in cloning rituals, palace intrigue, and grand design than in ordinary survival. That can make it remote, but when it locks in, especially around Brother Day's arrogance and Demerzel's impossible loyalties, it asks a question Paul would recognize: what does it cost to preserve civilization when the preservation system itself becomes cruel?",
+          "Apple currently lists three seasons and thirty episodes, with season three arriving in July 2025 and a fourth season reported as renewed. That's enough scale for a proper January binge. Start here if you want prophecy treated as mathematics, empire as theater, and destiny as a system people keep gaming. Skip it if what you loved most about Dune was the ground-level physicality; Foundation is glassy where Dune is abrasive."
+        ]
+      },
+      {
+        "heading": "If Paul's rebellion bothered you politically: Andor and The Expanse",
+        "paragraphs": [
+          "Andor is my strongest recommendation for viewers who left Part Three thinking about Chani rather than Paul. Tony Gilroy's Star Wars series strips away destiny almost entirely. No chosen bloodline, no magical genealogy, no convenient prophecy. It shows how empire actually manufactures rebellion: prisons, wages, policing, bureaucracy, racialized extraction, and the slow theft of time from ordinary people. Diego Luna's Cassian doesn't begin as a hero. He becomes useful to a cause because the system leaves him fewer and fewer ways to remain merely himself.",
+          "That makes Andor a bracing corrective to Dune. Paul is burdened by prophecy; Cassian is burdened by documentation. Paul's revolution becomes holy war; Andor keeps asking who cleans up after revolutionary rhetoric. The series ran for two seasons on Disney+, with the second covering four years in twelve episodes before reaching Rogue One. It's slower than Part Three, but the patience has a purpose. When violence finally erupts, it feels like a social machine breaking rather than a trailer moment.",
+          "The Expanse is the longer, meatier choice. Across six seasons and 62 episodes, it turns Earth, Mars, and the Belt into a working political ecosystem. The protomolecule supplies the mystery, but the real subject is power: who controls water, air, ships, information, and the language of legitimacy. If Dune's spice monopoly interested you, this gives you a solar system built from resource leverage. Its early episodes can feel crowded. Keep going. Once the Rocinante crew coheres, the series earns its scale honestly."
+        ]
+      },
+      {
+        "heading": "If you want huge ideas with emotional consequences: 3 Body Problem and Interstellar",
+        "paragraphs": [
+          "3 Body Problem is the best current streaming pick for viewers who liked how Dune makes private choices echo across centuries. Netflix's adaptation of Cixin Liu's novel begins during China's Cultural Revolution, then follows a group of scientists as physical laws stop behaving reliably and humanity learns that an alien civilization is coming. The first season is eight episodes. Netflix says season two arrives January 14 with six episodes, which makes this an unusually well-timed follow-up rather than a dusty catalog obligation.",
+          "Be warned: the show is less elegant than Dune and sometimes moves with the blunt momentum of a paperback thriller. But the central moral injury is potent. One act of disappointment becomes a civilizational death sentence, and every subsequent generation inherits the bill. That's very Dune. So is the uncomfortable tension between survival and obedience.",
+          "Interstellar is the emotional-counterweight option. Christopher Nolan's 169-minute film sends Matthew McConaughey's Cooper away from a dying Earth and turns relativity into a family tragedy. Yes, the love-transcends-dimensions material divides people. It divided me too the first time. But the movie understands something Part Three understands: a grand mission can look noble from orbit and monstrous from a child's bedroom. If Paul's children were the part of the ending you can't stop thinking about, this is the right kind of pain."
+        ]
+      },
+      {
+        "heading": "If scale was the point: The Odyssey and Mad Max: Fury Road",
+        "paragraphs": [
+          "Sometimes the honest answer is simpler: you want another movie that makes a normal television screen feel apologetic. In that lane, The Odyssey is the obvious 2026 successor. Christopher Nolan's mythic action epic runs 173 minutes, stars Matt Damon as Odysseus, and uses Homer's voyage as a story about endurance, temptation, identity, and returning changed. Universal emphasizes the new IMAX technology, and this time the language is not empty. It is a physical film — salt, wind, wood, blood, exhaustion.",
+          "It is also less intellectually suspicious than Dune. Odysseus is compromised and often cruel, but the movie still wants the old heroic gravity to hold. I don't mean that as a fatal flaw. After Part Three's refusal to comfort us, there is value in a myth that lets endurance itself carry meaning. Choose The Odyssey when you want monumental craft and ancient consequences. Don't choose it expecting another critique of messianic empire; that's not the text Nolan is adapting.",
+          "Mad Max: Fury Road is the shorter, purer option. George Miller's 120-minute chase film is all momentum, but it isn't empty momentum. Furiosa is stealing enslaved women from a resource cult built around water, reproduction, and belief. Sound familiar? It should. Fury Road gives you the anti-imperial spine of Dune without prophecy, palace intrigue, or much exposition. It's the best pick when you want the desert to mean something but can't handle another 170-minute epic this week."
+        ]
+      },
+      {
+        "heading": "If the future should feel haunted: Blade Runner 2099 and Dark",
+        "paragraphs": [
+          "Blade Runner 2099 is the mood closest to Part Three's final walk: powerful systems decaying, identity becoming unstable, and people learning that the official story was written by whoever owned the machinery. Prime Video released all eight episodes on November 25, 2026. Set fifty years after Blade Runner 2049, the series follows Michelle Yeoh and Hunter Schafer through a Los Angeles reborn without humanity fully in charge.",
+          "This is not comfort viewing, and it isn't as visually controlled as Villeneuve's 2049. Some episodes over-explain their own mythology. But the best material understands that dystopia isn't just rain and neon. It's the administrative conversion of people into categories. If Paul's refusal of ghola-Chani hit hard — the distinction between a copied body and a loved person — 2099 is the most direct thematic continuation on this list.",
+          "Dark is the quieter long-game pick. Netflix's German series runs three seasons and 26 episodes, beginning with missing children in Winden before expanding into time travel, determinism, generational trauma, and the arrogance of people who think they can correct history by force. No spice, no empire, no giant worms. Just families reproducing the very wounds they're trying to escape. Watch it if Paul's visions interested you more than his battles. Be prepared to pay attention; the show doesn't reward half-watching with a phone in your hand."
+        ]
+      },
+      {
+        "heading": "The order I'd actually choose — and what I'd skip",
+        "paragraphs": [
+          "For the strongest three-step path, I'd go Dune: Part Two first, Andor second, and Blade Runner 2099 third. That sequence moves from the corruption of messianic power to the birth of resistance to what personhood means inside an engineered system. If you want television scale instead, replace the first step with Dune: Prophecy and then choose Foundation or The Expanse depending on whether you prefer palace-scale prophecy or resource-driven politics.",
+          "For movie nights, The Odyssey is the spectacle pick, Interstellar the emotional pick, and Fury Road the efficient pick. 3 Body Problem is the timing pick because season two is close. Dark is the commitment pick. That's the practical answer. The best follow-up isn't the most similar surface; it's the one matching the exact part of Part Three still bothering you.",
+          "What would I skip? A frantic search for another chosen-one fantasy. Most copy the robe, prophecy, and desert while missing Frank Herbert's warning: charismatic liberation can become authoritarian machinery with terrifying speed. You don't need to read every appendix first. You need one honest question. Mine was simple after the credits: when does survival become control? Start with the film or series that answers it in a new way."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What should I watch first after Dune: Part Three?",
+        "a": "Revisit Dune: Part Two first. If you want a series, choose Andor for imperial politics or Foundation for prophecy and civilizational collapse."
+      },
+      {
+        "q": "Is Dune: Prophecy connected to Dune: Part Three?",
+        "a": "It is set thousands of years before Paul Atreides and follows the early Bene Gesserit. Season two is in production, but HBO has not announced a release date."
+      },
+      {
+        "q": "Which show is most like Dune politically?",
+        "a": "The Expanse is the closest sustained match because conflict grows from resources, territory, labor, and legitimacy. Andor is better for seeing how empire radicalizes ordinary people."
+      },
+      {
+        "q": "Will there be another Dune movie after Part Three?",
+        "a": "No official fourth film has been announced. Leto and Ghanima's survival leaves room for a Children of Dune continuation, but that is not a confirmed production."
+      }
+    ],
+    "bottomLine": "Start with Dune: Part Two for context, Andor for politics, Foundation for prophecy, and Blade Runner 2099 for identity. Choose Interstellar, The Odyssey, or Fury Road when scale is what you miss."
   }
 ];
