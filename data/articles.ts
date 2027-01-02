@@ -5460,5 +5460,128 @@ export const articles: Article[] = [
       }
     ],
     "bottomLine": "Sunrise on the Reaping is available to rent or buy at home now, but it is not streaming free with Prime, Netflix, or any subscription service. Starz is the likely subscription destination, not the confirmed one."
+  },
+  {
+    "slug": "skip-or-stream-avengers-doomsday",
+    "type": "guide",
+    "title": "Skip or Stream: Avengers: Doomsday — The Honest Ticket Verdict",
+    "excerpt": "A spoiler-free ticket decision for Marvel's huge, divisive event film: who should see Avengers: Doomsday now, who should wait, and why critics and audiences disagree.",
+    "keywords": [
+      "Avengers Doomsday review",
+      "should I watch Avengers Doomsday",
+      "is Avengers Doomsday worth watching",
+      "Avengers Doomsday streaming",
+      "Avengers Doomsday post credits",
+      "Avengers Doomsday critic audience score"
+    ],
+    "primaryGenre": "superhero",
+    "publishedAt": "2027-01-02T07:30:00.000Z",
+    "author": "film-desk",
+    "readMin": 10,
+    "movieSlugs": [
+      "avengers-doomsday",
+      "avengers-endgame",
+      "spider-man-brand-new-day"
+    ],
+    "image": "/img/articles/skip-or-stream-avengers-doomsday.jpg",
+    "takeaways": [
+      "Avengers: Doomsday is still a theatrical event for invested Marvel fans, but it is not a universal must-see.",
+      "Critics are much colder than audiences: the movie is messy, yet many fans are getting exactly the spectacle they came for.",
+      "You no longer need an Infinity Vision ticket purely for the post-credits scene, though premium projection still suits the scale.",
+      "If your Marvel interest ended with Endgame, waiting for streaming is the smarter decision."
+    ],
+    "sections": [
+      {
+        "heading": "Skip or stream: the quick Avengers: Doomsday verdict",
+        "paragraphs": [
+          "The question arrived in three separate group chats before the New Year confetti had even been swept away: is Avengers: Doomsday actually good, or is everyone going because it is simply the biggest thing in theaters? Here is the direct answer this Avengers: Doomsday verdict owes you first. If you still care about the MCU, see it in a theater. If you drifted away after Endgame and only want a tidy, standalone blockbuster, wait for streaming.",
+          "That split verdict is not a cop-out. It is the movie. Avengers: Doomsday is enormous, chaotic, sometimes thrilling, sometimes visibly strained, and absolutely dependent on how much affection you still carry for these characters. It is not the clean, ruthlessly engineered machine that Infinity War was. It is not the emotional culmination Endgame became. But it is also not the flavorless corporate object the harshest reviews describe. The film has a pulse. Sometimes it has three pulses fighting in the same body.",
+          "The important context: this is a spoiler-free decision verdict, not a firsthand review. It relies on confirmed theatrical availability, official runtime and certification details, critic and audience aggregates, and MoviesMarvel's existing scene-level spoiler coverage. I am not going to explain the ending, reveal who dies, or unpack the post-credits footage here. We already have a separate ending explainer for readers who want the full breakdown. This piece is for the person deciding whether to buy a ticket this weekend."
+        ]
+      },
+      {
+        "heading": "Why the search attention is still enormous",
+        "paragraphs": [
+          "The theatrical numbers explain part of the urgency. Marvel and Disney opened the film on December 18, and it has already passed $700 million at the US and Canada box office, with worldwide grosses moving beyond $1.7 billion. Those are not the figures of a movie people are politely ignoring. Current US trending charts still put Avengers: Doomsday at or near the top of movie interest, ahead of Dune: Part Three, Spider-Man: Brand New Day, and the rest of the holiday field.",
+          "But the money is only half the story. The other half is disagreement. People are not merely asking where it is playing; they are asking whether the negative reviews are missing the point or whether the huge audience numbers are nostalgia doing too much work. That is a useful question because both sides have evidence. The film is deeply imperfect. It is also playing to packed rooms with the kind of participatory energy streaming cannot reproduce.",
+          "In other words, this is not a simple quality referendum. It is a value-for-your-evening question. And those questions are always personal."
+        ]
+      },
+      {
+        "heading": "What works: Downey, Doom, and the feeling of consequence",
+        "paragraphs": [
+          "Across positive, mixed, and even some negative reviews, one point keeps repeating: Robert Downey Jr. is the best reason to see Avengers: Doomsday. Casting the actor most associated with Tony Stark as Victor von Doom could have been a cheap nostalgia trick. The performance described by critics works because it does not feel like a remixed Iron Man. Downey's Doom is controlled, imperious, and quietly furious. He believes he is the only person with the discipline to save reality, which makes him much more dangerous than a villain who simply wants to watch planets burn.",
+          "The film appears strongest when it lets that certainty disturb the heroes rather than simply pit him against them in bigger action scenes. Doom's argument has a shape. You do not have to agree with it to understand why exhausted people might. That is the correct lesson to learn from the MCU's best villains. A monster you can dismiss is fun for ten minutes. A monster whose logic makes the room uncomfortable lasts longer.",
+          "The consequence level also matters. Doomsday is a middle chapter, yes, but it does not feel consequence-free. Worlds collide, alliances break, and familiar characters are forced into positions that cannot be solved with one clean punch. Some of that brutality is crowd-pleasing in the darkest possible way. Some of it will be divisive. At least the film is willing to cost its audience something. Too many franchise sequels promise danger while keeping every emotional asset fully insured."
+        ]
+      },
+      {
+        "heading": "What does not work: the crowd is both the point and the problem",
+        "paragraphs": [
+          "Now the honest counterweight. This movie is overstuffed. Not in the abstract internet complaint way where any film with more than five characters gets called messy; overstuffed in the concrete sense that people you genuinely like arrive, get one sharp moment, and then disappear into the choreography. The Avengers, Fantastic Four, X-Men, newer heroes, returning faces, multiverse variants — the arithmetic is simply unforgiving.",
+          "The Russo brothers organize the chaos better than most directors could, but organization is not the same as emotional room. There are stretches where the film behaves like an extremely expensive relay race, passing exposition from one character to the next so the plot can reach the next collision. Then, just when a loss or revelation deserves silence, the movie hurries onward because another universe is waiting.",
+          "The pacing is therefore strange: fast, but not always propulsive. At two hours and thirty minutes, the film never becomes a slog in the ordinary sense. It can, however, make you aware of how much narrative machinery is being hauled behind the spectacle. Viewers who know these characters bring their own emotional shortcuts. Viewers who do not are left watching the movie solve problems they were never given time to feel."
+        ]
+      },
+      {
+        "heading": "The critic-audience split is real, but it is not mysterious",
+        "paragraphs": [
+          "The numbers are stark enough to look like a glitch. As of January 2, Rotten Tomatoes lists Avengers: Doomsday at 39 percent from critics across roughly four hundred reviews, while verified audience ratings sit at 79 percent. Metacritic tells the same story in a different dialect: a critics' score of 38 beside a user score around 6.1. That is not mild disagreement. It is two groups measuring different things.",
+          "Critics are largely evaluating the film as cinema: structure, pacing, character development, originality. On those terms, the complaints are fair. The movie is cluttered, sometimes arbitrary, and too dependent on prior affection. The negative reviews are not inventing those flaws.",
+          "Audience members are often measuring something else: event value. Did the room react? Did Doom feel worthy? Did the crossover images deliver the charge they promised? Did the film make Secret Wars feel necessary? On those terms, the enthusiasm is equally understandable. A film can be structurally untidy and still give a crowd the exact collective experience it bought. That is the real answer hiding inside the score gap."
+        ]
+      },
+      {
+        "heading": "How much Marvel homework do you actually need?",
+        "paragraphs": [
+          "You do not need to rewatch all of the MCU, and anyone who tells you otherwise is confusing enthusiasm with necessity. The minimum useful homework is emotional rather than encyclopedic. You should remember what Endgame meant, know the broad shape of the multiverse storyline, understand that the Fantastic Four are now part of this larger board, and have at least a passing awareness that older X-Men actors are returning in some form.",
+          "If you have seen Endgame, The Fantastic Four: First Steps, and one or two of the recent multiverse-heavy Marvel entries, you have enough. The film will still throw names and relationships at you faster than it can nourish them, but you will not be lost. If you have skipped almost everything since 2019, expect a different problem: not confusion exactly, but indifference. The movie assumes that seeing certain faces matters before it has time to prove why.",
+          "That is why I would not recommend Doomsday as a casual re-entry point. Spider-Man: Brand New Day is the cleaner comeback film. Doomsday is for people who still know the language."
+        ]
+      },
+      {
+        "heading": "Should you pay for Infinity Vision, or is standard enough?",
+        "paragraphs": [
+          "Infinity Vision is Disney's premium-screen certification, created partly because Dune: Part Three controls the traditional IMAX lane during this release window. In practical terms, an Infinity Vision auditorium promises a large screen, stronger brightness, and immersive or 7.1 sound. It does not mean you are watching a different cut of the movie.",
+          "The post-credits confusion that angered opening-weekend audiences has largely been resolved. Disney initially restricted the final post-credits footage to Infinity Vision screenings, then reversed course after fan pushback. The Hollywood Reporter and Deadline both reported on December 21 that the scene was authorized for standard showtimes as well. Individual theater playlists can lag during a rollout, but you should no longer buy a premium ticket solely because you are afraid of missing the stinger.",
+          "Pay for Infinity Vision if the upcharge is modest and you care about scale. The film's colliding planets, huge ensemble battles, and apocalyptic imagery benefit from size and bass. Choose a standard screen if the premium price is painful; the film's problems are not solved by a brighter projector, and its pleasures are not exclusive to one format."
+        ]
+      },
+      {
+        "heading": "See it now, wait, or skip?",
+        "paragraphs": [
+          "See it now if you watched Infinity War or Endgame in a crowded theater and still remember what that communal surge feels like. See it if you are invested in Doom, if you care about the X-Men crossing into the MCU's larger machine, or if you want to enter Secret Wars next December without reading a plot summary first. This is the rare franchise film whose imperfections are easier to forgive when a room is reacting around you.",
+          "Wait if you are a lapsed Marvel viewer whose interest depends on strong reviews. The film is not streaming yet; as of January 2 it is a theatrical exclusive, and no subscription date has been officially confirmed. Waiting will not hurt you. The plot is important, but the social urgency will fade, and the movie's structural flaws will be easier to accept at home when the ticket price is no longer part of the calculation.",
+          "Skip only if you are truly done with superhero cinema. Doomsday will not convert the exhausted. It is too dependent on memory, scale, and appetite for the next chapter. But if even a small part of you still lights up when the right familiar face appears at the edge of the frame, that small part is exactly who this film was built for."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Avengers: Doomsday worth watching in theaters?",
+        "a": "Yes for invested MCU viewers, especially if you value crowd energy, Doctor Doom, and large-scale crossover spectacle. Casual viewers who expect the coherence of Infinity War or the emotional closure of Endgame can safely wait for streaming."
+      },
+      {
+        "q": "Is Avengers: Doomsday streaming yet?",
+        "a": "No. As of January 2, 2027, Avengers: Doomsday is available only in theaters. Disney has not announced an official subscription-streaming date."
+      },
+      {
+        "q": "Do I need to watch every Marvel movie before Doomsday?",
+        "a": "No. Endgame is the most important emotional reference point, while the recent Fantastic Four and multiverse-era context helps. You do not need every Disney Plus series, but completely lapsed viewers may find the film assumes more affection than it earns on screen."
+      },
+      {
+        "q": "Does Avengers: Doomsday have a post-credits scene in normal theaters?",
+        "a": "Yes. Disney initially limited the final post-credits footage to Infinity Vision presentations, then authorized it for standard screenings after audience complaints. Rollout can vary by theater, so staying through the credits is still the safest move."
+      },
+      {
+        "q": "Is Avengers: Doomsday better than Avengers: Endgame?",
+        "a": "Most critics and audiences do not treat it as better than Endgame. Endgame is cleaner, more emotionally complete, and far less dependent on future payoff. Doomsday is messier, but its villain hook and volatile middle-chapter energy are the reasons so many fans are still recommending the theatrical experience."
+      },
+      {
+        "q": "Is Avengers: Doomsday suitable for kids?",
+        "a": "It is rated PG-13 and runs two hours thirty minutes. Expect intense large-scale destruction, frightening villainy, and heavy emotional stakes. Families comfortable with the later Avengers films should expect a similar but somewhat darker register."
+      }
+    ],
+    "bottomLine": "Avengers: Doomsday is a flawed event movie that still understands why event movies matter. See it in a theater if the MCU still means something to you; wait if you need discipline, closure, or a standalone story. Doom is worth the big screen. The clutter around him is the price."
   }
 ];
