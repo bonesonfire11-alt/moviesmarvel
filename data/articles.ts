@@ -2063,72 +2063,111 @@ export const articles: Article[] = [
   {
     slug: "dune-watch-order-before-part-three",
     type: "guide",
-    title: "Dune Watch Order Before Part Three: What You Actually Need",
-    excerpt: "Before Dune: Part Three, use this spoiler-conscious viewing order to understand what is essential, what is optional, and why the prequel series should not be your starting point.",
-    keywords: ["Dune watch order", "what to watch before Dune Part Three", "Dune movies in order", "Dune Prophecy placement"],
+    title: "Do You Need to Watch Dune 1 and 2 Before Dune 3?",
+    excerpt: "Yes. Watch Dune (2021) and Dune: Part Two before Dune: Part Three. Here is the shortest path, where Dune: Prophecy fits, and when a recap is enough.",
+    image: "/img/articles/dune-watch-order-before-part-three.jpg",
+    keywords: ["do you need to watch Dune 1 and 2 before Dune 3", "Dune watch order", "what to watch before Dune Part Three", "Dune movies in order", "Dune Prophecy placement"],
     primaryGenre: "sci-fi",
     publishedAt: "2026-12-21T11:20:00.000Z",
+    updatedAt: "2027-01-02T10:20:00.000Z",
+    updateNote: "Updated after Dune: Part Three opened in theaters with a direct yes/no answer, shortest-path guidance, current US availability notes, and clearer recap-versus-rewatch advice.",
     author: "features-desk",
-    readMin: 9,
-    movieSlugs: ["dune", "dune-part-two", "dune-part-three"],
+    readMin: 11,
+    movieSlugs: ["dune-part-three", "dune", "dune-part-two"],
     seriesSlugs: ["dune-prophecy"],
     sections: [
       {
-        heading: "The correct order in one sentence",
+        heading: "Do you need to watch Dune 1 and 2 before Dune 3?",
         paragraphs: [
-          "Watch Dune from 2021 first, continue directly into Dune: Part Two, treat Dune: Prophecy as optional supplemental viewing, and then watch Dune: Part Three. That release-based path is better than strict chronology because the films are designed as the main dramatic line.",
-          "The prequel series is set thousands of years earlier, but earlier does not mean easier. It assumes interest in the Bene Gesserit and the political machinery that shaped the world Paul inherits. Starting there can make the mythology feel like homework rather than discovery."
+          "A friend texted me halfway through the opening weekend of Dune: Part Three with the question thousands of people are suddenly asking: do you need to watch Dune 1 and 2 before Dune 3? Yes. You really do. Watch Dune from 2021 first, then Dune: Part Two, and only then buy the Part Three ticket. They are not loose franchise appetizers. They are the first two movements of the same tragedy.",
+          "Could you physically sit down in the theater without them? Obviously. Nobody checks your viewing history at the concession stand. But Part Three begins with the cost of choices Paul, Chani, Jessica, Stilgar, Irulan, and the Fremen have already made. If those names are only faces in a crowd, the film still offers enormous images and sound, yet the moral weight slides off. That is the difference between watching a conclusion and merely attending one.",
+          "The good news is that the essential homework is shorter than the internet makes it look. You need two films, not every Dune adaptation ever made. The full essential viewing commitment is about five hours and twenty minutes. That is less time than a season of most prestige television, and it makes the third film dramatically legible instead of vaguely impressive."
         ],
       },
       {
-        heading: "Why the 2021 film is essential",
+        heading: "The shortest correct Dune watch order",
         paragraphs: [
-          "The first Dune is sometimes criticized as incomplete, but that is precisely why it cannot be skipped. It establishes Arrakis, spice, the Fremen, House Atreides, the Emperor's insecurity, the Harkonnen occupation, and Paul's uneasy visions. Without those foundations, the second film becomes spectacle without moral structure.",
-          "It also teaches you how to watch the trilogy. The film's patience is not accidental. Dune wants you to notice ritual, sound, ecology, costume, architecture, and the distance between public myth and private fear. Viewers who rush past that groundwork often misunderstand what Part Two and Part Three are doing."
-        ],
-      },
-      {
-        heading: "Why Part Two is the emotional hinge",
-        paragraphs: [
-          "Dune: Part Two turns survival into power. Paul becomes useful to the Fremen not only as a fighter but as a symbol. That transformation is the hinge of the entire trilogy. The film asks whether liberation built through prophecy can remain liberation once violence, faith, and political ambition become inseparable.",
-          "Chani is crucial because she resists the seductive version of the story. Before Part Three, remember her skepticism as clearly as Paul's rise. The trilogy is not simply asking whether Paul wins. It is asking what kind of machine his victory creates."
-        ],
-      },
-      {
-        heading: "Where Dune: Prophecy fits",
-        paragraphs: [
-          "Dune: Prophecy is optional but useful if you care about institutions. It moves far back in time to examine the early formation of the Sisterhood that becomes the Bene Gesserit. Its real subject is how prophecy, breeding, education, and influence are built over generations.",
-          "The best placement is after the first two films and before Part Three if you want additional context. It is not required to follow the movie plot, but it deepens the central question of who writes the myths people are willing to die for."
-        ],
-      },
-      {
-        heading: "What to remember before Part Three",
-        paragraphs: [
-          "Remember that Paul's victory is morally contaminated. The Fremen are not a decorative army; they are people whose faith and suffering have been organized into political force. Remember also that the Emperor, great houses, Harkonnens, Bene Gesserit, and spacing economy are parts of a system that does not disappear because one ruler falls.",
-          "Part Three is compelling because revolution creates responsibility. Paul is no longer only the outsider claiming a destiny. He is the center of a government, a religion, and a violence he may not be able to control. That is the context that matters most."
-        ],
-      },
-      {
-        heading: "The shortest useful preparation path",
-        paragraphs: [
-          "If you have limited time, rewatch the final third of the 2021 film and the major turning points of Part Two rather than trying to absorb every piece of expanded lore. Focus on Paul's visions, Jessica's religious work, Chani's resistance, the Emperor's weakness, and the Fremen's transformation from survivors into an organized political force.",
-          "If you have more time, watch both films in full. Dune is unusually dependent on atmosphere and tonal memory. The emotional effect of Part Three will be stronger if the images and sounds of Arrakis are fresh rather than reduced to plot notes."
+          "The shortest path is simple: Dune (2021), Dune: Part Two (2024), then Dune: Part Three (2026). Watch them in release order. Do not rearrange the story by in-universe chronology, and do not start with the prequel series because it happens earlier on the timeline.",
+          "Release order preserves the way Denis Villeneuve teaches the world. The first film introduces Arrakis as a hostile system rather than a fantasy backdrop. The second turns that foundation into a study of belief and power. The third assumes you remember both the plot and the emotional warning signs. That sequence is the intended dramatic design, not just fan fussiness.",
+          "You do not need David Lynch's 1984 film, the 2000 miniseries, every Frank Herbert novel, or the expanded Brian Herbert and Kevin J. Anderson books before seeing the new movie. Those versions and texts can be fascinating, but they are separate doors into the same universe. For this trilogy, the two Villeneuve films are the required preparation."
         ],
         list: [
-          "Essential: Dune (2021)",
-          "Essential: Dune: Part Two",
-          "Optional context: Dune: Prophecy",
-          "Then: Dune: Part Three",
+          "1. Dune (2021) — essential",
+          "2. Dune: Part Two (2024) — essential",
+          "3. Dune: Prophecy season 1 — optional context, best after the films",
+          "4. Dune: Part Three (2026) — the conclusion this preparation supports",
+        ],
+      },
+      {
+        heading: "What Dune (2021) gives you that a recap cannot",
+        paragraphs: [
+          "The first Dune has a reputation for being slow, and I understand why impatient viewers think a plot summary can replace it. On paper, the setup sounds simple: House Atreides takes control of Arrakis, betrayal follows, Paul and Jessica flee into the desert. But the film is not only delivering information. It is teaching you how power feels in this universe — ceremonial, religious, ecological, and deeply paranoid.",
+          "A recap can tell you that spice is valuable. The film makes you understand that spice is not a magical McGuffin but the economic bloodstream of interstellar travel. A recap can list the Bene Gesserit as space witches, which is both reductive and a little funny. The film shows you a patient political order that uses bloodlines, training, myth, and fear to steer empires without sitting openly on the throne.",
+          "Most importantly, the first movie establishes Paul's dread before his ascent. His visions are not superhero destiny. They are a warning he does not know how to escape. If you skip that emotional baseline, Part Two can look like a triumphant rise rather than a seductive catastrophe, and Part Three loses the contradiction at its center."
+        ],
+      },
+      {
+        heading: "Why Dune: Part Two is the one you absolutely cannot skip",
+        paragraphs: [
+          "If someone insists on compressing the homework, the first film is the one they usually sacrifice. Do not reverse the priority. Part Two is the emotional hinge of the trilogy. It transforms Paul from a fugitive with useful visions into Muad'Dib, a leader whose military value and religious symbolism become inseparable.",
+          "This is also where Chani becomes essential rather than decorative. She loves Paul, but she does not worship the myth forming around him. That distinction matters more in Part Three than any single piece of lore. The trilogy's hardest question is not whether Paul can defeat his enemies. It is whether victory built through prophecy can remain liberation once faith becomes a weapon.",
+          "The second film also clarifies the board: the Emperor is politically weaker than the title suggests, the great houses are opportunists, the Harkonnens are brutal but not the whole problem, and the Fremen are not a costume of noble suffering. They are a people with internal factions, hopes, exploitation wounds, and dangerous certainties. Part Three expects you to carry all of that with you."
+        ],
+      },
+      {
+        heading: "Where Dune: Prophecy fits in the watch order",
+        paragraphs: [
+          "Dune: Prophecy is optional. That is the clean answer. The six-episode HBO series is set roughly 10,000 years before Paul Atreides and follows two Harkonnen sisters involved in the early formation of the Sisterhood that becomes the Bene Gesserit. It is background mythology, not required plot homework for the films.",
+          "The best placement is after Dune and Dune: Part Two but before Part Three, if you have the time and specifically enjoy institutional drama. Watching it after the films gives the series a useful tension: you already know what the Sisterhood eventually becomes, so the early maneuvering feels like the construction of a long-term machine. Starting with it first can make the universe feel like a lore exam before the main story has given you a reason to care.",
+          "I would not recommend Prophecy to a casual viewer racing toward Part Three. The series is slower, more courtly, and less cinematic in scale. But for the viewer who keeps asking how the Bene Gesserit acquired so much influence, it answers a real question. Think of it as enrichment rather than a missing episode."
+        ],
+      },
+      {
+        heading: "Recap versus rewatch: the honest decision",
+        paragraphs: [
+          "Choose a full rewatch if it has been more than a year since you saw either film, if you watched them while distracted, or if you remember the big worms better than the politics. Dune is unusually dependent on tonal memory. The sound design, ritual, silence, scale, and spatial dread are part of the story. Plot notes cannot reproduce that effect, and Part Three rewards viewers whose senses still remember Arrakis.",
+          "Choose a recap if you finished Part Two recently and mainly need the chain of events refreshed. A good recap is enough when you already remember why Paul's rise troubled Chani, how Jessica helped shape the religious narrative, why the Emperor's defeat did not solve Arrakis, and what the launch of the holy war signified. If those sentences make immediate sense, you do not need another five-hour commitment.",
+          "The mistake is using a lore video as a substitute for understanding the relationships. You do not need a wiki memory of every house, sword, planet, and title. You need to remember who is afraid of Paul, who benefits from his myth, who loves him despite it, and who has turned faith into policy. That is the correct level of preparation."
+        ],
+        list: [
+          "Rewatch fully if you only remember the spectacle and not the political ending.",
+          "Use a recap if you finished both films within the last few months.",
+          "Rewatch Part Two first if you only have time for one film.",
+          "Skip Prophecy unless Bene Gesserit history is the part you enjoy most.",
+        ],
+      },
+      {
+        heading: "The emergency preparation path when time is short",
+        paragraphs: [
+          "If Part Three is tonight and you cannot do the full rewatch, use the emergency path. Start with the final stretch of the 2021 film, when Paul's life shifts from dynastic survival to Fremen contact. Then watch the major turning points of Part Two: Paul proving himself within the Fremen community, Jessica's religious ascent, the growing split between sincere belief and manufactured prophecy, the Water of Life sequence, the final confrontation with the Emperor's forces, and Chani's response to the political settlement.",
+          "That is not the ideal experience. I would rather you watch both films properly, preferably on separate nights so the second one does not become endurance viewing. But the emergency path is better than a random compilation of desert fights. Dune's action scenes are exciting because of the relationships and systems around them; isolated spectacle tells you much less than viewers assume.",
+          "One practical tip: use subtitles if the whispered dialogue and dense names blur together. This is not a moral failure. I recommend it especially for a first-time viewer, because missing a few key terms can make the politics seem more confusing than they are."
+        ],
+      },
+      {
+        heading: "Where to stream the essential preparation in the US",
+        paragraphs: [
+          "As of this January 2027 update, HBO Max lists both Dune and Dune: Part Two for US streaming, and Dune: Prophecy is also available there with one six-episode season. Warner Bros. lists Dune: Part Three as a theatrical release, so the current clean path is to stream the first two films at home and then see the conclusion in a theater if you want the full large-format effect.",
+          "Streaming catalogs rotate, so treat platform availability as a dated note rather than permanent law. If a title has moved when you read this, search the exact film title inside your existing services first, then compare rental or purchase pricing. The important point has not changed: the first two films are the necessary preparation, while Prophecy remains optional context."
+        ],
+      },
+      {
+        heading: "If you are watching with a Dune newcomer",
+        paragraphs: [
+          "Do not pre-explain every faction before pressing play. I know the temptation. You pause, open a notes app, and suddenly you are delivering a lecture on imperial feudalism while the popcorn goes stale. Let the first film do its job. Answer confusion afterward, not before it exists.",
+          "Split the preparation across two nights if you can. Dune works better when it is allowed to be heavy, strange, and quiet. The day between films also gives the first ending time to settle, which makes Part Two's escalation easier to feel. If your newcomer is resistant after the first film, do not sell the sequel as more of the same. Sell it honestly: it is bigger, faster, harsher, and more emotionally divided.",
+          "Most of all, do not begin a newcomer on Dune: Prophecy. It may be earlier in the chronology, but it assumes fascination with the machinery behind the saga. The films earn that fascination. The series then deepens it. Order matters because attention is finite, not because chronology is sacred."
         ],
       },
     ],
     faq: [
-      { q: "Can I skip Dune from 2021?", a: "No. It establishes the political world, emotional relationships, and visual language that the sequels depend on." },
-      { q: "Is Dune: Prophecy required before Part Three?", a: "No. It adds useful Bene Gesserit context, but the film trilogy is the essential path." },
-      { q: "Should I watch in chronological order?", a: "Not for a first viewing. Release order preserves the intended mystery and makes the prequel series more meaningful." },
-      { q: "What is the most important thing to remember before Part Three?", a: "Paul's rise is not simple heroism. Prophecy, faith, violence, and political power have become inseparable around him." },
+      { q: "Do you need to watch Dune 1 and 2 before Dune 3?", a: "Yes. Both films are essential because Dune: Part Three directly continues Paul's political, religious, and personal consequences. A recap can refresh memory, but it is not a strong first-time substitute." },
+      { q: "Can I skip Dune from 2021 and only watch Part Two?", a: "It is not recommended. The first film establishes Arrakis, spice, the Bene Gesserit, the Fremen, House Atreides, and Paul's fearful relationship with his visions. Without it, Part Two's emotional warning signs are weaker." },
+      { q: "Is Dune: Prophecy required before Dune: Part Three?", a: "No. Dune: Prophecy is optional context about the early Bene Gesserit. If you watch it, place it after the first two films and before Part Three." },
+      { q: "What is the shortest Dune watch order?", a: "Dune (2021), Dune: Part Two (2024), then Dune: Part Three. Skip the older adaptations and prequel series unless you want additional context." },
+      { q: "Is a recap enough before Dune: Part Three?", a: "A recap is enough if you recently watched both films and remember the relationship and political dynamics. Rewatch at least Part Two if you mainly remember spectacle, because the conclusion depends on why Paul's rise is morally complicated." },
     ],
-    bottomLine: "Watch Dune and Dune: Part Two in release order, treat Dune: Prophecy as optional institutional context, and enter Part Three remembering that Paul's victory is the beginning of a larger political danger.",
+    bottomLine: "Yes — watch Dune and Dune: Part Two before Dune 3. The essential path is release order, Dune: Prophecy is optional after the films, and a recap is acceptable only when the relationships and political consequences are still fresh in your memory.",
   },
   {
     slug: "best-crime-dramas-for-new-viewers",
