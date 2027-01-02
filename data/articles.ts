@@ -5622,5 +5622,121 @@ export const articles: Article[] = [
       }
     ],
     "bottomLine": "Avengers: Doomsday is a flawed event movie that still understands why event movies matter. See it in a theater if the MCU still means something to you; wait if you need discipline, closure, or a standalone story. Doom is worth the big screen. The clutter around him is the price."
+  },
+  {
+    "slug": "spider-man-brand-new-day-netflix-extended-cut",
+    "type": "guide",
+    "title": "Is Spider-Man: Brand New Day on Netflix? Extended Cut Guide",
+    "excerpt": "Yes — the extended cut is streaming on Netflix in the US. Here is what changed, when Disney+ may get it, and whether it is worth watching now.",
+    "keywords": [
+      "Spider-Man Brand New Day Netflix",
+      "is Spider-Man Brand New Day on Netflix",
+      "Spider-Man Brand New Day extended cut",
+      "Spider-Man Brand New Day streaming",
+      "Spider-Man Brand New Day Disney Plus",
+      "Spider-Man Brand New Day extended version differences"
+    ],
+    "primaryGenre": "superhero",
+    "publishedAt": "2027-01-02T12:35:00.000Z",
+    "author": "guides-desk",
+    "readMin": 10,
+    "movieSlugs": [
+      "spider-man-brand-new-day",
+      "avengers-doomsday"
+    ],
+    "image": "/img/articles/spider-man-brand-new-day-netflix-extended-cut.jpg",
+    "takeaways": [
+      "Spider-Man: Brand New Day is streaming on Netflix in the United States now, and the version included is the extended cut.",
+      "It is included with a normal Netflix subscription, including the ad-supported plan; you do not need to rent it separately if you already subscribe.",
+      "Disney+ does not have the film yet. The expected window points toward mid-2028, but no exact Disney+ date has been announced.",
+      "No Way Home is the only essential homework. The extended cut's credits scenes matter, so stay through the end."
+    ],
+    "sections": [
+      {
+        "heading": "Spider-Man: Brand New Day on Netflix — the answer first",
+        "paragraphs": [
+          "At 9:12 on New Year's morning, my brother-in-law sent a screenshot of his Netflix homepage with one impatient question underneath: is this the real thing, or is Netflix trying to sell him another version? The direct answer is yes — Spider-Man: Brand New Day is on Netflix in the United States, and the version streaming there is the extended cut. It arrived on December 29, 2026, and it is included with a regular subscription rather than sitting behind a separate rental fee.",
+          "That sounds simple, but the confusion is understandable. This is a Marvel Studios production, so a lot of viewers reflexively look on Disney+ first. It is also a Spider-Man movie, which means Sony controls the theatrical and streaming path. Add a theatrical re-release, a digital purchase window, a disc release, and a longer cut with a slightly different title, and you get exactly the kind of availability mess that sends people searching instead of watching.",
+          "This guide separates the confirmed facts from sensible predictions. I checked Netflix-focused release reporting, current US top-10 chart trackers, Sony's official film page, and the original extended-cut reporting from Variety and Entertainment Weekly. What I am not doing is pretending that a licensing forecast is a studio announcement. When something is not confirmed, I say so."
+        ]
+      },
+      {
+        "heading": "Why the movie is suddenly everywhere again",
+        "paragraphs": [
+          "The streaming arrival is not a small catalog event. Spider-Man: Brand New Day entered 2027 as the number-one movie on Netflix in the United States. What's on Netflix showed the extended cut at the top of the US movie chart on January 1, while StreamRank still had it first on January 2, three days into its top-10 run. StreamScope's daily history described the same pattern: three consecutive days at number one.",
+          "There is a simple reason the jump was so immediate. This was already the biggest film of 2026. Box Office Watch figures cited by What's on Netflix put it at roughly $967 million in the US and Canada and $2.536 billion worldwide by mid-December. Those are extraordinary numbers, but they do not fully explain the streaming behavior. Plenty of theatrical hits arrive at home with a polite shrug. This one arrived after months of people asking a more specific question: when can I see it without paying cinema or premium-digital prices?",
+          "Sony put the extended edition back into theaters on December 4. That second theatrical window delayed the US subscription debut by about a month compared with many international regions."
+        ]
+      },
+      {
+        "heading": "What the Spider-Man: Brand New Day extended cut actually is",
+        "paragraphs": [
+          "The original theatrical version runs about two hours and twenty-five minutes. The extended edition adds roughly seven to ten minutes, depending on which measurement you use, which puts the Netflix experience in the neighborhood of two and a half hours. Sony first brought that longer edition back to cinemas under the playful title Spider-Man: [Brand New] Brand New Day. Netflix is using the plainer extended-version label, but this is the same broad edit.",
+          "The best-publicized restoration is Rosario Dawson's appearance as Claire Temple, the Night Nurse familiar from Netflix's old Marvel series. Her scene connects Peter's physical problems to the street-level Marvel world in a way the theatrical cut only gestured toward. There are also longer action beats and small pieces of dialogue scattered through the film. This is not a radical director's cut that changes the plot; it is a slightly fuller version of the same movie.",
+          "The credits are more important. Reporting from Variety and Entertainment Weekly confirmed that the extended edition carries new mid-credits and post-credits material pointing toward Avengers: Doomsday and Marvel's coming X-Men plans. I am keeping the details vague here because this is an availability guide, not an ending explainer. The practical advice is enough: do not treat the credits as dead time.",
+          "One nuance gets missed: reporting from ScreenRant and Digital Spy says the extended version drops the original Spider-Tracker credits gag while adding newer scenes. Extended means alternate assembly, not simply everything plus more."
+        ]
+      },
+      {
+        "heading": "Why it is not on Disney+ yet",
+        "paragraphs": [
+          "The Disney+ assumption is the biggest mistake people are making. It is not stupid; it is just wrong. Marvel's logo is on the film, Tom Holland's Spider-Man is part of the Marvel Cinematic Universe, and Disney+ is the first place many viewers now check for anything Marvel. Spider-Man rights do not follow that tidy mental map. Sony Pictures releases the Holland Spider-Man films, and Sony's US Pay-1 streaming arrangement sends this title to Netflix first.",
+          "What's on Netflix reports an eighteen-month Netflix window. Counting from the December 29 arrival, that points toward late June 2028 before the film leaves. Consequence reached the same broad conclusion when it covered the streaming debut. The key word is points. Neither Disney nor Sony has announced a precise Disney+ date, so treat any exact day you see circulating on social media as a prediction unless it is tied to an official announcement.",
+          "The confusion deepens because Spider-Man: No Way Home is available on Disney+ in the US. Disney's own Spider-Man hub highlights it, and independent availability trackers agree. That means a viewer can watch the essential previous chapter on Disney+, switch apps for Brand New Day, and then perhaps return to theaters or a different service for Avengers: Doomsday. It is annoying. It is also the normal consequence of character rights that predate the modern streaming era."
+        ]
+      },
+      {
+        "heading": "Do you need to watch No Way Home first?",
+        "paragraphs": [
+          "Yes. If you only watch one piece of homework, make it Spider-Man: No Way Home. Sony's official synopsis says Brand New Day takes place four years after the earlier film's memory-erasing spell. That ending is not background trivia; it is the entire emotional premise. Peter Parker is fighting crime in a world that knows Spider-Man but does not remember the man underneath the mask.",
+          "Without No Way Home, you can still follow the plot. The action is clear, the new threat is introduced cleanly, and the film does not demand a spreadsheet. What you lose is the weight. MJ and Ned are not simply old friends with an awkward history. They represent the life Peter deliberately gave up. The film's tension comes from watching him choose isolation so completely that even small acts of care feel dangerous.",
+          "Homecoming and Far From Home are useful but optional. The old Netflix Marvel shows are even more optional; Claire Temple's appearance lands better if you know her, yet the scene explains enough for newcomers. You also do not need to see Avengers: Doomsday first. Brand New Day is the earlier story. Its extended credits material now functions as connective tissue, but the main film stands before that larger crossover rather than after it."
+        ]
+      },
+      {
+        "heading": "Is Spider-Man: Brand New Day worth streaming tonight?",
+        "paragraphs": [
+          "For most superhero viewers, yes. Rotten Tomatoes currently lists the film at 90 percent from critics across hundreds of reviews, with a 97 percent verified-audience score. Those numbers can be overread, but this particular combination is useful: critics responded to the mature reset and craft, while audiences responded even more strongly to Holland's performance, the action, and the feeling that Spider-Man finally looked and moved like Spider-Man again.",
+          "The recurring praise is consistent. Destin Daniel Cretton gives Peter an adult isolation story without making him joyless. The action is clear, the ensemble makes the MCU feel inhabited, and the strongest material is the cost of Peter trying to live as a symbol before learning how to remain a person.",
+          "Now the honest caveats. This is long. It is crowded. If you are exhausted by interconnected franchise cinema, the extended cut will not convert you, because some of its extra value depends on caring what the credits are setting up. The film also asks for more emotional investment in No Way Home than casual viewers may expect. If you remember nothing about the spell, MJ, or Ned, spend two minutes with a recap before pressing play.",
+          "My practical verdict is simple. Stream it tonight if you liked Holland's earlier films, if you want the cleaner MCU success story before tackling the messier Avengers: Doomsday debate, or if your household wants a big holiday-release movie that is already included in a subscription. Wait for a shorter evening if you cannot give it the full runtime. This is not a background movie. The emotional thread is too dependent on attention."
+        ]
+      },
+      {
+        "heading": "Confirmed facts versus rumors",
+        "paragraphs": [
+          "Confirmed: Netflix announced the extended version for US subscribers, the film became available on December 29, and current US chart trackers show it leading Netflix's movie chart. Sony's official page confirms the core synopsis, year, and home-entertainment availability. Marvel's official page confirms director Destin Daniel Cretton and the principal cast, including Tom Holland, Zendaya, Sadie Sink, Jacob Batalon, Jon Bernthal, Tramell Tillman, Michael Mando, and Mark Ruffalo.",
+          "Also confirmed by multiple independent entertainment outlets: the extended edition includes the restored Claire Temple scene, additional footage, and new credits material connected to Avengers: Doomsday and the X-Men side of the MCU. The existence of those scenes is not fan speculation. The exact meaning people attach to them can become speculative very quickly, so separate the scene from the theory built on top of it.",
+          "Not confirmed: an exact Disney+ date, a US Netflix listing for the theatrical cut, or automatic extended-version availability in every country. The UK, Canada, and Australia can follow different licensing paths. Casting rumors, sequel claims, and Secret Wars theories remain fan conversation until trades or studios confirm them."
+        ]
+      },
+      {
+        "heading": "The smartest way to watch it this weekend",
+        "paragraphs": [
+          "Give yourself enough time for the full extended cut and the credits. If it has been a few years since No Way Home, rewatch at least the final act so the spell, Peter's sacrifice, and the emotional meaning of being forgotten are fresh. Then watch Brand New Day in one sitting. Stopping halfway through makes the first hour feel heavier than it is because the film deliberately sits inside Peter's loneliness before widening its world again.",
+          "If you are choosing between this and Avengers: Doomsday, Brand New Day is the easier home decision: it is already included in a subscription, was received better by critics, and works as the cleaner character-first entry. Doomsday remains the bigger theatrical crowd event.",
+          "The mistake I would avoid is paying for a digital rental purely because you could not find the film in Disney+. Look in Netflix first. If you already subscribe, the extended version is sitting there with no extra charge. That is the real story behind this weekend's spike: one of the largest films ever made has finally crossed the line from event purchase into subscription viewing, and viewers are wasting no time catching up."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Spider-Man: Brand New Day on Netflix in the US?",
+        "a": "Yes. The extended version began streaming on Netflix in the United States on December 29, 2026, and is included with a normal subscription rather than requiring a separate rental."
+      },
+      {
+        "q": "Is Spider-Man: Brand New Day on Disney+?",
+        "a": "No, not as of January 2, 2027. Because Sony distributes the film, Netflix has the first US subscription window. The expected Disney+ timing points toward mid-2028, but no exact date has been announced."
+      },
+      {
+        "q": "What is different in the Spider-Man: Brand New Day extended cut?",
+        "a": "The extended cut adds roughly seven to ten minutes, restores Rosario Dawson's Claire Temple scene, includes extra action and dialogue, and carries new credits scenes connected to Avengers: Doomsday and future mutant stories. Reports also say one original credits gag was removed, so it is an alternate cut rather than a simple addition-only version."
+      },
+      {
+        "q": "Do I need to watch Spider-Man: No Way Home before Brand New Day?",
+        "a": "Yes, it is strongly recommended. Brand New Day takes place four years after the memory-erasing ending of No Way Home, and Peter's isolation only carries full emotional weight if you understand what he sacrificed."
+      }
+    ],
+    "bottomLine": "Spider-Man: Brand New Day is streaming on Netflix in the US now, and subscribers are getting the extended cut rather than the plain theatrical version. Watch No Way Home first, stay through the credits, and do not pay extra elsewhere assuming Disney+ is the natural home. It is not — at least not yet."
   }
 ];
