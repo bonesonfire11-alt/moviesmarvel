@@ -1794,6 +1794,75 @@ export const movies: Movie[] = [
     ],
   },
 
+  {
+    "slug": "the-hunger-games-sunrise-on-the-reaping",
+    "image": "/img/titles/the-hunger-games-sunrise-on-the-reaping.jpg",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "year": 2026,
+    "director": "Francis Lawrence",
+    "cast": [
+      "Joseph Zada",
+      "Jesse Plemons",
+      "Mckenna Grace",
+      "Ralph Fiennes",
+      "Glenn Close",
+      "Whitney Peak",
+      "Elle Fanning",
+      "Kieran Culkin"
+    ],
+    "runtimeMinutes": 158,
+    "certificate": "PG-13",
+    "genres": [
+      "sci-fi",
+      "action",
+      "adventure"
+    ],
+    "franchise": "The Hunger Games",
+    "logline": "Twenty-four years before Katniss Everdeen volunteers, sixteen-year-old Haymitch Abernathy is forced into the 50th Hunger Games and becomes part of a rebellion he cannot yet understand.",
+    "synopsis": "Francis Lawrence returns to Panem for the story of Haymitch Abernathy before he became the bitter mentor Katniss meets in the original films. Set around the Second Quarter Quell, the prequel doubles the number of District 12 tributes and places Joseph Zada's Haymitch inside a spectacle machine designed not only to kill children but to edit resistance out of the broadcast. Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close, Whitney Peak, Elle Fanning, and Kieran Culkin fill out a cast built around media control, class cruelty, and the cost of surviving.",
+    "whyWatch": "Because Haymitch is one of the franchise's most important damaged survivors, and because the central question is sharper than ordinary prequel curiosity: what does victory cost when the system still owns the story? The film is now available as a premium digital rental or purchase, though it is not yet part of a subscription service.",
+    "editorialScore": 7.3,
+    "verdict": "A conditional premium-rental pick for committed Hunger Games viewers; casual audiences may sensibly wait for the subscription window because critics are split on momentum even while praising Zada.",
+    "keywords": [
+      "Sunrise on the Reaping",
+      "The Hunger Games Sunrise on the Reaping",
+      "Sunrise on the Reaping streaming",
+      "Haymitch Abernathy movie",
+      "Joseph Zada Haymitch",
+      "where to watch Sunrise on the Reaping"
+    ],
+    "palette": [
+      "#f59e0b",
+      "#181203",
+      "#fde68a"
+    ],
+    "deepDive": [
+      {
+        "heading": "A prequel built around a tragedy the audience can already read",
+        "paragraphs": [
+          "This entry is a spoiler-free decision profile rather than a claim of fresh first-hand screening. That distinction matters because the film has only just entered its paid home window. Still, the craft picture from verified release material and major reviews is unusually clear: Sunrise on the Reaping is not trying to surprise viewers with Haymitch's destination. Anyone who knows the original films already understands that the clever, wounded boy here becomes Woody Harrelson's alcoholic mentor. The drama therefore comes from inevitability. Every act of resistance is shadowed by the audience's knowledge that survival did not save him.",
+          "Francis Lawrence's return also matters. Whatever one thinks of the individual sequels, he understands the franchise's central visual conflict: the Capitol is all cosmetic excess and theatrical control, while the districts carry labor, hunger, and consequence in their bodies. The strongest prequel idea is not the arena machinery itself. It is the broadcast machinery around it. Plutarch's early position inside the propaganda system turns editing, camera placement, and narrative framing into weapons. That gives the film a more specific subject than simple dystopian action: authoritarian power depends on deciding which version of violence the public is allowed to see.",
+          "The casting has become the central point of critical agreement. The Hollywood Reporter called Joseph Zada's work a breakout performance, and even reviews cooler on the film tend to isolate him as the reason the prequel has emotional traction. That consensus is useful for viewers. If a young performer can carry franchise memory without merely imitating Harrelson, the film has a human center. If the surrounding pageantry becomes too broad, he is the counterweight."
+        ]
+      },
+      {
+        "heading": "The emotional core is the cost of being turned into a story",
+        "paragraphs": [
+          "Haymitch's appeal was never that he was simply tougher than the other victors. In the original films, his cynicism read like scar tissue: a man who had survived long enough to understand that the Capitol could convert grief, love, rebellion, and even victory into programming. A prequel about his Quarter Quell therefore has a built-in emotional assignment. It has to show how a person learns that survival can be another form of defeat without making the outcome feel mechanically prewritten.",
+          "The relationships around him serve that assignment. Lenore Dove represents the life outside the spectacle, the private future the Games are designed to make impossible. Maysilee carries a different charge: intelligence, irritation, class friction, and the kind of refusal that cannot safely be broadcast. Around them, figures such as Plutarch, Effie, Caesar, and Snow show how cruelty becomes process. Nobody has to twirl a mustache in private when the system itself rewards editing out dissent and packaging suffering as national entertainment.",
+          "That is why the best way to approach the film is not as a puzzle box. It is a tragedy about narrative control. The question is not whether Haymitch can win; even viewers with only casual franchise memory know he does. The question is what winning costs when every image of that victory belongs to the government that engineered the massacre. The prequel's emotional usefulness depends on making that answer hurt rather than merely filling in franchise trivia."
+        ]
+      },
+      {
+        "heading": "The honest weaknesses — and who should pay for it now",
+        "paragraphs": [
+          "The negative case is real. Variety found the film watchable but meandering and thin, while the BBC's roundup of reviews gathered responses ranging from a return to form to outright dismissal. Even The Hollywood Reporter's positive review notes the tonal strain between grotesque arena suffering and high-camp Capitol caricature. That tension has always existed in this franchise, but at nearly two hours and forty minutes it can become exhausting when the narrative is replaying a structure viewers already know.",
+          "There is also the adaptation problem. Readers of Suzanne Collins's novel have debated softened violence, compressed rebellion detail, and an epilogue that reassures more than the central tragedy needs. Those are not small complaints. The series works best when spectacle implicates the audience rather than comforting it. If the film blunts cruelty too far, the critique of entertainment loses force. Viewers who demand the book's sharpest edges should go in calibrated rather than expecting a one-to-one transfer.",
+          "So the practical verdict is conditional. Committed Hunger Games viewers, readers invested in Haymitch, and households planning a shared franchise catch-up have enough reason to rent now. Casual viewers should wait. The movie is currently a premium purchase decision, not a low-friction subscription stream, and the critical disagreement is meaningful enough that patience is not missing out on a universal consensus favorite. If you do rent, treat it as a grim dystopian drama with action machinery, not as a light holiday spectacle."
+        ]
+      }
+    ]
+  }
 ];
 
 

@@ -5362,5 +5362,103 @@ export const articles: Article[] = [
       }
     ],
     "bottomLine": "Start with Dune: Part Two for context, Andor for politics, Foundation for prophecy, and Blade Runner 2099 for identity. Choose Interstellar, The Odyssey, or Fury Road when scale is what you miss."
+  },
+  {
+    "slug": "is-sunrise-on-the-reaping-streaming",
+    "type": "guide",
+    "title": "Is The Hunger Games: Sunrise on the Reaping Streaming Yet?",
+    "excerpt": "The Hunger Games prequel is suddenly searchable again. Here is what is confirmed about digital rental, subscription streaming, Starz, Netflix, and disc dates.",
+    "keywords": [
+      "Sunrise on the Reaping streaming",
+      "is Sunrise on the Reaping streaming",
+      "Hunger Games Sunrise on the Reaping where to watch",
+      "Sunrise on the Reaping Netflix",
+      "Sunrise on the Reaping Starz release date",
+      "Sunrise on the Reaping digital rental"
+    ],
+    "primaryGenre": "sci-fi",
+    "publishedAt": "2027-01-02T02:55:00.000Z",
+    "author": "film-desk",
+    "readMin": 5,
+    "movieSlugs": [
+      "the-hunger-games-sunrise-on-the-reaping"
+    ],
+    "image": "/img/articles/is-sunrise-on-the-reaping-streaming.jpg",
+    "takeaways": [
+      "Sunrise on the Reaping is available now as a premium digital rental or purchase, not as part of a normal streaming subscription.",
+      "There is no confirmed Netflix date and no official subscription-streaming date from Lionsgate as of January 2.",
+      "Starz is the logical first subscription home because of Lionsgate's output relationship, but exact March or May dates circulating online are predictions."
+    ],
+    "sections": [
+      {
+        "heading": "Sunrise on the Reaping streaming: the answer first",
+        "paragraphs": [
+          "At 8:40 on New Year's morning, my group chat had already produced the same question in three different spellings: is Sunrise on the Reaping streaming, or are people just finding it in the Prime Video store? The short answer is no, not in the subscription sense most searchers mean. The Hunger Games prequel is legitimately available at home, but you currently have to rent or buy it separately.",
+          "That distinction matters this weekend because the search spike is real. Google Trends' US feed listed \"the hunger games\" as an active 2,000+ search cluster on January 1, and the attached coverage was a mixture of digital-release news, disc news, and looser headlines using \"streaming\" for paid storefronts. Those are not the same thing.",
+          "This is a same-day status guide, not a review. I checked the live store information, Lionsgate's confirmed release details, and independent coverage from Decider and the major trade reviews before separating what is solid from what is merely expected."
+        ]
+      },
+      {
+        "heading": "What is confirmed right now",
+        "paragraphs": [
+          "Lionsgate released the film theatrically on November 20, 2026. Francis Lawrence directed; Joseph Zada plays young Haymitch Abernathy, with Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close, Whitney Peak, Elle Fanning, and Kieran Culkin among the ensemble. The movie is PG-13 and the current digital listings put it at roughly two hours and thirty-eight minutes.",
+          "The home-release facts are also clear. Lionsgate's home-entertainment announcement says the film is now available through premium video-on-demand and premium electronic sell-through. In plain English: rent it for a limited viewing window or buy a digital copy. Decider independently reported the December 29 digital launch, with $19.99 as the rental price and $24.99 as the purchase price at major stores. Prime Video's listing marks it as a new movie available to rent or buy, not as a Prime membership inclusion.",
+          "Physical media is confirmed too. Lionsgate's announcement sets DVD, Blu-ray, and 4K UHD editions for February 9, 2027, with several retailer-exclusive versions."
+        ],
+        "list": [
+          "Confirmed: premium digital rental and purchase are live.",
+          "Confirmed: participating stores include Amazon Prime Video's store, Apple TV, Fandango at Home, Google TV, and YouTube.",
+          "Confirmed: physical discs arrive February 9.",
+          "Not confirmed: any free or subscription-inclusive streaming date."
+        ]
+      },
+      {
+        "heading": "Why the word streaming is causing the spike",
+        "paragraphs": [
+          "Entertainment coverage uses \"streaming\" sloppy-fast. A film can appear inside the Prime Video app and still cost extra; technically you stream the file after paying, but that does not mean it is included with Prime. That is what happened here. Searchers see the movie in a familiar app, see headlines saying it is streaming, and reasonably assume the subscription wall is gone."
+        ]
+      },
+      {
+        "heading": "Rent, buy, or wait?",
+        "paragraphs": [
+          "Rent if you are already invested in Haymitch's story and know you will watch within forty-eight hours. Nineteen dollars is steep for one rental, but it is cheaper than buying when you mainly want closure after missing the theatrical window. Buy only if your household expects repeat viewings or cares about the bonus material; Lionsgate's digital purchase package includes substantial behind-the-scenes extras according to the home-release announcement.",
+          "Wait if you are a casual franchise viewer. The critical split is unusually important here: The Hollywood Reporter praised Joseph Zada's star-making emotional turn, while Variety found the prequel watchable but meandering. When critics agree on the lead but disagree on momentum, a subscription wait is often the sensible move unless the franchise is personal to you."
+        ]
+      },
+      {
+        "heading": "Confirmed versus rumor: the clean split",
+        "paragraphs": [
+          "Confirmed facts end here: the film is out at home as a paid digital title, it is not currently included in a subscription service, Lionsgate has not announced a subscription-streaming date, and Netflix has no confirmed claim on it. Anything beyond that needs a label.",
+          "The Starz expectation is informed inference, not a date. Because Sunrise on the Reaping is a Lionsgate film and Lionsgate's recent theatrical output has been closely tied to Starz in the US pay window, Starz is the logical first subscription destination. But the March, April, and May dates circulating online are projections based on prior release gaps. They are useful guesses, not announcements.",
+          "Netflix chatter is weaker still. There is no evidence of a near-term Netflix release, and Lionsgate's current output path points away from that assumption. Fan speculation about another direct Haymitch sequel should also be treated as fandom rather than production news; no new follow-up film has been officially announced."
+        ]
+      },
+      {
+        "heading": "What I would do this weekend",
+        "paragraphs": [
+          "If The Hunger Games is a household obsession, rent it now and treat the price as the cost of joining the conversation early. If you are only mildly curious, put it on the waitlist and let the subscription window come to you. The worst move is paying twenty dollars because a headline made the availability sound broader than it is.",
+          "Our new Sunrise on the Reaping movie page now carries the full spoiler-free entity profile, viewing guidance, and decision notes. The important answer today is simple: at home, yes; included with your streaming subscription, no."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Sunrise on the Reaping on Netflix?",
+        "a": "No. There is no confirmed Netflix release date. The film is a Lionsgate release, and current evidence points away from Netflix as its first subscription home."
+      },
+      {
+        "q": "Is Sunrise on the Reaping free with Prime Video?",
+        "a": "No. It appears inside Prime Video as a paid store title. You can rent or buy it there, but a normal Prime membership does not include it."
+      },
+      {
+        "q": "When will Sunrise on the Reaping stream on Starz?",
+        "a": "Lionsgate has not announced a date. Starz is the logical US subscription destination because of the studio's output relationship, but exact dates circulating online are predictions."
+      },
+      {
+        "q": "How long is Sunrise on the Reaping?",
+        "a": "Current digital listings and Variety's review data put the film at about 158 minutes, or two hours and thirty-eight minutes."
+      }
+    ],
+    "bottomLine": "Sunrise on the Reaping is available to rent or buy at home now, but it is not streaming free with Prime, Netflix, or any subscription service. Starz is the likely subscription destination, not the confirmed one."
   }
 ];

@@ -222,6 +222,7 @@ const promptOverrides = {
   "the-accountant-2": "A calculator and soft-blurred papers on a dark desk beside a disassembled rifle, dramatic side light",
   "mortal-kombat-2": "A torch-lit ancient stone tournament arena empty at night, carved dragon silhouettes in shadow, epic atmosphere",
   "the-tinder-swindler": "A luxury hotel suite overlooking a city skyline at night, two empty champagne glasses, glamour-as-deception atmosphere",
+  "the-hunger-games-sunrise-on-the-reaping": "A cold golden sunrise breaking over a misty Appalachian forest valley, scorched laurel branches in the foreground, distant oppressive metallic city glow on the horizon, dystopian but completely original atmosphere"
 };
 
 function visualPrompt(item, kind) {

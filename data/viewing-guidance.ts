@@ -490,6 +490,40 @@ export const movieGuidance: Record<string, ViewingGuidance> = {
     similarSlugs: ["kpop-demon-hunters","the-prestige","the-accountant-2"],
   },
 
+  "the-hunger-games-sunrise-on-the-reaping": {
+    "recommendation": "conditional",
+    "mood": [
+      "grim",
+      "dystopian",
+      "emotionally heavy"
+    ],
+    "intensity": "high",
+    "timeCommitment": "One 158-minute film; currently a premium rental or purchase",
+    "rewatchValue": "medium",
+    "watchIf": [
+      "You are invested in Haymitch Abernathy's backstory",
+      "The Hunger Games franchise still matters to your household",
+      "You are comfortable paying premium rental pricing for early home access"
+    ],
+    "skipIf": [
+      "You are waiting for subscription streaming",
+      "You only want a light action spectacle",
+      "The franchise's violence against young tributes is too distressing"
+    ],
+    "contentNotes": [
+      "strong violence",
+      "bloody images",
+      "disturbing material",
+      "teen drinking and smoking depictions",
+      "flashing lights or strobing patterns on some listings"
+    ],
+    "similarSlugs": [
+      "dune",
+      "mad-max-fury-road",
+      "dune-part-three"
+    ],
+    "versionNote": "As of January 2, 2027, the film is premium digital only in the US; no subscription-streaming date is confirmed."
+  }
 };
 
 export const seriesGuidance: Record<string, ViewingGuidance> = {
@@ -1884,6 +1918,7 @@ export const movieWatchOrderComplexity: Record<string, { level: WatchOrderComple
   inception: { level: "standalone", note: "A self-contained film; no prior Nolan or franchise viewing is required." },
   "the-prestige": { level: "standalone", note: "A self-contained film; no other Nolan viewing is required, though familiarity with his later puzzle films sharpens the comparison." },
   "mission-impossible-the-final-reckoning": { level: "homework-required", note: "Directly continues Dead Reckoning; Rogue Nation and Fallout add important character and continuity context." },
+  "the-hunger-games-sunrise-on-the-reaping": { level: "franchise-context-helpful", note: "Can be watched as a prequel entry point, but the original Hunger Games films add crucial dramatic irony and epilogue context." }
 };
 
 export function getMovieWatchOrderComplexity(slug: string) {
